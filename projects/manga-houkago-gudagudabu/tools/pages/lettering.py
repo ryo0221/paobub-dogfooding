@@ -41,5 +41,17 @@ for r in bl:
         rows.append(row)
 missing = [d for d in by_dl if d not in {r['台詞'] for r in rows} and by_dl[d]['ページ'] in mine]
 doc['rows'] = sorted(keep + rows, key=lambda r: (r['ページ'], int(r['id'][3:])))
+# 照合（確かめ役が全部の台詞・全部の吹き出しを読み直さなくてよいように、道具で数えた結果を置く）
+import re
+script_dl = sorted(set(re.findall(r'DL-\d{3}', open(f'{ROOT}/docs/script-doc.md').read())))
+in_balloon = {r['台詞'] for r in doc['rows']}
+terms = json.load(open(f'{ROOT}/docs/term-dictionary.json'))['rows']
+bad = [{'吹き出し': r['id'], '用語': t['id'], '使わない表記': w} for r in doc['rows'] for t in terms for w in t.get('使わない表記', []) if w and w in (r.get('台詞の全文', '') + r.get('文字の組み', '').replace('／', ''))]
+doc['照合'] = {
+    '脚本の台詞': len(script_dl), '吹き出しに入れた台詞': len(in_balloon & set(script_dl)),
+    '吹き出しに入れていない台詞': [d for d in script_dl if d not in in_balloon],
+    '吹き出しの文字にある、辞書で使わないと決めた表記': bad,
+    '照合の仕方': 'tools/pages/lettering.py：脚本（docs/script-doc.md）の DL の ID を全部拾い、写植の記録の行の「台詞」と突き合わせた。用語の辞書（docs/term-dictionary.json）の全部の「使わない表記」を、全部の吹き出しの「台詞の全文」と「文字の組み」から探した。',
+}
 json.dump(doc, open(p, 'w'), ensure_ascii=False, indent=1)
 print('balloons', len(rows), 'dialogue lines without a balloon:', missing)

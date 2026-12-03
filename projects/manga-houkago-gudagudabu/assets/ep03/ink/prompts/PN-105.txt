@@ -1,0 +1,25 @@
+Use your image generation tool. Make ONE image: the clean INK LINE ART (線画) of one panel of a Japanese school gag-comedy manga.
+Style: professional manga line art on pure white, drawn with THREE pure pen colours so the layers can be separated afterwards (手本：gulliver-manga の三色の線画):
+- PURE BLACK (#000000) for the characters and everything they wear or hold (outlines thicker and slightly rounded, inner lines thinner); solid black only on hair that the model sheet shows as black;
+- PURE BLUE (#0000FF) for the whole background: room, walls, windows, furniture, floor, props not held by a character (thin, clean lines, simpler than the figures, AR-03);
+- PURE RED (#FF0000) only for manga effect marks (speed lines, impact or emotion marks, sweat drops, steam); omit red if the panel needs no effect.
+Never mix the colours on one object; no grey, no screentone, no shading, no other colours (tone comes later). Characters are cute super-deformed, exactly 4 heads tall.
+The FIRST attached image is the approved pencil ROUGH of this panel: trace it — keep exactly its composition, poses, faces and expressions, and where everything sits. The SECOND attached image is the 3D camera view of the same panel: use it for perspective and proportions of the room and furniture. Draw the background (room, windows, furniture) in every panel unless told otherwise. Grey margins are padding: leave them empty.
+
+The SECOND attached image is the 3D camera view of this panel (perspective and proportions only): keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 西園寺れいか: keep that character design exactly (hair, face, uniform, silhouette).
+The FOURTH attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-105（PN-105 れいかが立ち上がり、いつもの調子に戻る）. Place: LO-01 部室. Scene SC-017.
+What the panel shows: 「寝ていません。視察は続けます」。すずは背中を見ながら「会長にも、疲れが、あるのかな」. Pacing: 7ページのオチ。れいかの背中と、それを見るすず.
+Camera: exactly as in the 3D camera view (広角の一部：戸の枠ごしに部屋の中央が入る); 立ち去るれいかの後ろ姿。戸口の外からでは顔の側になるので、南から.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): れいか「寝ていません。視察は続けます」；すず「会長にも、疲れが、あるのかな」
+People:
+- FG-173 西園寺れいか: head at 44% from the left and 25% from the top of the panel. 向き：北（戸口の方）。姿勢：背筋を伸ばし、バインダーを抱える。表情：切れ長の目、眉は水平、口は一文字。描写する範囲：後ろ姿の全身。
+- FG-174 小鳥遊すず: head at 79% from the left and 88% from the top of the panel. 向き：北西（れいかへ）。姿勢：正座で背筋を伸ばし、両手をこたつの上に置く。表情：眉が下がり、口は小さく結ぶ。描写する範囲：膝上。
+Continuity for this scene（続く状態）: Same seats and four teacups. れいか wakes up and sits straight (do NOT show her wiping her mouth). In PN-105 she stands up holding her binder and heads to the door, back straight.
+Art rules: AR-02 4頭身; AR-05 this is the CLUBROOM (部室, a former science prep room): a kotatsu in the middle with floor cushions on its four sides, a sink on the west wall, a steel shelf on the east wall, two notices on the north wall, the sliding door at the west end of the north wall, two windows on the south wall; AR-06 gag faces only where the 表情 says 崩し顔.
+Correction from the author's check: れいか, seen from behind walking to the door, carries her binder in her RIGHT hand, hanging down beside her right leg, held by its edge: the whole binder (a thick A4 ring binder, its full rectangle) is clearly visible OUTSIDE her silhouette, on the viewer's right side of her body, not hidden by her back or hair. Her left arm hangs naturally. She is leaving the room toward the door.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

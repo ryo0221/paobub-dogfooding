@@ -1,0 +1,24 @@
+Use your image generation tool. Make ONE image: the clean INK LINE ART (線画) of one panel of a Japanese school gag-comedy manga.
+Style: professional manga line art on pure white, drawn with THREE pure pen colours so the layers can be separated afterwards (手本：gulliver-manga の三色の線画):
+- PURE BLACK (#000000) for the characters and everything they wear or hold (outlines thicker and slightly rounded, inner lines thinner); solid black only on hair that the model sheet shows as black;
+- PURE BLUE (#0000FF) for the whole background: room, walls, windows, furniture, floor, props not held by a character (thin, clean lines, simpler than the figures, AR-03);
+- PURE RED (#FF0000) only for manga effect marks (speed lines, impact or emotion marks, sweat drops, steam); omit red if the panel needs no effect.
+Never mix the colours on one object; no grey, no screentone, no shading, no other colours (tone comes later). Characters are cute super-deformed, exactly 4 heads tall.
+The FIRST attached image is the approved pencil ROUGH of this panel: trace it — keep exactly its composition, poses, faces and expressions, and where everything sits. The SECOND attached image is the 3D camera view of the same panel: use it for perspective and proportions of the room and furniture. Draw the background (room, windows, furniture) in every panel unless told otherwise. Grey margins are padding: leave them empty.
+
+The SECOND attached image is the 3D camera view of this panel (perspective and proportions only): keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+The FOURTH attached image is the model sheet (front, side, back) of 朝比奈ねむ: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-087（PN-087 自販機を見る2人）. Place: LO-04 中庭の自販機前. Scene SC-013.
+What the panel shows: 「お茶が、全部売り切れ！？」ねむ「残ってるの、これだけ」. Pacing: 自販機の前面。お茶は全て売り切れ、「おしるこ」だけ.
+Camera: exactly as in the 3D camera view (標準); 自販機を見る2人。北から、少し東へずらして.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): すず「お茶が、全部売り切れ！？」；ねむ「残ってるの、これだけ」
+People:
+- FG-138 小鳥遊すず: head at 86% from the left and 51% from the top of the panel. 向き：南（自販機へ）。姿勢：自販機のボタンを指さす。表情：目は丸く大きめ、口は小さく真一文字。描写する範囲：膝上。
+- FG-139 朝比奈ねむ: head at 58% from the left and 44% from the top of the panel. 向き：南。姿勢：指で「おしるこ」を指す。表情：半目（細い線一本）、口は小さく平ら。描写する範囲：膝上。
+Continuity for this scene（続く状態）: PN-086: ねむ and すず walk along the old-building corridor (ねむ with her hands in her pockets, すず hugging her memo pad). Then the COURTYARD vending machine: every tea button is SOLD OUT (small blank lit labels, no letters), only ONE can of おしるこ is left. From PN-089 they sit side by side on the bench sharing that ONE small can (only one can in the whole panel).
+Art rules: AR-02 4頭身; AR-05 this is the tiled COURTYARD (中庭) outdoors, in front of ONE drink vending machine whose front faces north, with ONE wooden bench just east of it, a small trash bin, ONE tree in the middle of the courtyard, the old school building behind. There is NO kotatsu and NO room; AR-06 gag faces only where the 表情 says 崩し顔.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

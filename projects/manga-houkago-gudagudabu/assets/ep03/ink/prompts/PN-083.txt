@@ -1,0 +1,22 @@
+Use your image generation tool. Make ONE image: the clean INK LINE ART (線画) of one panel of a Japanese school gag-comedy manga.
+Style: professional manga line art on pure white, drawn with THREE pure pen colours so the layers can be separated afterwards (手本：gulliver-manga の三色の線画):
+- PURE BLACK (#000000) for the characters and everything they wear or hold (outlines thicker and slightly rounded, inner lines thinner); solid black only on hair that the model sheet shows as black;
+- PURE BLUE (#0000FF) for the whole background: room, walls, windows, furniture, floor, props not held by a character (thin, clean lines, simpler than the figures, AR-03);
+- PURE RED (#FF0000) only for manga effect marks (speed lines, impact or emotion marks, sweat drops, steam); omit red if the panel needs no effect.
+Never mix the colours on one object; no grey, no screentone, no shading, no other colours (tone comes later). Characters are cute super-deformed, exactly 4 heads tall.
+The FIRST attached image is the approved pencil ROUGH of this panel: trace it — keep exactly its composition, poses, faces and expressions, and where everything sits. The SECOND attached image is the 3D camera view of the same panel: use it for perspective and proportions of the room and furniture. Draw the background (room, windows, furniture) in every panel unless told otherwise. Grey margins are padding: leave them empty.
+
+The SECOND attached image is the 3D camera view of this panel (perspective and proportions only): keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-083（PN-083 すず「白、って書けませんよ！」）. Place: LO-05 屋上. Scene SC-012.
+What the panel shows: 崩し顔. Pacing: AR-06：ツッコミで崩す.
+Camera: exactly as in the 3D camera view (すずの顔の寄り); すずの顔の寄り。扉の前からでは遠すぎるので、扉の側へ1.6mまで寄る.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): すず「白、って書けませんよ！」
+People:
+- FG-131 小鳥遊すず: head at 50% from the left and 45% from the top of the panel. 向き：南（ねむへ）。姿勢：前のめりで拳を握り、片腕を振り上げる。表情：目は白目寄りの点、口は顔の半分まで開く崩し顔（AR-06）。描写する範囲：胸上。
+Continuity for this scene（続く状態）: Old-building ROOFTOP, outdoors. The sky is overcast and plain white: draw NO cloud shapes. ねむ lies on her back on the concrete with her hands behind her head and her eyes closed. すず stands with a small memo pad and pen and a record sheet. In PN-085 a strong wind blows the record sheet away toward the fence and すず runs after it with one arm stretched out.
+Art rules: AR-02 4頭身; AR-05 this is the ROOFTOP of the old school building (旧校舎の屋上), outdoors: a flat concrete floor with joints and a few weeds, a 2 m chain-link wire fence all around, one water tank on a stand, the stairwell hut with a steel door at the west end, the new school building in the distance; the sky is overcast and plain white. There is NO kotatsu and NO room; AR-06 gag faces only where the 表情 says 崩し顔.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Square 1024x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

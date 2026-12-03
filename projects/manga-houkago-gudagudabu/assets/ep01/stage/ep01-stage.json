@@ -1007,7 +1007,7 @@
    "panel": "PN-015",
    "set": "club",
    "model": {
-    "artifactId": "artifact_33a81cb8-ff7c-4f9d-b8d7-402b70b21011",
+    "artifactId": "artifact_1cb0731b-db7d-4b7b-bbbd-d8f7723e9ac7",
     "name": "第1話 舞台：部室と旧校舎3階の廊下",
     "assets": [
      {
@@ -1037,20 +1037,20 @@
     ]
    },
    "cam_mm": [
-    3600,
-    300,
-    1250
+    3800,
+    200,
+    1300
    ],
    "look_mm": [
-    1600,
-    1200,
-    950
+    1750,
+    1300,
+    1000
    ],
    "fov_deg": [
     36.5,
     35.0
    ],
-   "note": null,
+   "note": "先生の顔がコマの右の枠で切れないよう、カメラを少し引いて先生の側へ向けた（RV-121）",
    "people": [
     {
      "fg": "FG-020",
@@ -1064,10 +1064,10 @@
      "pose": "fist-up",
      "head_in_frame": true,
      "head_at": [
-      0.287,
-      0.334
+      0.201,
+      0.373
      ],
-     "head_r": 0.116
+     "head_r": 0.107
     },
     {
      "fg": "FG-021",
@@ -1081,10 +1081,10 @@
      "pose": "wave",
      "head_in_frame": true,
      "head_at": [
-      0.954,
-      0.174
+      0.795,
+      0.241
      ],
-     "head_r": 0.197
+     "head_r": 0.169
     }
    ],
    "fg_not_staged": [],

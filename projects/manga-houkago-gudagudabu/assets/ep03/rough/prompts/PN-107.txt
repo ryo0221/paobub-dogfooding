@@ -1,0 +1,18 @@
+Use your image generation tool. Make ONE image: a manga ROUGH (ラフ) for one panel of a Japanese school gag-comedy manga, drawn the way a manga artist roughs a panel before inking.
+Style: loose but clear grey pencil lines on white paper, monochrome only, no colour, no finished rendering. Characters are cute super-deformed, exactly 4 heads tall (4頭身), big heads, small simple hands and feet. Faces must show the direction of the face and the expression; bodies must show the pose with readable joints; hands and contacts must be clear.
+The FIRST attached image fixes the composition: it is a 3D stand-in made of blocks seen through the panel's camera. Keep its camera angle, horizon, perspective, and where each figure and object sits and how big it is in the frame. Redraw the blocky stand-ins as the real characters and a real Japanese high-school setting (the room, corridor, rooftop or courtyard named below, with its walls, windows, furniture or fences) — draw the background too, not only the people. Grey margins around the image are padding: leave them empty.
+
+The SECOND attached image is the model sheet (front, side, back) of 朝比奈ねむ: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-107（PN-107 ねむ「来るんじゃない」と見もしない）. Place: LO-01 部室. Scene SC-018.
+What the panel shows: PN-107 ねむ「来るんじゃない」と見もしない. Pacing: 見もしない半目.
+Camera: exactly as in the 3D camera view (標準); ねむの寄り。こたつの南から（北の掲示の下からでは背中になるため）.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): ねむ「来るんじゃない」
+People:
+- FG-176 朝比奈ねむ: head at 50% from the left and 26% from the top of the panel. 向き：南東。姿勢：片手で湯のみを持つ。表情：半目、口は小さい「へ」の字。描写する範囲：膝上。
+Continuity for this scene（続く状態）: れいか has left. ねむ NORTH, すず SOUTH, たけし EAST each hold their teacup; THREE teacups only (れいか's cup is gone). The WEST cushion where れいか sat stays in place, slightly dented, nobody on it.
+Art rules: AR-02 4頭身; AR-05 this is the CLUBROOM (部室, a former science prep room): a kotatsu in the middle with floor cushions on its four sides, a sink on the west wall, a steel shelf on the east wall, two notices on the north wall, the sliding door at the west end of the north wall, two windows on the south wall; AR-06 gag faces only where the 表情 says 崩し顔.
+Correction from the author's check: ねむ SITS at the NORTH side of the kotatsu with her legs under the kotatsu quilt (she is NOT standing), holding one teacup in one hand, half-lidded eyes, not looking at anyone.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

@@ -1,0 +1,25 @@
+Use your image generation tool. Make ONE image: the clean INK LINE ART (線画) of one panel of a Japanese school gag-comedy manga.
+Style: professional manga line art on pure white, drawn with THREE pure pen colours so the layers can be separated afterwards (手本：gulliver-manga の三色の線画):
+- PURE BLACK (#000000) for the characters and everything they wear or hold (outlines thicker and slightly rounded, inner lines thinner); solid black only on hair that the model sheet shows as black;
+- PURE BLUE (#0000FF) for the whole background: room, walls, windows, furniture, floor, props not held by a character (thin, clean lines, simpler than the figures, AR-03);
+- PURE RED (#FF0000) only for manga effect marks (speed lines, impact or emotion marks, sweat drops, steam); omit red if the panel needs no effect.
+Never mix the colours on one object; no grey, no screentone, no shading, no other colours (tone comes later). Characters are cute super-deformed, exactly 4 heads tall.
+The FIRST attached image is the approved pencil ROUGH of this panel: trace it — keep exactly its composition, poses, faces and expressions, and where everything sits. The SECOND attached image is the 3D camera view of the same panel: use it for perspective and proportions of the room and furniture. Draw the background (room, windows, furniture) in every panel unless told otherwise. Grey margins are padding: leave them empty.
+
+The SECOND attached image is the 3D camera view of this panel (perspective and proportions only): keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+The FOURTH attached image is the model sheet (front, side, back) of 朝比奈ねむ: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-089（PN-089 ベンチで2人が缶を回し飲みする）. Place: LO-04 中庭の自販機前. Scene SC-013.
+What the panel shows: 「じゃあ、おしるこ比べ。1本だけど」「……ふふ、1本で、どうやって比べるんですか」. Pacing: 崩しのあとの通常の顔。すずが吹き出して笑う.
+Camera: exactly as in the 3D camera view (標準); ベンチの2人の正面。自販機の脇からでは横顔になるので、北から（木は背中の側）.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): ねむ「じゃあ、おしるこ比べ。1本だけど」；すず「……ふふ、1本で、どうやって比べるんですか」
+People:
+- FG-141 朝比奈ねむ: head at 28% from the left and 24% from the top of the panel. 向き：正面。姿勢：ベンチに座って両手で缶を持つ。表情：半目、口は小さい「へ」の字。描写する範囲：膝上。
+- FG-142 小鳥遊すず: head at 72% from the left and 29% from the top of the panel. 向き：東（ねむへ）。姿勢：ベンチに座って口に手を当てる。表情：目は細く、口を手で押さえて笑う。描写する範囲：膝上。
+Continuity for this scene（続く状態）: PN-086: ねむ and すず walk along the old-building corridor (ねむ with her hands in her pockets, すず hugging her memo pad). Then the COURTYARD vending machine: every tea button is SOLD OUT (small blank lit labels, no letters), only ONE can of おしるこ is left. From PN-089 they sit side by side on the bench sharing that ONE small can (only one can in the whole panel).
+Art rules: AR-02 4頭身; AR-05 this is the tiled COURTYARD (中庭) outdoors, in front of ONE drink vending machine whose front faces north, with ONE wooden bench just east of it, a small trash bin, ONE tree in the middle of the courtyard, the old school building behind. There is NO kotatsu and NO room; AR-06 gag faces only where the 表情 says 崩し顔.
+Correction from the author's check: Exactly ONE can in the whole panel (the single can of おしるこ they share), and BOTH girls touch that same can at once: ねむ (left) holds it out and すず (right) has taken hold of it with one hand, so it is clearly passed between them; すず's other hand covers her mouth as she giggles. No other can on the bench or the ground. Drinks inside the vending machine are fine.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Square 1024x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

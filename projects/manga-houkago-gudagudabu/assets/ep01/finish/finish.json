@@ -273,8 +273,8 @@
   },
   "PN-015": {
    "image": "assets/ep01/finish/panels/PN-015.png",
-   "sha256": "c94e009645425e0a7254b989c5b76d4ef47ec395a2af8d8e36458d75867efe05",
-   "raw_sha256": "3cf0ee016c7ebb972f5f8ee8a08a29eee97aa6317640a1ee2fe29d65ad5fd312",
+   "sha256": "d0369baa15e15bbe9acc479fd876a8cd36475afd773599703fe54e8b66ee7ab2",
+   "raw_sha256": "7ea4493387586fcb935abaddd814e5046aac65a2520acfe0d93d9f001b436c62",
    "prompt": "assets/ep01/finish/prompts/PN-015.txt",
    "inputs": [
     {
@@ -288,7 +288,11 @@
     "tone": "assets/ep01/finish/layers/PN-015/tone.png",
     "fig": "assets/ep01/finish/layers/PN-015/fig.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "3cf0ee016c7ebb972f5f8ee8a08a29eee97aa6317640a1ee2fe29d65ad5fd312"
+    }
+   ]
   },
   "PN-016": {
    "image": "assets/ep01/finish/panels/PN-016.png",

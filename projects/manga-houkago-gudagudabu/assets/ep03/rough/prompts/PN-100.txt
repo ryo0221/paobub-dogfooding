@@ -1,0 +1,23 @@
+Use your image generation tool. Make ONE image: a manga ROUGH (ラフ) for one panel of a Japanese school gag-comedy manga, drawn the way a manga artist roughs a panel before inking.
+Style: loose but clear grey pencil lines on white paper, monochrome only, no colour, no finished rendering. Characters are cute super-deformed, exactly 4 heads tall (4頭身), big heads, small simple hands and feet. Faces must show the direction of the face and the expression; bodies must show the pose with readable joints; hands and contacts must be clear.
+The FIRST attached image fixes the composition: it is a 3D stand-in made of blocks seen through the panel's camera. Keep its camera angle, horizon, perspective, and where each figure and object sits and how big it is in the frame. Redraw the blocky stand-ins as the real characters and a real Japanese high-school setting (the room, corridor, rooftop or courtyard named below, with its walls, windows, furniture or fences) — draw the background too, not only the people. Grey margins around the image are padding: leave them empty.
+
+The SECOND attached image is the model sheet (front, side, back) of 西園寺れいか: keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 朝比奈ねむ: keep that character design exactly (hair, face, uniform, silhouette).
+The FOURTH attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+The FIFTH attached image is the model sheet (front, side, back) of 権田原たけし: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-100（PN-100 【大ゴマ】れいかの寝顔。ねむ「起こさないんですか！？」「疲れてたんでしょ」、たけしは毛布を持ちかけてやめる）. Place: LO-01 部室. Scene SC-016.
+What the panel shows: PN-100 【大ゴマ】れいかの寝顔。ねむ「起こさないんですか！？」「疲れてたんでしょ」、たけしは毛布を持ちかけてやめる. Pacing: 6ページの山場の大ゴマ。れいかの寝顔を大きく見せる。黒ベタは髪のみ、トーンは使わず白で残す。台詞は小さなフキダシで声をひそめる。たけしは毛布を持ちかけてやめる（AR-08）.
+Camera: exactly as in the 3D camera view (広角：こたつの四辺と奥のスチール棚、南の窓が入る); 大ゴマ。れいかの寝顔が見えるよう、北西の角の上ではなく南東の角の上から.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): すず「起こさないんですか！？」；ねむ「疲れてたんでしょ」；たけし「……あの、毛布、いりますか」
+People:
+- FG-161 西園寺れいか: head at 42% from the left and 32% from the top of the panel. 向き：東（こたつの中央）。姿勢：こたつの上に頬をつけて眠る。表情：目は閉じ、口は少し開く。描写する範囲：こたつ座り。
+- FG-162 朝比奈ねむ: head at 74% from the left and 40% from the top of the panel. 向き：西。姿勢：座布団に座り、こたつに両腕と顎を乗せてだらける。表情：半目、口は小さい「へ」の字。描写する範囲：こたつ座り。
+- FG-163 小鳥遊すず: head at 31% from the left and 46% from the top of the panel. 向き：西。姿勢：正座で背筋を伸ばし、両手をこたつの上に置く。表情：目は丸く、口は小さく開く。描写する範囲：こたつ座り。
+- FG-164 権田原たけし: head at 80% from the left and 48% from the top of the panel. 向き：西。姿勢：両手で毛布を持ちあげかけて止める。表情：目は前髪で隠れる、口はごく小さい波線。描写する範囲：こたつ座り。
+Continuity for this scene（続く状態）: Four around the kotatsu: ねむ NORTH, すず SOUTH, たけし EAST, れいか WEST. ねむ pours tea for れいか; from PN-098 there are FOUR teacups on the kotatsu (one in front of each person). れいか nods off and then sleeps with her cheek on the kotatsu top; her sleeping face: black only on her hair, no tone on the face. In PN-100 たけし half-lifts a folded blanket and stops (AR-08).
+Art rules: AR-02 4頭身; AR-05 this is the CLUBROOM (部室, a former science prep room): a kotatsu in the middle with floor cushions on its four sides, a sink on the west wall, a steel shelf on the east wall, two notices on the north wall, the sliding door at the west end of the north wall, two windows on the south wall; AR-06 gag faces only where the 表情 says 崩し顔.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

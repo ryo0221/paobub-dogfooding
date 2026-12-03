@@ -35,7 +35,11 @@ def project(cam, look, p, cw, ch):
 
 def head(place, h):
     pose = place['pose']
-    if pose.startswith('kotatsu'): base = 0.06 * h + 60
+    if pose.startswith('lie'):  # 仰向け：頭は向きの逆の側、床の近く
+        fx, fy = -math.sin(place['facing']), math.cos(place['facing'])
+        return [place['at'][0] - fx * 0.475 * h, place['at'][1] - fy * 0.475 * h, 0.075 * h]
+    if pose == 'kneel-rise': base = 0.3 * h
+    elif pose.startswith('kotatsu'): base = 0.06 * h + 60
     elif pose.startswith('seiza'): base = 0.16 * h + 60
     elif pose.startswith('chair'): base = 470
     else: base = 0.38 * h

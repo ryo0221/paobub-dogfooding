@@ -1,0 +1,25 @@
+Use your image generation tool. Make ONE image: the clean INK LINE ART (線画) of one panel of a Japanese school gag-comedy manga.
+Style: professional manga line art on pure white, drawn with THREE pure pen colours so the layers can be separated afterwards (手本：gulliver-manga の三色の線画):
+- PURE BLACK (#000000) for the characters and everything they wear or hold (outlines thicker and slightly rounded, inner lines thinner); solid black only on hair that the model sheet shows as black;
+- PURE BLUE (#0000FF) for the whole background: room, walls, windows, furniture, floor, props not held by a character (thin, clean lines, simpler than the figures, AR-03);
+- PURE RED (#FF0000) only for manga effect marks (speed lines, impact or emotion marks, sweat drops, steam); omit red if the panel needs no effect.
+Never mix the colours on one object; no grey, no screentone, no shading, no other colours (tone comes later). Characters are cute super-deformed, exactly 4 heads tall.
+The FIRST attached image is the approved pencil ROUGH of this panel: trace it — keep exactly its composition, poses, faces and expressions, and where everything sits. The SECOND attached image is the 3D camera view of the same panel: use it for perspective and proportions of the room and furniture. Draw the background (room, windows, furniture) in every panel unless told otherwise. Grey margins are padding: leave them empty.
+
+The SECOND attached image is the 3D camera view of this panel (perspective and proportions only): keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 朝比奈ねむ: keep that character design exactly (hair, face, uniform, silhouette).
+The FOURTH attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+The FIFTH attached image is the model sheet (front, side, back) of 権田原たけし: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-079（PN-079 2人が戸口から出て行く後ろ姿）. Place: LO-02 旧校舎3階の廊下. Scene SC-011.
+What the panel shows: PN-079 2人が戸口から出て行く後ろ姿. Pacing: 台詞なし。ねむの背を、すずが押す。戸口の向こうは廊下.
+Camera: exactly as in the 3D camera view (広角の一部：戸の枠ごしに部屋の中央が入る); 戸口から出て行く2人の後ろ姿。廊下からでは顔の側になるので、部屋の中から戸口へ.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): 台詞なし（間のコマ）
+People:
+- FG-125 朝比奈ねむ: head at 46% from the left and 31% from the top of the panel. 向き：北（廊下へ）。姿勢：押されて前かがみに歩く。表情：半目（細い線一本）、口は小さく平ら。描写する範囲：後ろ姿の全身。
+- FG-126 小鳥遊すず: head at 37% from the left and 44% from the top of the panel. 向き：北。姿勢：両手でねむの背中を押す。表情：目は丸く大きめ、口は小さく真一文字。描写する範囲：後ろ姿の全身。
+Continuity for this scene（続く状態）: Clubroom. Seats: ねむ at the NORTH side of the kotatsu, すず kneels (seiza) at the SOUTH side, たけし sits hugging his knees at the EAST side in front of the steel shelf; the WEST cushion is empty. On the kotatsu: the tray and teapot, and すず's planning sheet (企画書, a single A4 sheet; draw it blank, text is lettered later). すず also has a small memo pad and a pen. In PN-079 すず pushes ねむ out through the sliding door into the corridor; たけし stays behind alone (draw him faint, AR-08).
+Art rules: AR-02 4頭身; AR-05 this is the old school building's 3rd-floor CORRIDOR (旧校舎3階の廊下): a long corridor with windows along the north side, classroom sliding doors along the south side; the clubroom door is slightly open with a paper notice taped on it; AR-06 gag faces only where the 表情 says 崩し顔.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

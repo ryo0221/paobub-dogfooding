@@ -1,0 +1,724 @@
+{
+ "tool": "codex-cli 0.164.0（Codex CLI の画像生成。画像のモデル名は出力に出ない）",
+ "panels": {
+  "PN-073": {
+   "image": "assets/ep03/finish/panels/PN-073.png",
+   "sha256": "3a9c8196b22bcb3ebe4628db2527b8d273d5154f67dd3159cd670e7552cde623",
+   "raw_sha256": "58ea9c87fb1731f84d39d8e413de483d21a38697bbeb03e3ed3885c3dfef4cb5",
+   "prompt": "assets/ep03/finish/prompts/PN-073.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-073.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-073/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-073/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-073/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-074": {
+   "image": "assets/ep03/finish/panels/PN-074.png",
+   "sha256": "ab72b266cb51a90564f51687990eaeb0f10c18dea8da48c44fbd6ec35b338fab",
+   "raw_sha256": "8367c913bbd5450db103811f7516f90c8d2a8f7b78c22898482ea77a4db1ca34",
+   "prompt": "assets/ep03/finish/prompts/PN-074.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-074.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-074/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-074/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-074/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-075": {
+   "image": "assets/ep03/finish/panels/PN-075.png",
+   "sha256": "ffd9d69a447cb77607f4eb02a1d16e066533ab6015cd537c078c452bd8169499",
+   "raw_sha256": "72aefe810c26b18ba80aa169ef4c4d52c3bd3d0b49ccf5a997fcbb31953f00fe",
+   "prompt": "assets/ep03/finish/prompts/PN-075.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-075.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-075/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-075/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-075/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-076": {
+   "image": "assets/ep03/finish/panels/PN-076.png",
+   "sha256": "3bdb37dbd3438cfad709098cdb1761cd87069fbf8911651d562d52719013fcfc",
+   "raw_sha256": "77a4d86db4bcde8cf8683363b57be6165cf23745cdf8a2d4207e7d48c85fff43",
+   "prompt": "assets/ep03/finish/prompts/PN-076.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-076.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-076/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-076/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-076/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-077": {
+   "image": "assets/ep03/finish/panels/PN-077.png",
+   "sha256": "021c3e64a87d7c216ca8ddc6fb94ad5d623a69f611b8f6191b6bb994e2a6eb95",
+   "raw_sha256": "5e2941ea110d97a7ac4a3a735af5d28b03d696f30c6189785540d5cfdb7fdabf",
+   "prompt": "assets/ep03/finish/prompts/PN-077.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-077.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-077/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-077/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-077/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-078": {
+   "image": "assets/ep03/finish/panels/PN-078.png",
+   "sha256": "41a9dd04ebfdb36bdc936eeaf863e46983b4ae0c0454c17e83edb4f6e62f20b1",
+   "raw_sha256": "02a08dcbac08d22b4baccf72bda0d308fe61cfb973ccf4f4a5c7aa2c7e987389",
+   "prompt": "assets/ep03/finish/prompts/PN-078.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-078.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-078/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-078/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-078/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-079": {
+   "image": "assets/ep03/finish/panels/PN-079.png",
+   "sha256": "cf671a71062f6f78c83657081d7a107b1e0e0dc2102af5b720674bc1ae4b51bd",
+   "raw_sha256": "f1509fabcba215541f6f7fce8145f24f1a35ac6ec872efb611ff68aedc986843",
+   "prompt": "assets/ep03/finish/prompts/PN-079.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-079.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-079/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-079/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-079/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-080": {
+   "image": "assets/ep03/finish/panels/PN-080.png",
+   "sha256": "8529317b65cd35c702484782ef4a45b5ebbc2058b27b824e6cf4e5da603a79f5",
+   "raw_sha256": "09354bf0b897992ffa927cc6f868eeea995f6ae7a1b0c819145d928b33e3d973",
+   "prompt": "assets/ep03/finish/prompts/PN-080.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-080.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-080/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-080/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-080/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-081": {
+   "image": "assets/ep03/finish/panels/PN-081.png",
+   "sha256": "8b9047e042dba277fd23a000bf25845aaed8114c52d0f7cbe39df74954e23d90",
+   "raw_sha256": "980e509102e1ca4f7f86953e8b617db40c3c7bab73b53c5732fa86c9f0c6d5d4",
+   "prompt": "assets/ep03/finish/prompts/PN-081.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-081.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-081/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-081/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-081/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-082": {
+   "image": "assets/ep03/finish/panels/PN-082.png",
+   "sha256": "3b379f9777cc84c32c379754e534469f8efd3852dd6f474b3cf9eabbf0a6aed1",
+   "raw_sha256": "bd1e98fd58d85db570c178854b33294b74d4152559ccae9a95bf26e54db56139",
+   "prompt": "assets/ep03/finish/prompts/PN-082.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-082.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-082/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-082/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-082/fig.png"
+   },
+   "retakes": [
+    {
+     "raw_sha256": "c065619df13bde7ef2c3a77f8f1ec8b6e9d0bc6f0e6f1d41cc7d3f92b5f55c51"
+    }
+   ]
+  },
+  "PN-083": {
+   "image": "assets/ep03/finish/panels/PN-083.png",
+   "sha256": "30d1631adc9d97bc955467101dc66957ccd8f5a3856d8a372ab4b4eb2f9a32c4",
+   "raw_sha256": "1d7bea111bbbed0c46ad69c5613cbf8a162d32529f55d12d0d27bfa97fe92d3d",
+   "prompt": "assets/ep03/finish/prompts/PN-083.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-083.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-083/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-083/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-083/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-084": {
+   "image": "assets/ep03/finish/panels/PN-084.png",
+   "sha256": "43234cf062075ffa7cae1aae97a1e34083e979f64b384f9ed0d57c7091ad9e2b",
+   "raw_sha256": "dc2ed4354281c40324df3ee3c04e0d6902b1b88e0593322c14719cba27c05568",
+   "prompt": "assets/ep03/finish/prompts/PN-084.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-084.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-084/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-084/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-084/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-085": {
+   "image": "assets/ep03/finish/panels/PN-085.png",
+   "sha256": "28963914eb6d0c05de1f9306bb7029b40fc35de3ec1ad1249f5ecb04005e6ad2",
+   "raw_sha256": "7bbb8f39469d4d6172421034922747265e290aead3c2c1d3d2a1ac51f4823d04",
+   "prompt": "assets/ep03/finish/prompts/PN-085.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-085.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-085/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-085/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-085/fig.png"
+   },
+   "retakes": [
+    {
+     "raw_sha256": "3eca081e0f06aefdb8810b5b16981ea14a66cdb1639d9d16738c17005b410ca1"
+    }
+   ]
+  },
+  "PN-086": {
+   "image": "assets/ep03/finish/panels/PN-086.png",
+   "sha256": "a6ba9ae2566c1b9c3d924e8cd4dd100245e33bb90ed3ad3eccefd31528d12715",
+   "raw_sha256": "4e6ea0726b04b47fc7dc5cf67828341142cc65f3e898a6c651a25d612c0a4cdf",
+   "prompt": "assets/ep03/finish/prompts/PN-086.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-086.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-086/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-086/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-086/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-087": {
+   "image": "assets/ep03/finish/panels/PN-087.png",
+   "sha256": "58e7a659ea8a0ddf1fc3c86ce6ff5b75b59b4ef901844a381598ab211479a91a",
+   "raw_sha256": "628135ebb4dd7d8a0bf18016842be4caa17f65673956ab926f93e11fed384b6b",
+   "prompt": "assets/ep03/finish/prompts/PN-087.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-087.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-087/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-087/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-087/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-088": {
+   "image": "assets/ep03/finish/panels/PN-088.png",
+   "sha256": "a2db80d3f5c0c67bb6045630eaa063cb586a2244df3a107f3b5092e9ddbebf78",
+   "raw_sha256": "a0af1a53065e045b8a34e7f9d52533bf9cd27c35b04574a276cc4c8c50182ed2",
+   "prompt": "assets/ep03/finish/prompts/PN-088.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-088.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-088/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-088/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-088/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-089": {
+   "image": "assets/ep03/finish/panels/PN-089.png",
+   "sha256": "d836f7b8d3afbfc6d83f6cf549c1f14dd801db89a7a0c388ff693835fd757919",
+   "raw_sha256": "d204489bffb7874bed3d1ef1f0b57ce9d35b6983a90021a1843408a271a8aeff",
+   "prompt": "assets/ep03/finish/prompts/PN-089.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-089.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-089/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-089/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-089/fig.png"
+   },
+   "retakes": [
+    {
+     "raw_sha256": "a4023de6a6d0af5fc58460c6942e2fed59399016c779cb8d49beebfcc2060977"
+    }
+   ]
+  },
+  "PN-090": {
+   "image": "assets/ep03/finish/panels/PN-090.png",
+   "sha256": "a791e77d3891bb1400839a3c7e2075748603c7044c90528df2a57cc8c3b04e26",
+   "raw_sha256": "c79ffe4eeaae7d5d0dd7da431bf5348f588323f99cc7b408b3478e0ad947507c",
+   "prompt": "assets/ep03/finish/prompts/PN-090.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-090.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-090/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-090/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-090/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-091": {
+   "image": "assets/ep03/finish/panels/PN-091.png",
+   "sha256": "42a7bec584959310a995cff79571c8e528543ddedbe4643ee6948d4668ba8d54",
+   "raw_sha256": "c7aa6f230a63948172ffadfe2f5d101af6c317a389024d78698b060e581e751b",
+   "prompt": "assets/ep03/finish/prompts/PN-091.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-091.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-091/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-091/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-091/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-092": {
+   "image": "assets/ep03/finish/panels/PN-092.png",
+   "sha256": "10ee35b05448cbfcba52c48904749cdec8885c0fc2b50880d4f325257c679fb5",
+   "raw_sha256": "c7ee375a5338c0edd75e5b1dbec0c2ad611f8c24c0d86c92c9f389e84806ba3d",
+   "prompt": "assets/ep03/finish/prompts/PN-092.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-092.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-092/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-092/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-092/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-093": {
+   "image": "assets/ep03/finish/panels/PN-093.png",
+   "sha256": "63b14c29899f6c4f8d9b8ca493649b6ee71b09e569fd701e8fed86629a6e6e58",
+   "raw_sha256": "66c937d109173ca6dee7ce5b3c7b3f5b3cbe7b3bbb6c698495fb80c4ca8df8ed",
+   "prompt": "assets/ep03/finish/prompts/PN-093.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-093.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-093/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-093/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-093/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-094": {
+   "image": "assets/ep03/finish/panels/PN-094.png",
+   "sha256": "adef54fd49bb1548602a9b6fa82d5146134c576d2f48964e8a55ae928e81e17e",
+   "raw_sha256": "25e6252eb7f16c1bfc7d2a52ef5d5308147964c5e78dfcaa2d57c858278f9743",
+   "prompt": "assets/ep03/finish/prompts/PN-094.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-094.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-094/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-094/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-094/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-095": {
+   "image": "assets/ep03/finish/panels/PN-095.png",
+   "sha256": "dda1da6e5a9632b4e3c137794bfec7cdb343be4ce00ea615e8a22b6cab600ba8",
+   "raw_sha256": "0923df7e524496629eab54916fe5581b18ea47253052e3019463cbd7f0b29d31",
+   "prompt": "assets/ep03/finish/prompts/PN-095.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-095.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-095/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-095/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-095/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-096": {
+   "image": "assets/ep03/finish/panels/PN-096.png",
+   "sha256": "12d1823c97bb670318de0f63f178d1e97864ad690cea814160b3fbf1158e6ee5",
+   "raw_sha256": "9f6ab8a9defb8595f62a6041fe1f3725e185e7bb076238bf367cf4a28ae7c40b",
+   "prompt": "assets/ep03/finish/prompts/PN-096.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-096.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-096/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-096/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-096/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-097": {
+   "image": "assets/ep03/finish/panels/PN-097.png",
+   "sha256": "3706cdb96f98c443a830d9a5161692117d1130c0ea6ecbb5251214b6d9610ad6",
+   "raw_sha256": "c3c28054033998909c5a63829f4b972f4aff1e80d30ecc409794c65939b5ab58",
+   "prompt": "assets/ep03/finish/prompts/PN-097.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-097.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-097/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-097/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-097/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-098": {
+   "image": "assets/ep03/finish/panels/PN-098.png",
+   "sha256": "cc255c20e7c18436bdb4f9c846fe837f453c8b3a279dc4db71d14d99a310f891",
+   "raw_sha256": "8755fdd6ace9f6c66c7f795e5fbd5a76784b1a5ac7e30c27f1be2d5610a3ab4a",
+   "prompt": "assets/ep03/finish/prompts/PN-098.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-098.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-098/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-098/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-098/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-099": {
+   "image": "assets/ep03/finish/panels/PN-099.png",
+   "sha256": "ed35c10ae90b31ed31155f19c9a713263ddeaa23b66128103d6d5a6059444ec2",
+   "raw_sha256": "3d9b08c344d4870f3127364f4fb499055023e2e57b95b34d8f0dc72dd8ac5e5d",
+   "prompt": "assets/ep03/finish/prompts/PN-099.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-099.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-099/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-099/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-099/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-100": {
+   "image": "assets/ep03/finish/panels/PN-100.png",
+   "sha256": "d1d45183b43b6ce08f0f14b392be5667e64257f09e7a80a953bce27a927cbc27",
+   "raw_sha256": "72027e94f0464de571a00546fd71c901f0cc0ae3ee3826b124d24fa993892638",
+   "prompt": "assets/ep03/finish/prompts/PN-100.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-100.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-100/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-100/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-100/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-101": {
+   "image": "assets/ep03/finish/panels/PN-101.png",
+   "sha256": "7b64a73270535b3ae1a5b8b4feec7b54280d01f8882478222d5af64c240aad03",
+   "raw_sha256": "f7f6bf343e4e1e669e2f36de82c18a8ba12f669c4807999edbddd9fd59772576",
+   "prompt": "assets/ep03/finish/prompts/PN-101.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-101.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-101/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-101/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-101/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-102": {
+   "image": "assets/ep03/finish/panels/PN-102.png",
+   "sha256": "20f15a16a863d51965cab945de9a34a313c1027ade165af0d05d7f0cd6856cb4",
+   "raw_sha256": "83ce254f7ec2c2c70768dd6755a031925aabfd3c6fe0b4e9ba8a3976a68845e0",
+   "prompt": "assets/ep03/finish/prompts/PN-102.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-102.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-102/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-102/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-102/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-103": {
+   "image": "assets/ep03/finish/panels/PN-103.png",
+   "sha256": "b27798d7fa10ae15af1bcf5f30abc9985505eeb25ab901be68ef3759beb08a62",
+   "raw_sha256": "9843899d890cff607ce713895e42f25eedf255327fbb0743794c40a518672bf3",
+   "prompt": "assets/ep03/finish/prompts/PN-103.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-103.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-103/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-103/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-103/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-104": {
+   "image": "assets/ep03/finish/panels/PN-104.png",
+   "sha256": "a7dbdb11de9018d833f046ee9ddaa14b369457a488face1c4c1112156fd872c1",
+   "raw_sha256": "07f493b32348cb6bd952d8620acdb8db8072926e00610cb016a58c3ae9de499f",
+   "prompt": "assets/ep03/finish/prompts/PN-104.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-104.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-104/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-104/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-104/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-105": {
+   "image": "assets/ep03/finish/panels/PN-105.png",
+   "sha256": "e53da0db70a4d9d8bb0dd8698dd4d4efb968cec95a6dc8618925ffc65508faba",
+   "raw_sha256": "0755927259b6b0395d42d2a018059bb6d9b8c758005d6bb080f7d3873ffbcb7b",
+   "prompt": "assets/ep03/finish/prompts/PN-105.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-105.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-105/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-105/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-105/fig.png"
+   },
+   "retakes": [
+    {
+     "raw_sha256": "d78e7facb0ace359557829ad6f21640b6fff6f3dd0e5ac7da4864c689a705b32"
+    }
+   ]
+  },
+  "PN-106": {
+   "image": "assets/ep03/finish/panels/PN-106.png",
+   "sha256": "340463eab51c30ac3b97c59a3535dce1f6f9ece6d040d74be02d01bd99007ac2",
+   "raw_sha256": "e5398882552bed949552576ed71bb062ff74dd5b1c1e20d2256b872eedbb281a",
+   "prompt": "assets/ep03/finish/prompts/PN-106.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-106.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-106/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-106/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-106/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-107": {
+   "image": "assets/ep03/finish/panels/PN-107.png",
+   "sha256": "d10d321bd246691b3e1241058c0c9937cdf333c02790481ab37b2ff4fe8dbc71",
+   "raw_sha256": "b0ee96efde0597201819f8f95dff086a7393f3a051aedf6e2d78e43981730cd4",
+   "prompt": "assets/ep03/finish/prompts/PN-107.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-107.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-107/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-107/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-107/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-108": {
+   "image": "assets/ep03/finish/panels/PN-108.png",
+   "sha256": "f7308b76488d8f321807aefb21bdf1c05c44658c2459e047cf77a58eab389997",
+   "raw_sha256": "7a2580054d66c2a4f1793b173caf3cdc82ac854dac1a8f85ee0224bcd0440ff1",
+   "prompt": "assets/ep03/finish/prompts/PN-108.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-108.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-108/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-108/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-108/fig.png"
+   },
+   "retakes": []
+  },
+  "PN-109": {
+   "image": "assets/ep03/finish/panels/PN-109.png",
+   "sha256": "39011b4d9ab6f76364ea48879bcb625464297796625eff02b2528867e7fa682a",
+   "raw_sha256": "8b46e9b0e02ab60ba522968b529e4b1fd8275bda6c1832bf65c2a85db8a81c44",
+   "prompt": "assets/ep03/finish/prompts/PN-109.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/ink/panels/PN-109.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {
+    "beta": "assets/ep03/finish/layers/PN-109/beta.png",
+    "tone": "assets/ep03/finish/layers/PN-109/tone.png",
+    "fig": "assets/ep03/finish/layers/PN-109/fig.png"
+   },
+   "retakes": []
+  }
+ }
+}

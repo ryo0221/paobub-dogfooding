@@ -1,9 +1,10 @@
 # 放課後ぐだぐだ部
 
-PaoBub の「漫画の制作」（fiction-manga 1.5.0）の工程で作った、学園ギャグ漫画の Project です。
+PaoBub の「漫画の制作」（fiction-manga 1.6.0）の工程で作った、学園ギャグ漫画の Project です。
 
 - 第1話「活動内容：特になし」：8 ページ・36 コマ、白黒。
 - 第2話「部員は3人います」：8 ページ・36 コマ、白黒。原稿は第1話と同じファイルの 2 段目（PG-009〜016）にあります。
+- 第3話「活動実績を作れ」：8 ページ・37 コマ、白黒。原稿の 3 段目（PG-017〜024）にあります。
 - 13 工程はすべて受け入れ済みです。
 - 工程の状態と成果物のファイルの割り当ては `workflow.json`、工程の定義は `definition.json` にあります。
 
@@ -15,7 +16,8 @@ PaoBub の「漫画の制作」（fiction-manga 1.5.0）の工程で作った、
 | 見たいもの | ファイル |
 | --- | --- |
 | 仕上げた原稿（Design・レイヤーつき） | `docs/finished-pages.json` |
-| 仕上げたページの画像 | `assets/ep01/finish/pages/page-01.png`〜`page-08.png`（第2話は `assets/ep02/…`） |
+| 出力物（Web 用・原寸） | `output/web/`・`output/master/`（gudaguda-ep01〜03-p01〜p08） |
+| 仕上げたページの画像 | `assets/ep01/finish/pages/page-01.png`〜`page-08.png`（第2話・第3話は `assets/ep02/…`・`assets/ep03/…`） |
 | 線画・ラフのページ | `assets/ep01/ink/pages/`、`assets/ep01/rough/pages/` |
 | ネーム（3D のカメラの絵を敷いたページ） | `assets/ep01/name/pages/` |
 | 人物の設定画（三面図と背の比べ） | `assets/character/*.png`（下絵の 3D は `assets/character/underlay/`） |
@@ -111,4 +113,7 @@ EP_DIR=<open-editor-platform のチェックアウト> bash tools/pages/export-p
 - 見つけた PaoBub の不具合は [ryo0221/paobub#286](https://github.com/ryo0221/paobub/pull/286)、定義の変更は [ryo0221/open-workflow-definitions#6](https://github.com/ryo0221/open-workflow-definitions/pull/6) で直しています。
 - 2026-11-17：第2話を、第1話と同じ手順で作りました。脚本とネームは前の通しのものを使い、3D の舞台から仕上げ・写植までを作っています。
 - 地図（`docs/stage-map.json`）は、まだ gulliver-manga の水準に作り直していません。
-- 出力の記録（`docs/output-record.json`）は、第1話・第2話の16ページを扱います。描き直した版の通読と固定版はまだなので、出力物は書き出していません。
+- 2026-11-22：写植を縦書きにし、通読・固定（pin/finish/4）・出力まで進めました。第1話・第2話は作者が X で公開しました。
+- 2026-12-02：第3話を、最新の PaoBub・定義（fiction-manga 1.6.0）・Open Editor Platform で作りました。
+- 2026-12-03：PaoBub の「固定版を打ち直す」と受け入れの窓で、ラフ・線画・仕上げ・通読・出力を打ち直しました（pin/rough/2・pin/ink/2・pin/finish/5・pin/read/2・pin/output/2）。確かめ役が見つけた顔の切れ（RV-121）と、脚本の続く状態との食い違い（RV-122）を直しています。直した第1話 p04、第2話 p03・p05・p08 は、X で公開した絵とは違います（差し替えはしていません）。PaoBub 側の直しは [ryo0221/paobub#896](https://github.com/ryo0221/paobub/pull/896) です。
+- 出力の記録（`docs/output-record.json`）は、3話・24ページを扱います。

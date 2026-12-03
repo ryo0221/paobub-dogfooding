@@ -1,0 +1,16 @@
+Use your image generation tool. Make ONE image: the FINISHED black-and-white manga panel (仕上げ) from the attached ink line art, for a Japanese school gag-comedy manga printed in monochrome.
+Keep EVERY line of the FIRST attached image exactly where it is (same drawing, same size, same composition); only add: solid black fills (ベタ) on black hair, and ONE kind of light dot screentone (網点) on the dark school blazers and on shadows where it helps the mood. Per character (model sheets, AR-04/AR-08): Nemu, Suzu, Reika and Tanahashi have solid black hair; the tall boy Takeshi (long fringe hiding his eyes) has NO black at all, only a lighter dot tone on his hair and uniform. Keep faces, skin, shirts and most of the background white. No colour, no grey gradients, no new objects, no text. Grey margins are padding: leave them empty.
+
+
+Panel PN-087（PN-087 自販機を見る2人）. Place: LO-04 中庭の自販機前. Scene SC-013.
+What the panel shows: 「お茶が、全部売り切れ！？」ねむ「残ってるの、これだけ」. Pacing: 自販機の前面。お茶は全て売り切れ、「おしるこ」だけ.
+Camera: exactly as in the 3D camera view (標準); 自販機を見る2人。北から、少し東へずらして.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): すず「お茶が、全部売り切れ！？」；ねむ「残ってるの、これだけ」
+People:
+- FG-138 小鳥遊すず: head at 86% from the left and 51% from the top of the panel. 向き：南（自販機へ）。姿勢：自販機のボタンを指さす。表情：目は丸く大きめ、口は小さく真一文字。描写する範囲：膝上。
+- FG-139 朝比奈ねむ: head at 58% from the left and 44% from the top of the panel. 向き：南。姿勢：指で「おしるこ」を指す。表情：半目（細い線一本）、口は小さく平ら。描写する範囲：膝上。
+Continuity for this scene（続く状態）: PN-086: ねむ and すず walk along the old-building corridor (ねむ with her hands in her pockets, すず hugging her memo pad). Then the COURTYARD vending machine: every tea button is SOLD OUT (small blank lit labels, no letters), only ONE can of おしるこ is left. From PN-089 they sit side by side on the bench sharing that ONE small can (only one can in the whole panel).
+Art rules: AR-02 4頭身; AR-05 this is the tiled COURTYARD (中庭) outdoors, in front of ONE drink vending machine whose front faces north, with ONE wooden bench just east of it, a small trash bin, ONE tree in the middle of the courtyard, the old school building behind. There is NO kotatsu and NO room; AR-06 gag faces only where the 表情 says 崩し顔.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

@@ -206,8 +206,8 @@
   },
   "PN-015": {
    "image": "assets/ep01/rough/panels/PN-015.png",
-   "sha256": "51821212560c13b467f0d505eea79adbee2b842227ce674530e91d999e65f761",
-   "raw_sha256": "cb44291b6f3a6d61209c174740228f01228a6805739c45ef87c88a20036f3524",
+   "sha256": "652042787406ef7156cc820f3ab89ffc6d6e702820b6b889beb89e45fbe9ba94",
+   "raw_sha256": "a3f6ef06177c2e0fd1a667baf1bace33d9cd40c10eed1dcae0150b138463f538",
    "prompt": "assets/ep01/rough/prompts/PN-015.txt",
    "inputs": [
     {
@@ -225,7 +225,14 @@
    ],
    "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
    "layers": {},
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "cb44291b6f3a6d61209c174740228f01228a6805739c45ef87c88a20036f3524"
+    },
+    {
+     "raw_sha256": "1fd89e1ebc85141c7a670613d96d2c84e21c1107da47b317a054f9ee5e144746"
+    }
+   ]
   },
   "PN-016": {
    "image": "assets/ep01/rough/panels/PN-016.png",

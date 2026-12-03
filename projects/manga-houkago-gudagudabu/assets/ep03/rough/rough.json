@@ -1,0 +1,876 @@
+{
+ "tool": "codex-cli 0.164.0（Codex CLI の画像生成。画像のモデル名は出力に出ない）",
+ "panels": {
+  "PN-073": {
+   "image": "assets/ep03/rough/panels/PN-073.png",
+   "sha256": "bf9697a36f027dbf2928aa17e9fe5586c8d201c5a7c99829f0161fe40499b429",
+   "raw_sha256": "f30178e0f12652a53b938d4d3999a52e1a84beaac72d067bf871a5511d95f523",
+   "prompt": "assets/ep03/rough/prompts/PN-073.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-073.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-074": {
+   "image": "assets/ep03/rough/panels/PN-074.png",
+   "sha256": "f4b8e89d766069efa9198ae77c05174cb06fe84da57a199fb714df21840de417",
+   "raw_sha256": "0d736c9b737f89cb5a8346dead6d8c52283412bb725fecb67933fd8bafe0e7a7",
+   "prompt": "assets/ep03/rough/prompts/PN-074.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-074.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-075": {
+   "image": "assets/ep03/rough/panels/PN-075.png",
+   "sha256": "b7db711f3c6f5011205fba1d19e0b9b1c63e111415a5e39b8dd0874b4283d3df",
+   "raw_sha256": "d26972837ee4cde59f657c955c99bb9ad9897b7731eaf3189b9a8eae2b3f1b19",
+   "prompt": "assets/ep03/rough/prompts/PN-075.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-075.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-076": {
+   "image": "assets/ep03/rough/panels/PN-076.png",
+   "sha256": "00652a1a55c9b0130697f4cc72fb0e1ba4b53b80a8c3d6a48a71bd8df8187cd5",
+   "raw_sha256": "8900e2cb5c391f4bdf28fd4e9a742f51bbd46a2587f53a5c29cbe0649af27b36",
+   "prompt": "assets/ep03/rough/prompts/PN-076.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-076.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-077": {
+   "image": "assets/ep03/rough/panels/PN-077.png",
+   "sha256": "8679e6de5ff762ccf038a34874fc3aca850a995ab9b9f87c6474491bcae5c740",
+   "raw_sha256": "201b7427ccfb37e8489fceec45193c760bb2f45a79b057808ab0c6aa0d15e119",
+   "prompt": "assets/ep03/rough/prompts/PN-077.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-077.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-078": {
+   "image": "assets/ep03/rough/panels/PN-078.png",
+   "sha256": "67d758b9caaba4af57023bbee0baa52314271945afc034e93ddc562a926d02c2",
+   "raw_sha256": "2cf0a677d219119fbda408ecad4637f62610920d10ed9bd74a63180caf3dbd37",
+   "prompt": "assets/ep03/rough/prompts/PN-078.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-078.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-079": {
+   "image": "assets/ep03/rough/panels/PN-079.png",
+   "sha256": "ede6d505138618d601080abc8f9fc6cb25c2d223360c8c737fe279b46dda5aaa",
+   "raw_sha256": "9c25c2949ef2daec3da32ee4588549ff5ccc7bafdbca9abfeb61885edbf55a3d",
+   "prompt": "assets/ep03/rough/prompts/PN-079.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-079.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-080": {
+   "image": "assets/ep03/rough/panels/PN-080.png",
+   "sha256": "69e651b9109b824411fd5d42de860a04fc40434b7dfbb4fa61548d0fc598b1a2",
+   "raw_sha256": "0ec97934d606cd53b50b70fa93f94ee4d6604f17e8eb3d16cf0475dff225476b",
+   "prompt": "assets/ep03/rough/prompts/PN-080.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-080.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-081": {
+   "image": "assets/ep03/rough/panels/PN-081.png",
+   "sha256": "e0d48274bea0a7fb2a476ebcf4c7f9e10462df610a866ca0c56991500099ff3e",
+   "raw_sha256": "7e27664c0468b15ce689d5fbd05eebccce1af7622c209266e4b5ce47dc5f35d5",
+   "prompt": "assets/ep03/rough/prompts/PN-081.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-081.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-082": {
+   "image": "assets/ep03/rough/panels/PN-082.png",
+   "sha256": "4cc06e543f5d3db8e3b0a6fc4e67bc782b030fb6e3d39e5c4b2e922e27bb0451",
+   "raw_sha256": "0dbb9f0c413ad88402f57674cc0295f9be3106c49c18401c0eb2410682d87c06",
+   "prompt": "assets/ep03/rough/prompts/PN-082.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-082.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-083": {
+   "image": "assets/ep03/rough/panels/PN-083.png",
+   "sha256": "ce8f7d9dd2b8d71a65c8245b3685af24383e36de3eb3f51573b966c2ee75ad3a",
+   "raw_sha256": "c824d5ada8e2269b057fccf44260641ec74b8d843dd7d1170137ee1333402228",
+   "prompt": "assets/ep03/rough/prompts/PN-083.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-083.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-084": {
+   "image": "assets/ep03/rough/panels/PN-084.png",
+   "sha256": "9d45a580e950753dcb10c5f6e4172acf3bc86d753a201e2c1ac2992cacb600a1",
+   "raw_sha256": "05a4d6770dda82a7384cd6ca8c2a227bda3bc3853ab8db6fc08926cab624c655",
+   "prompt": "assets/ep03/rough/prompts/PN-084.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-084.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-085": {
+   "image": "assets/ep03/rough/panels/PN-085.png",
+   "sha256": "9800b4264e44c650677d699e5ca281d62cc995a771a7ffcce8d57ba484e6e2b0",
+   "raw_sha256": "114edb4e26090651d8111a2b84531402f05ee3d25537edd479c99580156dbf33",
+   "prompt": "assets/ep03/rough/prompts/PN-085.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-085.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-086": {
+   "image": "assets/ep03/rough/panels/PN-086.png",
+   "sha256": "fe62470d5269c9faac6884d23f50bd2591b5a5491a44b34873b5877bfd266b65",
+   "raw_sha256": "933040eac82670364744bbfdb64da0b3275f433e735e99dfb262404d84547e56",
+   "prompt": "assets/ep03/rough/prompts/PN-086.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-086.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-087": {
+   "image": "assets/ep03/rough/panels/PN-087.png",
+   "sha256": "b8ff6b5dde0e5135c36b18382962b792f6d378ff60c55150f5a1596654419bf6",
+   "raw_sha256": "44fb2fd64d71f52b9cb8cb91178b5c2734637e6d596767fe47980ec572d32540",
+   "prompt": "assets/ep03/rough/prompts/PN-087.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-087.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-088": {
+   "image": "assets/ep03/rough/panels/PN-088.png",
+   "sha256": "9412ece003432841fc266751352a079bbf76f7b47e855fb61f545348c58159d5",
+   "raw_sha256": "5fb1f23ebd34d108177019e7126c6d019916e93aabe9964c5f34f051b5842f47",
+   "prompt": "assets/ep03/rough/prompts/PN-088.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-088.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-089": {
+   "image": "assets/ep03/rough/panels/PN-089.png",
+   "sha256": "ef720eab74ccfa163c9e89e61791ce82dc2a08633e663e59b18f5315c5ceefd0",
+   "raw_sha256": "c29af51cc0e69e5322ce709cf935aa0e7e44cdfc882bb4ba8997b2a20a3cacb4",
+   "prompt": "assets/ep03/rough/prompts/PN-089.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-089.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-090": {
+   "image": "assets/ep03/rough/panels/PN-090.png",
+   "sha256": "a1f0a10f6ab1618aeb75a665172d35e8b496f1e503785cf92e1f4244df6954c7",
+   "raw_sha256": "8382ff550b3e460415fe67cbe428f27d8132d24ed4652b0751859b63413f6701",
+   "prompt": "assets/ep03/rough/prompts/PN-090.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-090.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": [
+    {
+     "raw_sha256": "33035ae799777c657ff04130779dc39a08b8265a050720046949909494de8141"
+    }
+   ]
+  },
+  "PN-091": {
+   "image": "assets/ep03/rough/panels/PN-091.png",
+   "sha256": "e603970dcae2f5da2519f41fce3e5b0e6a9aa0636c1aeb11ee46a0b4785f1906",
+   "raw_sha256": "f45a2260859d8a5c88ddfedf641801c7168110c29e92753fed7d8b4c7ca049e5",
+   "prompt": "assets/ep03/rough/prompts/PN-091.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-091.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-092": {
+   "image": "assets/ep03/rough/panels/PN-092.png",
+   "sha256": "a96ab2009b9cefbf6c4b42f7161a161521538b4998147d71128a544765cd3966",
+   "raw_sha256": "01a1bc3491f0c2226ba5208d037594482342eb65cb8a682adadcfb78fec61429",
+   "prompt": "assets/ep03/rough/prompts/PN-092.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-092.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-093": {
+   "image": "assets/ep03/rough/panels/PN-093.png",
+   "sha256": "79c2a947d1569bab7fbf55361226ae95c623411da56648d33f073cb4b6bdc6aa",
+   "raw_sha256": "e07f6134bb1954dae64ea4d2bb84a503b5f3761f348521788c4cca3fe57e2b11",
+   "prompt": "assets/ep03/rough/prompts/PN-093.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-093.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-094": {
+   "image": "assets/ep03/rough/panels/PN-094.png",
+   "sha256": "62fbdbf62cb5d336462dee98888621e9928c11c49e3e76d5c6e67fbc0f593e38",
+   "raw_sha256": "8b6e887fcc4dbe826d031cd68175c7991c5574dea15b8ac8cde637e3be2ec808",
+   "prompt": "assets/ep03/rough/prompts/PN-094.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-094.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": [
+    {
+     "raw_sha256": "23ab6bfc3e45029ab93e80b751001044a9ba433786cbd4bfb7a67a039f8c5328"
+    }
+   ]
+  },
+  "PN-095": {
+   "image": "assets/ep03/rough/panels/PN-095.png",
+   "sha256": "137a5c316aa59cf83d21bb7158351c9848879a59e4c272b3649761cd8a585a41",
+   "raw_sha256": "d99c064802f81e2e5d96001d81b0b04efc7e15eef2d571ed09bdb916be495795",
+   "prompt": "assets/ep03/rough/prompts/PN-095.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-095.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-096": {
+   "image": "assets/ep03/rough/panels/PN-096.png",
+   "sha256": "3db013f1cff94ea3030991a8bbd31e27515d16422a87298a178071fd8d30e729",
+   "raw_sha256": "90572ffb641727a9efbed65eeb8e7200b7fe6c30a3b89a67c22b7b684b17bf96",
+   "prompt": "assets/ep03/rough/prompts/PN-096.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-096.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-097": {
+   "image": "assets/ep03/rough/panels/PN-097.png",
+   "sha256": "66e270e2d679f9d434d8eac4c85db1712c34f331628070c254ac5546630d91e0",
+   "raw_sha256": "2024340c51ab648ff6e86bce9dd3dfa2058d207d7085f75c1249b64137eb3b14",
+   "prompt": "assets/ep03/rough/prompts/PN-097.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-097.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": [
+    {
+     "raw_sha256": "944ccd0e0ec2ded7686a7b387efcca25a5fb1ce6f995a2ed97772c764e6b4f3d"
+    }
+   ]
+  },
+  "PN-098": {
+   "image": "assets/ep03/rough/panels/PN-098.png",
+   "sha256": "21c2cd376abc3327cb261146fc8929f6d2fcbc805239b3ba5ed01640d97d1ba7",
+   "raw_sha256": "7701e1628ee2152d4d840f3a0fda11fbe5b77aaf9fbff01368807078414bd185",
+   "prompt": "assets/ep03/rough/prompts/PN-098.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-098.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-099": {
+   "image": "assets/ep03/rough/panels/PN-099.png",
+   "sha256": "bf54bc43a6a637461c565b538a38aa598eb2bc9b89a285612dde3d5b1b0fbf0f",
+   "raw_sha256": "49635926645f7e4059420a7058dae5d6164c5667577625c5fafad0498cbf73cc",
+   "prompt": "assets/ep03/rough/prompts/PN-099.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-099.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-100": {
+   "image": "assets/ep03/rough/panels/PN-100.png",
+   "sha256": "8b9af1ab2987915c8f49905aa3e7b29c70293ec30e7fbf61564587c5b9e4ed5c",
+   "raw_sha256": "57e85980420f81a43b736de1cdc2215aa736fb2a65d2d842f818ee811f204282",
+   "prompt": "assets/ep03/rough/prompts/PN-100.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-100.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-101": {
+   "image": "assets/ep03/rough/panels/PN-101.png",
+   "sha256": "6578b5fe6def930306ec97d4b51580a5ddc623a292354c335ee541550b9a5e00",
+   "raw_sha256": "2ff15d71f60221d00bfe7740c74bfc41a140a7fa3a307218d3a4897b05773a49",
+   "prompt": "assets/ep03/rough/prompts/PN-101.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-101.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-102": {
+   "image": "assets/ep03/rough/panels/PN-102.png",
+   "sha256": "3ced23165c712eb6792d76e1f8a219692c69fb92fe165c86fcb8746560de7ef7",
+   "raw_sha256": "58647e10f8694be49c640cbc3b57ed5569df31a6ad1f6a8d0cf45f8d02a40309",
+   "prompt": "assets/ep03/rough/prompts/PN-102.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-102.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-103": {
+   "image": "assets/ep03/rough/panels/PN-103.png",
+   "sha256": "df5a2f5c5506b5ba19fbf4f4c9013315ecf5f04726b898822f0ca4e10c8c4298",
+   "raw_sha256": "51ed59db2c6d205e9fc7841257833b8086f50c19e4a375d38225053b22ff8d1d",
+   "prompt": "assets/ep03/rough/prompts/PN-103.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-103.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-104": {
+   "image": "assets/ep03/rough/panels/PN-104.png",
+   "sha256": "f703a7a7a217e84b35e63629f6bfe65ac3389152bf5562d8ee5cdd75e6ebebca",
+   "raw_sha256": "8ac51d78ff3f3ebd2b24a517bb42e28f16cca561363236d13a4c74bd61bc29dd",
+   "prompt": "assets/ep03/rough/prompts/PN-104.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-104.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-105": {
+   "image": "assets/ep03/rough/panels/PN-105.png",
+   "sha256": "2968a41f6caf70d626eeb2fe117c460f334db5184c89a74f1a1b94c6f55ea1cc",
+   "raw_sha256": "b9a4e02b37e6769f8287147bf9a23584da0564c0320f89d017d6e7c0c5c37c3d",
+   "prompt": "assets/ep03/rough/prompts/PN-105.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-105.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 西園寺れいか",
+     "path": "assets/character/reika.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-106": {
+   "image": "assets/ep03/rough/panels/PN-106.png",
+   "sha256": "b739e11bd43093b759be517e8db1752546257931a5a319ac3dbb257052446779",
+   "raw_sha256": "99fdd3fe0a0cb37805cffee46a964a0da47ae34f3298cdddc3feca5afd0087fc",
+   "prompt": "assets/ep03/rough/prompts/PN-106.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-106.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  },
+  "PN-107": {
+   "image": "assets/ep03/rough/panels/PN-107.png",
+   "sha256": "392e220612111bd9d6c4554d502864a392cc5f9d5562198036705c4bb78ff19d",
+   "raw_sha256": "64f71b3892512b13a06d1d4ed84ce321d399358407ae5515cddfcae2e6bbf2c9",
+   "prompt": "assets/ep03/rough/prompts/PN-107.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-107.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": [
+    {
+     "raw_sha256": "04c95ccdecce396001e5a17f4c162666205427077dcd6be18e1083e1989c3009"
+    }
+   ]
+  },
+  "PN-108": {
+   "image": "assets/ep03/rough/panels/PN-108.png",
+   "sha256": "beca91b64a8eaab79280e08202da4e4926d30631f27b6c5ff07f921d7ee2027a",
+   "raw_sha256": "e246e8788602d18531f6d9f4488b16d4298f59075e45348ea200723b7542dbb2",
+   "prompt": "assets/ep03/rough/prompts/PN-108.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-108.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": [
+    {
+     "raw_sha256": "6f69d0bfd059249cb65cee58cd23b286353b0546977240f6debf4357adb97a4d"
+    }
+   ]
+  },
+  "PN-109": {
+   "image": "assets/ep03/rough/panels/PN-109.png",
+   "sha256": "31e4521d10df7e32a2b06d98f6f05777d931a81dc071c6c41a7da3f9cdbf7ff2",
+   "raw_sha256": "cb154d4af4a82f78c77779571ab4649bb25b58eb0f982e2b9dff136d12c86219",
+   "prompt": "assets/ep03/rough/prompts/PN-109.txt",
+   "inputs": [
+    {
+     "what": "構図（1枚目）",
+     "path": "assets/ep03/stage/underlay/PN-109.jpg"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 朝比奈ねむ",
+     "path": "assets/character/nemu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 小鳥遊すず",
+     "path": "assets/character/suzu.png"
+    },
+    {
+     "what": "the model sheet (front, side, back) of 権田原たけし",
+     "path": "assets/character/takeshi.png"
+    }
+   ],
+   "license": "自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）",
+   "layers": {},
+   "retakes": []
+  }
+ }
+}

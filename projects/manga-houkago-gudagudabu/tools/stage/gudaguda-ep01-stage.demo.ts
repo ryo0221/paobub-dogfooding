@@ -92,8 +92,13 @@ type Pose =
   | 'stand' | 'walk' | 'slump' | 'hand-up' | 'point-up' | 'fist-up' | 'hold-front' | 'reach' | 'wave' | 'look-back'
   | 'lean-desk' | 'chair' | 'chair-hands' | 'chair-paper'
   | 'kotatsu' | 'kotatsu-chin' | 'kotatsu-point' | 'kotatsu-drink' | 'kotatsu-pour' | 'kotatsu-hug' | 'kotatsu-raise'
-  | 'seiza' | 'seiza-lean' | 'seiza-point' | 'seiza-offer' | 'seiza-drink' | 'seiza-slump' | 'seiza-reach';
-type PoseDef = { hip: number | ((H: number) => number); spine?: number; head?: Quat; dirs?: Partial<Record<string, V3>> };
+  | 'seiza' | 'seiza-lean' | 'seiza-point' | 'seiza-offer' | 'seiza-drink' | 'seiza-slump' | 'seiza-reach'
+  // 第3話で足した姿勢
+  | 'lie-hands' | 'lie' | 'lie-wave' | 'run' | 'push' | 'walk-slump' | 'point-fwd' | 'chair-drink'
+  | 'kotatsu-flop' | 'kotatsu-wave' | 'kotatsu-read' | 'kotatsu-shh' | 'kneel-rise'
+  | 'seiza-fist' | 'seiza-wave' | 'seiza-nod' | 'seiza-sleep';
+/** tilt：体ごと背中側へ倒す角度（度）。90 で仰向け（頭は向きの逆、足は向きの側）。 */
+type PoseDef = { hip: number | ((H: number) => number); spine?: number; head?: Quat; tilt?: number; dirs?: Partial<Record<string, V3>> };
 const sitFloor = (H: number) => 0.06 * H + 60; // 座布団の上
 const sitChair = (_H: number) => 470;
 const KOTATSU_LEGS = { 'thigh.L': [-0.1, 1, 0.05] as V3, 'thigh.R': [0.1, 1, 0.05] as V3, 'shin.L': [-0.05, 1, -0.1] as V3, 'shin.R': [0.05, 1, -0.1] as V3 };
@@ -130,6 +135,24 @@ const POSES: Record<Pose, PoseDef> = {
   'seiza-drink': { hip: (H) => 0.16 * H + 60, spine: 5, dirs: { ...SEIZA_LEGS, ...ARMS_CUP } },
   'seiza-slump': { hip: (H) => 0.15 * H + 60, spine: 15, head: axisAngleQuat([1, 0, 0], 0.35), dirs: { ...SEIZA_LEGS, 'arm.R': [0.3, 0.6, 0.2], 'forearm.R': [-0.3, 0.2, 1], 'arm.L': [-0.1, 0.3, -1], 'forearm.L': [0.2, 1, -0.2] } },
   'seiza-reach': { hip: (H) => 0.2 * H + 60, spine: 25, dirs: { 'thigh.L': [-0.12, 1, -0.05], 'shin.L': [0, -1, -0.05], 'thigh.R': [0.12, 0.6, 0.6], 'shin.R': [0, 0.1, -1], 'arm.R': [0.1, 1, -0.2], 'forearm.R': [0, 1, 0], 'arm.L': [-0.1, 0.5, -0.8], 'forearm.L': [0.2, 1, 0] } },
+  // ---- 第3話
+  lie: { hip: (H) => 0.075 * H, tilt: 90, dirs: { 'arm.L': [-0.15, 0, -1], 'arm.R': [0.15, 0, -1] } },
+  'lie-hands': { hip: (H) => 0.075 * H, tilt: 90, dirs: { 'arm.L': [-0.45, -0.3, 1], 'arm.R': [0.45, -0.3, 1], 'forearm.L': [1, -0.3, 0.3], 'forearm.R': [-1, -0.3, 0.3] } },
+  'lie-wave': { hip: (H) => 0.075 * H, tilt: 90, dirs: { 'arm.L': [-0.15, 0, -1], 'arm.R': [0.3, 1, 0.3], 'forearm.R': [0, 0.6, 1] } },
+  run: { hip: 0.36, spine: 20, dirs: { 'thigh.L': [0, 0.8, -0.6], 'shin.L': [0, -0.3, -1], 'thigh.R': [0, -0.4, -1], 'shin.R': [0, -1, -0.6], 'arm.R': [0.2, 1, 0.3], 'forearm.R': [0, 1, 0.2], 'arm.L': [-0.2, -0.5, -0.8] } },
+  push: { hip: 0.37, spine: 15, dirs: { 'thigh.L': [0, 0.35, -1], 'thigh.R': [0, -0.3, -1], 'arm.L': [-0.15, 1, -0.1], 'arm.R': [0.15, 1, -0.1], 'forearm.L': [0, 1, 0.1], 'forearm.R': [0, 1, 0.1] } },
+  'walk-slump': { hip: 0.37, spine: 18, head: axisAngleQuat([1, 0, 0], -0.2), dirs: { 'thigh.L': [0, 0.35, -1], 'thigh.R': [0, -0.3, -1], 'arm.L': [-0.1, 0.1, -1], 'arm.R': [0.1, 0.1, -1] } },
+  'point-fwd': { hip: 0.38, spine: 8, dirs: { 'arm.R': [0.15, 1, 0.05], 'forearm.R': [0, 1, 0.05], 'arm.L': [-0.1, 0.4, -0.9], 'forearm.L': [0.5, 0.8, 0.4] } },
+  'chair-drink': { hip: sitChair, spine: 5, dirs: { ...CHAIR_LEGS, ...ARMS_CUP } },
+  'kotatsu-flop': { hip: sitFloor, spine: 62, head: axisAngleQuat([1, 0, 0], 0.5), dirs: { ...KOTATSU_LEGS, 'arm.L': [-0.35, 1, -0.35], 'arm.R': [0.35, 1, -0.35], 'forearm.L': [0.6, 0.8, 0], 'forearm.R': [-0.6, 0.8, 0] } },
+  'kotatsu-wave': { hip: sitFloor, spine: 45, head: axisAngleQuat([1, 0, 0], 0.45), dirs: { ...KOTATSU_LEGS, 'arm.L': [-0.3, 1, -0.25], 'forearm.L': [0.8, 0.6, 0], 'arm.R': [0.3, 0.8, 0.4], 'forearm.R': [0.2, 0.2, 1] } },
+  'kotatsu-read': { hip: sitFloor, spine: 5, dirs: { ...KOTATSU_LEGS, 'arm.L': [-0.15, 0.6, -0.5], 'arm.R': [0.15, 0.6, -0.5], 'forearm.L': [0.2, 0.6, 0.8], 'forearm.R': [-0.2, 0.6, 0.8] } },
+  'kotatsu-shh': { hip: sitFloor, spine: 10, dirs: { ...KOTATSU_LEGS, 'arm.R': [0.2, 0.6, -0.5], 'forearm.R': [-0.4, 0.4, 1], 'arm.L': [-0.15, 0.7, -0.6], 'forearm.L': [0.4, 1, 0] } },
+  'kneel-rise': { hip: (H) => 0.3 * H, spine: 15, dirs: { 'thigh.L': [-0.1, 0.9, 0.1], 'shin.L': [0, 0.1, -1], 'thigh.R': [0.1, 0.1, -1], 'shin.R': [0, -1, -0.1], 'arm.R': [0.2, 0.9, -0.4], 'forearm.R': [0, 0.6, -0.8], 'arm.L': [-0.1, 0.1, -1] } },
+  'seiza-fist': { hip: (H) => 0.16 * H + 60, spine: 15, dirs: { ...SEIZA_LEGS, 'arm.R': [0.3, 0.5, 0.8], 'forearm.R': [0, 0.3, 1], 'arm.L': [-0.2, 0.4, -0.8], 'forearm.L': [0.3, 1, 0.2] } },
+  'seiza-wave': { hip: (H) => 0.16 * H + 60, dirs: { ...SEIZA_LEGS, 'arm.R': [0.6, 0.4, 0.5], 'forearm.R': [0.2, 0, 1], 'arm.L': [-0.6, 0.4, 0.5], 'forearm.L': [-0.2, 0, 1] } },
+  'seiza-nod': { hip: (H) => 0.16 * H + 60, spine: 22, head: axisAngleQuat([1, 0, 0], 0.6), dirs: { ...SEIZA_LEGS, 'arm.L': [-0.1, 0.3, -1], 'arm.R': [0.1, 0.3, -1], 'forearm.L': [0.1, 1, -0.2], 'forearm.R': [-0.1, 1, -0.2] } },
+  'seiza-sleep': { hip: (H) => 0.16 * H + 60, spine: 58, head: multiplyQuat(axisAngleQuat([0, 1, 0], 0.6), axisAngleQuat([1, 0, 0], 0.3)), dirs: { ...SEIZA_LEGS, 'arm.L': [-0.3, 1, -0.3], 'arm.R': [0.3, 1, -0.3], 'forearm.L': [0.7, 0.7, 0], 'forearm.R': [-0.7, 0.7, 0] } },
 };
 const PARENT: Record<string, string> = { 'forearm.L': 'arm.L', 'forearm.R': 'arm.R', 'shin.L': 'thigh.L', 'shin.R': 'thigh.R', 'arm.L': 'spine', 'arm.R': 'spine' };
 const LIMBS = ['arm.L', 'arm.R', 'forearm.L', 'forearm.R', 'thigh.L', 'thigh.R', 'shin.L', 'shin.R'];
@@ -260,6 +283,59 @@ function clubRoom(): Box[] {
   ];
 }
 
+/** LO-05 屋上（旧校舎の屋上。西端の階段室から東向きの鉄の扉で出る。東西20m×南北10m、周りに高さ2mの金網）。床の z=0 が屋上（地上約13m）。 */
+function roofTop(): Box[] {
+  const b: Box[] = [
+    B('屋上の床（コンクリート）', '#b4b2ad', -3, 20, 0, 10, -0.05, 0),
+    // 階段室（西端）。東の面に鉄の扉
+    B('階段室', '#d6d2c8', -3, 0, 2.5, 7.5, 0, 3.0), B('階段室の屋根', '#a9a59c', -3.1, 0.1, 2.4, 7.6, 3.0, 3.1),
+    B('鉄の扉', '#6f7a80', 0, 0.04, 4.5, 5.5, 0, 2.0), B('扉のノブ', STEEL, 0.04, 0.08, 4.6, 4.68, 0.95, 1.05),
+    // 給水タンク（北東の台の上）
+    B('給水タンクの台', '#8a8d90', 14.0, 16.0, 0.8, 2.8, 0, 0.6), B('給水タンク', '#e3e1da', 14.2, 15.8, 1.0, 2.6, 0.6, 2.4),
+    B('タンクのはしご', STEEL, 13.9, 14.0, 1.6, 2.0, 0, 2.4),
+    // 床の継ぎ目と草
+    ...[4, 8, 12, 16].map((x) => B('床の継ぎ目', '#9c9a95', x - 0.02, x + 0.02, 0, 10, 0, 0.005)),
+    ...[[6.2, 9.6], [11.5, 0.4], [17.6, 9.5], [9.0, 0.3]].map(([x, y]) => B('継ぎ目の草', '#7c9a5a', x! - 0.15, x! + 0.15, y! - 0.08, y! + 0.08, 0, 0.12)),
+    // 新校舎（東、少し離れて）と中庭の向こうの町（南の低い箱）
+    B('新校舎', '#d9d4c8', 30, 44, -6, 16, -13, 3.5),
+    ...[-2, 2, 6, 10].map((y) => B('新校舎の窓', GLASS, 29.95, 30, y, y + 2.5, 0.3, 1.8)),
+    ...[[2, 6, 28, 40], [8, 14, 30, 38], [-6, 0, 32, 44]].map(([x0, x1, y0, y1]) => B('坂の下の家並み', '#b9b2a6', x0!, x1!, y0!, y1!, -20, -15)),
+  ];
+  // 金網のフェンス（柱と横の桟。網は描かない：線画で起こす）
+  const fence = (x0: number, y0: number, x1: number, y1: number) => {
+    const n = Math.max(1, Math.round(Math.hypot(x1 - x0, y1 - y0) / 2));
+    for (let i = 0; i <= n; i++) {
+      const x = x0 + ((x1 - x0) * i) / n, y = y0 + ((y1 - y0) * i) / n;
+      b.push(B('フェンスの柱', '#7d8287', x - 0.03, x + 0.03, y - 0.03, y + 0.03, 0, 2.0));
+    }
+    for (const z of [0.1, 1.0, 1.95]) b.push(x0 === x1 ? B('フェンスの桟', '#7d8287', x0 - 0.015, x0 + 0.015, y0, y1, z, z + 0.03) : B('フェンスの桟', '#7d8287', x0, x1, y0 - 0.015, y0 + 0.015, z, z + 0.03));
+  };
+  fence(0, 0, 20, 0); fence(0, 10, 20, 10); fence(20, 0, 20, 10);
+  return b;
+}
+/** LO-04 中庭の自販機前。自販機の正面は北（y が小さい方）。x は東、y は南（m）。自販機の北の面が y=0。 */
+function courtyard(): Box[] {
+  return [
+    B('中庭のタイル', '#c7bfb0', -12, 14, -18, 6, -0.05, 0),
+    ...[-16, -12, -8, -4, 0, 4].map((y) => B('タイルの目地', '#b3ab9c', -12, 14, y - 0.01, y + 0.01, 0, 0.004)),
+    // 自販機（正面が北）
+    B('自販機', '#c9453f', 0, 1.0, 0, 0.8, 0, 1.83), B('自販機の見本の窓', '#f4f1ea', 0.08, 0.92, -0.02, 0, 1.05, 1.7),
+    ...[0.2, 0.4, 0.6, 0.8].map((x) => B('見本の缶', '#7a6a55', x - 0.05, x + 0.05, -0.04, -0.02, 1.15, 1.3)),
+    B('ボタンの列', '#3b3b3b', 0.08, 0.92, -0.03, -0.01, 1.0, 1.04), B('取り出し口', '#2b2b2b', 0.15, 0.85, -0.02, 0, 0.12, 0.35),
+    B('自販機の屋根', '#8d8f93', -0.2, 1.2, -0.3, 0.9, 2.2, 2.25),
+    // ベンチ（自販機の東2m、北向き）
+    B('ベンチの座面', WOOD, 2.2, 3.8, 0.15, 0.6, 0.4, 0.44), B('ベンチの背', WOOD, 2.2, 3.8, 0.58, 0.62, 0.44, 0.85),
+    ...[2.3, 3.7].map((x) => B('ベンチの脚', STEEL, x - 0.03, x + 0.03, 0.2, 0.55, 0, 0.4)),
+    B('ごみ箱', '#5c7a5a', 1.25, 1.6, 0.1, 0.45, 0, 0.75),
+    // 中庭の真ん中の木（北へ8m）
+    B('木の幹', '#6b4f36', 0.3, 0.7, -8.2, -7.8, 0, 2.6), B('木の葉', '#6f8f58', -1.4, 2.4, -9.9, -6.1, 2.2, 5.0),
+    // 旧校舎（北）と新校舎（東）、南の並木
+    B('旧校舎', '#ddd8cc', -12, 14, -21, -18, 0, 13), ...[-10, -6, -2, 2, 6, 10].flatMap((x) => [4.6, 8.6].map((z) => B('旧校舎の窓', GLASS, x, x + 2.4, -18.02, -17.98, z, z + 1.5))),
+    B('新校舎', '#d9d4c8', 14, 18, -18, 6, 0, 13), ...[-14, -9, -4, 1].map((y) => B('新校舎の窓', GLASS, 13.98, 14.02, y, y + 2.4, 4.6, 6.1)),
+    ...[-6, -1, 4, 9].map((x) => B('並木', '#7f9a62', x - 0.9, x + 0.9, 4.2, 5.8, 1.6, 4.2)),
+  ];
+}
+
 // ---------------------------------------------------------------- コマ（人物の位置・向き・姿勢とカメラ）
 type Place = { fig: string; at: V3; facing: number; pose: Pose };
 type Shot = { panel: string; cam: V3; look: V3; places: Place[]; cups?: number; note?: string };
@@ -270,7 +346,7 @@ const takeshi = (x: number, y: number, facing: number, pose: Pose): Place => ({ 
 const reika = (x: number, y: number, facing: number, pose: Pose): Place => ({ fig: 'reika', at: R(x, y), facing, pose });
 const tana = (x: number, y: number, facing: number, pose: Pose): Place => ({ fig: 'tanahashi', at: R(x, y), facing, pose });
 // こたつの四辺（北・南・東・西）。座る人物の足の付け根の真下。
-const KN: [number, number] = [4.0, 2.0], KS: [number, number] = [4.0, 4.05], KE: [number, number] = [5.25, 3.0];
+const KN: [number, number] = [4.0, 2.0], KS: [number, number] = [4.0, 4.05], KE: [number, number] = [5.25, 3.0], KW: [number, number] = [2.9, 3.0];
 const SETS: SetDef[] = [
   {
     id: 'council', name: '生徒会室', scenes: ['SC-001'], place: 'LO-03', boxes: councilRoom,
@@ -294,7 +370,7 @@ const SETS: SetDef[] = [
       { panel: 'PN-012', cam: R(1.25, -0.05, 1.05), look: R(1.2, -1.0, 1.1), places: [suzu(1.2, -1.0, S, 'fist-up')], note: '崩し顔の寄り：戸の前から廊下側へ振り返る形で撮る（すずが戸に向いたままでは顔が写らないため、すずを戸口の北1mに置いた）' },
       { panel: 'PN-013', cam: R(1.6, -0.15, 1.1), look: R(1.2, -1.0, 0.95), places: [suzu(1.2, -1.0, S, 'hold-front')] },
       { panel: 'PN-014', cam: R(-2.5, -1.9, 1.35), look: R(2.0, -1.2, 0.95), places: [suzu(1.2, -0.8, face([1.2, -0.8], [3.0, -1.6]), 'hold-front'), tana(3.0, -1.6, W, 'walk')], note: '廊下の西から。歩いてくる先生の正面と、すずの背中' },
-      { panel: 'PN-015', cam: R(3.6, -0.3, 1.25), look: R(1.6, -1.2, 0.95), places: [suzu(1.2, -1.0, E, 'fist-up'), tana(2.2, -1.5, E, 'wave')] },
+      { panel: 'PN-015', cam: R(3.8, -0.2, 1.3), look: R(1.75, -1.3, 1.0), places: [suzu(1.2, -1.0, E, 'fist-up'), tana(2.2, -1.5, E, 'wave')], note: '先生の顔がコマの右の枠で切れないよう、カメラを少し引いて先生の側へ向けた（RV-121）' },
       { panel: 'PN-016', cam: R(-6.0, -2.3, 1.5), look: R(8.0, -1.0, 1.0), places: [suzu(1.2, -1.0, E, 'reach'), tana(11.2, -1.4, E, 'walk')] },
       { panel: 'PN-017', cam: R(1.7, -0.1, 1.05), look: R(1.2, -1.0, 1.15), places: [suzu(1.2, -1.0, S, 'hold-front')] },
       { panel: 'PN-018', cam: R(-1.1, -1.65, 1.65), look: R(4.8, 3.0, 0.5), places: [suzu(1.5, -0.4, N, 'hold-front'), takeshi(KE[0], KE[1], W, 'kotatsu-raise')], note: '戸口の外から、すずの背中と戸の奥のたけし' },
@@ -358,6 +434,61 @@ const SETS: SetDef[] = [
       { panel: 'PN-070', cam: R(4.0, 2.75, 0.95), look: R(4.0, 4.05, 0.8), places: [suzu(KS[0], KS[1], N, 'seiza')], cups: 3, note: 'すずの寄り。ねむの頭の上から（棚の脇からではたけしが重なるため）' },
       { panel: 'PN-071', cam: R(0.3, 0.3, 2.2), look: R(4.4, 3.2, 0.5), places: [nemu(KN[0], KN[1], S, 'kotatsu-drink'), suzu(KS[0], KS[1], N, 'seiza-drink'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], cups: 3 },
       { panel: 'PN-072', cam: R(0.3, 0.3, 2.2), look: R(4.4, 3.2, 0.5), places: [nemu(KN[0], KN[1], S, 'kotatsu-drink'), suzu(KS[0], KS[1], N, 'seiza-drink'), takeshi(KE[0], KE[1], W, 'kotatsu-drink')], cups: 3, note: '最後のコマ。北西の角の上から、こたつを囲む3人' },
+    ],
+  },
+  {
+    // 第3話「活動実績を作れ」（SC-011〜SC-018）の部室と廊下。れいかは西の辺（KW）に座る。話す顔が背中になるコマだけカメラを置き直した（note）
+    id: 'club3', ep: '第3話', name: '部室と旧校舎3階の廊下', scenes: ['SC-011', 'SC-013', 'SC-014', 'SC-015', 'SC-016', 'SC-017', 'SC-018'], place: 'LO-01・LO-02', boxes: clubRoom,
+    shots: [
+      { panel: 'PN-073', cam: R(4.0, 0.4, 1.2), look: R(4.0, 4.0, 0.6), places: [suzu(KS[0], KS[1], N, 'seiza-point'), nemu(KN[0], KN[1], S, 'kotatsu-chin'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], note: '企画書をばんと置くすず。北の掲示の下から、ねむの頭ごしに' },
+      { panel: 'PN-074', cam: R(0.8, 3.6, 1.1), look: R(3.6, 2.2, 0.55), places: [nemu(KN[0], KN[1], face(KN, [5.0, 3.5]), 'kotatsu-wave'), suzu(KS[0], KS[1], N, 'seiza')] },
+      { panel: 'PN-075', cam: R(4.0, 2.75, 0.95), look: R(4.0, 4.05, 0.8), places: [suzu(KS[0], KS[1], N, 'seiza-fist')], note: 'すずの崩し顔の寄り。棚の脇からではたけしが重なるので、ねむの頭の上から' },
+      { panel: 'PN-076', cam: R(0.4, 3.0, 1.4), look: R(4.8, 3.0, 0.6), places: [nemu(KN[0], KN[1], S, 'kotatsu-read'), suzu(KS[0], KS[1], N, 'seiza'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')] },
+      { panel: 'PN-077', cam: R(4.0, 3.45, 0.9), look: R(4.0, 2.0, 0.55), places: [nemu(KN[0], KN[1], S, 'kotatsu-flop')], note: '突っ伏すねむ。こたつの南から（北の掲示の下からでは後頭部になるため）' },
+      { panel: 'PN-078', cam: R(4.0, 2.4, 1.0), look: R(4.0, 4.05, 0.7), places: [suzu(KS[0], KS[1], N, 'seiza-reach'), nemu(KN[0], KN[1], S, 'kotatsu-flop')], note: 'メモ帳を構えるすずの正面。こたつの北から（西の流し台の前からでは横顔になるため）' },
+      { panel: 'PN-079', cam: R(2.3, 2.8, 1.4), look: R(1.2, -0.4, 1.0), places: [nemu(1.2, 0.0, N, 'walk-slump'), suzu(1.1, 0.55, N, 'push'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], note: '戸口から出て行く2人の後ろ姿。廊下からでは顔の側になるので、部屋の中から戸口へ' },
+      { panel: 'PN-080', cam: R(0.4, 3.0, 1.4), look: R(5.0, 3.0, 0.7), places: [takeshi(KE[0], KE[1], face(KE, [1.2, 0.0]), 'kneel-rise')] },
+      { panel: 'PN-086', cam: R(-4.0, -2.3, 1.5), look: R(20.0, -1.3, 1.0), places: [nemu(1.0, -1.1, E, 'walk'), suzu(0.4, -1.6, E, 'hold-front')], note: '廊下の西から東へ。遠近を強く。歩いて行く2人の背中' },
+      { panel: 'PN-091', cam: R(1.7, 0.7, 0.85), look: R(1.2, -0.8, 1.35), places: [reika(1.2, -0.8, face([1.2, -0.8], [1.7, 0.7]), 'hold-front')], note: 'あおり。廊下の北からではれいかの背中になるので、戸口の内側の低い所から' },
+      { panel: 'PN-092', cam: R(0.4, 3.0, 1.4), look: R(4.8, 3.0, 0.6), places: [suzu(KS[0], KS[1], W, 'seiza-wave'), nemu(KN[0], KN[1], W, 'kotatsu-chin'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')] },
+      { panel: 'PN-093', cam: R(1.9, 1.9, 1.3), look: R(1.2, 0.3, 1.3), places: [reika(1.2, 0.3, face([1.2, 0.3], [1.9, 1.9]), 'hold-front')], note: '話すれいか。廊下からでは背中になるので、部屋の中から戸口へ' },
+      { panel: 'PN-094', cam: R(1.0, -0.6, 1.6), look: R(3.94, 3.45, 0.8), places: [reika(1.35, 0.15, S, 'walk'), nemu(KN[0], KN[1], W, 'kotatsu-chin')] },
+      { panel: 'PN-095', cam: R(1.2, 5.4, 1.5), look: R(3.2, 2.0, 0.8), places: [nemu(KN[0], KN[1], face(KN, [2.5, 2.0]), 'kotatsu-pour'), reika(2.5, 2.0, E, 'walk')], note: '布団をめくるねむと、足を止めるれいか。北の掲示の下からではねむの背中になるので、南西から' },
+      { panel: 'PN-096', cam: R(3.9, 3.0, 1.12), look: R(2.9, 3.0, 1.05), places: [reika(KW[0], KW[1], E, 'seiza')], note: 'れいかの顔のアップ。西の流し台の前からでは後頭部になるので、こたつの東寄りから' },
+      { panel: 'PN-097', cam: R(2.6, 4.9, 1.1), look: R(4.0, 4.05, 0.8), places: [suzu(KS[0], KS[1], W, 'seiza-fist'), reika(KW[0], KW[1], E, 'seiza')], note: '叫ぶすず。南西から（北の掲示の下からでは横顔になるため）' },
+      { panel: 'PN-098', cam: R(0.3, 0.3, 2.2), look: R(4.0, 3.2, 0.5), places: [nemu(KN[0], KN[1], S, 'kotatsu-pour'), reika(KW[0], KW[1], E, 'seiza'), suzu(KS[0], KS[1], W, 'seiza-lean'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], cups: 3 },
+      { panel: 'PN-099', cam: R(5.0, 4.4, 1.1), look: R(3.3, 2.7, 0.7), places: [reika(KW[0], KW[1], E, 'seiza-nod'), nemu(KN[0], KN[1], W, 'kotatsu-shh'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], cups: 3, note: 'こくりと下がるれいかの顔と、しーっのねむ。西の流し台の前からではれいかの背中になるので、南東から' },
+      { panel: 'PN-100', cam: R(7.7, 5.7, 1.8), look: R(3.6, 3.0, 0.6), places: [reika(KW[0], KW[1], E, 'seiza-sleep'), nemu(KN[0], KN[1], W, 'kotatsu-chin'), suzu(KS[0], KS[1], W, 'seiza-lean'), takeshi(KE[0], KE[1], W, 'kotatsu-raise')], cups: 3, note: '大ゴマ。れいかの寝顔が見えるよう、北西の角の上ではなく南東の角の上から' },
+      { panel: 'PN-101', cam: R(4.0, 3.0, 1.05), look: R(2.9, 3.0, 0.9), places: [reika(KW[0], KW[1], E, 'seiza-nod')], cups: 3, note: 'れいかの顔の寄り。こたつの東寄りから' },
+      { panel: 'PN-102', cam: R(0.5, 3.9, 1.5), look: R(4.6, 2.9, 0.6), places: [suzu(KS[0], KS[1], W, 'seiza-lean'), nemu(KN[0], KN[1], W, 'kotatsu-chin'), reika(KW[0], KW[1], E, 'seiza'), takeshi(KE[0], KE[1], W, 'kotatsu-hug')], cups: 3 },
+      { panel: 'PN-103', cam: R(4.0, 0.4, 1.2), look: R(3.4, 3.4, 0.6), places: [reika(KW[0], KW[1], N, 'seiza'), suzu(KS[0], KS[1], W, 'seiza-lean'), nemu(KN[0], KN[1], face(KN, KW), 'kotatsu-chin')], cups: 3 },
+      { panel: 'PN-104', cam: R(3.9, 3.0, 1.12), look: R(2.9, 3.0, 1.0), places: [reika(KW[0], KW[1], E, 'seiza')], cups: 3 },
+      { panel: 'PN-105', cam: R(3.9, 5.7, 1.5), look: R(2.8, 2.0, 0.9), places: [reika(2.5, 2.0, N, 'hold-front'), suzu(KS[0], KS[1], face(KS, [2.5, 2.0]), 'seiza-lean')], cups: 3, note: '立ち去るれいかの後ろ姿。戸口の外からでは顔の側になるので、南から' },
+      { panel: 'PN-106', cam: R(2.3, 4.6, 1.15), look: R(3.7, 3.8, 0.75), places: [suzu(KS[0], KS[1], W, 'seiza-lean')], cups: 3, note: 'れいかの席の座布団を見るすず。南西から、座布団を手前に' },
+      { panel: 'PN-107', cam: R(4.0, 3.45, 0.9), look: R(4.0, 2.0, 0.65), places: [nemu(KN[0], KN[1], face(KN, [5.0, 3.0]), 'kotatsu-drink')], cups: 3, note: 'ねむの寄り。こたつの南から（北の掲示の下からでは背中になるため）' },
+      { panel: 'PN-108', cam: R(1.0, 3.0, 1.0), look: R(4.0, 3.0, 0.6), places: [suzu(KS[0], KS[1], W, 'seiza-lean'), nemu(KN[0], KN[1], S, 'kotatsu-drink')], cups: 3 },
+      { panel: 'PN-109', cam: R(0.3, 0.3, 2.2), look: R(4.4, 3.2, 0.5), places: [nemu(KN[0], KN[1], S, 'kotatsu-drink'), suzu(KS[0], KS[1], N, 'seiza-drink'), takeshi(KE[0], KE[1], W, 'kotatsu-drink')], cups: 3, note: '最後のコマ。北西の角の上から。西の辺の座布団は空いたまま' },
+    ],
+  },
+  {
+    // 第3話 屋上（SC-012）。ねむは扉から8m（仰向け、頭は北）、すずは12m
+    id: 'roof3', ep: '第3話', name: '旧校舎の屋上', scenes: ['SC-012'], place: 'LO-05', boxes: roofTop,
+    shots: [
+      { panel: 'PN-081', cam: R(2.5, 5.4, 1.6), look: R(12.0, 4.6, 0.8), places: [nemu(8.0, 5.2, S, 'lie-hands'), suzu(12.0, 4.4, face([12.0, 4.4], [16.0, 1.0]), 'hold-front')] },
+      { panel: 'PN-082', cam: R(8.0, 5.75, 0.5), look: R(8.0, 4.3, 0.3), places: [nemu(8.0, 5.2, S, 'lie-hands')], note: 'あおり。ねむの足元から顔と白い空へ' },
+      { panel: 'PN-083', cam: R(10.4, 4.7, 1.2), look: R(12.0, 4.4, 1.12), places: [suzu(12.0, 4.4, face([12.0, 4.4], [8.0, 5.2]), 'fist-up')], note: 'すずの顔の寄り。扉の前からでは遠すぎるので、扉の側へ1.6mまで寄る' },
+      { panel: 'PN-084', cam: R(9.0, 8.8, 1.0), look: R(9.0, 4.5, 0.6), places: [nemu(8.0, 5.2, S, 'lie-hands'), suzu(10.0, 4.6, face([10.0, 4.6], [8.0, 5.2]), 'hold-front')], note: '目を閉じたまま寝転ぶねむと、見下ろすすず（ネームの人物の配置は「立って肩を落とす」だが、コマの名前と次のコマに合わせて寝転んだままにした）' },
+      { panel: 'PN-085', cam: R(2.5, 5.4, 1.6), look: R(12.0, 4.6, 0.8), places: [nemu(8.0, 5.2, S, 'lie-wave'), suzu(14.0, 4.6, E, 'run')] },
+    ],
+  },
+  {
+    // 第3話 中庭の自販機前（SC-013）。自販機の北の面が y=0、ベンチは東2m
+    id: 'court3', ep: '第3話', name: '中庭の自販機前', scenes: ['SC-013'], place: 'LO-04', boxes: courtyard,
+    shots: [
+      { panel: 'PN-087', cam: R(1.8, -3.0, 1.4), look: R(0.5, 0.2, 1.1), places: [suzu(0.2, -1.0, S, 'point-fwd'), nemu(0.85, -1.05, S, 'point-fwd')], note: '自販機を見る2人。北から、少し東へずらして' },
+      { panel: 'PN-088', cam: R(0.25, -0.15, 1.05), look: R(0.2, -1.0, 1.0), places: [suzu(0.2, -1.0, S, 'fist-up')], note: 'すずの顔の寄り。自販機の前から（北からでは背中になるため）' },
+      { panel: 'PN-089', cam: R(3.0, -2.4, 1.2), look: R(3.0, 0.35, 0.75), places: [suzu(2.6, 0.4, N, 'chair-drink'), nemu(3.4, 0.4, N, 'chair-drink')], note: 'ベンチの2人の正面。自販機の脇からでは横顔になるので、北から（木は背中の側）' },
+      { panel: 'PN-090', cam: R(3.3, -2.0, 1.15), look: R(3.0, 0.35, 0.8), places: [suzu(2.6, 0.4, N, 'chair-drink'), nemu(3.4, 0.4, face([3.4, 0.4], [2.6, 0.4]), 'chair-hands')] },
     ],
   },
   {
@@ -427,7 +558,7 @@ function buildSet(set: SetDef) {
       const p = POSES[place.pose];
       const hipZ = typeof p.hip === 'function' ? p.hip(a.height) : p.hip * a.height;
       key(`${a.id}-hip-t`, { kind: 'bone', id: f.bone('hip'), property: 'translation' }, tick, [place.at[0], place.at[1], place.at[2] + hipZ]);
-      key(`${a.id}-hip-r`, { kind: 'bone', id: f.bone('hip'), property: 'rotation' }, tick, axisAngleQuat([0, 0, 1], place.facing));
+      key(`${a.id}-hip-r`, { kind: 'bone', id: f.bone('hip'), property: 'rotation' }, tick, p.tilt ? multiplyQuat(axisAngleQuat([0, 0, 1], place.facing), axisAngleQuat([1, 0, 0], p.tilt * deg)) : axisAngleQuat([0, 0, 1], place.facing));
       for (const [b, q] of Object.entries(poseRotations(place.pose))) key(`${a.id}-${b}`, { kind: 'bone', id: f.bone(b), property: 'rotation' }, tick, q);
     }
   });

@@ -43,6 +43,8 @@ def split(kind, pn, rgb):
                 if max(r, g, b) < 110: P['fig'][x, y] = 255  # 黒
                 elif b > r + 60 and b > g + 60: P['bg'][x, y] = min(255, (b - max(r, g)) + 40)  # 青
                 elif r > g + 60 and r > b + 60: P['fx'][x, y] = min(255, (r - max(g, b)) + 40)  # 赤
+                elif b > max(r, g) + 15: P['bg'][x, y] = min(255, dark + 40) if dark > 60 else 0  # 青の線の縁（にじみ）は背景へ。人物に薄い背景の線を残さない
+                elif r > max(g, b) + 15: P['fx'][x, y] = min(255, dark + 40) if dark > 60 else 0  # 赤の線の縁は効果へ
                 elif dark > 60: P['fig'][x, y] = dark  # 色の付かない灰色の線は人物へ寄せる
         return {k: save_layer(pn, k, m[k], (w, h)) for k in m}
     if kind == 'finish':
@@ -69,12 +71,23 @@ for pn in sorted(os.listdir(work)):
     D = f'{work}/{pn}'
     if not os.path.exists(f'{D}/raw.png'): continue
     raw_sha = sha(f'{D}/raw.png')
-    if rec['panels'].get(pn, {}).get('raw_sha256') == raw_sha: continue
+    if rec['panels'].get(pn, {}).get('raw_sha256') == raw_sha and not os.environ.get('RESPLIT'): continue  # RESPLIT=1：分け方を直したときに同じ生の出力から分け直す
     fr = json.load(open(f'{D}/frame.json'))
     im = Image.open(f'{D}/raw.png').convert('RGB')
     cw, ch = fr['canvas']; sx, sy = im.size[0] / cw, im.size[1] / ch
     x0, y0, x1, y1 = fr['box']
     rgb = im.crop((round(x0 * sx), round(y0 * sy), round(x1 * sx), round(y1 * sy))).resize(tuple(fr['frame']), Image.LANCZOS)
+    if kind == 'ink':  # 縁に残った灰色の余白（briefs の「Grey margins are padding」）を白にする。線と取り違えて人物のレイヤーに枠が入らないように
+        from PIL import ImageDraw
+        W, H = rgb.size
+        for x, y in [(x, 0) for x in range(0, W, 8)] + [(x, H - 1) for x in range(0, W, 8)] + [(0, y) for y in range(0, H, 8)] + [(W - 1, y) for y in range(0, H, 8)]:
+            r, g, b = rgb.getpixel((x, y))
+            if max(r, g, b) - min(r, g, b) < 12 and 100 <= r <= 160: ImageDraw.floodfill(rgb, (x, y), (255, 255, 255), thresh=24)
+        px_ = rgb.load()  # 余白と白の境目の細い灰色の線（縁から 14px まで）も白にする
+        for y in range(H):
+            for x in (range(W) if y < 14 or y >= H - 14 else list(range(14)) + list(range(W - 14, W))):
+                r, g, b = px_[x, y]
+                if max(r, g, b) - min(r, g, b) < 14 and 60 <= r <= 235: px_[x, y] = (255, 255, 255)
     rgb.convert('L').point(lambda v: 0 if v < 200 else v).save(f'{OUT}/panels/{pn}.png', optimize=True) if kind == 'ink' else rgb.convert('L').save(f'{OUT}/panels/{pn}.png', optimize=True)
     layers = split(kind, pn, rgb)
     open(f'{OUT}/prompts/{pn}.txt', 'w').write(open(f'{D}/prompt.txt').read())
@@ -86,7 +99,7 @@ for pn in sorted(os.listdir(work)):
         'inputs': [{'what': '構図（1枚目）', 'path': {'rough': f'assets/{EP}/stage/underlay/{pn}.jpg', 'ink': f'assets/{EP}/rough/panels/{pn}.png', 'finish': f'assets/{EP}/ink/panels/{pn}.png'}[kind]}] + [{'what': w, 'path': os.path.relpath(p, ROOT) if p.startswith(ROOT) else f'（3D のカメラの絵）assets/{EP}/stage/underlay/{pn}.jpg'} for p, w in refs],
         'license': '自作（このプロジェクトの 3D の舞台・設定画・ラフから生成。外部の作品・写真は渡していない）',
         'layers': layers,
-        'retakes': (old.get('retakes', []) + [{'raw_sha256': old['raw_sha256']}]) if old else [],
+        'retakes': (old.get('retakes', []) + ([{'raw_sha256': old['raw_sha256']}] if old['raw_sha256'] != raw_sha else [])) if old else [],
     }
     done.append(pn)
 json.dump(rec, open(rec_path, 'w'), ensure_ascii=False, indent=1)

@@ -1,0 +1,19 @@
+Use your image generation tool. Make ONE image: a manga ROUGH (ラフ) for one panel of a Japanese school gag-comedy manga, drawn the way a manga artist roughs a panel before inking.
+Style: loose but clear grey pencil lines on white paper, monochrome only, no colour, no finished rendering. Characters are cute super-deformed, exactly 4 heads tall (4頭身), big heads, small simple hands and feet. Faces must show the direction of the face and the expression; bodies must show the pose with readable joints; hands and contacts must be clear.
+The FIRST attached image fixes the composition: it is a 3D stand-in made of blocks seen through the panel's camera. Keep its camera angle, horizon, perspective, and where each figure and object sits and how big it is in the frame. Redraw the blocky stand-ins as the real characters and a real Japanese high-school setting (the room, corridor, rooftop or courtyard named below, with its walls, windows, furniture or fences) — draw the background too, not only the people. Grey margins around the image are padding: leave them empty.
+
+The SECOND attached image is the model sheet (front, side, back) of 小鳥遊すず: keep that character design exactly (hair, face, uniform, silhouette).
+The THIRD attached image is the model sheet (front, side, back) of 西園寺れいか: keep that character design exactly (hair, face, uniform, silhouette).
+
+Panel PN-097（PN-097 すず「会長、座るんですか！？」）. Place: LO-01 部室. Scene SC-015.
+What the panel shows: 崩し顔. Pacing: AR-06：ツッコミで崩す.
+Camera: exactly as in the 3D camera view (標準); 叫ぶすず。南西から（北の掲示の下からでは横顔になるため）.
+Dialogue in this panel (do NOT write it; leave some calm space for balloons, away from faces): すず「会長、座るんですか！？」
+People:
+- FG-155 小鳥遊すず: head at 50% from the left and 38% from the top of the panel. 向き：西（れいかへ）。姿勢：前のめりで拳を握り、片腕を振り上げる。表情：目は白目寄りの点、口は顔の半分まで開く崩し顔（AR-06）。描写する範囲：膝上。
+Continuity for this scene（続く状態）: れいか steps over the threshold and walks toward the kotatsu with her binder. ねむ lifts the edge of the kotatsu quilt to invite her. れいか then sits (seiza) on the empty WEST cushion facing east, binder on her lap; for a moment her face softens (no vertical-line tone on her face).
+Art rules: AR-02 4頭身; AR-05 this is the CLUBROOM (部室, a former science prep room): a kotatsu in the middle with floor cushions on its four sides, a sink on the west wall, a steel shelf on the east wall, two notices on the north wall, the sliding door at the west end of the north wall, two windows on the south wall; AR-06 gag faces only where the 表情 says 崩し顔.
+Correction from the author's check: すず KNEELS (seiza) on her cushion at the kotatsu inside the clubroom, raising one fist and shouting with a gag face (AR-06) toward れいか, who sits at the kotatsu on the left side of the panel. There is NO blackboard and NO desk; the clubroom has a sink, steel shelf, windows. すず does NOT stand.
+No text, no letters, no speech balloons, no sound effects, no panel border, no signature, no watermark. No likeness to any existing anime, manga, game or illustration character.
+Landscape 1536x1024.
+After generating, copy the generated PNG to ./raw.png in the current directory. Do not generate more than one image.

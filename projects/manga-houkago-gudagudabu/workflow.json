@@ -3,7 +3,7 @@
  "name": "放課後ぐだぐだ部",
  "definition": {
   "id": "fiction-manga",
-  "version": "1.5.0"
+  "version": "1.6.0"
  },
  "citations": "trace/citations.json",
  "deliverables": {
@@ -290,33 +290,33 @@
   },
   "rough": {
    "state": "受け入れ済み",
-   "acceptedAt": "2026-11-14T19:44:31.005Z",
-   "acceptedBy": "P-1ea11b75168f97b3",
-   "acceptedOrg": "org_beb3a2566cbc493e"
+   "acceptedAt": "2026-12-02T17:10:25.985Z",
+   "acceptedBy": "P-e143cad37ed5daf7",
+   "acceptedOrg": "org_fa1dbad00fff4ea4"
   },
   "ink": {
    "state": "受け入れ済み",
-   "acceptedAt": "2026-11-14T20:44:28.940Z",
-   "acceptedBy": "P-1ea11b75168f97b3",
-   "acceptedOrg": "org_beb3a2566cbc493e"
+   "acceptedAt": "2026-12-02T23:00:25.243Z",
+   "acceptedBy": "P-e143cad37ed5daf7",
+   "acceptedOrg": "org_fa1dbad00fff4ea4"
   },
   "finish": {
    "state": "受け入れ済み",
-   "acceptedAt": "2026-11-14T21:04:21.568Z",
-   "acceptedBy": "P-1ea11b75168f97b3",
-   "acceptedOrg": "org_beb3a2566cbc493e"
+   "acceptedAt": "2026-12-03T04:41:30.556Z",
+   "acceptedBy": "P-e143cad37ed5daf7",
+   "acceptedOrg": "org_fa1dbad00fff4ea4"
   },
   "read": {
    "state": "受け入れ済み",
-   "acceptedAt": "2026-11-14T21:22:18.805Z",
-   "acceptedBy": "P-1ea11b75168f97b3",
-   "acceptedOrg": "org_beb3a2566cbc493e"
+   "acceptedAt": "2026-12-03T13:56:09.050Z",
+   "acceptedBy": "P-e143cad37ed5daf7",
+   "acceptedOrg": "org_fa1dbad00fff4ea4"
   },
   "output": {
    "state": "受け入れ済み",
-   "acceptedAt": "2026-11-14T21:30:04.390Z",
-   "acceptedBy": "P-1ea11b75168f97b3",
-   "acceptedOrg": "org_beb3a2566cbc493e"
+   "acceptedAt": "2026-12-03T14:06:26.074Z",
+   "acceptedBy": "P-e143cad37ed5daf7",
+   "acceptedOrg": "org_fa1dbad00fff4ea4"
   },
   "learning": {
    "state": "受け入れ済み",
@@ -326,6 +326,15 @@
   }
  },
  "editorBindings": {
+  "character-art": {
+   "editor": "design-pages"
+  },
+  "stage-map": {
+   "editor": "fiction-map"
+  },
+  "stage-art": {
+   "editor": "design-pages"
+  },
   "rough-pages": {
    "editor": "design-pages"
   },
@@ -335,15 +344,6 @@
   "finished-pages": {
    "editor": "design-pages"
   },
-  "character-art": {
-   "editor": "design-pages"
-  },
-  "stage-art": {
-   "editor": "design-pages"
-  },
-  "relationship-map": {},
-  "stage-map": {
-   "editor": "fiction-map"
-  }
+  "relationship-map": {}
  }
 }

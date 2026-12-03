@@ -174,8 +174,8 @@
   },
   "PN-046": {
    "image": "assets/ep02/finish/panels/PN-046.png",
-   "sha256": "c1eb2878a24570dde37b3e6687c5bdaef85c6700012061207aec10c9392df2c7",
-   "raw_sha256": "85d8ac2bee58bfed61335dd2dd49cb8b1d327ffb63b5b352b2634f0e02629dc9",
+   "sha256": "7a2b347f1d8439a30966c2e0967818d6a79bec5bee65ad9cd44a6512d68866c5",
+   "raw_sha256": "4f125e234a3337e2d26b9708bfbb1c9d32778d759eb958f3961978668cd5feb3",
    "prompt": "assets/ep02/finish/prompts/PN-046.txt",
    "inputs": [
     {
@@ -189,12 +189,16 @@
     "tone": "assets/ep02/finish/layers/PN-046/tone.png",
     "fig": "assets/ep02/finish/layers/PN-046/fig.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "85d8ac2bee58bfed61335dd2dd49cb8b1d327ffb63b5b352b2634f0e02629dc9"
+    }
+   ]
   },
   "PN-047": {
    "image": "assets/ep02/finish/panels/PN-047.png",
-   "sha256": "5d62be979893a007f11bd37c485063b99a6c345b5a979ab3b5b525d458272573",
-   "raw_sha256": "c2ed41d563e5806661ef2337c5feaf60b19c144e7b936609d677a8d4eece46d6",
+   "sha256": "7d713c9f6150a1f97119f79097ffd27de76c3c1c30a46cfbef906cfd1c8d3896",
+   "raw_sha256": "f4926b884bf47cee3cf6381fdc7aa0094aa5bff09e5aa7575cb7733b9f6a65ff",
    "prompt": "assets/ep02/finish/prompts/PN-047.txt",
    "inputs": [
     {
@@ -208,7 +212,11 @@
     "tone": "assets/ep02/finish/layers/PN-047/tone.png",
     "fig": "assets/ep02/finish/layers/PN-047/fig.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "c2ed41d563e5806661ef2337c5feaf60b19c144e7b936609d677a8d4eece46d6"
+    }
+   ]
   },
   "PN-048": {
    "image": "assets/ep02/finish/panels/PN-048.png",
@@ -345,8 +353,8 @@
   },
   "PN-055": {
    "image": "assets/ep02/finish/panels/PN-055.png",
-   "sha256": "3d0c2fb050eb74cd6a2304d597e06e444049894c1b018114518fe7fe5ec80a53",
-   "raw_sha256": "19f013605e3d1d222ef021a40bde45c07f1d04c6d6a6385629827ce38ef64e3f",
+   "sha256": "8971172c94ee2fae178ac2e4da5ee493c6ee153823bd76c249788a877af655af",
+   "raw_sha256": "26cb022d09d99c95dfc3359bb2dbd96b1ef7c7b8bb06079879dfaa53789d855b",
    "prompt": "assets/ep02/finish/prompts/PN-055.txt",
    "inputs": [
     {
@@ -360,7 +368,11 @@
     "tone": "assets/ep02/finish/layers/PN-055/tone.png",
     "fig": "assets/ep02/finish/layers/PN-055/fig.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "19f013605e3d1d222ef021a40bde45c07f1d04c6d6a6385629827ce38ef64e3f"
+    }
+   ]
   },
   "PN-056": {
    "image": "assets/ep02/finish/panels/PN-056.png",
@@ -621,8 +633,8 @@
   },
   "PN-069": {
    "image": "assets/ep02/finish/panels/PN-069.png",
-   "sha256": "568e93b3337851ad3a152680907539057a7a41a581afc0aaeaf6364af6b2fcbc",
-   "raw_sha256": "86e8d79b5d426e93e0ba43eec3b555bde81421c370615e94754eb3a3265641e5",
+   "sha256": "9c0c69eb091fe749e64b79e04c6fb6b480052fbf9fb3ea5005aa50d6b03a605e",
+   "raw_sha256": "a6a38f0b477e8ddb60d7450bb63aab6b6a0cd0c5f420c8d06a94cc3d63171b5a",
    "prompt": "assets/ep02/finish/prompts/PN-069.txt",
    "inputs": [
     {
@@ -636,7 +648,11 @@
     "tone": "assets/ep02/finish/layers/PN-069/tone.png",
     "fig": "assets/ep02/finish/layers/PN-069/fig.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "86e8d79b5d426e93e0ba43eec3b555bde81421c370615e94754eb3a3265641e5"
+    }
+   ]
   },
   "PN-070": {
    "image": "assets/ep02/finish/panels/PN-070.png",

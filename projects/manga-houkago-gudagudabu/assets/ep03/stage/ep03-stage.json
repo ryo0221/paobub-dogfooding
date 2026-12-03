@@ -1,0 +1,3151 @@
+{
+ "sets": [
+  "club3",
+  "roof3",
+  "court3"
+ ],
+ "panels": [
+  {
+   "panel": "PN-073",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -400,
+    1200
+   ],
+   "look_mm": [
+    4000,
+    -4000,
+    600
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": "企画書をばんと置くすず。北の掲示の下から、ねむの頭ごしに",
+   "people": [
+    {
+     "fg": "FG-117",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza-point",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.355
+     ],
+     "head_r": 0.078
+    },
+    {
+     "fg": null,
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.558
+     ],
+     "head_r": 0.192
+    },
+    {
+     "fg": null,
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": false,
+     "head_at": [
+      -0.255,
+      0.362
+     ],
+     "head_r": 0.141
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-074",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    800,
+    -3600,
+    1100
+   ],
+   "look_mm": [
+    3600,
+    -2200,
+    550
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-118",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": -146.3,
+     "pose": "kotatsu-wave",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.324
+     ],
+     "head_r": 0.089
+    },
+    {
+     "fg": null,
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza",
+     "head_in_frame": false,
+     "head_at": [
+      1.586,
+      0.325
+     ],
+     "head_r": 0.109
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-075",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -2750,
+    950
+   ],
+   "look_mm": [
+    4000,
+    -4050,
+    800
+   ],
+   "fov_deg": [
+    62.7,
+    26.4
+   ],
+   "note": "すずの崩し顔の寄り。棚の脇からではたけしが重なるので、ねむの頭の上から",
+   "people": [
+    {
+     "fg": "FG-119",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza-fist",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.287
+     ],
+     "head_r": 0.3
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-076",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    400,
+    -3000,
+    1400
+   ],
+   "look_mm": [
+    4800,
+    -3000,
+    600
+   ],
+   "fov_deg": [
+    61.6,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-120",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-read",
+     "head_in_frame": true,
+     "head_at": [
+      0.269,
+      0.445
+     ],
+     "head_r": 0.086
+    },
+    {
+     "fg": "FG-121",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.743,
+      0.421
+     ],
+     "head_r": 0.078
+    },
+    {
+     "fg": "FG-122",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.346
+     ],
+     "head_r": 0.075
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-077",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -3450,
+    900
+   ],
+   "look_mm": [
+    4000,
+    -2000,
+    550
+   ],
+   "fov_deg": [
+    37.6,
+    35.0
+   ],
+   "note": "突っ伏すねむ。こたつの南から（北の掲示の下からでは後頭部になるため）",
+   "people": [
+    {
+     "fg": "FG-123",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-flop",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.148
+     ],
+     "head_r": 0.234
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-078",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -2400,
+    1000
+   ],
+   "look_mm": [
+    4000,
+    -4050,
+    700
+   ],
+   "fov_deg": [
+    37.6,
+    35.0
+   ],
+   "note": "メモ帳を構えるすずの正面。こたつの北から（西の流し台の前からでは横顔になるため）",
+   "people": [
+    {
+     "fg": "FG-124",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza-reach",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.281
+     ],
+     "head_r": 0.178
+    },
+    {
+     "fg": null,
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-flop",
+     "head_in_frame": false,
+     "head_at": null,
+     "head_r": null
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-079",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    2300,
+    -2800,
+    1400
+   ],
+   "look_mm": [
+    1200,
+    400,
+    1000
+   ],
+   "fov_deg": [
+    62.7,
+    24.8
+   ],
+   "note": "戸口から出て行く2人の後ろ姿。廊下からでは顔の側になるので、部屋の中から戸口へ",
+   "people": [
+    {
+     "fg": "FG-125",
+     "who": "CH-01",
+     "at_mm": [
+      1200,
+      0,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "walk-slump",
+     "head_in_frame": true,
+     "head_at": [
+      0.464,
+      0.308
+     ],
+     "head_r": 0.152
+    },
+    {
+     "fg": "FG-126",
+     "who": "CH-02",
+     "at_mm": [
+      1100,
+      -550,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "push",
+     "head_in_frame": true,
+     "head_at": [
+      0.369,
+      0.438
+     ],
+     "head_r": 0.161
+    },
+    {
+     "fg": null,
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": false,
+     "head_at": null,
+     "head_r": null
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-080",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    400,
+    -3000,
+    1400
+   ],
+   "look_mm": [
+    5000,
+    -3000,
+    700
+   ],
+   "fov_deg": [
+    56.6,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-127",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 53.5,
+     "pose": "kneel-rise",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.273
+     ],
+     "head_r": 0.076
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-086",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    -4000,
+    2300,
+    1500
+   ],
+   "look_mm": [
+    20000,
+    1300,
+    1000
+   ],
+   "fov_deg": [
+    44.8,
+    35.0
+   ],
+   "note": "廊下の西から東へ。遠近を強く。歩いて行く2人の背中",
+   "people": [
+    {
+     "fg": "FG-136",
+     "who": "CH-01",
+     "at_mm": [
+      1000,
+      1100,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "walk",
+     "head_in_frame": true,
+     "head_at": [
+      0.738,
+      0.53
+     ],
+     "head_r": 0.062
+    },
+    {
+     "fg": "FG-137",
+     "who": "CH-02",
+     "at_mm": [
+      400,
+      1600,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.641,
+      0.585
+     ],
+     "head_r": 0.064
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-091",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    1700,
+    -700,
+    850
+   ],
+   "look_mm": [
+    1200,
+    800,
+    1350
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": "あおり。廊下の北からではれいかの背中になるので、戸口の内側の低い所から",
+   "people": [
+    {
+     "fg": "FG-145",
+     "who": "CH-04",
+     "at_mm": [
+      1200,
+      800,
+      0
+     ],
+     "facing_deg": -161.6,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.453
+     ],
+     "head_r": 0.184
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-092",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    400,
+    -3000,
+    1400
+   ],
+   "look_mm": [
+    4800,
+    -3000,
+    600
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-146",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-wave",
+     "head_in_frame": true,
+     "head_at": [
+      0.955,
+      0.421
+     ],
+     "head_r": 0.078
+    },
+    {
+     "fg": "FG-147",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.068,
+      0.445
+     ],
+     "head_r": 0.086
+    },
+    {
+     "fg": "FG-148",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.346
+     ],
+     "head_r": 0.075
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-093",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    1900,
+    -1900,
+    1300
+   ],
+   "look_mm": [
+    1200,
+    -300,
+    1300
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": "話すれいか。廊下からでは背中になるので、部屋の中から戸口へ",
+   "people": [
+    {
+     "fg": "FG-149",
+     "who": "CH-04",
+     "at_mm": [
+      1200,
+      -300,
+      0
+     ],
+     "facing_deg": -156.4,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.407
+     ],
+     "head_r": 0.194
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-094",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    1000,
+    600,
+    1600
+   ],
+   "look_mm": [
+    3940,
+    -3450,
+    800
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-150",
+     "who": "CH-04",
+     "at_mm": [
+      1350,
+      -150,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "walk",
+     "head_in_frame": true,
+     "head_at": [
+      0.796,
+      0.628
+     ],
+     "head_r": 0.412
+    },
+    {
+     "fg": "FG-151",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.141,
+      0.543
+     ],
+     "head_r": 0.079
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-095",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    1200,
+    -5400,
+    1500
+   ],
+   "look_mm": [
+    3200,
+    -2000,
+    800
+   ],
+   "fov_deg": [
+    62.7,
+    29.6
+   ],
+   "note": "布団をめくるねむと、足を止めるれいか。北の掲示の下からではねむの背中になるので、南西から",
+   "people": [
+    {
+     "fg": "FG-152",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-pour",
+     "head_in_frame": true,
+     "head_at": [
+      0.629,
+      0.438
+     ],
+     "head_r": 0.085
+    },
+    {
+     "fg": "FG-153",
+     "who": "CH-04",
+     "at_mm": [
+      2500,
+      -2000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "walk",
+     "head_in_frame": true,
+     "head_at": [
+      0.361,
+      0.217
+     ],
+     "head_r": 0.116
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-096",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    3900,
+    -3000,
+    1120
+   ],
+   "look_mm": [
+    2900,
+    -3000,
+    1050
+   ],
+   "fov_deg": [
+    48.6,
+    35.0
+   ],
+   "note": "れいかの顔のアップ。西の流し台の前からでは後頭部になるので、こたつの東寄りから",
+   "people": [
+    {
+     "fg": "FG-154",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.419
+     ],
+     "head_r": 0.344
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-097",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    2600,
+    -4900,
+    1100
+   ],
+   "look_mm": [
+    4000,
+    -4050,
+    800
+   ],
+   "fov_deg": [
+    48.6,
+    35.0
+   ],
+   "note": "叫ぶすず。南西から（北の掲示の下からでは横顔になるため）",
+   "people": [
+    {
+     "fg": "FG-155",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-fist",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.377
+     ],
+     "head_r": 0.175
+    },
+    {
+     "fg": null,
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza",
+     "head_in_frame": false,
+     "head_at": [
+      -0.831,
+      0.208
+     ],
+     "head_r": 0.297
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-098",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    300,
+    -300,
+    2200
+   ],
+   "look_mm": [
+    4000,
+    -3200,
+    500
+   ],
+   "fov_deg": [
+    59.8,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-156",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-pour",
+     "head_in_frame": true,
+     "head_at": [
+      0.303,
+      0.462
+     ],
+     "head_r": 0.073
+    },
+    {
+     "fg": "FG-157",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.617,
+      0.406
+     ],
+     "head_r": 0.086
+    },
+    {
+     "fg": "FG-158",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.609,
+      0.327
+     ],
+     "head_r": 0.052
+    },
+    {
+     "fg": null,
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": true,
+     "head_at": [
+      0.357,
+      0.286
+     ],
+     "head_r": 0.064
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-099",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    5000,
+    -4400,
+    1100
+   ],
+   "look_mm": [
+    3300,
+    -2700,
+    700
+   ],
+   "fov_deg": [
+    47.7,
+    35.0
+   ],
+   "note": "こくりと下がるれいかの顔と、しーっのねむ。西の流し台の前からではれいかの背中になるので、南東から",
+   "people": [
+    {
+     "fg": "FG-159",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza-nod",
+     "head_in_frame": true,
+     "head_at": [
+      0.271,
+      0.235
+     ],
+     "head_r": 0.143
+    },
+    {
+     "fg": "FG-160",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-shh",
+     "head_in_frame": true,
+     "head_at": [
+      0.965,
+      0.388
+     ],
+     "head_r": 0.132
+    },
+    {
+     "fg": null,
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": false,
+     "head_at": [
+      2.111,
+      0.44
+     ],
+     "head_r": 0.471
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-100",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    7700,
+    -5700,
+    1800
+   ],
+   "look_mm": [
+    3600,
+    -3000,
+    600
+   ],
+   "fov_deg": [
+    45.4,
+    35.0
+   ],
+   "note": "大ゴマ。れいかの寝顔が見えるよう、北西の角の上ではなく南東の角の上から",
+   "people": [
+    {
+     "fg": "FG-161",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza-sleep",
+     "head_in_frame": true,
+     "head_at": [
+      0.416,
+      0.32
+     ],
+     "head_r": 0.062
+    },
+    {
+     "fg": "FG-162",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.743,
+      0.403
+     ],
+     "head_r": 0.06
+    },
+    {
+     "fg": "FG-163",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.308,
+      0.46
+     ],
+     "head_r": 0.068
+    },
+    {
+     "fg": "FG-164",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-raise",
+     "head_in_frame": true,
+     "head_at": [
+      0.8,
+      0.475
+     ],
+     "head_r": 0.099
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-101",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -3000,
+    1050
+   ],
+   "look_mm": [
+    2900,
+    -3000,
+    900
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": "れいかの顔の寄り。こたつの東寄りから",
+   "people": [
+    {
+     "fg": "FG-165",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza-nod",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.208
+     ],
+     "head_r": 0.326
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-102",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    500,
+    -3900,
+    1500
+   ],
+   "look_mm": [
+    4600,
+    -2900,
+    600
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-166",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.949,
+      0.433
+     ],
+     "head_r": 0.083
+    },
+    {
+     "fg": "FG-167",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.09,
+      0.423
+     ],
+     "head_r": 0.08
+    },
+    {
+     "fg": "FG-168",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.313,
+      0.413
+     ],
+     "head_r": 0.132
+    },
+    {
+     "fg": "FG-169",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-hug",
+     "head_in_frame": true,
+     "head_at": [
+      0.582,
+      0.331
+     ],
+     "head_r": 0.076
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-103",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -400,
+    1200
+   ],
+   "look_mm": [
+    3400,
+    -3400,
+    600
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-170",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.827,
+      0.247
+     ],
+     "head_r": 0.127
+    },
+    {
+     "fg": "FG-171",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.185,
+      0.311
+     ],
+     "head_r": 0.08
+    },
+    {
+     "fg": null,
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 132.3,
+     "pose": "kotatsu-chin",
+     "head_in_frame": true,
+     "head_at": [
+      0.193,
+      0.519
+     ],
+     "head_r": 0.196
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-104",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    3900,
+    -3000,
+    1120
+   ],
+   "look_mm": [
+    2900,
+    -3000,
+    1000
+   ],
+   "fov_deg": [
+    35.3,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-172",
+     "who": "CH-04",
+     "at_mm": [
+      2900,
+      -3000,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "seiza",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.34
+     ],
+     "head_r": 0.35
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-105",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    3900,
+    -5700,
+    1500
+   ],
+   "look_mm": [
+    2800,
+    -2000,
+    900
+   ],
+   "fov_deg": [
+    62.7,
+    29.6
+   ],
+   "note": "立ち去るれいかの後ろ姿。戸口の外からでは顔の側になるので、南から",
+   "people": [
+    {
+     "fg": "FG-173",
+     "who": "CH-04",
+     "at_mm": [
+      2500,
+      -2000,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.44,
+      0.253
+     ],
+     "head_r": 0.105
+    },
+    {
+     "fg": "FG-174",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 36.2,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.786,
+      0.879
+     ],
+     "head_r": 0.203
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-106",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    2300,
+    -4600,
+    1150
+   ],
+   "look_mm": [
+    3700,
+    -3800,
+    750
+   ],
+   "fov_deg": [
+    43.2,
+    35.0
+   ],
+   "note": "れいかの席の座布団を見るすず。南西から、座布団を手前に",
+   "people": [
+    {
+     "fg": "FG-175",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.764,
+      0.312
+     ],
+     "head_r": 0.165
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-107",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    4000,
+    -3450,
+    900
+   ],
+   "look_mm": [
+    4000,
+    -2000,
+    650
+   ],
+   "fov_deg": [
+    43.2,
+    35.0
+   ],
+   "note": "ねむの寄り。こたつの南から（北の掲示の下からでは背中になるため）",
+   "people": [
+    {
+     "fg": "FG-176",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": -135.0,
+     "pose": "kotatsu-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.257
+     ],
+     "head_r": 0.226
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-108",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    1000,
+    -3000,
+    1000
+   ],
+   "look_mm": [
+    4000,
+    -3000,
+    600
+   ],
+   "fov_deg": [
+    62.7,
+    21.4
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-177",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "seiza-lean",
+     "head_in_frame": true,
+     "head_at": [
+      0.789,
+      0.21
+     ],
+     "head_r": 0.16
+    },
+    {
+     "fg": "FG-178",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.226,
+      0.261
+     ],
+     "head_r": 0.177
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-109",
+   "set": "club3",
+   "model": {
+    "artifactId": "artifact_37c2babc-7a63-41e8-a52e-df3518544e1c",
+    "name": "第3話 舞台：部室と旧校舎3階の廊下",
+    "assets": [
+     {
+      "id": "room-club3/mesh",
+      "sha256": "sha256:daeb4586632a816a6269b473b7e685d613fec96adf331c9c01aa85fc280000bf"
+     },
+     {
+      "id": "cups-club3/mesh",
+      "sha256": "sha256:adcf0dc272335d7c3b813db44a41c0f218810b540741dbfe016d09df1651f69f"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     },
+     {
+      "id": "takeshi/mesh",
+      "sha256": "sha256:6aa7daa38e2b9d097a14fa0130de5b36516b1279e94bc7aa9f009d9bb75432eb"
+     },
+     {
+      "id": "reika/mesh",
+      "sha256": "sha256:d3a7391cab1c722d4854a7becf635ca2ed63d592dc4a2f5395df02f95cc3c186"
+     }
+    ]
+   },
+   "cam_mm": [
+    300,
+    -300,
+    2200
+   ],
+   "look_mm": [
+    4400,
+    -3200,
+    500
+   ],
+   "fov_deg": [
+    48.6,
+    35.0
+   ],
+   "note": "最後のコマ。北西の角の上から。西の辺の座布団は空いたまま",
+   "people": [
+    {
+     "fg": "FG-179",
+     "who": "CH-01",
+     "at_mm": [
+      4000,
+      -2000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "kotatsu-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.304,
+      0.49
+     ],
+     "head_r": 0.072
+    },
+    {
+     "fg": "FG-180",
+     "who": "CH-02",
+     "at_mm": [
+      4000,
+      -4050,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "seiza-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.692,
+      0.363
+     ],
+     "head_r": 0.052
+    },
+    {
+     "fg": "FG-181",
+     "who": "CH-03",
+     "at_mm": [
+      5250,
+      -3000,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "kotatsu-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.373,
+      0.317
+     ],
+     "head_r": 0.063
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-081",
+   "set": "roof3",
+   "model": {
+    "artifactId": "artifact_dbfc190c-33a8-4814-9b5e-81ddd91cfa0d",
+    "name": "第3話 舞台：旧校舎の屋上",
+    "assets": [
+     {
+      "id": "room-roof3/mesh",
+      "sha256": "sha256:1b158dcad4280ce2403d9f44b7caf2701c1d338454fffcbf50cb9d5b15cced63"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    2500,
+    -5400,
+    1600
+   ],
+   "look_mm": [
+    12000,
+    -4600,
+    800
+   ],
+   "fov_deg": [
+    62.7,
+    33.6
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-129",
+     "who": "CH-01",
+     "at_mm": [
+      8000,
+      -5200,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "lie-hands",
+     "head_in_frame": true,
+     "head_at": [
+      0.434,
+      0.797
+     ],
+     "head_r": 0.057
+    },
+    {
+     "fg": "FG-128",
+     "who": "CH-02",
+     "at_mm": [
+      12000,
+      -4400,
+      0
+     ],
+     "facing_deg": -49.6,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.483,
+      0.436
+     ],
+     "head_r": 0.031
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-082",
+   "set": "roof3",
+   "model": {
+    "artifactId": "artifact_dbfc190c-33a8-4814-9b5e-81ddd91cfa0d",
+    "name": "第3話 舞台：旧校舎の屋上",
+    "assets": [
+     {
+      "id": "room-roof3/mesh",
+      "sha256": "sha256:1b158dcad4280ce2403d9f44b7caf2701c1d338454fffcbf50cb9d5b15cced63"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    8000,
+    -5750,
+    500
+   ],
+   "look_mm": [
+    8000,
+    -4300,
+    300
+   ],
+   "fov_deg": [
+    37.6,
+    35.0
+   ],
+   "note": "あおり。ねむの足元から顔と白い空へ",
+   "people": [
+    {
+     "fg": "FG-130",
+     "who": "CH-01",
+     "at_mm": [
+      8000,
+      -5200,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "lie-hands",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.752
+     ],
+     "head_r": 0.236
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-083",
+   "set": "roof3",
+   "model": {
+    "artifactId": "artifact_dbfc190c-33a8-4814-9b5e-81ddd91cfa0d",
+    "name": "第3話 舞台：旧校舎の屋上",
+    "assets": [
+     {
+      "id": "room-roof3/mesh",
+      "sha256": "sha256:1b158dcad4280ce2403d9f44b7caf2701c1d338454fffcbf50cb9d5b15cced63"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    10400,
+    -4700,
+    1200
+   ],
+   "look_mm": [
+    12000,
+    -4400,
+    1120
+   ],
+   "fov_deg": [
+    37.6,
+    35.0
+   ],
+   "note": "すずの顔の寄り。扉の前からでは遠すぎるので、扉の側へ1.6mまで寄る",
+   "people": [
+    {
+     "fg": "FG-131",
+     "who": "CH-02",
+     "at_mm": [
+      12000,
+      -4400,
+      0
+     ],
+     "facing_deg": 101.3,
+     "pose": "fist-up",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.45
+     ],
+     "head_r": 0.175
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-084",
+   "set": "roof3",
+   "model": {
+    "artifactId": "artifact_dbfc190c-33a8-4814-9b5e-81ddd91cfa0d",
+    "name": "第3話 舞台：旧校舎の屋上",
+    "assets": [
+     {
+      "id": "room-roof3/mesh",
+      "sha256": "sha256:1b158dcad4280ce2403d9f44b7caf2701c1d338454fffcbf50cb9d5b15cced63"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    9000,
+    -8800,
+    1000
+   ],
+   "look_mm": [
+    9000,
+    -4500,
+    600
+   ],
+   "fov_deg": [
+    33.0,
+    35.0
+   ],
+   "note": "目を閉じたまま寝転ぶねむと、見下ろすすず（ネームの人物の配置は「立って肩を落とす」だが、コマの名前と次のコマに合わせて寝転んだままにした）",
+   "people": [
+    {
+     "fg": "FG-132",
+     "who": "CH-01",
+     "at_mm": [
+      8000,
+      -5200,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "lie-hands",
+     "head_in_frame": true,
+     "head_at": [
+      0.115,
+      0.674
+     ],
+     "head_r": 0.071
+    },
+    {
+     "fg": "FG-133",
+     "who": "CH-02",
+     "at_mm": [
+      10000,
+      -4600,
+      0
+     ],
+     "facing_deg": 106.7,
+     "pose": "hold-front",
+     "head_in_frame": true,
+     "head_at": [
+      0.905,
+      0.287
+     ],
+     "head_r": 0.069
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-085",
+   "set": "roof3",
+   "model": {
+    "artifactId": "artifact_dbfc190c-33a8-4814-9b5e-81ddd91cfa0d",
+    "name": "第3話 舞台：旧校舎の屋上",
+    "assets": [
+     {
+      "id": "room-roof3/mesh",
+      "sha256": "sha256:1b158dcad4280ce2403d9f44b7caf2701c1d338454fffcbf50cb9d5b15cced63"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    2500,
+    -5400,
+    1600
+   ],
+   "look_mm": [
+    12000,
+    -4600,
+    800
+   ],
+   "fov_deg": [
+    42.1,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-135",
+     "who": "CH-01",
+     "at_mm": [
+      8000,
+      -5200,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "lie-wave",
+     "head_in_frame": true,
+     "head_at": [
+      0.395,
+      0.785
+     ],
+     "head_r": 0.054
+    },
+    {
+     "fg": "FG-134",
+     "who": "CH-02",
+     "at_mm": [
+      14000,
+      -4600,
+      0
+     ],
+     "facing_deg": -90.0,
+     "pose": "run",
+     "head_in_frame": true,
+     "head_at": [
+      0.519,
+      0.426
+     ],
+     "head_r": 0.025
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-087",
+   "set": "court3",
+   "model": {
+    "artifactId": "artifact_51adc9cb-f56d-4deb-b221-bf2e4b5bfb5e",
+    "name": "第3話 舞台：中庭の自販機前",
+    "assets": [
+     {
+      "id": "room-court3/mesh",
+      "sha256": "sha256:a820b3fb2d774cc82a25ab93155382417be2c61973974034bd35e71f0759ecca"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    1800,
+    3000,
+    1400
+   ],
+   "look_mm": [
+    500,
+    -200,
+    1100
+   ],
+   "fov_deg": [
+    44.8,
+    35.0
+   ],
+   "note": "自販機を見る2人。北から、少し東へずらして",
+   "people": [
+    {
+     "fg": "FG-138",
+     "who": "CH-02",
+     "at_mm": [
+      200,
+      1000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "point-fwd",
+     "head_in_frame": true,
+     "head_at": [
+      0.859,
+      0.51
+     ],
+     "head_r": 0.115
+    },
+    {
+     "fg": "FG-139",
+     "who": "CH-01",
+     "at_mm": [
+      850,
+      1050,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "point-fwd",
+     "head_in_frame": true,
+     "head_at": [
+      0.582,
+      0.436
+     ],
+     "head_r": 0.146
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-088",
+   "set": "court3",
+   "model": {
+    "artifactId": "artifact_51adc9cb-f56d-4deb-b221-bf2e4b5bfb5e",
+    "name": "第3話 舞台：中庭の自販機前",
+    "assets": [
+     {
+      "id": "room-court3/mesh",
+      "sha256": "sha256:a820b3fb2d774cc82a25ab93155382417be2c61973974034bd35e71f0759ecca"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    250,
+    150,
+    1050
+   ],
+   "look_mm": [
+    200,
+    1000,
+    1000
+   ],
+   "fov_deg": [
+    36.5,
+    35.0
+   ],
+   "note": "すずの顔の寄り。自販機の前から（北からでは背中になるため）",
+   "people": [
+    {
+     "fg": "FG-140",
+     "who": "CH-02",
+     "at_mm": [
+      200,
+      1000,
+      0
+     ],
+     "facing_deg": 180.0,
+     "pose": "fist-up",
+     "head_in_frame": true,
+     "head_at": [
+      0.5,
+      0.178
+     ],
+     "head_r": 0.343
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-089",
+   "set": "court3",
+   "model": {
+    "artifactId": "artifact_51adc9cb-f56d-4deb-b221-bf2e4b5bfb5e",
+    "name": "第3話 舞台：中庭の自販機前",
+    "assets": [
+     {
+      "id": "room-court3/mesh",
+      "sha256": "sha256:a820b3fb2d774cc82a25ab93155382417be2c61973974034bd35e71f0759ecca"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    3000,
+    2400,
+    1200
+   ],
+   "look_mm": [
+    3000,
+    -350,
+    750
+   ],
+   "fov_deg": [
+    36.5,
+    35.0
+   ],
+   "note": "ベンチの2人の正面。自販機の脇からでは横顔になるので、北から（木は背中の側）",
+   "people": [
+    {
+     "fg": "FG-142",
+     "who": "CH-02",
+     "at_mm": [
+      2600,
+      -400,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "chair-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.719,
+      0.286
+     ],
+     "head_r": 0.104
+    },
+    {
+     "fg": "FG-141",
+     "who": "CH-01",
+     "at_mm": [
+      3400,
+      -400,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "chair-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.281,
+      0.245
+     ],
+     "head_r": 0.116
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  },
+  {
+   "panel": "PN-090",
+   "set": "court3",
+   "model": {
+    "artifactId": "artifact_51adc9cb-f56d-4deb-b221-bf2e4b5bfb5e",
+    "name": "第3話 舞台：中庭の自販機前",
+    "assets": [
+     {
+      "id": "room-court3/mesh",
+      "sha256": "sha256:a820b3fb2d774cc82a25ab93155382417be2c61973974034bd35e71f0759ecca"
+     },
+     {
+      "id": "nemu/mesh",
+      "sha256": "sha256:5bc1e16759e6be918e5011bf04656e74ac1ff52007e3fb5d497d8e2a24ababb5"
+     },
+     {
+      "id": "suzu/mesh",
+      "sha256": "sha256:ea22ff804b5aab6c33ef89e088beddb39aeaf7438653ae489d774c644a56d1bc"
+     }
+    ]
+   },
+   "cam_mm": [
+    3300,
+    2000,
+    1150
+   ],
+   "look_mm": [
+    3000,
+    -350,
+    800
+   ],
+   "fov_deg": [
+    58.9,
+    35.0
+   ],
+   "note": null,
+   "people": [
+    {
+     "fg": "FG-144",
+     "who": "CH-02",
+     "at_mm": [
+      2600,
+      -400,
+      0
+     ],
+     "facing_deg": 0.0,
+     "pose": "chair-drink",
+     "head_in_frame": true,
+     "head_at": [
+      0.641,
+      0.285
+     ],
+     "head_r": 0.118
+    },
+    {
+     "fg": "FG-143",
+     "who": "CH-01",
+     "at_mm": [
+      3400,
+      -400,
+      0
+     ],
+     "facing_deg": 90.0,
+     "pose": "chair-hands",
+     "head_in_frame": true,
+     "head_at": [
+      0.347,
+      0.237
+     ],
+     "head_r": 0.138
+    }
+   ],
+   "fg_not_staged": [],
+   "subjects_framed": true,
+   "hands_only": []
+  }
+ ]
+}

@@ -158,7 +158,7 @@ def place(panel_w, panel_h, heads, items, dens=None, beam=40):
         lines, bw, bh = balloon_size(text, PLACE.get(dl, {}).get('lines'))  # 行分けを決めた台詞（狭い所に置くため）
         bw, bh = min(bw, panel_w - 24), min(bh, panel_h - 24)
         sp = [h for h in heads if h[3] == who]
-        if dl in PLACE:  # 作者の確認で決めた位置（assets/{EP}/lettering-notes.json、コマの幅・高さに対する割合）
+        if 'at' in PLACE.get(dl, {}):  # 作者の確認で決めた位置（assets/{EP}/lettering-notes.json、コマの幅・高さに対する割合）
             grid = [(min(PLACE[dl]['at'][0] * panel_w, panel_w - bw - 12), min(PLACE[dl]['at'][1] * panel_h, panel_h - bh - 12))]  # 枠からはみ出さない
         else:
             grid = [(12 + (panel_w - bw - 24) * gx / 20, 12 + (panel_h - bh - 24) * gy / 20) for gy in range(21) for gx in range(21)]
@@ -212,7 +212,8 @@ def place(panel_w, panel_h, heads, items, dens=None, beam=40):
 
 def panel_items(pn):
     raw = pn.get('入れる台詞') or ''
-    return [(dl, *LINES[dl]) for dl in re.findall(r'DL-\d+', raw) if dl in LINES]
+    # 写植の字面（縦書きの数字を漢数字にするなど）は lettering-notes.json の text で変える。脚本の台詞は変えない
+    return [(dl, LINES[dl][0], PLACE.get(dl, {}).get('text', LINES[dl][1])) for dl in re.findall(r'DL-\d+', raw) if dl in LINES]
 
 
 def draw_balloon(d, ox, oy, b, narration=False):

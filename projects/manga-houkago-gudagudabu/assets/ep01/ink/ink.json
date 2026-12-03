@@ -409,8 +409,8 @@
   },
   "PN-015": {
    "image": "assets/ep01/ink/panels/PN-015.png",
-   "sha256": "3c55138e19fbcca75f012163b9afc5b602931a72890e27de389306b0228066f6",
-   "raw_sha256": "c4ebbd325199ee034ac78797298d29b94fa17db00e80d1c13c5d5a4341dfac4a",
+   "sha256": "7315d9e99d29e5e714019c59c13a309a0977a536d5c5413c46b4b942a7c2a854",
+   "raw_sha256": "7856ea058903258478f50a756b57e635715542fbe84179a684c82ac39d411922",
    "prompt": "assets/ep01/ink/prompts/PN-015.txt",
    "inputs": [
     {
@@ -434,9 +434,16 @@
    "layers": {
     "fig": "assets/ep01/ink/layers/PN-015/fig.png",
     "bg": "assets/ep01/ink/layers/PN-015/bg.png",
-    "fx": null
+    "fx": "assets/ep01/ink/layers/PN-015/fx.png"
    },
-   "retakes": []
+   "retakes": [
+    {
+     "raw_sha256": "c4ebbd325199ee034ac78797298d29b94fa17db00e80d1c13c5d5a4341dfac4a"
+    },
+    {
+     "raw_sha256": "c7afe4b47789c55af678747b2a9240ab9a61a1c7f481c2918d679211f1c235f8"
+    }
+   ]
   },
   "PN-016": {
    "image": "assets/ep01/ink/panels/PN-016.png",
