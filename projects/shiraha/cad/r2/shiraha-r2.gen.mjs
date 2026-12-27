@@ -8,6 +8,7 @@
 // 単位は m（形の点は mm）。z が上、人の形の正面が −y、+x が左（右は sx = −1 で x を反転）。
 // 元の膝の軸は (y −0.20, z 9.40) で、ももの下の端とすねの上の端の境にあり、軸を受ける形がない。
 // 元の膝の飾り（前後の膝当て・横の円板）は軸から 0.64 m 上（z 10.04）にあり、軸と合っていない。
+import {lookHip, lookTorso} from './shiraha-look.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as K from '../../.paobub/cad/kit.mjs';
 
@@ -27,8 +28,12 @@ const OPTIONS = {
     axes: [{at: [.0, 9.40], range: [0, 135]}]},
   // 尾羽×ももの干渉の対策案：B に、ももの股より上の延長部（z 13.8 m より上、もも・前の板・裏の板）を腰の装甲に分け、胴に固定する。
   // もも（股の軸 z 13.2 m）の芯と装甲は z 18.4 m まで伸びていて、股を前に曲げると軸より上の部分が後ろへ振れ、尾羽の根元に入る
+  // 外観比較（Ryo 2026-12-27）：B の輪郭が基準。3 案とも股の軸を見た目の股の付け根（z 16.6 m）へ上げる。look.mjs が胴・もも・装甲の形を作る
+  F: {title: '左右分割式サイドアーマー', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
+  G: {title: '白鳥の羽毛を模した多層スライド装甲', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
+  H: {title: '太もも一体型装甲と骨盤側の逃げ', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
   E: {title: 'B ＋ 股の装甲を分ける（ももの股より上の延長部を胴に付ける）',
-    axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8, fairingClip: Number(process.env.FAIRING_CLIP || 1.39), hipGap: Number(process.env.HIP_GAP || 0.3), clipIds: (process.env.CLIP_IDS || 'thigh,thigh-guard,thigh-guard-rim,hamstring').split(',')},
+    axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8, kneeFork: true, fairingClip: Number(process.env.FAIRING_CLIP || 1.39), hipGap: Number(process.env.HIP_GAP || 0.3), clipIds: (process.env.CLIP_IDS || 'thigh,thigh-hi,thigh-guard,thigh-guard-rim,hamstring').split(',')},
 };
 const spec = OPTIONS[option];
 if (!spec) throw new Error('案は A・B・C・D・E のどれか：' + Object.keys(OPTIONS).join(' '));
@@ -139,6 +144,60 @@ function clipInner(shapes, xc, sx, ids) {
     return secs.length >= 2 ? [{...s, loft: secs}] : [];
   });
 }
+/**
+ * 半平面で切る：高さごとの断面（xy）を、axis（0 = x、1 = y）の座標が value（m）以上（dir = 1）か以下（dir = −1）の側だけ残す。
+ * 断面の点の数は元の最大にそろえ、始点は y の最も大きい点。全部が外ならその形を外す
+ */
+function clipHalf(shapes, axis, value, dir) {
+  const V = value * K.mm, keep = p => dir * (p[axis] - V) >= 0;
+  const cut = pts => {
+    const out = [];
+    for (let i = 0; i < pts.length; i++) {
+      const p = pts[i], q = pts[(i + 1) % pts.length];
+      if (keep(p)) out.push(p);
+      if (keep(p) !== keep(q)) { const t = (V - p[axis]) / (q[axis] - p[axis]); out.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]); }
+    }
+    return out;
+  };
+  const signed = pts => pts.reduce((a, p, i) => { const q = pts[(i + 1) % pts.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0) / 2;
+  const resample = (pts, N) => {
+    let s0 = 0; pts.forEach((p, i) => { if (p[1] > pts[s0][1]) s0 = i; });
+    const P = [...pts.slice(s0), ...pts.slice(0, s0)], L = [0];
+    for (let i = 1; i <= P.length; i++) L.push(L[i - 1] + Math.hypot(P[i % P.length][0] - P[i - 1][0], P[i % P.length][1] - P[i - 1][1]));
+    return Array.from({length: N}, (_, k) => {
+      const d = L[P.length] * k / N; let i = 0; while (L[i + 1] < d) i++;
+      const t = (d - L[i]) / (L[i + 1] - L[i] || 1), a = P[i], b = P[(i + 1) % P.length];
+      return [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])];
+    });
+  };
+  return shapes.flatMap(s => {
+    if (!s.loft || s.loft.some(sec => sec.plane !== 'xy')) return [s];
+    if (s.loft.every(sec => sec.pts.every(keep))) return [s];
+    const N = Math.max(...s.loft.map(sec => sec.pts.length)), orient = Math.sign(signed(s.loft[0].pts));
+    const secs = s.loft.map(sec => ({...sec, pts: cut(sec.pts)})).filter(sec => sec.pts.length >= 3 && Math.abs(signed(sec.pts)) > 2000)
+      .map(sec => ({...sec, pts: resample(signed(sec.pts) * orient < 0 ? [...sec.pts].reverse() : sec.pts, N)}));
+    return secs.length >= 2 ? [{...s, loft: secs}] : [];
+  });
+}
+/**
+ * 溝：高さ z0〜z1 の間で、脚の中心 xc から幅 ±w、y が yb より前（back なら後ろ）の所を空ける（折りたたむ膝リンクが入る溝）。
+ * 形を 3 つ（外・内・溝の後ろ）に分けて作る。z0〜z1 の外はそのまま
+ */
+function frontChannel(shapes, xc, w, yb, z0, z1, back = false) {
+  return shapes.flatMap(s => {
+    if (!s.loft || s.loft.some(sec => sec.plane !== 'xy')) return [s];
+    const [lo, hi] = zRange(s);
+    if (hi <= z0 || lo >= z1) return [s];
+    const below = lo < z0 ? truncate([s], z0, 'below') : [], above = hi > z1 ? truncate([s], z1, 'above') : [];
+    let mid = [s]; if (lo < z0) mid = truncate(mid, z0, 'above'); if (hi > z1) mid = truncate(mid, z1, 'below');
+    const pieces = [
+      ...clipHalf(mid, 0, xc - w, -1).map(x => ({...x, id: x.id + '-ch1'})),
+      ...clipHalf(mid, 0, xc + w, 1).map(x => ({...x, id: x.id + '-ch2'})),
+      ...clipHalf(clipHalf(clipHalf(mid, 0, xc - w, 1), 0, xc + w, -1), 1, yb, back ? -1 : 1).map(x => ({...x, id: x.id + '-ch3'})),
+    ];
+    return [...below.map(x => ({...x, id: x.id + '-lo'})), ...pieces, ...above.map(x => ({...x, id: x.id + '-hi'}))];
+  });
+}
 /** 軸受けの蓋：二又の耳の外側と内側。金の縁と灰の芯 */
 const bearing = (id, J, sx, r) => [1, -1].flatMap(side => {
   const x0 = side * lugOut, x1 = x0 + side * .05, x2 = x1 + side * .03;
@@ -157,6 +216,18 @@ const kneeLink = (P, Q, sx) => [
   {id: 'kneecap-rim', color: gold, ...prism(capsule(P, Q, .325), -.05, .05, sx)},
   ...bearing('j2', Q, sx, .21),
 ];
+/** 二又の膝リンク：前の軸（ももの二又の間に入る舌）から、後ろの軸の手前 .52 m までが芯。後ろの軸は両側の板（耳）で受け、すねの関節部（舌）を挟む */
+const kneeLinkFork = (P, Q, sx) => {
+  const d = Math.hypot(P[0] - Q[0], P[1] - Q[1]), u = [(P[0] - Q[0]) / d, (P[1] - Q[1]) / d];
+  const at = r => [Q[0] + u[0] * r, Q[1] + u[1] * r];
+  return [
+    {id: 'link-core', color: pearl, ...prism(capsule(P, at(.52), .24), -linkHalf, linkHalf, sx)},
+    {id: 'kneecap', color: white, ...prism(capsule(P, at(.59), .31), -.16, .16, sx)},
+    {id: 'kneecap-rim', color: gold, ...prism(capsule(P, at(.60), .325), -.05, .05, sx)},
+    {id: 'link-cheek-out', color: frame, ...prism(capsule(Q, at(.40), .24), lugIn, lugOut, sx)},
+    {id: 'link-cheek-in', color: frame, ...prism(capsule(Q, at(.40), .24), -lugOut, -lugIn, sx)},
+  ];
+};
 /** すねの上の端の関節部（軸 J の回りの丸） */
 const knuckle = (J, sx) => ({id: 'knee-knuckle', color: frame, ...prism(circle(J, .27, 32), -linkHalf + .01, linkHalf - .01, sx)});
 
@@ -187,7 +258,8 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
     out.joints.push(joint('j-knee-' + side, `${jp}のひざ・${a1.role}の軸`, 'thigh-' + side, 'knee-link-' + side, a1));
     out.joints.push(joint('j-knee-flex-' + side, `${jp}のひざ・${a2.role}の軸`, 'knee-link-' + side, 'shin-' + side, a2,
       a2.coupled ? {coupling: {from: 'j-knee-' + side, ratio: 1, offset: 0}} : {}));
-    out.addAllow.push({a: 'thigh-' + side, b: 'knee-link-' + side, joint: 'j-knee-' + side, radius: pinZone},
+    // 軸の回りの許容：二又の膝（spec.kneeFork）は置かない（耳と舌のすき間 12 mm、蓋は耳の外。許容を外した検査で 0）。それ以外の案は元の 0.55 m
+    if (!spec.kneeFork) out.addAllow.push({a: 'thigh-' + side, b: 'knee-link-' + side, joint: 'j-knee-' + side, radius: pinZone},
       {a: 'knee-link-' + side, b: 'shin-' + side, joint: 'j-knee-flex-' + side, radius: pinZone});
   } else {
     const L = {z: [8.70, 9.0, a1.at[1] - .08], w: [.30, .26, .23], F: [-.54, -.50, -.45], B: [.30, .20, .10], x: [legX, legX, legX]};
@@ -195,6 +267,17 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
       {...K.plate('kneecap-rim', gold, L, 8.76, a1.at[1] - .10, K.leaf(-90, 38, 17), -.004, .05, sx, 7), ruled: true});
     out.joints.push(joint('j-knee-' + side, jp + 'のひざ', 'thigh-' + side, 'shin-' + side, a1));
     out.addAllow.push({a: 'thigh-' + side, b: 'shin-' + side, joint: 'j-knee-' + side, radius: pinZone});
+  }
+  if (spec.kneeFork && a2) {
+    // 膝リンクが折りたたまれて入る溝（すねの前・ももの前）と、膝リンクの屈曲の軸側を二又にする（許容を外した検査で、すね×膝リンク 436 mm・もも×膝リンク 292 mm）
+    // 屈曲（すねが後ろへ回る）では、膝リンクはすねに対して後ろへ倒れる（130° でほぼ水平に後ろ）→ すねの上の端の後ろに溝
+    // 収納（もも −140°）では、膝リンクはももに対して前へ回る → ももの下の端の前に溝
+    const W = lugOut + .012;
+    shin.shapes = frontChannel(shin.shapes, sx * legX, W, a2.at[0] - .55, a2.at[1] - .35, a2.at[1] + .10, true);
+    thigh.shapes = frontChannel(thigh.shapes, sx * legX, W, a1.at[0] + .35, a1.at[1] - .30, a1.at[1] + .55);
+    const link = out.components.find(c => c.id === 'knee-link-' + side);
+    link.shapes = kneeLinkFork(a1.at, a2.at, sx);
+    shin.shapes.push(...bearing('j2', a2.at, sx, .21));   // 屈曲の軸の蓋はすね側に付ける（膝リンクの耳の外）
   }
   if (spec.hipCut) {
     // 股の装甲：もも（膝の直しの後）の hipCut より上。胴に固定し、もも・胴との境は股の許容に含める
@@ -206,16 +289,18 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
     out.joints.push({id: 'j-hip-fairing-' + side, name: jp + 'の股の装甲', type: 'universal', parent: 'torso', child: fairing.id,
       at: [sx * legX, -.30, 18.0], limits: {angle: [-100, 60], angle2: [-45, 45]}});
     // 胴とは固定で重なる（静的。胴×ももの許容と同じく Phase 2 で見直す）。ももとは股の軸の回り 1.2 m の球だけ許す
-    out.addAllow.push({pair: ['torso', fairing.id]}, {a: 'thigh-' + side, b: fairing.id, joint: 'j-hip-' + side, radius: 1.2});
+    // 許容は置かない（内側を切り、継ぎ目に隙間を設けたので、胴とも ももとも重ならない。許容を外した検査で確かめる）
     out.fairing = {ratio: .9};
   }
+  if (spec.look) lookHip({K, option, side, sx, jp, thigh, thighLine: slimThigh, out, color: {pearl, white, gold, frame}});
   out.components.push(thigh, shin);
 }
+if (spec.look) lookTorso({K, option, torso: comp('torso'), out, color: {pearl, white, gold, frame}, prism, circle});
 
 // 形態の値（元の 21 の姿勢を残す）。膝の値は案ごとに読み替える：
 //   A：そのまま。B：収納は前の軸、後ろの軸は 0。C：前の軸に元の値の半分（後ろの軸が同じだけ回る）。
 //   D：元の負の値（収納の向き）は 0。飛ぶ形だけ脚を後ろへたたむ（flight）。
-if (option === 'B' || option === 'E') out.poses = {all: {'j-knee-flex-l': 0, 'j-knee-flex-r': 0, ...(spec.hipCut ? {'j-hip-fairing-l': [0, 0], 'j-hip-fairing-r': [0, 0]} : {})}};
+if (option === 'B' || option === 'E' || spec.look) out.poses = {all: {'j-knee-flex-l': 0, 'j-knee-flex-r': 0, ...(spec.hipCut ? {'j-hip-fairing-l': [0, 0], 'j-hip-fairing-r': [0, 0]} : {})}};
 if (option === 'C') out.poses = {scaleKnee: .5};
 if (option === 'D') out.poses = {clampKnee: 0, flight: {'j-knee-l': 135, 'j-knee-r': 135, 'j-hip-l': [0, -6, -40], 'j-hip-r': [0, 6, -40]}};
 

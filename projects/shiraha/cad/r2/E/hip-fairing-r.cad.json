@@ -14,8 +14,8 @@
  "profiles": [],
  "sketches": [
   {
-   "id": "thigh-s0",
-   "name": "thigh 1",
+   "id": "thigh-hi-s0",
+   "name": "thigh-hi 1",
    "plane": {
     "origin": [
      {
@@ -266,8 +266,8 @@
    }
   },
   {
-   "id": "thigh-s1",
-   "name": "thigh 2",
+   "id": "thigh-hi-s1",
+   "name": "thigh-hi 2",
    "plane": {
     "origin": [
      {
@@ -518,8 +518,8 @@
    }
   },
   {
-   "id": "thigh-s2",
-   "name": "thigh 3",
+   "id": "thigh-hi-s2",
+   "name": "thigh-hi 3",
    "plane": {
     "origin": [
      {
@@ -770,8 +770,8 @@
    }
   },
   {
-   "id": "thigh-s3",
-   "name": "thigh 4",
+   "id": "thigh-hi-s3",
+   "name": "thigh-hi 4",
    "plane": {
     "origin": [
      {
@@ -1022,8 +1022,8 @@
    }
   },
   {
-   "id": "thigh-s4",
-   "name": "thigh 5",
+   "id": "thigh-hi-s4",
+   "name": "thigh-hi 5",
    "plane": {
     "origin": [
      {
@@ -1274,8 +1274,8 @@
    }
   },
   {
-   "id": "thigh-s5",
-   "name": "thigh 6",
+   "id": "thigh-hi-s5",
+   "name": "thigh-hi 6",
    "plane": {
     "origin": [
      {
@@ -1526,8 +1526,8 @@
    }
   },
   {
-   "id": "thigh-s6",
-   "name": "thigh 7",
+   "id": "thigh-hi-s6",
+   "name": "thigh-hi 7",
    "plane": {
     "origin": [
      {
@@ -1778,8 +1778,8 @@
    }
   },
   {
-   "id": "thigh-s7",
-   "name": "thigh 8",
+   "id": "thigh-hi-s7",
+   "name": "thigh-hi 8",
    "plane": {
     "origin": [
      {
@@ -4730,8 +4730,8 @@
    }
   },
   {
-   "id": "quadriceps-s0",
-   "name": "quadriceps 1",
+   "id": "quadriceps-hi-s0",
+   "name": "quadriceps-hi 1",
    "plane": {
     "origin": [
      {
@@ -4946,8 +4946,8 @@
    }
   },
   {
-   "id": "quadriceps-s1",
-   "name": "quadriceps 2",
+   "id": "quadriceps-hi-s1",
+   "name": "quadriceps-hi 2",
    "plane": {
     "origin": [
      {
@@ -5162,8 +5162,8 @@
    }
   },
   {
-   "id": "quadriceps-s2",
-   "name": "quadriceps 3",
+   "id": "quadriceps-hi-s2",
+   "name": "quadriceps-hi 3",
    "plane": {
     "origin": [
      {
@@ -5378,8 +5378,8 @@
    }
   },
   {
-   "id": "quadriceps-s3",
-   "name": "quadriceps 4",
+   "id": "quadriceps-hi-s3",
+   "name": "quadriceps-hi 4",
    "plane": {
     "origin": [
      {
@@ -6460,14 +6460,14 @@
  ],
  "features": [
   {
-   "id": "thigh-loft",
-   "name": "thigh",
+   "id": "thigh-hi-loft",
+   "name": "thigh-hi",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "thigh-s0",
+      "sketchId": "thigh-hi-s0",
       "region": {
        "outer": [
         "e"
@@ -6476,7 +6476,7 @@
       }
      },
      {
-      "sketchId": "thigh-s1",
+      "sketchId": "thigh-hi-s1",
       "region": {
        "outer": [
         "e"
@@ -6485,7 +6485,7 @@
       }
      },
      {
-      "sketchId": "thigh-s2",
+      "sketchId": "thigh-hi-s2",
       "region": {
        "outer": [
         "e"
@@ -6494,7 +6494,7 @@
       }
      },
      {
-      "sketchId": "thigh-s3",
+      "sketchId": "thigh-hi-s3",
       "region": {
        "outer": [
         "e"
@@ -6503,7 +6503,7 @@
       }
      },
      {
-      "sketchId": "thigh-s4",
+      "sketchId": "thigh-hi-s4",
       "region": {
        "outer": [
         "e"
@@ -6512,7 +6512,7 @@
       }
      },
      {
-      "sketchId": "thigh-s5",
+      "sketchId": "thigh-hi-s5",
       "region": {
        "outer": [
         "e"
@@ -6521,7 +6521,7 @@
       }
      },
      {
-      "sketchId": "thigh-s6",
+      "sketchId": "thigh-hi-s6",
       "region": {
        "outer": [
         "e"
@@ -6530,7 +6530,7 @@
       }
      },
      {
-      "sketchId": "thigh-s7",
+      "sketchId": "thigh-hi-s7",
       "region": {
        "outer": [
         "e"
@@ -6700,14 +6700,14 @@
    }
   },
   {
-   "id": "quadriceps-loft",
-   "name": "quadriceps",
+   "id": "quadriceps-hi-loft",
+   "name": "quadriceps-hi",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "quadriceps-s0",
+      "sketchId": "quadriceps-hi-s0",
       "region": {
        "outer": [
         "e"
@@ -6716,7 +6716,7 @@
       }
      },
      {
-      "sketchId": "quadriceps-s1",
+      "sketchId": "quadriceps-hi-s1",
       "region": {
        "outer": [
         "e"
@@ -6725,7 +6725,7 @@
       }
      },
      {
-      "sketchId": "quadriceps-s2",
+      "sketchId": "quadriceps-hi-s2",
       "region": {
        "outer": [
         "e"
@@ -6734,7 +6734,7 @@
       }
      },
      {
-      "sketchId": "quadriceps-s3",
+      "sketchId": "quadriceps-hi-s3",
       "region": {
        "outer": [
         "e"
@@ -6794,11 +6794,11 @@
    }
   },
   {
-   "id": "thigh-placement",
-   "name": "thigh placement",
+   "id": "thigh-hi-placement",
+   "name": "thigh-hi placement",
    "type": "transform",
    "inputFeatureIds": [
-    "thigh-loft"
+    "thigh-hi-loft"
    ],
    "args": {
     "translation": [
@@ -6875,11 +6875,11 @@
    }
   },
   {
-   "id": "quadriceps-placement",
-   "name": "quadriceps placement",
+   "id": "quadriceps-hi-placement",
+   "name": "quadriceps-hi placement",
    "type": "transform",
    "inputFeatureIds": [
-    "quadriceps-loft"
+    "quadriceps-hi-loft"
    ],
    "args": {
     "translation": [
@@ -6931,10 +6931,10 @@
  ],
  "bodies": [
   {
-   "id": "thigh",
-   "name": "thigh",
+   "id": "thigh-hi",
+   "name": "thigh-hi",
    "kind": "solid",
-   "resultFeatureId": "thigh-placement",
+   "resultFeatureId": "thigh-hi-placement",
    "state": "active",
    "appearance": {
     "color": "#e6e2da",
@@ -6964,10 +6964,10 @@
    }
   },
   {
-   "id": "quadriceps",
-   "name": "quadriceps",
+   "id": "quadriceps-hi",
+   "name": "quadriceps-hi",
    "kind": "solid",
-   "resultFeatureId": "quadriceps-placement",
+   "resultFeatureId": "quadriceps-hi-placement",
    "state": "active",
    "appearance": {
     "color": "#f4f5f7",

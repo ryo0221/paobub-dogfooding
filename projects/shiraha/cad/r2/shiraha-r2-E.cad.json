@@ -1757,7 +1757,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/thigh-l.cad.json",
     "versionId": "v1",
-    "contentHash": "28bea299a17ad4ed3875d3283e654bde5e51c9b7142bc00b8a5bbae48a455bb4"
+    "contentHash": "dc3cf4db942cea96e269e0ebb5139663ccc4eb43a80e0406a493b7c5cb4abebc"
    },
    "hint": {
     "boundsMm": [
@@ -1781,7 +1781,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/shin-l.cad.json",
     "versionId": "v1",
-    "contentHash": "ae6d98b67beb51a0a101e270650ba6ead8840751328754a0f16f7cb039279773"
+    "contentHash": "9176ef8c85c335dabf2d5d9db9a29325862d18d60b6a8ab58edd54bdf19bee30"
    },
    "hint": {
     "boundsMm": [
@@ -3485,7 +3485,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/thigh-r.cad.json",
     "versionId": "v1",
-    "contentHash": "d0f2e4d7d025eaeda582c373455a2e3da4271b0c70c98a761539cb0fbd448ea3"
+    "contentHash": "1c256baf496d830932433582e3724957d8828cc1a39b3ce6841f7a70e472826c"
    },
    "hint": {
     "boundsMm": [
@@ -3509,7 +3509,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/shin-r.cad.json",
     "versionId": "v1",
-    "contentHash": "c0d060e119216aed63bc31adb9af576cf05186bd23bc71a5b0514d36d3e7a48e"
+    "contentHash": "24585d1d56d6cf989d841989cbf927421dcdc6ba03e80405536822bbf8968c63"
    },
    "hint": {
     "boundsMm": [
@@ -3701,18 +3701,18 @@
     "kind": "version",
     "artifactId": "cad/r2/E/knee-link-l.cad.json",
     "versionId": "v1",
-    "contentHash": "3afdc6dc79c2a2578d91a0b8b29f817db21579ff37ff3ad70af3a44abc22a927"
+    "contentHash": "9fb2fb46463507a2c88d969456fe01176f1a5b976678398c0323bad01cd3c221"
    },
    "hint": {
     "boundsMm": [
      [
-      749.9999999999999,
+      829.9999999999999,
       -904,
-      8426
+      8510.7
      ],
      [
-      1569.9999999999998,
-      374,
+      1490,
+      289.3,
       9874
      ]
     ]
@@ -3725,7 +3725,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/hip-fairing-l.cad.json",
     "versionId": "v1",
-    "contentHash": "6e30b5e3d61d32f033c29b05bbbfb47d35bb8249a60166df3b555c73b46fd452"
+    "contentHash": "0673ea2e01eabaa6f5c0b62d90516824f36d4bf3ebcc3e2f307374be40ae58f3"
    },
    "hint": {
     "boundsMm": [
@@ -3749,18 +3749,18 @@
     "kind": "version",
     "artifactId": "cad/r2/E/knee-link-r.cad.json",
     "versionId": "v1",
-    "contentHash": "ddf3e717691732d81efa22512ea52c10c14dec1af0178d0f106daea919d5118c"
+    "contentHash": "63a7019eac08da351c503dabd7a98980dbc6f588e2ddd9b2e519e175a8d086ec"
    },
    "hint": {
     "boundsMm": [
      [
-      -1569.9999999999998,
+      -1490,
       -904,
-      8426
+      8510.7
      ],
      [
-      -749.9999999999999,
-      374,
+      -829.9999999999999,
+      289.3,
       9874
      ]
     ]
@@ -3773,7 +3773,7 @@
     "kind": "version",
     "artifactId": "cad/r2/E/hip-fairing-r.cad.json",
     "versionId": "v1",
-    "contentHash": "49145d6e81514b574dde9c5c65bbcace02e5ac230ed10ce35aa68310d9b6880c"
+    "contentHash": "bfc63bb850db73deee6232c7861fe919e2706bb130f2748ad1d8efd5eaee7dfb"
    },
    "hint": {
     "boundsMm": [
@@ -19703,114 +19703,6 @@
     "kind": "joint-sphere",
     "joint": "j-flight-feather-22-r",
     "radiusMm": 250
-   }
-  },
-  {
-   "id": "allow-thigh-l-knee-link-l",
-   "a": [
-    "c-thigh-l"
-   ],
-   "b": [
-    "c-knee-link-l"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-knee-l",
-    "radiusMm": 550
-   }
-  },
-  {
-   "id": "allow-knee-link-l-shin-l",
-   "a": [
-    "c-knee-link-l"
-   ],
-   "b": [
-    "c-shin-l"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-knee-flex-l",
-    "radiusMm": 550
-   }
-  },
-  {
-   "id": "allow-torso-hip-fairing-l",
-   "a": [
-    "c-torso"
-   ],
-   "b": [
-    "c-hip-fairing-l"
-   ],
-   "region": {
-    "kind": "pair"
-   }
-  },
-  {
-   "id": "allow-thigh-l-hip-fairing-l",
-   "a": [
-    "c-thigh-l"
-   ],
-   "b": [
-    "c-hip-fairing-l"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-hip-l",
-    "radiusMm": 1200
-   }
-  },
-  {
-   "id": "allow-thigh-r-knee-link-r",
-   "a": [
-    "c-thigh-r"
-   ],
-   "b": [
-    "c-knee-link-r"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-knee-r",
-    "radiusMm": 550
-   }
-  },
-  {
-   "id": "allow-knee-link-r-shin-r",
-   "a": [
-    "c-knee-link-r"
-   ],
-   "b": [
-    "c-shin-r"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-knee-flex-r",
-    "radiusMm": 550
-   }
-  },
-  {
-   "id": "allow-torso-hip-fairing-r",
-   "a": [
-    "c-torso"
-   ],
-   "b": [
-    "c-hip-fairing-r"
-   ],
-   "region": {
-    "kind": "pair"
-   }
-  },
-  {
-   "id": "allow-thigh-r-hip-fairing-r",
-   "a": [
-    "c-thigh-r"
-   ],
-   "b": [
-    "c-hip-fairing-r"
-   ],
-   "region": {
-    "kind": "joint-sphere",
-    "joint": "j-hip-r",
-    "radiusMm": 1200
    }
   }
  ],

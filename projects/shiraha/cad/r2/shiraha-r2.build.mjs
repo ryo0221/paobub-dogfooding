@@ -69,6 +69,12 @@ for (const j of spec.joints) {
   }
 }
 
+// 外観比較の案：股の軸の位置を変える（親の胴と子のももの接続を同じ点に置く）
+if (spec.hipPivot) for (const s of ['l', 'r']) {
+  const j = doc.joints.find(x => x.id === 'j-hip-' + s), [x, y, z] = spec.hipPivot;
+  j.parent.offset.translation = [s === 'l' ? x : -x, y, z].map(v => literal(v * 1000));
+  j.child.connector.offset.translation = structuredClone(j.parent.offset.translation);
+}
 const pair = (a, b) => [a, b].sort().join('/');
 const removed = new Set(spec.removeAllow.map(([a, b]) => pair('c-' + a, 'c-' + b)));
 doc.interferenceAllowances = doc.interferenceAllowances.filter(x => !removed.has(pair(x.a[0], x.b[0])));
@@ -113,6 +119,11 @@ const solved = solveJoints(doc, parameterValues(doc), h => closure.get(h), () =>
 if (spec.integrated) await integrate(doc, spec.integrated);
 doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
 // 範囲の外の値があれば、どの姿勢のどの関節かを示して止める（assertCad はどこが外れたかを言わない）
+// 股の軸を上げた案（F・G・H）の飛ぶ形：軸からももまでの腕が長くなるので、同じ角度では B より脚が大きく動く。膝が B とほぼ同じ所に来る角度に直し、開きは B の輪郭との差が一番小さかった 1/4 にし、すねの向きは収納の軸で戻す
+if (spec.hipPivot) { const k = (13.2 - 9.55) / (spec.hipPivot[2] - 9.55);
+  for (const form of doc.configurations) { const v = form.values, a = v['j-hip-l']?.angle3?.literalRad; if (!form.name.startsWith('FM-01') || !a) continue;
+    for (const s of ['l', 'r']) { const h = v['j-hip-' + s]; h.angle3 = {literalRad: a * k}; h.angle2 = {literalRad: h.angle2.literalRad * .25};
+      v['j-knee-' + s] = {angle: {literalRad: v['j-knee-' + s].angle.literalRad + a * (1 - k)}}; } } }
 for (const form of doc.configurations) for (const j of doc.joints) for (const l of j.limits ?? []) {
   const v = form.values[j.id]?.[l.of]; const x = v?.literalRad ?? v?.literalMm;
   if (x != null && (x < l.min - 1e-9 || x > l.max + 1e-9)) throw new Error(`${form.name}：${j.id}.${l.of} = ${x} が ${l.min}〜${l.max} の外`);
