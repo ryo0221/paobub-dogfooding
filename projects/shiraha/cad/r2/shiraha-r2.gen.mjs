@@ -167,7 +167,7 @@ if (option === 'D') out.poses = {clampKnee: 0, flight: {'j-knee-l': 135, 'j-knee
 // K04（推奨案 B だけ）：股・膝・足首・足を 1 つの脚として組む。
 //   足首：元は固定（0〜0°）。背屈 35°・底屈 50° のピッチと、左右 20° のロールの 2 軸（universal）にする。
 //   許容：股（胴×もも）と足首（すね×足）は元のまま組ごとの許容（球にすると元の形で通らない。Phase 2 で見直す）。
-//   姿勢（ID と名前は依頼の H-00〜H-12 の表に合わせる。今あるのは H-00/02/05/06/07/09/11 と確認用の X-01。H-01/03/04/08/10/12 は Phase 5）：体の傾き lean・股・膝・足首の角度（°）。足が地面に着く高さは組立を書くときに網から求める。
+//   姿勢（ID と名前は依頼の H-00〜H-12 の表に合わせる。H-00〜H-12 の 13 姿勢）：体の傾き lean・股・膝・足首の角度（°）。足が地面に着く高さは組立を書くときに網から求める。
 //   H-00 以外は翼を扇に開き（決めのポーズ（扇）の翼）、尾を後ろへ 35° 上げる（尾羽とももの干渉はまだ残る。尾の機構は Phase 3）（股を曲げたももが翼と尾に入らないように）。
 //   足の向きの和（体 + 股 + 膝 + 足首 = 足のピッチ）が 0 なら足の裏が平ら。heel はかかとを上げる角度。
 if (option === 'B') {
@@ -175,13 +175,18 @@ if (option === 'B') {
     ankle: {pitch: [-35, 50], roll: [-20, 20]},
     poses: [
       {id: 'H-00', name: 'H-00 人型自然直立', lean: 0, l: {hip: 0, knee: 0, flex: 0}, r: {hip: 0, knee: 0, flex: 0}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-01', name: 'H-01 軽い膝屈曲（膝 30°）', lean: 3, l: {hip: -20, flex: 30}, r: {hip: -20, flex: 30}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-02', name: 'H-02 歩行開始（左で支え、右を振り出す）', lean: 4, l: {hip: -12, flex: 18}, r: {hip: -38, flex: 62, foot: 22}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-03', name: 'H-03 片脚支持（左で立ち、右の膝を上げる）', lean: 2, l: {hip: -5, flex: 10}, r: {hip: -60, flex: 90, foot: 20}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-04', name: 'H-04 着地直前（両脚を前に、つま先を下げる）', lean: 3, l: {hip: -30, flex: 25, foot: 15}, r: {hip: -30, flex: 25, foot: 15}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-05', name: 'H-05 片脚初回接地（左、膝 75°）', lean: 2, l: {hip: -45, flex: 75}, r: {hip: -75, flex: 105, foot: 35, abd: 6}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-06', name: 'H-06 両脚接地（膝 60°）', lean: 5, l: {hip: -40, flex: 60}, r: {hip: -40, flex: 60}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-07', name: 'H-07 最大衝撃吸収（膝 110°）', lean: 20, l: {hip: -98, flex: 110, heel: 6}, r: {hip: -98, flex: 110, heel: 6}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-08', name: 'H-08 片膝着地（右の膝を地面に）', lean: 0, l: {hip: -85, flex: 90}, r: {hip: 10, flex: 95, ankle: 40, reach: {ids: ['shin'], range: [-10, 40]}}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-09', name: 'H-09 起立途中（膝 90°）', lean: 20, l: {hip: -80, flex: 90, heel: 3}, r: {hip: -80, flex: 90, heel: 3}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-10', name: 'H-10 守護者（脚を開いて構える）', lean: 0, l: {hip: -15, flex: 25, abd: -20}, r: {hip: -15, flex: 25, abd: -20}},
       {wings: '決めのポーズ（扇）', tail: -35, id: 'H-11', name: 'H-11 戦闘準備（左を前に踏み出す）', lean: 8, l: {hip: -52, flex: 72, abd: -6}, r: {hip: 20, flex: 6, heel: 55, abd: 4, reach: true}},
-      {wings: '決めのポーズ（扇）', tail: -35, id: 'X-01', name: 'X-01 踏み込み（左、膝 95°。依頼の表にない確認用）', lean: 10, l: {hip: -75, flex: 95, abd: -4}, r: {hip: 20, flex: 4, heel: 55, abd: 4, reach: true}},
+      {wings: '決めのポーズ（扇）', tail: -35, id: 'H-12', name: 'H-12 白鳥の騎士（左を前に、右を伸ばす）', lean: 2, l: {hip: -40, flex: 50, abd: -4}, r: {hip: 20, flex: 0, heel: 30, abd: 4, reach: true}},
     ],
   };
 }

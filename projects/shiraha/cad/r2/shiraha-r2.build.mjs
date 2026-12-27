@@ -104,8 +104,24 @@ const solved = solveJoints(doc, parameterValues(doc), h => closure.get(h), () =>
  
 if (spec.integrated) await integrate(doc, spec.integrated);
 doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
-assertCad(doc);
+// 範囲の外の値があれば、どの姿勢のどの関節かを示して止める（assertCad はどこが外れたかを言わない）
+for (const form of doc.configurations) for (const j of doc.joints) for (const l of j.limits ?? []) {
+  const v = form.values[j.id]?.[l.of]; const x = v?.literalRad ?? v?.literalMm;
+  if (x != null && (x < l.min - 1e-9 || x > l.max + 1e-9)) throw new Error(`${form.name}：${j.id}.${l.of} = ${x} が ${l.min}〜${l.max} の外`);
+}
 const path = `cad/r2/shiraha-r2-${option}.cad.json`;
+// 1 つの組立に置ける形態は 32 まで（cad-core の cadConfigurationLimits）。元の 21 形態と新しい姿勢 13 は入らないので、
+// 新しい姿勢は同じ部品・関節の組立 shiraha-r2-<案>-humanoid.cad.json に、飛ぶ形 FM-01 と人の形 FM-02 と一緒に置く
+const LIMIT = 32;
+if (doc.configurations.length > LIMIT && spec.integrated) {
+  const ids = new Set(spec.integrated.poses.map(P => P.id));
+  const keep = c => c.name.startsWith('FM-01') || c.name.startsWith('FM-02');
+  const humanoid = {...doc, configurations: doc.configurations.filter(c => keep(c) || ids.has(c.id))};
+  doc.configurations = doc.configurations.filter(c => !ids.has(c.id));
+  assertCad(humanoid);
+  write(`cad/r2/shiraha-r2-${option}-humanoid.cad.json`, humanoid);
+}
+assertCad(doc);
 write(path, doc);
 console.log(JSON.stringify({path, parts: spec.components.map(c => c.id), joints: spec.joints.map(j => j.id)}));
 
@@ -161,14 +177,14 @@ async function integrate(doc, I) {
   body.limits = body.limits.map(l => l.of === 'u' ? {...l, max: 6000} : l);
   const ground = 33.5, report = [];
   const footIds = s => [`foot-${s}`, `toe-0-${s}`, `toe-1-${s}`, `toe-2-${s}`, `rear-toe-${s}`];
-  const build = P => {
+  const build = (P, strict = true) => {   // strict：足首の範囲を確かめる（二分法の途中では確かめない）
     const values = structuredClone((byName.get(P.wings ?? 'FM-02 人の形') ?? byName.get('FM-02 人の形')).values);
     const ankle = {};
     for (const s of ['l', 'r']) {
       const L = P[s], target = L.foot ?? L.heel ?? 0;
-      const a = target - P.lean - L.hip - (L.knee ?? 0) - L.flex;
+      const a = L.ankle ?? target - P.lean - L.hip - (L.knee ?? 0) - L.flex;   // ankle は足首の角度をそのまま（片膝着地の後ろの足など）
       ankle[s] = a;
-      if (a < I.ankle.pitch[0] || a > I.ankle.pitch[1]) throw new Error(`${P.name}：${s} の足首 ${a.toFixed(1)}° が範囲の外`);
+      if (strict && (a < I.ankle.pitch[0] || a > I.ankle.pitch[1])) throw new Error(`${P.name}：${s} の足首 ${a.toFixed(1)}° が範囲の外`);
       values['j-hip-' + s] = {angle: {literalRad: 0}, angle2: {literalRad: (s === 'l' ? 1 : -1) * (L.abd ?? 0) * deg}, angle3: {literalRad: L.hip * deg}};
       values['j-knee-' + s] = {angle: {literalRad: (L.knee ?? 0) * deg}};
       values['j-knee-flex-' + s] = {angle: {literalRad: L.flex * deg}};
@@ -183,22 +199,24 @@ async function integrate(doc, I) {
     // reach：後ろの脚の股を伸ばして（ふくらはぎ・足首はそのまま）、足が地面に着く角度を二分法で探す
     const reachSide = ['l', 'r'].find(s => P[s].reach);
     if (reachSide) {
-      const other = reachSide === 'l' ? 'r' : 'l';
-      let lo = -40, hi = 58;   // 股を伸ばすほど足は上がる（gap が増える）
+      // reach: true は足を、reach: {ids, range} は ids の部品（片膝着地のすねなど）を、もう一方の足と同じ高さにする
+      const other = reachSide === 'l' ? 'r' : 'l', R = P[reachSide].reach;
+      const ids = R.ids ? R.ids.map(i => `${i}-${reachSide}`) : footIds(reachSide);
+      const gapAt = hip => { P[reachSide].hip = hip; const {values} = build(P, false); return lowest(values, ids).low - lowest(values, footIds(other)).low; };
+      let [lo, hi] = R.range ?? [-40, 58];
+      const up = gapAt(hi) > gapAt(lo);   // 股の角度を増やすと高くなるか
       for (let k = 0; k < 14; k++) {
-        P[reachSide].hip = (lo + hi) / 2;
-        const {values} = build(P);
-        const gap = lowest(values, footIds(reachSide)).low - lowest(values, footIds(other)).low;
-        if (gap > 0) hi = P[reachSide].hip; else lo = P[reachSide].hip;
+        const mid = (lo + hi) / 2;
+        if ((gapAt(mid) > 0) === up) hi = mid; else lo = mid;
       }
-      P[reachSide].hip = Math.round(lo * 10) / 10;
+      P[reachSide].hip = Math.round((up ? lo : hi) * 10) / 10;
     }
     const {values, ankle} = build(P);
     const {low} = lowest(values);
     values['j-body'].u.literalMm = Math.round((low - ground) * 10) / 10;
     const feet = Object.fromEntries(['l', 'r'].map(s => [s, Math.round(lowest(values, footIds(s)).low - ground)]));
     doc.configurations.push({id: P.id, name: P.name, values});
-    report.push({pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, bodyDownMm: values['j-body'].u.literalMm});
+    report.push({id: P.id, pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, bodyDownMm: values['j-body'].u.literalMm});
   }
   wf(`cad/r2/shiraha-r2-${option}.poses.json`, JSON.stringify(report, null, 1) + '\n');
 }
