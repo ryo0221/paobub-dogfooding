@@ -1757,19 +1757,19 @@
     "kind": "version",
     "artifactId": "cad/r2/E/thigh-l.cad.json",
     "versionId": "v1",
-    "contentHash": "199d2a46c8563198cd00630b9d43db394aead1d8f0eb3816e4ea70a3af54603c"
+    "contentHash": "28bea299a17ad4ed3875d3283e654bde5e51c9b7142bc00b8a5bbae48a455bb4"
    },
    "hint": {
     "boundsMm": [
      [
-      589.5033243857922,
-      -1371.9085189041966,
+      599.3548387096773,
+      -1327.7469061553734,
       9280
      ],
      [
-      1772.98226859809,
-      651.48,
-      13800
+      1734.2181966976752,
+      630.9669845398956,
+      13500
      ]
     ]
    }
@@ -3485,19 +3485,19 @@
     "kind": "version",
     "artifactId": "cad/r2/E/thigh-r.cad.json",
     "versionId": "v1",
-    "contentHash": "ceae734e9705ad02172ae31683237715692a513b62a1ec35ffd2498dacdefca6"
+    "contentHash": "d0f2e4d7d025eaeda582c373455a2e3da4271b0c70c98a761539cb0fbd448ea3"
    },
    "hint": {
     "boundsMm": [
      [
-      -1772.98226859809,
-      -1371.9085189041966,
+      -1734.2181966976752,
+      -1327.7469061553734,
       9280
      ],
      [
-      -589.5033243857922,
-      651.48,
-      13800
+      -599.3548387096773,
+      630.9669845398956,
+      13500
      ]
     ]
    }
@@ -3725,19 +3725,19 @@
     "kind": "version",
     "artifactId": "cad/r2/E/hip-fairing-l.cad.json",
     "versionId": "v1",
-    "contentHash": "2695b8b5e450c46de30890b4853040bce0a1fed3122dc94071ccef7a439f9494"
+    "contentHash": "6e30b5e3d61d32f033c29b05bbbfb47d35bb8249a60166df3b555c73b46fd452"
    },
    "hint": {
     "boundsMm": [
      [
-      530.6927087651839,
-      -1694.6284646523977,
+      1200.941325457836,
+      -1610.2935697414032,
       13800
      ],
      [
       1881.4003549086924,
-      704.4363564183928,
-      18450
+      669.0684524665222,
+      17961
      ]
     ]
    }
@@ -3773,19 +3773,19 @@
     "kind": "version",
     "artifactId": "cad/r2/E/hip-fairing-r.cad.json",
     "versionId": "v1",
-    "contentHash": "6dccfd3d5ebf3a606fde51e915ccde1addb57b500101f00637a27e22c9004677"
+    "contentHash": "49145d6e81514b574dde9c5c65bbcace02e5ac230ed10ce35aa68310d9b6880c"
    },
    "hint": {
     "boundsMm": [
      [
       -1881.4003549086924,
-      -1694.6284646523977,
+      -1610.2935697414032,
       13800
      ],
      [
-      -530.6927087651839,
-      704.4363564183928,
-      18450
+      -1200.941325457836,
+      669.0684524665222,
+      17961
      ]
     ]
    }
@@ -6814,7 +6814,7 @@
    "limits": [
     {
      "of": "angle",
-     "min": -0.6108652381980153,
+     "min": -0.9599310885968813,
      "max": 0.8726646259971648
     },
     {
@@ -7266,7 +7266,7 @@
    "limits": [
     {
      "of": "angle",
-     "min": -0.6108652381980153,
+     "min": -0.9599310885968813,
      "max": 0.8726646259971648
     },
     {
@@ -22486,22 +22486,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012969594508685886
      }
     },
     "j-hand-r": {
@@ -22519,22 +22519,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00004580637074936193
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012969594508685886
      }
     },
     "j-shoulder-covert-l": {
@@ -23326,22 +23326,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012988769268534456
      }
     },
     "j-hand-r": {
@@ -23359,22 +23359,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00005539375067364718
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012988769268534456
      }
     },
     "j-shoulder-covert-l": {
@@ -24166,22 +24166,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": -0.000002130528872064354
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012921657609064462
      }
     },
     "j-hand-r": {
@@ -25006,22 +25006,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012979181888610171
      }
     },
     "j-hand-r": {
@@ -25846,22 +25846,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.08506669153931101
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": -0.000021305288720634867
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.08506669153931101
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "j-hand-r": {
@@ -25879,22 +25879,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.08502834201961387
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000007456851052220902
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.08502834201961387
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "j-shoulder-covert-l": {
@@ -26686,22 +26686,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012864133329518749
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000036218990825076673
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012864133329518749
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01299835664845874
      }
     },
     "j-hand-r": {
@@ -27370,7 +27370,7 @@
       "literalRad": -1.1780972450961724
      },
      "angle2": {
-      "literalRad": -0.10471975511965978
+      "literalRad": 0
      }
     }
    }
@@ -27526,22 +27526,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012797021670048755
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": -0.000021305288720634867
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012797021670048755
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012883308089367319
      }
     },
     "j-hand-r": {
@@ -27559,22 +27559,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012768259530275897
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000007456851052220902
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012768259530275897
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012883308089367319
      }
     },
     "j-shoulder-covert-l": {
@@ -28221,13 +28221,13 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 4086.9
+      "literalMm": 4417.8
      },
      "v": {
       "literalMm": 0
      },
      "angle": {
-      "literalRad": 0.3490658503988659
+      "literalRad": 0.13962634015954636
      }
     },
     "j-neck1": {
@@ -28358,7 +28358,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.4537856055185257
+      "literalRad": -0.3490658503988659
      },
      "angle2": {
       "literalRad": 0
@@ -28366,22 +28366,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012969594508685886
      }
     },
     "j-hand-r": {
@@ -28391,7 +28391,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.4537856055185257
+      "literalRad": -0.3490658503988659
      },
      "angle2": {
       "literalRad": 0
@@ -28399,22 +28399,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00004580637074936193
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012969594508685886
      }
     },
     "j-shoulder-covert-l": {
@@ -29206,22 +29206,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.012969594508685886
      }
     },
     "j-hand-r": {
@@ -30046,22 +30046,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.02585503312692527
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": -0.000002130528872064354
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.02585503312692527
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.26475336608026523
      }
     },
     "j-hand-r": {
@@ -30079,22 +30079,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.02581668360722813
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.02581668360722813
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.26486841463935673
      }
     },
     "j-shoulder-covert-l": {
@@ -30886,22 +30886,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00004580637074936193
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.17826561178328798
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.5118009719692477
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.502491626062767
      }
     },
     "j-hand-r": {
@@ -30919,22 +30919,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.17828478654313656
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.511743447689702
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.5021848299051899
      }
     },
     "j-shoulder-covert-l": {
@@ -31726,22 +31726,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.0007840346249193266
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.04307396747094159
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.1341924262713487
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.12231366254515924
      }
     },
     "j-hand-r": {
@@ -31759,22 +31759,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "j-shoulder-covert-l": {
@@ -32566,22 +32566,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.002318015412804968
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.027015106097763787
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.09126013897039931
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.07913210336617843
      }
     },
     "j-hand-r": {
@@ -32599,22 +32599,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.02858743640534657
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": -0.000021305288720634867
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.4303082426128232
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0
+      "literalRad": 0.619591884457987
      }
     },
     "j-shoulder-covert-l": {

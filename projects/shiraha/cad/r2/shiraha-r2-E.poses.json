@@ -19,6 +19,44 @@
    "l": 0,
    "r": 0
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
   "bodyDownMm": -0.5
  },
  {
@@ -40,6 +78,44 @@
   "footAboveGroundMm": {
    "l": 0,
    "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
   },
   "bodyDownMm": 186.4
  },
@@ -63,6 +139,26 @@
    "l": 0,
    "r": 540
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
   "bodyDownMm": 33.2
  },
  {
@@ -84,6 +180,26 @@
   "footAboveGroundMm": {
    "l": 0,
    "r": 2087
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
   },
   "bodyDownMm": -9.7
  },
@@ -107,6 +223,44 @@
    "l": 0,
    "r": 0
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 421.7
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 421.7
+    }
+   }
+  },
   "bodyDownMm": -141.7
  },
  {
@@ -128,6 +282,26 @@
   "footAboveGroundMm": {
    "l": 0,
    "r": 1010
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
   },
   "bodyDownMm": 1842.4
  },
@@ -151,12 +325,50 @@
    "l": 0,
    "r": 0
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
   "bodyDownMm": 1114.9
  },
  {
   "id": "H-07",
   "pose": "H-07 最大衝撃吸収（膝 110°）",
-  "lean": 20,
+  "lean": 8,
   "hip": {
    "l": -98,
    "r": -98
@@ -166,14 +378,52 @@
    "r": 110
   },
   "ankle": {
-   "l": -26,
-   "r": -26
+   "l": -20,
+   "r": -20
   },
   "footAboveGroundMm": {
    "l": 0,
    "r": 0
   },
-  "bodyDownMm": 4086.9
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 4417.8
  },
  {
   "id": "H-08",
@@ -194,6 +444,26 @@
   "footAboveGroundMm": {
    "l": 0,
    "r": 3281
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
   },
   "bodyDownMm": 3709.5
  },
@@ -217,6 +487,44 @@
    "l": 0,
    "r": 0
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 1.5,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 1.5,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 15.2,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 1.5,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 1.5,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 15.2,
+     "gapMm": 0
+    }
+   }
+  },
   "bodyDownMm": 2809.6
  },
  {
@@ -238,6 +546,44 @@
   "footAboveGroundMm": {
    "l": 0,
    "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 10.2,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 29.3,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 28.8,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 10.2,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 29.3,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 28.8,
+     "gapMm": 0
+    }
+   }
   },
   "bodyDownMm": 689.6
  },
@@ -261,6 +607,44 @@
    "l": 1,
    "r": 0
   },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 2.5,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 7.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 35.5,
+     "gapMm": 82.7
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 35.5,
+     "gapMm": 369.9
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 2043
+    }
+   }
+  },
   "bodyDownMm": 1691.5
  },
  {
@@ -282,6 +666,44 @@
   "footAboveGroundMm": {
    "l": 3,
    "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.1,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 1.5,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 5.2,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 4.5,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 1.6,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 24.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 1137.1
+    }
+   }
   },
   "bodyDownMm": 801.2
  }

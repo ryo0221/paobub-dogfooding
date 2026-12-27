@@ -28,7 +28,7 @@ const OPTIONS = {
   // 尾羽×ももの干渉の対策案：B に、ももの股より上の延長部（z 13.8 m より上、もも・前の板・裏の板）を腰の装甲に分け、胴に固定する。
   // もも（股の軸 z 13.2 m）の芯と装甲は z 18.4 m まで伸びていて、股を前に曲げると軸より上の部分が後ろへ振れ、尾羽の根元に入る
   E: {title: 'B ＋ 股の装甲を分ける（ももの股より上の延長部を胴に付ける）',
-    axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8},
+    axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8, fairingClip: Number(process.env.FAIRING_CLIP || 1.39), hipGap: Number(process.env.HIP_GAP || 0.3), clipIds: (process.env.CLIP_IDS || 'thigh,thigh-guard,thigh-guard-rim,hamstring').split(',')},
 };
 const spec = OPTIONS[option];
 if (!spec) throw new Error('案は A・B・C・D・E のどれか：' + Object.keys(OPTIONS).join(' '));
@@ -101,6 +101,44 @@ function truncate(shapes, z, keep) {
     return ends.length >= 2 ? [{...s, loft: ends}] : [];
   });
 }
+/**
+ * 内側を切る：高さごとの断面（xy）を、脚の外側（sx·x ≥ xc）だけ残す多角形に切り、点の数をそろえて並べ直す。
+ * 胴の腰の殻の中に埋まっていた部分を外すのに使う（Boolean は使わない）
+ */
+function clipInner(shapes, xc, sx, ids) {
+  const X = xc * K.mm, keep = ([x]) => sx * x >= X;
+  const cut = pts => {
+    const out = [];
+    for (let i = 0; i < pts.length; i++) {
+      const p = pts[i], q = pts[(i + 1) % pts.length];
+      if (keep(p)) out.push(p);
+      if (keep(p) !== keep(q)) { const t = (sx * X - p[0]) / (q[0] - p[0]); out.push([sx * X, p[1] + t * (q[1] - p[1])]); }
+    }
+    return out;
+  };
+  const resample = (pts, N) => {
+    // 向きを元の断面にそろえ（signed area の符号）、y の最も大きい点を始点にし、周長で N 等分する
+    let s0 = 0; pts.forEach((p, i) => { if (p[1] > pts[s0][1]) s0 = i; });
+    const P = [...pts.slice(s0), ...pts.slice(0, s0)], L = [0];
+    for (let i = 1; i <= P.length; i++) L.push(L[i - 1] + Math.hypot(P[i % P.length][0] - P[i - 1][0], P[i % P.length][1] - P[i - 1][1]));
+    return Array.from({length: N}, (_, k) => {
+      const d = L[P.length] * k / N; let i = 0; while (L[i + 1] < d) i++;
+      const t = (d - L[i]) / (L[i + 1] - L[i] || 1), a = P[i], b = P[(i + 1) % P.length];
+      return [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])];
+    });
+  };
+  const signed = pts => pts.reduce((a, p, i) => { const q = pts[(i + 1) % pts.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0) / 2;
+  const area = pts => Math.abs(pts.reduce((a, p, i) => { const q = pts[(i + 1) % pts.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0)) / 2;
+  return shapes.flatMap(s => {
+    if (!s.loft || s.loft.some(sec => sec.plane !== 'xy')) return [s];
+    if (s.loft.every(sec => sec.pts.every(keep)) || (ids && !ids.includes(s.id))) return [s];
+    const N = Math.max(...s.loft.map(sec => sec.pts.length));
+    const orient = Math.sign(signed(s.loft[0].pts));
+    const secs = s.loft.map(sec => ({...sec, pts: cut(sec.pts)})).filter(sec => sec.pts.length >= 3 && area(sec.pts) > 2000)
+      .map(sec => ({...sec, pts: resample(signed(sec.pts) * orient < 0 ? [...sec.pts].reverse() : sec.pts, N)}));
+    return secs.length >= 2 ? [{...s, loft: secs}] : [];
+  });
+}
 /** 軸受けの蓋：二又の耳の外側と内側。金の縁と灰の芯 */
 const bearing = (id, J, sx, r) => [1, -1].flatMap(side => {
   const x0 = side * lugOut, x1 = x0 + side * .05, x2 = x1 + side * .03;
@@ -161,7 +199,8 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
   if (spec.hipCut) {
     // 股の装甲：もも（膝の直しの後）の hipCut より上。胴に固定し、もも・胴との境は股の許容に含める
     const fairing = {id: 'hip-fairing-' + side, name: jp + 'の股の装甲', shapes: truncate(structuredClone(thigh.shapes), spec.hipCut, 'above')};
-    thigh.shapes = truncate(thigh.shapes, spec.hipCut, 'below');
+    if (spec.fairingClip) fairing.shapes = clipInner(fairing.shapes, spec.fairingClip, sx, spec.clipIds);
+    thigh.shapes = truncate(thigh.shapes, spec.hipCut - (spec.hipGap ?? 0), 'below');   // 股の装甲との間に隙間（股の軸と装甲の軸がずれているので、継ぎ目で重なる）
     out.components.push(fairing);
     // 上の端（z 18.0 m）の 2 軸で腰から下げる（草摺のように）。人の形の姿勢では股の曲げの ratio 倍・開きと同じだけ振る（build の integrate）。飛ぶ形と元の形態は 0
     out.joints.push({id: 'j-hip-fairing-' + side, name: jp + 'の股の装甲', type: 'universal', parent: 'torso', child: fairing.id,
@@ -219,6 +258,10 @@ if (option === 'E') {
     }
   }
   out.fairing.roll = 1;
+  out.toeContact = true;
+  // 足首の背屈を −35° から −55° に広げ（OEP の検査で、足裏を着けたまま沈めるのが膝 約 88° で止まっていた）、H-07 は前傾を 20° から 8° にして、足裏を着けたまま膝 110° まで沈める
+  out.integrated.ankle.pitch = [-55, 50];
+  for (const P of out.integrated.poses) if (P.id === 'H-07') { P.lean = 8; for (const s of ['l', 'r']) delete P[s].heel; }   // 立つ足の 4 本の指を曲げて地面に着ける（OEP の検査で、中央の指先しか着いていなかった）
   out.fairing.forms = {'f-16': {pitch: -5, roll: -1}};   // 決めのポーズ：スイープで 0 になった値（ピッチ −5°、開きと逆向きのロール）
 }
 writeFileSync(`.paobub/cad/shiraha-r2-${option}.model.json`, JSON.stringify(out));

@@ -67,6 +67,7 @@ const parts = assembly.components.map(component => {
 });
 const pairKey = (a,b) => [a,b].sort().join('/');
 const regions = new Map(assembly.interferenceAllowances.map(r => [pairKey(r.a[0], r.b[0]), r.region]));
+if (process.env.NOALLOW) regions.clear();   // 許容を全部外した全件検査
 for (const [k,v] of Object.entries(JSON.parse(process.env.OVERRIDE||'{}'))) { const [x,y]=k.split('|'); if (v) regions.set(pairKey(x,y), v); else regions.delete(pairKey(x,y)); }
 const pairs = [];
 for (const [i, a] of parts.entries()) for (const b of parts.slice(i+1)) {
@@ -130,17 +131,20 @@ for (const path of paths) {
       const [al,ah] = boxes.get(a.id), [bl,bh] = boxes.get(b.id);
       if (al.some((v,k) => v > bh[k] || bl[k] > ah[k])) continue;
       const relative = composePoses(invertPose(solved.poses[a.id]), solved.poses[b.id]);
-      const key = [...relative.rotation,...relative.translationMm].map(n => n.toFixed(11)).join(',');
+      // 許容の球の中心：関節の親の座標で書かれた軸を、a の座標へ移す（親が a でも b でもないときは親の姿勢から。以前は b と一緒に動いていた）
+      const toParent = mount && mount.parent !== a.id ? composePoses(invertPose(solved.poses[a.id]), solved.poses[mount.parent]) : null;
+      const key = [...relative.rotation,...relative.translationMm,...(toParent ? [...toParent.rotation,...toParent.translationMm] : [])].map(n => n.toFixed(11)).join(',');
       if (memo.has(key)) continue;
       const room = mount ? [{a:a.id, b:b.id, region:{kind:'sphere', radiusMm:mount.radiusMm,
-        centerMm:mount.parent === a.id ? mount.pivot : transform(relative,mount.pivot)}}] : [];
+        centerMm:toParent ? transform(toParent,mount.pivot) : mount.pivot}}] : [];
       const result = checkInterference([
         ...a.bodies.map(s => ({...s,pose:origin})), ...b.bodies.map(s => ({...s,pose:relative})),
       ], room);
       if (result.status !== 'ok') clashes.push({a:a.id,b:b.id,status:result.status});
       else if (result.findings.length) clashes.push({a:a.id,b:b.id,depthMm:Math.max(...result.findings.map(f=>f.depthMm)),
         crossings:result.findings.reduce((n,f)=>n+f.crossings,0), kinds:[...new Set(result.findings.map(f=>f.kind))],
-        bodies:[...new Set(result.findings.flatMap(f=>[f.a,f.b]))]});
+        bodies:[...new Set(result.findings.flatMap(f=>[f.a,f.b]))],
+        detail:result.findings.map(f=>[f.a.split('/').pop(),f.b.split('/').pop(),Math.round(f.depthMm),f.penetrationMm!=null?Math.round(f.penetrationMm):null])});
       else memo.add(key);
     }
     console.log(JSON.stringify({form:form.name, outOfRange, clashes, minHeightMm: formMin}));

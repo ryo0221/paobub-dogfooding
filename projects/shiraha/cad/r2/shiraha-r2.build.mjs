@@ -200,7 +200,7 @@ async function integrate(doc, I) {
     if (spec.fairing) for (const s of ['l', 'r']) {
       // 股の装甲：股の曲げの ratio 倍のピッチと、股の開きと同じロール（P.fairingRoll で向きを決める）
       const L = P[s];
-      values['j-hip-fairing-' + s] = {angle: {literalRad: (L.fairing ?? spec.fairing.ratio * L.hip) * deg}, angle2: {literalRad: (spec.fairing.roll ?? 1) * (s === 'l' ? 1 : -1) * (L.abd ?? 0) * deg}};
+      values['j-hip-fairing-' + s] = {angle: {literalRad: (L.fairing ?? spec.fairing.ratio * L.hip) * deg}, angle2: {literalRad: (spec.fairing.roll ?? 1) * (s === 'l' ? 1 : -1) * Math.min(L.abd ?? 0, 0) * deg}};   // 外へ開くときだけ追う（内へ寄せるときに追うと腰の殻に当たる：H-05）
     }
     values['j-body'] = {u: {literalMm: 0}, v: {literalMm: 0}, angle: {literalRad: P.lean * deg}};
     if (P.tail != null) values['j-tail'] = {angle: {literalRad: P.tail * deg}};
@@ -228,8 +228,24 @@ async function integrate(doc, I) {
     const {low} = lowest(values);
     values['j-body'].u.literalMm = Math.round((low - ground) * 10) / 10;
     const feet = Object.fromEntries(['l', 'r'].map(s => [s, Math.round(lowest(values, footIds(s)).low - ground)]));
+    // 指を曲げて地面に着ける（spec.toeContact）：地面に着いた足の 4 本の指それぞれで、指先が地面の高さになる曲げを二分法で探す
+    const toes = {};
+    if (spec.toeContact) for (const s of ['l', 'r']) {
+      if (feet[s] > 5) continue;
+      toes[s] = {};
+      for (const [t, jid] of [['toe-0', 'bend-0'], ['toe-1', 'bend-1'], ['toe-2', 'bend-2'], ['rear-toe', 'bend-rear']]) {
+        const J = doc.joints.find(j => j.id === `${jid}-${s}`), [mn, mx] = [J.limits[0].min, J.limits[0].max];
+        const gap = a => { values[J.id] = {angle: {literalRad: a}}; return lowest(values, [`${t}-${s}`]).low - ground; };
+        let lo = mn, hi = mx; const gLo = gap(lo), gHi = gap(hi);
+        let best;
+        if ((gLo > 0) === (gHi > 0)) best = Math.abs(gLo) < Math.abs(gHi) ? lo : hi;   // どちらの端でも同じ側：近い方
+        else { const up = gHi > gLo; for (let k = 0; k < 16; k++) { const m = (lo + hi) / 2; if ((gap(m) > 0) === up) hi = m; else lo = m; } best = up ? lo : hi; }
+        const g = gap(best);
+        toes[s][t] = {deg: Math.round(best / deg * 10) / 10, gapMm: Math.round(g * 10) / 10};
+      }
+    }
     doc.configurations.push({id: P.id, name: P.name, values});
-    report.push({id: P.id, pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, bodyDownMm: values['j-body'].u.literalMm});
+    report.push({id: P.id, pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, toes, bodyDownMm: values['j-body'].u.literalMm});
   }
   wf(`cad/r2/shiraha-r2-${option}.poses.json`, JSON.stringify(report, null, 1) + '\n');
 }
