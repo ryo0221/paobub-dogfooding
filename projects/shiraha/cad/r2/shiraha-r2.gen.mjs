@@ -25,9 +25,13 @@ const OPTIONS = {
     axes: [{at: FRONT, range: [-75, 65], role: '連動・主'}, {at: BACK, range: [-75, 65], role: '連動・従', coupled: true}]},
   D: {title: '変形で配置を変える（屈曲だけの一軸を膝の後ろに置き、飛ぶ形では脚を後ろへたたむ）',
     axes: [{at: [.0, 9.40], range: [0, 135]}]},
+  // 尾羽×ももの干渉の対策案：B に、ももの股より上の延長部（z 13.8 m より上、もも・前の板・裏の板）を腰の装甲に分け、胴に固定する。
+  // もも（股の軸 z 13.2 m）の芯と装甲は z 18.4 m まで伸びていて、股を前に曲げると軸より上の部分が後ろへ振れ、尾羽の根元に入る
+  E: {title: 'B ＋ 股の装甲を分ける（ももの股より上の延長部を胴に付ける）',
+    axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8},
 };
 const spec = OPTIONS[option];
-if (!spec) throw new Error('案は A・B・C・D のどれか：' + Object.keys(OPTIONS).join(' '));
+if (!spec) throw new Error('案は A・B・C・D・E のどれか：' + Object.keys(OPTIONS).join(' '));
 
 const base = read('.paobub/cad/shiraha.model.json');
 const legX = 1.16;                 // 脚の中心の x（左）
@@ -154,13 +158,25 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
     out.joints.push(joint('j-knee-' + side, jp + 'のひざ', 'thigh-' + side, 'shin-' + side, a1));
     out.addAllow.push({a: 'thigh-' + side, b: 'shin-' + side, joint: 'j-knee-' + side, radius: pinZone});
   }
+  if (spec.hipCut) {
+    // 股の装甲：もも（膝の直しの後）の hipCut より上。胴に固定し、もも・胴との境は股の許容に含める
+    const fairing = {id: 'hip-fairing-' + side, name: jp + 'の股の装甲', shapes: truncate(structuredClone(thigh.shapes), spec.hipCut, 'above')};
+    thigh.shapes = truncate(thigh.shapes, spec.hipCut, 'below');
+    out.components.push(fairing);
+    // 上の端（z 18.0 m）の 2 軸で腰から下げる（草摺のように）。人の形の姿勢では股の曲げの ratio 倍・開きと同じだけ振る（build の integrate）。飛ぶ形と元の形態は 0
+    out.joints.push({id: 'j-hip-fairing-' + side, name: jp + 'の股の装甲', type: 'universal', parent: 'torso', child: fairing.id,
+      at: [sx * legX, -.30, 18.0], limits: {angle: [-100, 60], angle2: [-45, 45]}});
+    // 胴とは固定で重なる（静的。胴×ももの許容と同じく Phase 2 で見直す）。ももとは股の軸の回り 1.2 m の球だけ許す
+    out.addAllow.push({pair: ['torso', fairing.id]}, {a: 'thigh-' + side, b: fairing.id, joint: 'j-hip-' + side, radius: 1.2});
+    out.fairing = {ratio: .9};
+  }
   out.components.push(thigh, shin);
 }
 
 // 形態の値（元の 21 の姿勢を残す）。膝の値は案ごとに読み替える：
 //   A：そのまま。B：収納は前の軸、後ろの軸は 0。C：前の軸に元の値の半分（後ろの軸が同じだけ回る）。
 //   D：元の負の値（収納の向き）は 0。飛ぶ形だけ脚を後ろへたたむ（flight）。
-if (option === 'B') out.poses = {all: {'j-knee-flex-l': 0, 'j-knee-flex-r': 0}};
+if (option === 'B' || option === 'E') out.poses = {all: {'j-knee-flex-l': 0, 'j-knee-flex-r': 0, ...(spec.hipCut ? {'j-hip-fairing-l': [0, 0], 'j-hip-fairing-r': [0, 0]} : {})}};
 if (option === 'C') out.poses = {scaleKnee: .5};
 if (option === 'D') out.poses = {clampKnee: 0, flight: {'j-knee-l': 135, 'j-knee-r': 135, 'j-hip-l': [0, -6, -40], 'j-hip-r': [0, 6, -40]}};
 
@@ -170,7 +186,7 @@ if (option === 'D') out.poses = {clampKnee: 0, flight: {'j-knee-l': 135, 'j-knee
 //   姿勢（ID と名前は依頼の H-00〜H-12 の表に合わせる。H-00〜H-12 の 13 姿勢）：体の傾き lean・股・膝・足首の角度（°）。足が地面に着く高さは組立を書くときに網から求める。
 //   H-00 以外は翼を扇に開き（決めのポーズ（扇）の翼）、尾を後ろへ 35° 上げる（尾羽とももの干渉はまだ残る。尾の機構は Phase 3）（股を曲げたももが翼と尾に入らないように）。
 //   足の向きの和（体 + 股 + 膝 + 足首 = 足のピッチ）が 0 なら足の裏が平ら。heel はかかとを上げる角度。
-if (option === 'B') {
+if (option === 'B' || option === 'E') {
   out.integrated = {
     ankle: {pitch: [-35, 50], roll: [-20, 20]},
     poses: [
@@ -191,5 +207,19 @@ if (option === 'B') {
   };
 }
 
+// 案 E：股の装甲が股と一緒に振れるので、尾は下げたまま（0°）にする。後ろへ伸ばす脚（H-11・H-12）は膝を 25° 曲げて、ももを尾羽から離す
+if (option === 'E') {
+  for (const P of out.integrated.poses) {
+    if (P.tail != null) P.tail = 0;
+    for (const s of ['l', 'r']) {
+      // 後ろへ引く脚：股は 0°（後ろへ振らない）で 10° 外へ開き、尾羽の扇の外を通す。足が地面に着く膝の屈曲を探す
+      if (P[s].reach === true) Object.assign(P[s], {hip: 0, abd: -10, reach: {key: 'flex', range: [0, 130]}});
+      // 小さく曲げる両脚（H-01）は装甲を股の 0.3 倍（0.9 倍ではももの付け根と 265 mm 当たる。スイープで確かめた値）
+      if (P.id === 'H-01') P[s].fairing = .3 * P[s].hip;
+    }
+  }
+  out.fairing.roll = 1;
+  out.fairing.forms = {'f-16': {pitch: -5, roll: -1}};   // 決めのポーズ：スイープで 0 になった値（ピッチ −5°、開きと逆向きのロール）
+}
 writeFileSync(`.paobub/cad/shiraha-r2-${option}.model.json`, JSON.stringify(out));
 console.log(`.paobub/cad/shiraha-r2-${option}.model.json`, out.components.map(c => c.id).join(' '));

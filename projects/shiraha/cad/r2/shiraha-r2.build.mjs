@@ -48,15 +48,16 @@ for (const c of spec.components) {
 
 const AXIS = {x: [0, Math.SQRT1_2, 0, Math.SQRT1_2]};
 const literal = v => ({literalMm: v});
-const connector = (path, at) => ({componentPath: path, ref: {origin: true}, flip: false,
-  offset: {translation: at.map(v => literal(v * 1000)), rotation: AXIS.x}});
+const PITCH_ROLL = [.5, .5, .5, .5];   // universal：接続の z を x（ピッチ）に、回した x を y（ロール）に向ける
+const connector = (path, at, rotation = AXIS.x) => ({componentPath: path, ref: {origin: true}, flip: false,
+  offset: {translation: at.map(v => literal(v * 1000)), rotation}});
 for (const j of spec.joints) {
   const joint = {
     id: j.id, name: j.name, type: j.type,
-    parent: connector(['c-' + j.parent], j.at),
-    child: {componentId: 'c-' + j.child, connector: connector([], j.at)},
-    values: j.coupling ? {} : {angle: {literalRad: 0}},
-    limits: [{of: 'angle', min: j.limits.angle[0] * deg, max: j.limits.angle[1] * deg}],
+    parent: connector(['c-' + j.parent], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x),
+    child: {componentId: 'c-' + j.child, connector: connector([], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x)},
+    values: j.coupling ? {} : j.type === 'universal' ? {angle: {literalRad: 0}, angle2: {literalRad: 0}} : {angle: {literalRad: 0}},
+    limits: Object.entries(j.limits).map(([of, [min, max]]) => ({of, min: min * deg, max: max * deg})),
     ...(j.coupling ? {couplings: [{of: 'angle', from: {joint: j.coupling.from, of: 'angle'}, ratio: j.coupling.ratio, offset: j.coupling.offset}]} : {}),
   };
   const at = doc.joints.findIndex(x => x.id === j.id);
@@ -72,14 +73,21 @@ const pair = (a, b) => [a, b].sort().join('/');
 const removed = new Set(spec.removeAllow.map(([a, b]) => pair('c-' + a, 'c-' + b)));
 doc.interferenceAllowances = doc.interferenceAllowances.filter(x => !removed.has(pair(x.a[0], x.b[0])));
 for (const x of spec.addAllow) {
-  doc.interferenceAllowances.push({id: `allow-${x.a}-${x.b}`, a: ['c-' + x.a], b: ['c-' + x.b],
-    region: {kind: 'joint-sphere', joint: x.joint, radiusMm: x.radius * 1000}});
+  const [A, B] = x.pair ?? [x.a, x.b];
+  doc.interferenceAllowances.push({id: `allow-${A}-${B}`, a: ['c-' + A], b: ['c-' + B],
+    region: x.pair ? {kind: 'pair'} : {kind: 'joint-sphere', joint: x.joint, radiusMm: x.radius * 1000}});
 }
 
 // 形態：元の 21 の姿勢を残し、新しい関節の値を足す
-const value = (j, v) => ({angle: {literalRad: v * deg}});
+const value = (j, v) => Array.isArray(v) ? {angle: {literalRad: v[0] * deg}, angle2: {literalRad: v[1] * deg}} : {angle: {literalRad: v * deg}};
 for (const form of doc.configurations) {
   for (const [id, v] of Object.entries(spec.poses.all ?? {})) form.values[id] = value(id, v);
+  // 案 E：元の形態のうち股を動かすもの（決めのポーズ、開き 4° で 68 mm 当たっていた）は股の装甲の値を足す。他は 0 のまま
+  const F = spec.fairing?.forms?.[form.id];
+  if (F) for (const s of ['l', 'r']) {
+    const h = form.values['j-hip-' + s];
+    form.values['j-hip-fairing-' + s] = {angle: {literalRad: F.pitch * deg}, angle2: {literalRad: F.roll * (h.angle2?.literalRad ?? 0)}};
+  }
   if (spec.poses.scaleKnee) {
     for (const s of ['l', 'r']) {
       const k = form.values['j-knee-' + s].angle.literalRad;
@@ -131,7 +139,6 @@ async function integrate(doc, I) {
   const {gzipSync, gunzipSync} = await import('node:zlib');
   const {composePoses, identityPose} = await load(packages.resolve('@editor-platform/cad-core'));
   const {evaluateParts} = await load(resolve(runner, 'packages/runner/src/cad/check.ts'));
-  const PITCH_ROLL = [.5, .5, .5, .5];   // 接続の z を x（ピッチ）に、回した x を y（ロール）に向ける
   for (const s of ['l', 'r']) {
     const j = doc.joints.find(x => x.id === 'j-foot-' + s);
     j.name = (s === 'l' ? '左' : '右') + 'の足首';
@@ -190,6 +197,11 @@ async function integrate(doc, I) {
       values['j-knee-flex-' + s] = {angle: {literalRad: L.flex * deg}};
       values['j-foot-' + s] = {angle: {literalRad: a * deg}, angle2: {literalRad: 0}};
     }
+    if (spec.fairing) for (const s of ['l', 'r']) {
+      // 股の装甲：股の曲げの ratio 倍のピッチと、股の開きと同じロール（P.fairingRoll で向きを決める）
+      const L = P[s];
+      values['j-hip-fairing-' + s] = {angle: {literalRad: (L.fairing ?? spec.fairing.ratio * L.hip) * deg}, angle2: {literalRad: (spec.fairing.roll ?? 1) * (s === 'l' ? 1 : -1) * (L.abd ?? 0) * deg}};
+    }
     values['j-body'] = {u: {literalMm: 0}, v: {literalMm: 0}, angle: {literalRad: P.lean * deg}};
     if (P.tail != null) values['j-tail'] = {angle: {literalRad: P.tail * deg}};
     return {values, ankle};
@@ -202,14 +214,15 @@ async function integrate(doc, I) {
       // reach: true は足を、reach: {ids, range} は ids の部品（片膝着地のすねなど）を、もう一方の足と同じ高さにする
       const other = reachSide === 'l' ? 'r' : 'l', R = P[reachSide].reach;
       const ids = R.ids ? R.ids.map(i => `${i}-${reachSide}`) : footIds(reachSide);
-      const gapAt = hip => { P[reachSide].hip = hip; const {values} = build(P, false); return lowest(values, ids).low - lowest(values, footIds(other)).low; };
+      const key = R.key ?? 'hip';   // 探す角度（既定は股。key: 'flex' なら膝の屈曲）
+      const gapAt = a => { P[reachSide][key] = a; const {values} = build(P, false); return lowest(values, ids).low - lowest(values, footIds(other)).low; };
       let [lo, hi] = R.range ?? [-40, 58];
       const up = gapAt(hi) > gapAt(lo);   // 股の角度を増やすと高くなるか
       for (let k = 0; k < 14; k++) {
         const mid = (lo + hi) / 2;
         if ((gapAt(mid) > 0) === up) hi = mid; else lo = mid;
       }
-      P[reachSide].hip = Math.round((up ? lo : hi) * 10) / 10;
+      P[reachSide][key] = Math.round((up ? lo : hi) * 10) / 10;
     }
     const {values, ankle} = build(P);
     const {low} = lowest(values);
