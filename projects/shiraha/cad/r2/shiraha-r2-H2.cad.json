@@ -1757,13 +1757,13 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-l.cad.json",
     "versionId": "v1",
-    "contentHash": "a02f0b832b8037ac3f40340b8583d2e930d05bbd5e1f503efd6bacd20123f08c"
+    "contentHash": "3968edb8a43bfdf8ee79e5fe620bbf2bdaf0a8e759671cd06672421722a73d10"
    },
    "hint": {
     "boundsMm": [
      [
-      576.3268640639997,
-      -1580.3053745534448,
+      300,
+      -1800,
       9280
      ],
      [
@@ -3485,17 +3485,17 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-r.cad.json",
     "versionId": "v1",
-    "contentHash": "83dac6059bbaec8c04c06f74fdb8d6a8a99bd8decd31b2643e6f7b266ea26125"
+    "contentHash": "c0da0bb41c6641c5e908ff9e0b41e2223788c8124a27e9bdcae5f339ca60ea76"
    },
    "hint": {
     "boundsMm": [
      [
       -1881.4003549086924,
-      -1580.3053745534448,
+      -1800,
       9280
      ],
      [
-      -576.3268640639997,
+      -300,
       704.4363564183928,
       17930
      ]

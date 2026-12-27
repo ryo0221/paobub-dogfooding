@@ -40,7 +40,9 @@ export function mech({K, out, base, truncate, a1, a2}) {
     { const H = PIVOT.hip, torso = comp('torso'), thigh = comp('thigh-' + side), n = sx > 0 ? '1' : '-1';
       torso.shapes = torso.shapes.filter(s => s.id !== 'hip-shaft-' + n);
       solid(torso, 'hip-shaft-' + n, P, {base: {cylinder: .19, from: at([.45, H[1], H[2]]), to: at([.95, H[1], H[2]])}, ops: [{op: 'union', with: {sphere: .42, at: at(H)}}]});
-      cut(thigh, /^thigh-hi$/, {sphere: .44, at: at(H)}); }   // 受けの口は、ももの内側の面（x 0.78 m）で半径 .347 m。球（.42）は抜けない
+      cut(thigh, /^thigh-hi$/, {sphere: .44, at: at(H)});
+      // 腰の殻の側の逃げ：曲げたまま内へ寄せる途中（H-09→H-11）で当たるので、内側の面を x 0.845 m の平らな面にする
+      cut(thigh, /^thigh-hi$/, {shape: xz([[.30, 15.65], [.775, 15.65], [.845, 16.10], [.845, 17.00], [.30, 17.00]], -1.8, .6)}); }   // 受けの口は、ももの内側の面（x 0.845 m）で半径 .389 m。球（.42）は抜けない
 
     // ---- 足首：球を足の受けが下から 45 mm 厚で包み、赤道より上は左右の頬だけが残って抜けを止める。首が通る所は V に開ける（ロール ±20°）
     { const A = PIVOT.ankle, shin = comp('shin-' + side), foot = comp('foot-' + side), t = Math.tan(20 * Math.PI / 180);

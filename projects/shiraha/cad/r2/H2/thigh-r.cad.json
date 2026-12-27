@@ -13,6 +13,79 @@
  "parameters": [],
  "profiles": [
   {
+   "id": "thigh-hi-t2-profile",
+   "name": "thigh-hi-t2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 600
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "thigh-hi-t2-v0",
+      "u": {
+       "literalMm": -300
+      },
+      "v": {
+       "literalMm": 17000
+      }
+     },
+     {
+      "id": "thigh-hi-t2-v1",
+      "u": {
+       "literalMm": -845
+      },
+      "v": {
+       "literalMm": 17000
+      }
+     },
+     {
+      "id": "thigh-hi-t2-v2",
+      "u": {
+       "literalMm": -845
+      },
+      "v": {
+       "literalMm": 16100
+      }
+     },
+     {
+      "id": "thigh-hi-t2-v3",
+      "u": {
+       "literalMm": -775
+      },
+      "v": {
+       "literalMm": 15650
+      }
+     },
+     {
+      "id": "thigh-hi-t2-v4",
+      "u": {
+       "literalMm": -300
+      },
+      "v": {
+       "literalMm": 15650
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "knee-lug-out-profile",
    "name": "knee-lug-out",
    "plane": {
@@ -14561,6 +14634,19 @@
    }
   },
   {
+   "id": "thigh-hi-t2-extrude",
+   "name": "thigh-hi-t2",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "thigh-hi-t2-profile",
+    "distance": {
+     "literalMm": 2400
+    },
+    "direction": 1
+   }
+  },
+  {
    "id": "knee-lug-out-extrude",
    "name": "knee-lug-out",
    "type": "extrude",
@@ -14679,7 +14765,19 @@
    }
   },
   {
-   "id": "j1-pin-t2",
+   "id": "thigh-hi-b3",
+   "name": "thigh-hi-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "thigh-hi-b1",
+    "thigh-hi-t2-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j1-pin-t4",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -14707,7 +14805,7 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-pin-t2"
+   "name": "j1-pin-t4"
   },
   {
    "id": "thigh-ch2-placement",
@@ -14768,7 +14866,7 @@
    "name": "thigh-hi placement",
    "type": "transform",
    "inputFeatureIds": [
-    "thigh-hi-b1"
+    "thigh-hi-b3"
    ],
    "args": {
     "translation": [
@@ -15038,7 +15136,7 @@
    "name": "j1-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-pin-t2"
+    "j1-pin-t4"
    ],
    "args": {
     "translation": [
