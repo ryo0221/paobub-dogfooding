@@ -69,7 +69,9 @@ doc = dict(
            '収納 j-knee は負（−150〜0°）、人の膝の屈曲 j-knee-flex は正（0〜130°）。人の形の動きでは j-knee を 0° に固定する。',
            '股 j-hip の angle3 は負で ももが前へ上がる。angle2 が開き、angle がひねり。',
            '尾 j-tail は人の形では 0° の近くに保つ。+5° で尾の櫛が胴に、−48° で尾羽がももに当たる。',
-           '可動域は関節単体の範囲。組み合わせた姿勢での干渉は別に検査する。'],
+           '可動域は関節単体の範囲。組み合わせた姿勢での干渉は別に検査する。'] + ([
+               '腕 j-arm：angle がひねり、angle2 が横へ上げる（左は負）、angle3 は負で前へ上げる。横に 30° より大きく上げたまま前へ 60° より大きく上げると胸に当たる（README の表）。',
+               'ひじ j-elbow は負が前、正が後ろ。'] if opt == 'H2' else []),
     forms=dict(assembliesTotal=len(N['configurations']) + len(NH['configurations']), distinct=len(ids),
                note='37 は 2 つの組立の形態の数。FM-01・FM-01（扇）・FM-02 は両方に入っているので、別々の形態は 34'),
     joints=joints, parts=parts, fixedAxesByForm=fixed, transformationPath=stow,
@@ -80,7 +82,8 @@ print(len(joints), '関節', sum(1 for j in joints if j['change']), '変更;', l
 
 if len(sys.argv) > 2:
     out = sys.argv[2]
-    extra = [f'cad/r2/shiraha-r2-{opt}.{x}' for x in ('joints.json', 'poses.json', 'audit.csv')] + ['cad/r2/README.md']
+    extra = [f'cad/r2/shiraha-r2-{opt}.{x}' for x in ('joints.json', 'poses.json', 'audit.csv', 'mass.csv', 'loads.json')] + ['cad/r2/README.md', 'cad/r2/mass-spec.json']
+    extra = [f for f in extra if os.path.exists(f)]
     files = sorted(set(paths + extra + [p['source']['artifactId'] for d in (N, NH) for p in d['parts']]))
     man = {}
     for f in files:

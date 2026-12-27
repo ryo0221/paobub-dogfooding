@@ -8,17 +8,18 @@ import {createRequire} from 'node:module';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 
-const [runner, option] = process.argv.slice(2);
+const [runner, request] = process.argv.slice(2), option = request === 'H2' ? 'H' : request;   // H2 = H 案に関節の機構を入れた版。形態と姿勢の作り方は H と同じ
 if (!runner || !option) throw new Error('PaoBub のルートと案（A・B・C・D）を指定してください');
 const packages = createRequire(resolve(runner, 'package.json'));
 const load = path => import(pathToFileURL(path).href);
 const {assertCad, cadContentHash, solveJoints, parameterValues} = await load(packages.resolve('@editor-platform/cad-core'));
 const {partDoc} = await load(resolve(runner, 'packages/runner/src/cad/kit.ts'));
+const {mechDoc} = await import('./solid-ops.mjs');
 const read = path => JSON.parse(readFileSync(path, 'utf8'));
 const write = (path, value) => writeFileSync(path, JSON.stringify(value, null, 1) + '\n');
 
 const asm = read('cad/shiraha.cad.json');
-const spec = read(`.paobub/cad/shiraha-r2-${option}.model.json`);
+const spec = read(`.paobub/cad/shiraha-r2-${request}.model.json`);
 const baseSpec = read('.paobub/cad/shiraha.model.json');
 const kernel = asm.kernelProfile;
 
@@ -29,12 +30,12 @@ for (const id of ['thigh-l', 'shin-r']) {
   if (cadContentHash(doc) !== current) throw new Error(`元の生成から作った ${id} が今の部品と違います`);
 }
 
-const dir = `cad/r2/${option}`;
+const dir = `cad/r2/${request}`;
 mkdirSync(dir, {recursive: true});
 const deg = Math.PI / 180;
 const doc = structuredClone(asm);
 for (const c of spec.components) {
-  const {doc: part, bounds} = partDoc(c.shapes, kernel);
+  const {doc: part, bounds} = c.shapes.some(s => s.ops || s.solid) ? mechDoc(partDoc, c.shapes, kernel) : partDoc(c.shapes, kernel);
   const path = `${dir}/${c.id}.cad.json`;
   write(path, part);
   const def = {id: 'p-' + c.id, name: c.name, source: {kind: 'version', artifactId: path, versionId: 'v1', contentHash: cadContentHash(part)},
@@ -75,6 +76,14 @@ if (spec.hipPivot) for (const s of ['l', 'r']) {
   j.parent.offset.translation = [s === 'l' ? x : -x, y, z].map(v => literal(v * 1000));
   j.child.connector.offset.translation = structuredClone(j.parent.offset.translation);
 }
+// H2：肩とひじの軸を円板の中心へ移し、受けの形で決まる範囲に関節の範囲を合わせる（id は変えない）
+if (spec.mech) for (const [s, sx] of [['l', 1], ['r', -1]]) {
+  const set = (id, [x, y, z]) => { const j = doc.joints.find(x => x.id === id); j.parent.offset.translation = [sx * x, y, z].map(v => literal(Math.round(v * 1e4) / 10)); j.child.connector.offset.translation = structuredClone(j.parent.offset.translation); return j; };
+  const range = (j, r) => { j.limits = Object.entries(r).map(([of, [a, b]]) => ({of, min: (sx > 0 || of === 'angle3' || j.type === 'revolute' ? a : -b) * deg, max: (sx > 0 || of === 'angle3' || j.type === 'revolute' ? b : -a) * deg})); };
+  range(set('j-arm-' + s, spec.mech.pivot.shoulder), spec.mech.range.shoulder);
+  range(set('j-elbow-' + s, spec.mech.pivot.elbow), spec.mech.range.elbow);
+  range(doc.joints.find(x => x.id === 'j-hip-' + s), spec.mech.range.hip);
+}
 const pair = (a, b) => [a, b].sort().join('/');
 const removed = new Set(spec.removeAllow.map(([a, b]) => pair('c-' + a, 'c-' + b)));
 doc.interferenceAllowances = doc.interferenceAllowances.filter(x => !removed.has(pair(x.a[0], x.b[0])));
@@ -83,6 +92,9 @@ for (const x of spec.addAllow) {
   doc.interferenceAllowances.push({id: `allow-${A}-${B}`, a: ['c-' + A], b: ['c-' + B],
     region: x.pair ? {kind: 'pair'} : {kind: 'joint-sphere', joint: x.joint, radiusMm: x.radius * 1000}});
 }
+
+// H2：関節の合わせ目が重ならない形になったので、干渉の許容は 1 つも置かない
+if (spec.mech) delete doc.interferenceAllowances;
 
 // 形態：元の 21 の姿勢を残し、新しい関節の値を足す
 const value = (j, v) => Array.isArray(v) ? {angle: {literalRad: v[0] * deg}, angle2: {literalRad: v[1] * deg}} : {angle: {literalRad: v * deg}};
@@ -116,6 +128,13 @@ for (const form of doc.configurations) {
 const closure = new Map(doc.parts.map(p => { const d = read(p.source.artifactId); return [cadContentHash(d), d]; }));
 const solved = solveJoints(doc, parameterValues(doc), h => closure.get(h), () => undefined, () => true);
  
+// H2：飛ぶ形の腕。元の値（24, 16, 33）は上腕を胸の中へ 750 L 入れていた。胸の外に沿わせる値に直す
+if (spec.mech) for (const form of doc.configurations) if (form.name.startsWith('FM-01')) for (const s of ['l', 'r']) {
+  const m = s === 'l' ? 1 : -1, F = spec.mech.flight[form.name.includes('扇') ? 'fan' : 'plain'], [a, b, c] = F.arm;
+  form.values['j-arm-' + s] = {angle: {literalRad: m * a * deg}, angle2: {literalRad: m * b * deg}, angle3: {literalRad: c * deg}}; form.values['j-elbow-' + s] = {angle: {literalRad: F.elbow * deg}}; }
+// H2：翼を外套にする途中（25 %）で、前縁が背の板に 0.004 L 触れていた。傾きを 21.2° から 20° に直す
+if (spec.mech) for (const form of doc.configurations) if (/^SP-03.* 25%/.test(form.name)) for (const s of ['l', 'r']) form.values['j-wing-' + s].angle2 = {literalRad: (s === 'l' ? -20 : 20) * deg};
+if (spec.mech) for (const form of doc.configurations) if (/^SP-03.* 75%/.test(form.name)) for (const s of ['l', 'r']) form.values['j-wing-' + s].angle2 = {literalRad: (s === 'l' ? -18 : 18) * deg};   // 元の 21.2° では翼の前縁が背の板に触れる。18° で 25 mm 空く
 if (spec.integrated) await integrate(doc, spec.integrated);
 doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
 // 範囲の外の値があれば、どの姿勢のどの関節かを示して止める（assertCad はどこが外れたかを言わない）
@@ -129,7 +148,7 @@ for (const form of doc.configurations) for (const j of doc.joints) for (const l 
   const v = form.values[j.id]?.[l.of]; const x = v?.literalRad ?? v?.literalMm;
   if (x != null && (x < l.min - 1e-9 || x > l.max + 1e-9)) throw new Error(`${form.name}：${j.id}.${l.of} = ${x} が ${l.min}〜${l.max} の外`);
 }
-const path = `cad/r2/shiraha-r2-${option}.cad.json`;
+const path = `cad/r2/shiraha-r2-${request}.cad.json`;
 // 1 つの組立に置ける形態は 32 まで（cad-core の cadConfigurationLimits）。元の 21 形態と新しい姿勢 13 は入らないので、
 // 新しい姿勢は同じ部品・関節の組立 shiraha-r2-<案>-humanoid.cad.json に、飛ぶ形 FM-01 と人の形 FM-02 と一緒に置く
 const LIMIT = 32;
@@ -139,7 +158,7 @@ if (doc.configurations.length > LIMIT && spec.integrated) {
   const humanoid = {...doc, configurations: doc.configurations.filter(c => keep(c) || ids.has(c.id))};
   doc.configurations = doc.configurations.filter(c => !ids.has(c.id));
   assertCad(humanoid);
-  write(`cad/r2/shiraha-r2-${option}-humanoid.cad.json`, humanoid);
+  write(`cad/r2/shiraha-r2-${request}-humanoid.cad.json`, humanoid);
 }
 assertCad(doc);
 write(path, doc);
@@ -293,5 +312,5 @@ async function integrate(doc, I) {
     doc.configurations.push({id: P.id, name: P.name, values});
     report.push({id: P.id, pose: P.name, lowest: who, cogFromFeetCentreMm: cog, abd: {l: P.l.abd ?? 0, r: P.r.abd ?? 0}, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, toes, bodyDownMm: values['j-body'].u.literalMm});
   }
-  wf(`cad/r2/shiraha-r2-${option}.poses.json`, JSON.stringify(report, null, 1) + '\n');
+  wf(`cad/r2/shiraha-r2-${request}.poses.json`, JSON.stringify(report, null, 1) + '\n');
 }

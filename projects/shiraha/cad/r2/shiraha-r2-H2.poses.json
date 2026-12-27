@@ -1,0 +1,845 @@
+[
+ {
+  "id": "H-00",
+  "pose": "H-00 人型自然直立",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -52,
+   1008
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 0,
+  "hip": {
+   "l": 0,
+   "r": 0
+  },
+  "flex": {
+   "l": 0,
+   "r": 0
+  },
+  "ankle": {
+   "l": 0,
+   "r": 0
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": -0.5
+ },
+ {
+  "id": "H-01",
+  "pose": "H-01 軽い膝屈曲（膝 30°）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   3
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 3,
+  "hip": {
+   "l": -14.4,
+   "r": -14.4
+  },
+  "flex": {
+   "l": 30,
+   "r": 30
+  },
+  "ankle": {
+   "l": -18.6,
+   "r": -18.6
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 306.3
+ },
+ {
+  "id": "H-02",
+  "pose": "H-02 歩行開始（左で支え、右を振り出す）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   12,
+   -8
+  ],
+  "abd": {
+   "l": 5.3,
+   "r": 0
+  },
+  "lean": 4,
+  "hip": {
+   "l": -10.6,
+   "r": -38
+  },
+  "flex": {
+   "l": 18,
+   "r": 62
+  },
+  "ankle": {
+   "l": -11.4,
+   "r": -6
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 990
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.8,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 92.8
+ },
+ {
+  "id": "H-03",
+  "pose": "H-03 片脚支持（左で立ち、右の膝を上げる）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -1,
+   -4
+  ],
+  "abd": {
+   "l": 5.2,
+   "r": 0
+  },
+  "lean": 2,
+  "hip": {
+   "l": -4.7,
+   "r": -60
+  },
+  "flex": {
+   "l": 10,
+   "r": 90
+  },
+  "ankle": {
+   "l": -7.3,
+   "r": -12
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 3554
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.8,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 31.4
+ },
+ {
+  "id": "H-04",
+  "pose": "H-04 着地直前（両脚を前に、つま先を下げる）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   3778
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 3,
+  "hip": {
+   "l": -30,
+   "r": -30
+  },
+  "flex": {
+   "l": 25,
+   "r": 25
+  },
+  "ankle": {
+   "l": 17,
+   "r": 17
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 421.6
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 4.9,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 421.7
+    }
+   }
+  },
+  "bodyDownMm": 173.6
+ },
+ {
+  "id": "H-05",
+  "pose": "H-05 片脚初回接地（左、膝 75°）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -9,
+   8
+  ],
+  "abd": {
+   "l": 6.2,
+   "r": 6
+  },
+  "lean": 6,
+  "hip": {
+   "l": -41.6,
+   "r": -75
+  },
+  "flex": {
+   "l": 75,
+   "r": 105
+  },
+  "ankle": {
+   "l": -39.4,
+   "r": -1
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 2278
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.8,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.9,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 2614.6
+ },
+ {
+  "id": "H-06",
+  "pose": "H-06 両脚接地（膝 60°）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   10
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 5,
+  "hip": {
+   "l": -31.9,
+   "r": -31.9
+  },
+  "flex": {
+   "l": 60,
+   "r": 60
+  },
+  "ankle": {
+   "l": -33.1,
+   "r": -33.1
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 1578.7
+ },
+ {
+  "id": "H-07",
+  "pose": "H-07 最大衝撃吸収（膝 110°）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   -6
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 16,
+  "hip": {
+   "l": -72.6,
+   "r": -72.6
+  },
+  "flex": {
+   "l": 110,
+   "r": 110
+  },
+  "ankle": {
+   "l": -53.400000000000006,
+   "r": -53.400000000000006
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 5701.7
+ },
+ {
+  "id": "H-08",
+  "pose": "H-08 片膝着地（右の膝を地面に）",
+  "lowest": "c-shin-r",
+  "cogFromFeetCentreMm": [
+   -50,
+   -3496
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 15,
+  "hip": {
+   "l": -91.03,
+   "r": -17
+  },
+  "flex": {
+   "l": 126,
+   "r": 94
+  },
+  "ankle": {
+   "l": -49.97,
+   "r": 31.73
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": -0.5,
+     "gapMm": 248.1
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": -0.5,
+     "gapMm": 248.1
+    },
+    "rear-toe": {
+     "deg": -0.5,
+     "gapMm": 1737.1
+    }
+   }
+  },
+  "bodyDownMm": 7744.3
+ },
+ {
+  "id": "H-09",
+  "pose": "H-09 起立途中（膝 90°）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   -2
+  ],
+  "abd": {
+   "l": 0,
+   "r": 0
+  },
+  "lean": 12,
+  "hip": {
+   "l": -56.5,
+   "r": -56.5
+  },
+  "flex": {
+   "l": 90,
+   "r": 90
+  },
+  "ankle": {
+   "l": -45.5,
+   "r": -45.5
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 3767.4
+ },
+ {
+  "id": "H-10",
+  "pose": "H-10 守護者（脚を開いて構える）",
+  "lowest": "c-toe-1-l",
+  "cogFromFeetCentreMm": [
+   -50,
+   10
+  ],
+  "abd": {
+   "l": -10,
+   "r": -10
+  },
+  "lean": 0,
+  "hip": {
+   "l": -7.9,
+   "r": -7.9
+  },
+  "flex": {
+   "l": 25,
+   "r": 25
+  },
+  "ankle": {
+   "l": -17.1,
+   "r": -17.1
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.7,
+     "gapMm": 0
+    }
+   }
+  },
+  "bodyDownMm": 479.8
+ },
+ {
+  "id": "H-11",
+  "pose": "H-11 戦闘準備（左を前に踏み出す）",
+  "lowest": "c-toe-1-r",
+  "cogFromFeetCentreMm": [
+   90,
+   -2394
+  ],
+  "abd": {
+   "l": -6,
+   "r": -6
+  },
+  "lean": 8,
+  "hip": {
+   "l": -45,
+   "r": 12
+  },
+  "flex": {
+   "l": 55,
+   "r": 23.55
+  },
+  "ankle": {
+   "l": -18,
+   "r": -13.55
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.8,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.7,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 1,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 5.4,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 18.5,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 1148.8
+    }
+   }
+  },
+  "bodyDownMm": 1599.7
+ },
+ {
+  "id": "H-12",
+  "pose": "H-12 白鳥の騎士（左を前に、右を伸ばす）",
+  "lowest": "c-toe-1-r",
+  "cogFromFeetCentreMm": [
+   6,
+   -1136
+  ],
+  "abd": {
+   "l": -4,
+   "r": -4
+  },
+  "lean": 2,
+  "hip": {
+   "l": -32,
+   "r": 12
+  },
+  "flex": {
+   "l": 40,
+   "r": 23.32
+  },
+  "ankle": {
+   "l": -10,
+   "r": -12.32
+  },
+  "footAboveGroundMm": {
+   "l": 0,
+   "r": 0
+  },
+  "toes": {
+   "l": {
+    "toe-0": {
+     "deg": 0.8,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 0.8,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 0.8,
+     "gapMm": 0
+    }
+   },
+   "r": {
+    "toe-0": {
+     "deg": 5.2,
+     "gapMm": 0
+    },
+    "toe-1": {
+     "deg": 0,
+     "gapMm": 0
+    },
+    "toe-2": {
+     "deg": 12.5,
+     "gapMm": 0
+    },
+    "rear-toe": {
+     "deg": 35.5,
+     "gapMm": 913.6
+    }
+   }
+  },
+  "bodyDownMm": 907.2
+ }
+]

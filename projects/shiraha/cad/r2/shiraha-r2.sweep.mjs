@@ -66,7 +66,7 @@ const parts = assembly.components.map(component => {
   return {id: component.id, bodies, corners: corners(bounds(boxes))};
 });
 const pairKey = (a,b) => [a,b].sort().join('/');
-const regions = new Map(assembly.interferenceAllowances.map(r => [pairKey(r.a[0], r.b[0]), r.region]));
+const regions = new Map((assembly.interferenceAllowances ?? []).map(r => [pairKey(r.a[0], r.b[0]), r.region]));
 if (process.env.NOALLOW) regions.clear();   // 許容を全部外した全件検査
 for (const [k,v] of Object.entries(JSON.parse(process.env.OVERRIDE||'{}'))) { const [x,y]=k.split('|'); if (v) regions.set(pairKey(x,y), v); else regions.delete(pairKey(x,y)); }
 const pairs = [];

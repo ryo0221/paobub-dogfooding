@@ -1,0 +1,38 @@
+{
+ "_": "質量の仮定。status: assumed = 仮定値（実物・試験の裏付けなし）、design = 形の CAD から決まる値。単位 m, kg, N",
+ "materials": {
+  "al": {"name": "Al-Li 合金（構造の外殻）", "rho": 2700, "yield": 4.5e8, "status": "assumed"},
+  "cfrp": {"name": "CFRP 積層（外装の板・翼）", "rho": 1600, "yield": 6.0e8, "status": "assumed"},
+  "ti": {"name": "Ti-6Al-4V（金の縁・爪・灰の骨）", "rho": 4430, "yield": 8.8e8, "status": "assumed"},
+  "steel": {"name": "高強度鋼 300M（軸・球・ピン）", "rho": 7830, "yield": 1.59e9, "status": "assumed"},
+  "sandwich": {"name": "CFRP 表皮 + 発泡芯（羽）", "rho": 1600, "core": 80, "yield": 6.0e8, "status": "assumed"}
+ },
+ "rules": [
+  {"part": ".", "body": "^(hip-shaft|shoulder-shaft|ankle-ball|ankle-neck)", "material": "steel", "wall": 0.09, "why": "球と首は中ぐり。肉厚 90 mm"},
+  {"part": ".", "body": "(-pin|-tenon$|^neck-tongue$|^rectrix-pin|^toe-pin|^elbow-ear$|^axle-)", "material": "steel", "wall": null, "why": "中実"},
+  {"part": ".", "body": "^(ankle-cup|knee-knuckle|knee-lug|link-core|link-cheek)", "material": "ti", "wall": 0.045, "why": "軸受を受ける所。肉厚 45 mm"},
+  {"part": "^(flight-feather|feather-|rectrix)", "body": ".", "material": "sandwich", "wall": 0.002, "why": "表皮 2 mm × 両面 + 芯"},
+  {"part": "^(wing|carpus|shoulder-covert)", "body": "^(yoke|socket|humerus|ulna|carp)", "material": "ti", "wall": 0.008},
+  {"part": "^(wing|carpus|shoulder-covert)", "body": ".", "material": "cfrp", "wall": 0.005},
+  {"part": "^toe|^rear-toe", "body": "claw", "material": "ti", "wall": 0.02},
+  {"part": "^(foot|toe|rear-toe)", "body": ".", "material": "ti", "wall": 0.02},
+  {"part": "^(thigh|shin)", "body": "^(thigh-(hi|ch|lo)|shin-(hi|ch|lo))", "material": "al", "wall": 0.020},
+  {"part": "^torso", "body": "^(lower-body-shell|chest-shell|tail-root-keel|pelvis$|hip-boss-?-?1$)", "material": "al", "wall": 0.014},
+  {"part": "^(upper|fore|hand|neck|tail)", "body": "^(upper-arm|shoulder-end|elbow-end|elbow-drum|forearm|cuff|palm|neck|outer-tube|inner-tube|tail-core|tail-rail|carved)", "material": "al", "wall": 0.008},
+  {"part": ".", "body": "(rim|gold|ring|seam|trim|inlay|gild|hub|socket|bridge|comb-back|cap)", "material": "ti", "wall": 0.004},
+  {"part": ".", "body": ".", "material": "cfrp", "wall": 0.008}
+ ],
+ "frame": {"ratio": 0.45, "status": "assumed", "why": "外殻（al・ti の肉）の質量に対する内部の骨・隔壁・締結の割合。航空機の胴体で外板が構造の 6〜7 割を占めることからの仮定"},
+ "actuators": {"torquePerKg": 800, "status": "assumed", "why": "油圧シリンダー（35 MPa）＋弁・配管を含む、関節トルク 1 N·m あたりの質量。重機の仮定値", "minKg": 60,
+  "joints": {"j-hip": {"at": "hip", "split": ["torso", "thigh"]}, "j-knee-flex": {"split": ["thigh", "shin"]}, "j-knee": {"split": ["thigh", "knee-link"]}, "j-foot": {"split": ["shin", "foot"]}, "j-arm": {"split": ["torso", "upper"]}, "j-elbow": {"split": ["upper", "fore"]}}},
+ "lumps": [
+  {"id": "主電源・発電", "part": "torso", "at": [0, 0.0, 21.2], "kg": 4500, "r": 0.7, "status": "assumed"},
+  {"id": "蓄電池・燃料", "part": "torso", "at": [0, -0.2, 19.6], "kg": 5000, "r": 0.6, "status": "assumed"},
+  {"id": "飛行の推進（背）", "part": "torso", "at": [0, 0.45, 22.6], "kg": 3000, "r": 0.6, "status": "assumed"},
+  {"id": "油圧源・作動油・冷却", "part": "torso", "at": [0, -0.6, 20.4], "kg": 2000, "r": 0.6, "status": "assumed"},
+  {"id": "制御・操縦室", "part": "torso", "at": [0, -0.9, 22.4], "kg": 1200, "r": 0.5, "status": "assumed"},
+  {"id": "頭の機器", "part": "neck3", "at": [0, 0.0, 26.5], "kg": 350, "r": 0.3, "status": "assumed"},
+  {"id": "翼の駆動（左）", "part": "wing-l", "at": [2.05, 1.05, 24.0], "kg": 900, "r": 0.3, "status": "assumed"},
+  {"id": "翼の駆動（右）", "part": "wing-r", "at": [-2.05, 1.05, 24.0], "kg": 900, "r": 0.3, "status": "assumed"}
+ ]
+}
