@@ -53,7 +53,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/torso.cad.json",
     "versionId": "v1",
-    "contentHash": "b9af12b7c0d484d4721a1ce816f82d985f819e3f5f76ceedebedc170bf00da9c"
+    "contentHash": "014689316395be1f0b7b4c8856283e14006bb0a26499ffb3555095ddfd4612db"
    },
    "hint": {
     "boundsMm": [
@@ -125,7 +125,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/neck3.cad.json",
     "versionId": "v1",
-    "contentHash": "6db078ffc4183d8b5b909bee028f63cf22cb03c0ca0fb9f5c3181ea0a669e540"
+    "contentHash": "e3135b872cd50320e3287a3a63fe5abda7c87e953d9416a418dd445ec43c7e07"
    },
    "hint": {
     "boundsMm": [
@@ -221,7 +221,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/tail-comb.cad.json",
     "versionId": "v1",
-    "contentHash": "9ec72f516cfdbb5488f4d63431f736ed89da8483b5c93f75ed6ad65c033360ff"
+    "contentHash": "73cbde2008ea870a067e18660f9f9eff3fd95d8baffd81ed32fd396320124ee0"
    },
    "hint": {
     "boundsMm": [
@@ -293,7 +293,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-1-l.cad.json",
     "versionId": "v1",
-    "contentHash": "a7d85cd87581010fcc83450cbb2d82d87708dd174b1d5878496a57b8bb989cfd"
+    "contentHash": "b6389ca5335fd2969dbaf0c2e234980b49a3ee225e9db777955f90dd9a5f1d3f"
    },
    "hint": {
     "boundsMm": [
@@ -341,7 +341,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-2-l.cad.json",
     "versionId": "v1",
-    "contentHash": "20235bc170a4741b3e2fbef929bbbfba79d63d59d5d629e67d078e46fc3ccdec"
+    "contentHash": "ed929098ff10d3276ff9b452dc9fe2de88bb0e1c4353534ef85268651a5da0c1"
    },
    "hint": {
     "boundsMm": [
@@ -389,7 +389,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-3-l.cad.json",
     "versionId": "v1",
-    "contentHash": "d26ace1c792d0d1d7cd319bc93ab6ad274777bff3adc22c6ee1c042fcb31aea6"
+    "contentHash": "d7b94d069ed39af6096929f7ff764bcb4b4d4ea266666003e227474bd73b1b3c"
    },
    "hint": {
     "boundsMm": [
@@ -437,7 +437,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-4-l.cad.json",
     "versionId": "v1",
-    "contentHash": "8700ac8625090711578461f13b498a0d29ccd15c95268db19748f42f1c90cf97"
+    "contentHash": "d804ce94a00e9d31597caaf258f7c1bc61e8db6fb7abd567ff42439a908ada93"
    },
    "hint": {
     "boundsMm": [
@@ -485,7 +485,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-5-l.cad.json",
     "versionId": "v1",
-    "contentHash": "5afaa3eab33bd95f6426b5a3adf4bd02660e23f832c3f6efd3592a3c9a168946"
+    "contentHash": "49db8d584281c49630d709460dac91c6680bfff0b7bba9770bc41407234d109a"
    },
    "hint": {
     "boundsMm": [
@@ -533,7 +533,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-6-l.cad.json",
     "versionId": "v1",
-    "contentHash": "b441c71f6e1cb0768604a65ad36bd877536dd014b7e45e0eeea3ae889f7dec0a"
+    "contentHash": "5f1879c8342d87abddcc14b3c10eb5b74393acf739a9e32aa73b29aba560ee66"
    },
    "hint": {
     "boundsMm": [
@@ -581,7 +581,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-7-l.cad.json",
     "versionId": "v1",
-    "contentHash": "f39599948983c7733cfa0e19ec65ca9245572ae08095200ba05684a028093913"
+    "contentHash": "d378450f736b37f66cb8d6449c8a00bc105e99153cedd0a57611e28055a72cef"
    },
    "hint": {
     "boundsMm": [
@@ -629,7 +629,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-8-l.cad.json",
     "versionId": "v1",
-    "contentHash": "f9ac17499124cd84ec5336c952c95e720c81dc740f2408730e4662cd6d8f3617"
+    "contentHash": "9d5dcdb1362284609a7920e06cef95f6566a6522d3c09e1d00a30b6cf62a9018"
    },
    "hint": {
     "boundsMm": [
@@ -677,7 +677,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-9-l.cad.json",
     "versionId": "v1",
-    "contentHash": "b342042369bcb0d58d5e67ee364e1525da87d2bf93b4c064875bcc1c2396beaf"
+    "contentHash": "2e0b348e89ceee640f0dfa1624825399bfb8360212a5c8f772874338dc7f8fb2"
    },
    "hint": {
     "boundsMm": [
@@ -749,7 +749,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-10-l.cad.json",
     "versionId": "v1",
-    "contentHash": "5fa271b20d935cc3668294230e572de1c486f8efb8ae7ca194d3b1417036f98b"
+    "contentHash": "3faf15d4fe21573940494fba4c5ea8c9f93d4ede99efd8cd5e79fbb510beb2dc"
    },
    "hint": {
     "boundsMm": [
@@ -821,7 +821,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-11-l.cad.json",
     "versionId": "v1",
-    "contentHash": "bd2213e9a4aef4913a323cbbdea4e340d5b2eb517472dc85e38ca63ad21670a6"
+    "contentHash": "30daf6479cc799b66f7cc8de26b9a67824ff0207ab8d286c9ea9b957294a56a1"
    },
    "hint": {
     "boundsMm": [
@@ -893,7 +893,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-12-l.cad.json",
     "versionId": "v1",
-    "contentHash": "b7c8fb697f5df9a87d5f81cf2c742eb578e3f13a5b72b751f40803006213be56"
+    "contentHash": "480e5855a505333b312c9fac95b763757e8e21ee1c95711ab17a2d72c7c96783"
    },
    "hint": {
     "boundsMm": [
@@ -941,7 +941,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-13-l.cad.json",
     "versionId": "v1",
-    "contentHash": "b5c8c6da0b15ee97216c57b177d88b9c8c3ed7773993f6382d4431c49f155a37"
+    "contentHash": "861c7c355b59fa7f245fe797c0a6d923f2f31d62a3fb851095ff95dd00748dee"
    },
    "hint": {
     "boundsMm": [
@@ -989,7 +989,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-14-l.cad.json",
     "versionId": "v1",
-    "contentHash": "af5e9150dd4442bfb501a95f5e5c0b1fed9cd2320ed7cc7cb8eb0b8451d825cd"
+    "contentHash": "0d03fc36a327806a1b36f1a155fbf66c7af2ff8c28e12a983d8ac50ca63795c7"
    },
    "hint": {
     "boundsMm": [
@@ -1037,7 +1037,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-15-l.cad.json",
     "versionId": "v1",
-    "contentHash": "8f232068104e19a1c265f1a659ae4068a7eeea5e0b6b32ce007d543129c493b2"
+    "contentHash": "e97ec703821d333d959f0687c3027d8848be45d34cc3f74958aefb320d808097"
    },
    "hint": {
     "boundsMm": [
@@ -1085,7 +1085,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-16-l.cad.json",
     "versionId": "v1",
-    "contentHash": "c9c7dcae221d9fbcc3782e140a75c0bb41ecb2b6913981d5f149710847aac6a0"
+    "contentHash": "d070b768918db78a4c3d84b1f4d9e0148c0b57e270fbc92342a6e5bade74c246"
    },
    "hint": {
     "boundsMm": [
@@ -1157,7 +1157,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-17-l.cad.json",
     "versionId": "v1",
-    "contentHash": "fb6d788bc9dacf59f2d5682d8641678b1a72f93ab12e6fcae989eed2c0c4d390"
+    "contentHash": "6e16e891751c9327a16b837e86bff8ac09e2f6e25e132767acacc36f7ca22a9b"
    },
    "hint": {
     "boundsMm": [
@@ -1229,7 +1229,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-18-l.cad.json",
     "versionId": "v1",
-    "contentHash": "8ba1c69cc721e1e41a1b98354bfc9d69b73d40f83b478da2e94ef0cb6dcafe56"
+    "contentHash": "29b8a625ade45936aa499f4a9abb4dd946f91f8eb2d30213b3616974a6bbce49"
    },
    "hint": {
     "boundsMm": [
@@ -1301,7 +1301,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-19-l.cad.json",
     "versionId": "v1",
-    "contentHash": "d4eecfca709b048f7d50b0f503084aa889e17ee72550672504392faa777d6cc8"
+    "contentHash": "38334e6bafba713bd47e15a2a40c465f38d72706d603681234f384324e28c885"
    },
    "hint": {
     "boundsMm": [
@@ -1373,7 +1373,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-20-l.cad.json",
     "versionId": "v1",
-    "contentHash": "a43f53f8fe841a16e48bb9545240aca65de5d4fdb2cca4e2a40e314a63618fe6"
+    "contentHash": "3c40a28996aa4b1a01be37bab242af038fa3b137d4e27cdcdc05cee318cfe8c4"
    },
    "hint": {
     "boundsMm": [
@@ -1445,7 +1445,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-21-l.cad.json",
     "versionId": "v1",
-    "contentHash": "fcdc44963da9191eee229fedd2be4617103b1bc72d1546efbb81664a38455be4"
+    "contentHash": "6c36c83a34a951488ede0f4b1e54eefcae3836782cd0495f2a61aafb7fa0d704"
    },
    "hint": {
     "boundsMm": [
@@ -1517,7 +1517,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-22-l.cad.json",
     "versionId": "v1",
-    "contentHash": "267e42423f23a7ffa3e318b021586ee2f0c320ab5b0861ec48fec7978ec6edd3"
+    "contentHash": "3cfb202ec639ffaad4b2601855a76cc131189e8ac1e23f3049104f4d6b76f6d4"
    },
    "hint": {
     "boundsMm": [
@@ -1709,7 +1709,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/upper-l.cad.json",
     "versionId": "v1",
-    "contentHash": "8a843aa4a137a477733327052ac457f1b8932feaf5bed446443e080161e14ec7"
+    "contentHash": "6adfc2f1215d45c8f6cc3bc0abba792899156d92fc2499cfc7d1de4338170a47"
    },
    "hint": {
     "boundsMm": [
@@ -1733,7 +1733,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/fore-l.cad.json",
     "versionId": "v1",
-    "contentHash": "162ef9f008ba349773e1f269e9d2980a9ec6d66e185f366f639f6045614c5063"
+    "contentHash": "604a894ee6e59f7808da3eaa2a93a56ff1f1717886ff262f9048627f5daa7721"
    },
    "hint": {
     "boundsMm": [
@@ -1757,7 +1757,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-l.cad.json",
     "versionId": "v1",
-    "contentHash": "3968edb8a43bfdf8ee79e5fe620bbf2bdaf0a8e759671cd06672421722a73d10"
+    "contentHash": "455a6c17f1b6cd42ee6e11989575b4c440a5931b6d5a8bdf74a8cac5926a5cfa"
    },
    "hint": {
     "boundsMm": [
@@ -1781,7 +1781,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/shin-l.cad.json",
     "versionId": "v1",
-    "contentHash": "316aa0bacb1a0fa2b861487cd2575c7b54642b7122a5d2435c4effe69bc430ad"
+    "contentHash": "c716cd36ca0a58bc216d329d038bdb7f42d7bf7613d6db1968c191ec6d43a2bd"
    },
    "hint": {
     "boundsMm": [
@@ -1829,7 +1829,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/hand-l.cad.json",
     "versionId": "v1",
-    "contentHash": "158a7603f74e748e1404b2109a84f26bfd0d525ee603fef1512ea1b4c32f1ae5"
+    "contentHash": "96ecc14f09682a6c21967bbf5edd932e4041f7d8ffc4e1ad1e8673c648091b7e"
    },
    "hint": {
     "boundsMm": [
@@ -1853,7 +1853,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/foot-l.cad.json",
     "versionId": "v1",
-    "contentHash": "cd0c153906887534beb11be756c868a71c7b5f90eddaf3d5c1f5fded2fa11c96"
+    "contentHash": "d1f0ef8e4ad02d37df95e0b4f14a5432fe010a8e67ac8a44a7baa6cafd9d9fbd"
    },
    "hint": {
     "boundsMm": [
@@ -1877,7 +1877,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-0-l.cad.json",
     "versionId": "v1",
-    "contentHash": "9ec5b99b9adca34546daae2bad1e7b134133d9985925169d30d2e82bf03893fe"
+    "contentHash": "c0f9df6126dd7bfdbc5dcdaedae409e0cb3620bdabac522a55286cbe19e922ae"
    },
    "hint": {
     "boundsMm": [
@@ -1901,7 +1901,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-1-l.cad.json",
     "versionId": "v1",
-    "contentHash": "106e404c83523100cbdd660de8e4b0d0f87df25066e9e7e5f7e98cfeff592274"
+    "contentHash": "c9d77e8ed1439755f41f6bd1c6fd1a23ad67da34dbab5396e98da80d93dbe35e"
    },
    "hint": {
     "boundsMm": [
@@ -1925,7 +1925,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-2-l.cad.json",
     "versionId": "v1",
-    "contentHash": "87b664afc745e468ec0ca7153e3ae89e23ca5bb5a9ab08b12dd55be40af1119f"
+    "contentHash": "884eb5d4dee31f8b66c7025fc5ea89bf471eeaed0883cf6f1dee6515bbd53c7b"
    },
    "hint": {
     "boundsMm": [
@@ -1949,7 +1949,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/rear-toe-l.cad.json",
     "versionId": "v1",
-    "contentHash": "68b6e0e7e61b9cb26cf6d919ff2e81af72d66b4ff70f5aae0699be1e18aeb6bf"
+    "contentHash": "c61d8e3c31502371407cbeaeb84911b376abb4e96f1044b10b9b702778b574c0"
    },
    "hint": {
     "boundsMm": [
@@ -2021,7 +2021,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-1-r.cad.json",
     "versionId": "v1",
-    "contentHash": "a18a50b1fa1bdbec24fd2861623e14c8685ee7cd66ae34207f2a25bd52eecb6f"
+    "contentHash": "bc2eae5d961f61eb0e92c17643a0df2ee9da99f0952cc27ae67aaf4815139cec"
    },
    "hint": {
     "boundsMm": [
@@ -2069,7 +2069,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-2-r.cad.json",
     "versionId": "v1",
-    "contentHash": "6db74a27367ae4458b4abb33e327ae533856a63e72bfd4b3531ca950892e40ac"
+    "contentHash": "a266c0156dfba4f43b3b71c773934caaeac24a24cd33f921c6fd0d9f3f65c0be"
    },
    "hint": {
     "boundsMm": [
@@ -2117,7 +2117,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-3-r.cad.json",
     "versionId": "v1",
-    "contentHash": "0e3dbab765e7ead5802074a2f746a1306b0baa789a24c8df8545c499efe9c582"
+    "contentHash": "aa48eeb8cde5d42dbc2acd5c4b0b7668349d90eb4bba34e2e7321d6ebf2c0b51"
    },
    "hint": {
     "boundsMm": [
@@ -2165,7 +2165,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-4-r.cad.json",
     "versionId": "v1",
-    "contentHash": "5bc0ae03e56c2dbc9ed8e1667b53d4371225a4e354b53d7519ac9e779d8ef792"
+    "contentHash": "a875b8e92d0254e23d0dc2fc691bd39303c7fca40ac50238a30ad92363fc42e2"
    },
    "hint": {
     "boundsMm": [
@@ -2213,7 +2213,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-5-r.cad.json",
     "versionId": "v1",
-    "contentHash": "829bfbb0896b8ff46de3e70bc84bc23e55a9b7cd59be4180a8a6b6f5a5385d1f"
+    "contentHash": "b8210da02df6a992c3ed0fa11af73c7b8c1a1b8677fd6d0e4b1adffb141c1dea"
    },
    "hint": {
     "boundsMm": [
@@ -2261,7 +2261,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-6-r.cad.json",
     "versionId": "v1",
-    "contentHash": "cc484a56477b1bae918688b012a2740852fb1c10a4cd1ec76ea7f375969849ff"
+    "contentHash": "54870f2a8efefc7741ce08a1a9868e2c176a16a06a04627d83bb6ba9d2cb00a3"
    },
    "hint": {
     "boundsMm": [
@@ -2309,7 +2309,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-7-r.cad.json",
     "versionId": "v1",
-    "contentHash": "f23676786866f915d116babe992fe1ebedb8795655002b80417ee2211278e583"
+    "contentHash": "f316d58eb432e24269d6d1ac1de2c810116e2e7136db4a89ff1586cc349105a2"
    },
    "hint": {
     "boundsMm": [
@@ -2357,7 +2357,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-8-r.cad.json",
     "versionId": "v1",
-    "contentHash": "06ca2326929fca845c2d7b572de7bd855a220f9f6cd49067413a3707cac34620"
+    "contentHash": "089dd47990d5475ef127f3c15749e02ca80583250030b3ec7cb10189a91052c6"
    },
    "hint": {
     "boundsMm": [
@@ -2405,7 +2405,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-9-r.cad.json",
     "versionId": "v1",
-    "contentHash": "b79ec5e97341f9fd9dbadd7655e93bcb561e7f0e0105e931473360627fa53db9"
+    "contentHash": "f691b06011c2534b740f726eb7f6da6c96d771289ef40e6911486211a1b85729"
    },
    "hint": {
     "boundsMm": [
@@ -2477,7 +2477,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-10-r.cad.json",
     "versionId": "v1",
-    "contentHash": "c012dc1a10b9427154a2c4b2ed57c34fa2935afa767c9ea6b0fea794547554b8"
+    "contentHash": "7615c4661685dfe50c793dd98f729d58a657c223de7deba645030cbfe0c6b7b0"
    },
    "hint": {
     "boundsMm": [
@@ -2549,7 +2549,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-11-r.cad.json",
     "versionId": "v1",
-    "contentHash": "a29c03bceb4d4e9cb233ac139ff5e1618d37e9c138dd5a588506605cf68bf663"
+    "contentHash": "6b27bf4b8a907d23085f6bf14fb8fd9155c298184f82892a9f50a87847ac7715"
    },
    "hint": {
     "boundsMm": [
@@ -2621,7 +2621,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-12-r.cad.json",
     "versionId": "v1",
-    "contentHash": "fad2d4bf9d4771c9e7149dae53d7fa46f8d5c73bbd0e76a8a483f1c6d8197df7"
+    "contentHash": "64371e2da97429345c2e1030f53f5dcc7e2640762a6f0fbc8e95383eba323b35"
    },
    "hint": {
     "boundsMm": [
@@ -2669,7 +2669,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-13-r.cad.json",
     "versionId": "v1",
-    "contentHash": "9900308bce031218cf4cb6db7785fab94670c8df8cc8d1bab9ce2b0a9fa0d731"
+    "contentHash": "9f1b1a763cb54794014c6bfb0be076029f2773d76735f52ade4b62747c894464"
    },
    "hint": {
     "boundsMm": [
@@ -2717,7 +2717,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-14-r.cad.json",
     "versionId": "v1",
-    "contentHash": "3f5866c7f9921c1f7e269dd383d711d380ace5c281e1dd55d94d122ef8a82e96"
+    "contentHash": "18315c1b1d5929d14835425201c50be3f8b11fcff535632db58ee4e85584e824"
    },
    "hint": {
     "boundsMm": [
@@ -2765,7 +2765,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-15-r.cad.json",
     "versionId": "v1",
-    "contentHash": "cc24d4c573a2b0a74b914a03542d6ae14f6b6bc0184f440efded4657ef44a966"
+    "contentHash": "fe4fc0e478f82bcd9d40aa0acc8607f3ee8f6cb20850146a8149bb3fe6e80d6a"
    },
    "hint": {
     "boundsMm": [
@@ -2813,7 +2813,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-16-r.cad.json",
     "versionId": "v1",
-    "contentHash": "5e747724bc1e0591e3e300ef3d29635e51273cd7cdbf2c2145ac3d62a39fd227"
+    "contentHash": "91d524b9e7f5a7ccaf51d871810dbf2649e603b52022f42548589905cfd060aa"
    },
    "hint": {
     "boundsMm": [
@@ -2885,7 +2885,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-17-r.cad.json",
     "versionId": "v1",
-    "contentHash": "df9f9382227af14355e2283e9014964c879e01fd1514d26e9352e41898667160"
+    "contentHash": "0099310ba054642a951b5cc5cfe76257e6caf27bcdc9a57d20f9c6d51e5daca2"
    },
    "hint": {
     "boundsMm": [
@@ -2957,7 +2957,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-18-r.cad.json",
     "versionId": "v1",
-    "contentHash": "f98a530029216237f30e07137a66235a419b94a236a1209b297fe4a05f75d8ac"
+    "contentHash": "7508759d160c000b6adf63ed843386cafb18c8237df68234ed62df4147dc2d52"
    },
    "hint": {
     "boundsMm": [
@@ -3029,7 +3029,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-19-r.cad.json",
     "versionId": "v1",
-    "contentHash": "0ea0018dc9ae1e675d746bc57b3d92da5a9792f8bff6ffba563b875929834c07"
+    "contentHash": "4df94e6eb912699a8b3166fc2758ec4f5fd0ca7cb062cfd24ad8d12e3980f703"
    },
    "hint": {
     "boundsMm": [
@@ -3101,7 +3101,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-20-r.cad.json",
     "versionId": "v1",
-    "contentHash": "a38aa11a48880027f06ad29a2a6326a12936a06b348ecf43c795605eb52a64a4"
+    "contentHash": "e37078a62f1d45c592ab213981cd9cf9119ce8ac33b66cd9839e00607d763dcb"
    },
    "hint": {
     "boundsMm": [
@@ -3173,7 +3173,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-21-r.cad.json",
     "versionId": "v1",
-    "contentHash": "6ebffeca617abd308e9e9a87cc8f074574861e80797ae61a3b656f1ec98b66b6"
+    "contentHash": "f73350b57a9f0eefc4b71ed8413e158e56562d2f691eef5dd532d352f06d5698"
    },
    "hint": {
     "boundsMm": [
@@ -3245,7 +3245,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/flight-feather-22-r.cad.json",
     "versionId": "v1",
-    "contentHash": "3526da88b7e4ec978dc3faafe362a3464777d0951834f71daa7355e037697f5f"
+    "contentHash": "7af22adefc894507e49c795e944cf657ed4bbc7c847abe7e23180b9d20cdd29f"
    },
    "hint": {
     "boundsMm": [
@@ -3437,7 +3437,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/upper-r.cad.json",
     "versionId": "v1",
-    "contentHash": "1c6b792c6e37135c982b83e36e3b6ba967644e51e010ee53aa20490c4aacc166"
+    "contentHash": "a635ff105da4d1ee55f3ba2c174ffc76e1776edf495be5f45c625add4112563f"
    },
    "hint": {
     "boundsMm": [
@@ -3461,7 +3461,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/fore-r.cad.json",
     "versionId": "v1",
-    "contentHash": "57680662b00e24ab77d915424e3ae791548ff7c79380a7869fff0e736a3694ae"
+    "contentHash": "014434422ed1ec278406a2b9ae84b4443f8d83fb8afa854055121122ea162348"
    },
    "hint": {
     "boundsMm": [
@@ -3485,7 +3485,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-r.cad.json",
     "versionId": "v1",
-    "contentHash": "c0da0bb41c6641c5e908ff9e0b41e2223788c8124a27e9bdcae5f339ca60ea76"
+    "contentHash": "d39a093ee9e785d1e4a6b54ac6efa7acd440b7c3a13ab345193bd6dc6ac24dc0"
    },
    "hint": {
     "boundsMm": [
@@ -3509,7 +3509,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/shin-r.cad.json",
     "versionId": "v1",
-    "contentHash": "0dd798a0112f28e3d27fd2149abe58de8e864138d0864f0447ccc97cc5af0411"
+    "contentHash": "b3ea1f4c927d7fedb79339721b46fd1a061754decb5cb5b9debb31bb03facb01"
    },
    "hint": {
     "boundsMm": [
@@ -3557,7 +3557,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/hand-r.cad.json",
     "versionId": "v1",
-    "contentHash": "0b62d006f936e470e79470b21b2a964b437a68831156bcac4564d5796d63dbc0"
+    "contentHash": "1553ea1da8bb687cc8f84e7e5ed65d0b95b11d44e9b3e5d2b70e7723e54270c3"
    },
    "hint": {
     "boundsMm": [
@@ -3581,7 +3581,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/foot-r.cad.json",
     "versionId": "v1",
-    "contentHash": "5308f580927880b4275c6c750fc5dd17094f15fbd28904f3013a666405bf9148"
+    "contentHash": "22db44390697bb24cc49a5da17acc4437b051f4b0e7ad7c34e4e54a2f16141bb"
    },
    "hint": {
     "boundsMm": [
@@ -3605,7 +3605,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-0-r.cad.json",
     "versionId": "v1",
-    "contentHash": "26f6975254eea3aea5742f3248bb25d9e2293961fac398f56cc60ea9995d6cad"
+    "contentHash": "1279d8c517b525a80830bbea28d58d5a69adedf70eea1a8055748b17c3f56f94"
    },
    "hint": {
     "boundsMm": [
@@ -3629,7 +3629,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-1-r.cad.json",
     "versionId": "v1",
-    "contentHash": "5f52bb73ff0390d92e0cf70f48df0d08cac7c382252ec2cf9e6fb6574d492ca1"
+    "contentHash": "dc46eccdc56cea03357d2f39c4fe675bd1c630030c3537eac7e93fefd5095f14"
    },
    "hint": {
     "boundsMm": [
@@ -3653,7 +3653,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-2-r.cad.json",
     "versionId": "v1",
-    "contentHash": "80aa54ddc35eee5f5003dccfc67eeb44bbff2694acd0ea52c66559285e7aff1d"
+    "contentHash": "3b2a5047b28cf0cfdd71cb73794eed9c8061fb908b4bc7f6e03fd60c124c9580"
    },
    "hint": {
     "boundsMm": [
@@ -3677,7 +3677,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/rear-toe-r.cad.json",
     "versionId": "v1",
-    "contentHash": "157ddf88b1d3f6b0b557c323f9d8c061133c6accad027721a7196f1dd1ddb194"
+    "contentHash": "066f2dd27b2432f1ee3eb03f917c3b9d88650dc4859d16f6e98339588cec2023"
    },
    "hint": {
     "boundsMm": [
@@ -3701,7 +3701,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/knee-link-l.cad.json",
     "versionId": "v1",
-    "contentHash": "865aeda30baa27965e6facf1204a274cc101034817d961743996c2c32d411e4e"
+    "contentHash": "1b58bf77b2a649fb681b51c951f8eaaf8dd0f31855035b98ad631e1191390ff2"
    },
    "hint": {
     "boundsMm": [
@@ -3725,7 +3725,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/knee-link-r.cad.json",
     "versionId": "v1",
-    "contentHash": "aee1b91d05603023d27116b8a0b1e5c4cf61fc2ff98716e27839eca89616a44f"
+    "contentHash": "8467d715fbcc2957ee7eb5c678152f2f3d39b5ae0c8b705631a2db4a456f30fc"
    },
    "hint": {
     "boundsMm": [
@@ -22519,7 +22519,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 92.8
+      "literalMm": 90.8
      },
      "v": {
       "literalMm": 0
@@ -22590,7 +22590,7 @@
       "literalRad": 0
      },
      "angle2": {
-      "literalRad": 0.09250245035569947
+      "literalRad": 0.09075712110370514
      },
      "angle3": {
       "literalRad": -0.18500490071139894
@@ -22659,27 +22659,27 @@
       "literalRad": -0.19896753472735357
      },
      "angle2": {
-      "literalRad": -0.09250245035569947
+      "literalRad": -0.09075712110370514
      }
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.012768259530275897
+      "literalRad": 0.012749084770427327
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0.000007456851052220902
+      "literalRad": -0.000002130528872064354
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.013046293548080169
+      "literalRad": 0.013027118788231599
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.01433100245793439
+      "literalRad": 0.014244716038615823
      }
     },
     "j-hand-r": {
@@ -25815,7 +25815,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 1578.7
+      "literalMm": 1579.5
      },
      "v": {
       "literalMm": 0
@@ -25889,7 +25889,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.5567600313861911
+      "literalRad": -0.5550147021341968
      }
     },
     "j-knee-l": {
@@ -25932,7 +25932,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.5567600313861911
+      "literalRad": -0.5550147021341968
      }
     },
     "j-knee-r": {
@@ -25952,7 +25952,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.5777039824101231
+      "literalRad": -0.5794493116621174
      },
      "angle2": {
       "literalRad": 0
@@ -25960,22 +25960,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.012864133329518749
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0.000036218990825076673
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.012864133329518749
+      "literalRad": 0.01284495856967018
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.01299835664845874
+      "literalRad": 0.012969594508685886
      }
     },
     "j-hand-r": {
@@ -25985,7 +25985,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.5777039824101231
+      "literalRad": -0.5794493116621174
      },
      "angle2": {
       "literalRad": 0
@@ -25993,22 +25993,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.01282578380982161
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0.00005539375067364718
+      "literalRad": 0.00004580637074936193
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.01282578380982161
+      "literalRad": 0.01280660904997304
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.01299835664845874
+      "literalRad": 0.012969594508685886
      }
     },
     "j-shoulder-covert-l": {

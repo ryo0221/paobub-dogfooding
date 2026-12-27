@@ -1454,186 +1454,6 @@
    }
   },
   {
-   "id": "quill-s8",
-   "name": "quill 9",
-   "plane": {
-    "origin": [
-     {
-      "literalMm": 0
-     },
-     {
-      "literalMm": 0
-     },
-     {
-      "literalMm": 16740
-     }
-    ],
-    "orientation": [
-     0,
-     0,
-     0,
-     1
-    ]
-   },
-   "entities": [
-    {
-     "type": "point",
-     "id": "p0"
-    },
-    {
-     "type": "point",
-     "id": "p1"
-    },
-    {
-     "type": "point",
-     "id": "p2"
-    },
-    {
-     "type": "point",
-     "id": "p3"
-    },
-    {
-     "type": "point",
-     "id": "p4"
-    },
-    {
-     "type": "point",
-     "id": "p5"
-    },
-    {
-     "type": "point",
-     "id": "p6"
-    },
-    {
-     "type": "point",
-     "id": "p7"
-    },
-    {
-     "type": "point",
-     "id": "p8"
-    },
-    {
-     "type": "point",
-     "id": "p9"
-    },
-    {
-     "type": "point",
-     "id": "p10"
-    },
-    {
-     "type": "point",
-     "id": "p11"
-    },
-    {
-     "type": "point",
-     "id": "p12"
-    },
-    {
-     "type": "point",
-     "id": "p13"
-    },
-    {
-     "type": "point",
-     "id": "p14"
-    },
-    {
-     "type": "point",
-     "id": "p15"
-    },
-    {
-     "type": "spline",
-     "id": "e",
-     "poles": [
-      "p0",
-      "p1",
-      "p2",
-      "p3",
-      "p4",
-      "p5",
-      "p6",
-      "p7",
-      "p8",
-      "p9",
-      "p10",
-      "p11",
-      "p12",
-      "p13",
-      "p14",
-      "p15"
-     ],
-     "degree": 3,
-     "closed": true
-    }
-   ],
-   "constraints": [],
-   "solved": {
-    "p0": [
-     1346.3644768989257,
-     1536.0000000000002
-    ],
-    "p1": [
-     1345.2710462021491,
-     1547.780412371134
-    ],
-    "p2": [
-     1342.1572190234278,
-     1557.7583505154637
-    ],
-    "p3": [
-     1337.4970473238102,
-     1564.4461855670104
-    ],
-    "p4": [
-     1332.0000000000002,
-     1566.7769072164945
-    ],
-    "p5": [
-     1326.50295267619,
-     1564.4461855670102
-    ],
-    "p6": [
-     1321.8427809765724,
-     1557.758350515464
-    ],
-    "p7": [
-     1318.7289537978513,
-     1547.7804123711337
-    ],
-    "p8": [
-     1317.6355231010743,
-     1535.9999999999998
-    ],
-    "p9": [
-     1318.7289537978515,
-     1524.2195876288658
-    ],
-    "p10": [
-     1321.8427809765724,
-     1514.241649484536
-    ],
-    "p11": [
-     1326.5029526761903,
-     1507.5538144329896
-    ],
-    "p12": [
-     1332.0000000000002,
-     1505.2230927835053
-    ],
-    "p13": [
-     1337.49704732381,
-     1507.5538144329894
-    ],
-    "p14": [
-     1342.157219023428,
-     1514.2416494845359
-    ],
-    "p15": [
-     1345.271046202149,
-     1524.2195876288656
-    ]
-   }
-  },
-  {
    "id": "covert-row-1-s0",
    "name": "covert-row-1 1",
    "plane": {
@@ -4332,6 +4152,366 @@
      1621.1391868096578
     ]
    }
+  },
+  {
+   "id": "quill-cap-s0",
+   "name": "quill-cap 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 16690
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     1346.3644768989257,
+     1535.9999999999998
+    ],
+    "p1": [
+     1345.2710462021491,
+     1556.4179381443298
+    ],
+    "p2": [
+     1342.1572190234278,
+     1573.7282474226802
+    ],
+    "p3": [
+     1337.4970473238102,
+     1585.2890721649483
+    ],
+    "p4": [
+     1332.0000000000002,
+     1589.3554639175256
+    ],
+    "p5": [
+     1326.50295267619,
+     1585.289072164948
+    ],
+    "p6": [
+     1321.8427809765724,
+     1573.7282474226804
+    ],
+    "p7": [
+     1318.7289537978513,
+     1556.4179381443298
+    ],
+    "p8": [
+     1317.6355231010743,
+     1535.9999999999998
+    ],
+    "p9": [
+     1318.7289537978515,
+     1515.58206185567
+    ],
+    "p10": [
+     1321.8427809765724,
+     1498.2717525773194
+    ],
+    "p11": [
+     1326.5029526761903,
+     1486.7109278350515
+    ],
+    "p12": [
+     1332.0000000000002,
+     1482.6445360824741
+    ],
+    "p13": [
+     1337.49704732381,
+     1486.7109278350515
+    ],
+    "p14": [
+     1342.157219023428,
+     1498.2717525773194
+    ],
+    "p15": [
+     1345.271046202149,
+     1515.58206185567
+    ]
+   }
+  },
+  {
+   "id": "quill-cap-s1",
+   "name": "quill-cap 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 16740
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     1346.3644768989257,
+     1536.0000000000002
+    ],
+    "p1": [
+     1345.2710462021491,
+     1547.780412371134
+    ],
+    "p2": [
+     1342.1572190234278,
+     1557.7583505154637
+    ],
+    "p3": [
+     1337.4970473238102,
+     1564.4461855670104
+    ],
+    "p4": [
+     1332.0000000000002,
+     1566.7769072164945
+    ],
+    "p5": [
+     1326.50295267619,
+     1564.4461855670102
+    ],
+    "p6": [
+     1321.8427809765724,
+     1557.758350515464
+    ],
+    "p7": [
+     1318.7289537978513,
+     1547.7804123711337
+    ],
+    "p8": [
+     1317.6355231010743,
+     1535.9999999999998
+    ],
+    "p9": [
+     1318.7289537978515,
+     1524.2195876288658
+    ],
+    "p10": [
+     1321.8427809765724,
+     1514.241649484536
+    ],
+    "p11": [
+     1326.5029526761903,
+     1507.5538144329896
+    ],
+    "p12": [
+     1332.0000000000002,
+     1505.2230927835053
+    ],
+    "p13": [
+     1337.49704732381,
+     1507.5538144329894
+    ],
+    "p14": [
+     1342.157219023428,
+     1514.2416494845359
+    ],
+    "p15": [
+     1345.271046202149,
+     1524.2195876288656
+    ]
+   }
   }
  ],
  "features": [
@@ -4407,15 +4587,6 @@
      },
      {
       "sketchId": "quill-s7",
-      "region": {
-       "outer": [
-        "e"
-       ],
-       "holes": []
-      }
-     },
-     {
-      "sketchId": "quill-s8",
       "region": {
        "outer": [
         "e"
@@ -4596,6 +4767,35 @@
    }
   },
   {
+   "id": "quill-cap-loft",
+   "name": "quill-cap",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "quill-cap-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "quill-cap-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": true
+   }
+  },
+  {
    "id": "quill-t0",
    "inputFeatureIds": [],
    "type": "cylinder",
@@ -4633,6 +4833,369 @@
    "inputFeatureIds": [
     "quill-loft",
     "quill-t0"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "quill-bolt-0-t2",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 4
+    },
+    "height": {
+     "literalMm": 63
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1493.5
+     },
+     {
+      "literalMm": 16640
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-bolt-0-t2"
+  },
+  {
+   "id": "quill-bolt-0-t3",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 6
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1493.5
+     },
+     {
+      "literalMm": 16702
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-bolt-0-t3"
+  },
+  {
+   "id": "quill-bolt-0-b4",
+   "name": "quill-bolt-0-b4",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-bolt-0-t2",
+    "quill-bolt-0-t3"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "quill-bolt-1-t5",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 4
+    },
+    "height": {
+     "literalMm": 63
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1578.5
+     },
+     {
+      "literalMm": 16640
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-bolt-1-t5"
+  },
+  {
+   "id": "quill-bolt-1-t6",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 6
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1578.5
+     },
+     {
+      "literalMm": 16702
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-bolt-1-t6"
+  },
+  {
+   "id": "quill-bolt-1-b7",
+   "name": "quill-bolt-1-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-bolt-1-t5",
+    "quill-bolt-1-t6"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "quill-cap-t8",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 31
+    },
+    "height": {
+     "literalMm": 100
+    },
+    "origin": [
+     {
+      "literalMm": 1282
+     },
+     {
+      "literalMm": 1536
+     },
+     {
+      "literalMm": 16690
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "quill-cap-t8"
+  },
+  {
+   "id": "quill-cap-b9",
+   "name": "quill-cap-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-cap-loft",
+    "quill-cap-t8"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "quill-cap-t10",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 4.5
+    },
+    "height": {
+     "literalMm": 23
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1493.5
+     },
+     {
+      "literalMm": 16680
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-cap-t10"
+  },
+  {
+   "id": "quill-cap-b11",
+   "name": "quill-cap-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-cap-b9",
+    "quill-cap-t10"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "quill-cap-t12",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 7.5
+    },
+    "height": {
+     "literalMm": 58
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1493.5
+     },
+     {
+      "literalMm": 16702
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-cap-t12"
+  },
+  {
+   "id": "quill-cap-b13",
+   "name": "quill-cap-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-cap-b11",
+    "quill-cap-t12"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "quill-cap-t14",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 4.5
+    },
+    "height": {
+     "literalMm": 23
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1578.5
+     },
+     {
+      "literalMm": 16680
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-cap-t14"
+  },
+  {
+   "id": "quill-cap-b15",
+   "name": "quill-cap-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-cap-b13",
+    "quill-cap-t14"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "quill-cap-t16",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 7.5
+    },
+    "height": {
+     "literalMm": 58
+    },
+    "origin": [
+     {
+      "literalMm": 1332
+     },
+     {
+      "literalMm": 1578.5
+     },
+     {
+      "literalMm": 16702
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "quill-cap-t16"
+  },
+  {
+   "id": "quill-cap-b17",
+   "name": "quill-cap-b17",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "quill-cap-b15",
+    "quill-cap-t16"
    ],
    "args": {
     "mode": "cut"
@@ -4745,6 +5308,87 @@
      1
     ]
    }
+  },
+  {
+   "id": "quill-bolt-0-placement",
+   "name": "quill-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "quill-bolt-0-b4"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "quill-bolt-1-placement",
+   "name": "quill-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "quill-bolt-1-b7"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "quill-cap-placement",
+   "name": "quill-cap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "quill-cap-b17"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
   }
  ],
  "bodies": [
@@ -4789,6 +5433,39 @@
    "state": "active",
    "appearance": {
     "color": "#dedfdc",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "quill-bolt-0",
+   "name": "quill-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "quill-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "quill-bolt-1",
+   "name": "quill-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "quill-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "quill-cap",
+   "name": "quill-cap",
+   "kind": "solid",
+   "resultFeatureId": "quill-cap-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
     "opacity": 1
    }
   }

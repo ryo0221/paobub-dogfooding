@@ -67370,7 +67370,50 @@
    }
   },
   {
-   "id": "neck-pin-t2",
+   "id": "neck-t2",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 46
+    },
+    "height": {
+     "literalMm": 1011
+    },
+    "origin": [
+     {
+      "literalMm": -261
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 24500
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "neck-t2"
+  },
+  {
+   "id": "neck-b3",
+   "name": "neck-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "neck-b1",
+    "neck-t2"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "neck-pin-t4",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -67398,14 +67441,45 @@
      0.7071067811865475
     ]
    },
-   "name": "neck-pin-t2"
+   "name": "neck-pin-t4"
+  },
+  {
+   "id": "neck-pin-cap-t5",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 45
+    },
+    "height": {
+     "literalMm": 338
+    },
+    "origin": [
+     {
+      "literalMm": 262
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 24500
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "neck-pin-cap-t5"
   },
   {
    "id": "neck-placement",
    "name": "neck placement",
    "type": "transform",
    "inputFeatureIds": [
-    "neck-b1"
+    "neck-b3"
    ],
    "args": {
     "translation": [
@@ -68755,7 +68829,34 @@
    "name": "neck-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "neck-pin-t2"
+    "neck-pin-t4"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "neck-pin-cap-placement",
+   "name": "neck-pin-cap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "neck-pin-cap-t5"
    ],
    "args": {
     "translation": [
@@ -69334,6 +69435,17 @@
    "name": "neck-pin",
    "kind": "solid",
    "resultFeatureId": "neck-pin-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "neck-pin-cap",
+   "name": "neck-pin-cap",
+   "kind": "solid",
+   "resultFeatureId": "neck-pin-cap-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",

@@ -1880,7 +1880,93 @@
    }
   },
   {
-   "id": "j2-pin-t6",
+   "id": "link-cheek-out-t6",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 131
+    },
+    "height": {
+     "literalMm": 760
+    },
+    "origin": [
+     {
+      "literalMm": -840
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "link-cheek-out-t6"
+  },
+  {
+   "id": "link-cheek-out-b7",
+   "name": "link-cheek-out-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "link-cheek-out-extrude",
+    "link-cheek-out-t6"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "link-cheek-in-t8",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 131
+    },
+    "height": {
+     "literalMm": 760
+    },
+    "origin": [
+     {
+      "literalMm": -840
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "link-cheek-in-t8"
+  },
+  {
+   "id": "link-cheek-in-b9",
+   "name": "link-cheek-in-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "link-cheek-in-extrude",
+    "link-cheek-in-t8"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-pin-t10",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -1908,7 +1994,7 @@
      0.7071067811865475
     ]
    },
-   "name": "j2-pin-t6"
+   "name": "j2-pin-t10"
   },
   {
    "id": "link-core-placement",
@@ -1996,7 +2082,7 @@
    "name": "link-cheek-out placement",
    "type": "transform",
    "inputFeatureIds": [
-    "link-cheek-out-extrude"
+    "link-cheek-out-b7"
    ],
    "args": {
     "translation": [
@@ -2023,7 +2109,7 @@
    "name": "link-cheek-in placement",
    "type": "transform",
    "inputFeatureIds": [
-    "link-cheek-in-extrude"
+    "link-cheek-in-b9"
    ],
    "args": {
     "translation": [
@@ -2050,7 +2136,7 @@
    "name": "j2-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j2-pin-t6"
+    "j2-pin-t10"
    ],
    "args": {
     "translation": [

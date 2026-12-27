@@ -13,8 +13,8 @@
  "parameters": [],
  "profiles": [
   {
-   "id": "ankle-cup-t27-profile",
-   "name": "ankle-cup-t27",
+   "id": "ankle-cup-t39-profile",
+   "name": "ankle-cup-t39",
    "plane": {
     "origin": [
      {
@@ -38,7 +38,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "ankle-cup-t27-v0",
+      "id": "ankle-cup-t39-v0",
       "u": {
        "literalMm": 1068
       },
@@ -47,7 +47,7 @@
       }
      },
      {
-      "id": "ankle-cup-t27-v1",
+      "id": "ankle-cup-t39-v1",
       "u": {
        "literalMm": 1412
       },
@@ -56,7 +56,7 @@
       }
      },
      {
-      "id": "ankle-cup-t27-v2",
+      "id": "ankle-cup-t39-v2",
       "u": {
        "literalMm": 1557.6
       },
@@ -65,7 +65,135 @@
       }
      },
      {
-      "id": "ankle-cup-t27-v3",
+      "id": "ankle-cup-t39-v3",
+      "u": {
+       "literalMm": 922.4
+      },
+      "v": {
+       "literalMm": 2050
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t48-profile",
+   "name": "ankle-cheek-in-t48",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "ankle-cheek-in-t48-v0",
+      "u": {
+       "literalMm": 1068
+      },
+      "v": {
+       "literalMm": 1646
+      }
+     },
+     {
+      "id": "ankle-cheek-in-t48-v1",
+      "u": {
+       "literalMm": 1412
+      },
+      "v": {
+       "literalMm": 1646
+      }
+     },
+     {
+      "id": "ankle-cheek-in-t48-v2",
+      "u": {
+       "literalMm": 1557.6
+      },
+      "v": {
+       "literalMm": 2050
+      }
+     },
+     {
+      "id": "ankle-cheek-in-t48-v3",
+      "u": {
+       "literalMm": 922.4
+      },
+      "v": {
+       "literalMm": 2050
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t76-profile",
+   "name": "ankle-cheek-out-t76",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "ankle-cheek-out-t76-v0",
+      "u": {
+       "literalMm": 1068
+      },
+      "v": {
+       "literalMm": 1646
+      }
+     },
+     {
+      "id": "ankle-cheek-out-t76-v1",
+      "u": {
+       "literalMm": 1412
+      },
+      "v": {
+       "literalMm": 1646
+      }
+     },
+     {
+      "id": "ankle-cheek-out-t76-v2",
+      "u": {
+       "literalMm": 1557.6
+      },
+      "v": {
+       "literalMm": 2050
+      }
+     },
+     {
+      "id": "ankle-cheek-out-t76-v3",
       "u": {
        "literalMm": 922.4
       },
@@ -5587,8 +5715,8 @@
    }
   },
   {
-   "id": "foot-sole-t4-s0",
-   "name": "foot-sole-t4 1",
+   "id": "foot-sole-t6-s0",
+   "name": "foot-sole-t6 1",
    "plane": {
     "origin": [
      {
@@ -5767,8 +5895,8 @@
    }
   },
   {
-   "id": "foot-sole-t4-s1",
-   "name": "foot-sole-t4 2",
+   "id": "foot-sole-t6-s1",
+   "name": "foot-sole-t6 2",
    "plane": {
     "origin": [
      {
@@ -5947,8 +6075,8 @@
    }
   },
   {
-   "id": "foot-sole-t4-s2",
-   "name": "foot-sole-t4 3",
+   "id": "foot-sole-t6-s2",
+   "name": "foot-sole-t6 3",
    "plane": {
     "origin": [
      {
@@ -6127,8 +6255,8 @@
    }
   },
   {
-   "id": "foot-sole-t4-s3",
-   "name": "foot-sole-t4 4",
+   "id": "foot-sole-t6-s3",
+   "name": "foot-sole-t6 4",
    "plane": {
     "origin": [
      {
@@ -6307,8 +6435,8 @@
    }
   },
   {
-   "id": "foot-sole-t6-s0",
-   "name": "foot-sole-t6 1",
+   "id": "foot-sole-t10-s0",
+   "name": "foot-sole-t10 1",
    "plane": {
     "origin": [
      {
@@ -6487,8 +6615,8 @@
    }
   },
   {
-   "id": "foot-sole-t6-s1",
-   "name": "foot-sole-t6 2",
+   "id": "foot-sole-t10-s1",
+   "name": "foot-sole-t10 2",
    "plane": {
     "origin": [
      {
@@ -6667,8 +6795,8 @@
    }
   },
   {
-   "id": "foot-sole-t6-s2",
-   "name": "foot-sole-t6 3",
+   "id": "foot-sole-t10-s2",
+   "name": "foot-sole-t10 3",
    "plane": {
     "origin": [
      {
@@ -6847,8 +6975,8 @@
    }
   },
   {
-   "id": "foot-sole-t6-s3",
-   "name": "foot-sole-t6 4",
+   "id": "foot-sole-t10-s3",
+   "name": "foot-sole-t10 4",
    "plane": {
     "origin": [
      {
@@ -8287,8 +8415,8 @@
    }
   },
   {
-   "id": "foot-trim-t10-s0",
-   "name": "foot-trim-t10 1",
+   "id": "foot-trim-t22-s0",
+   "name": "foot-trim-t22 1",
    "plane": {
     "origin": [
      {
@@ -8467,8 +8595,8 @@
    }
   },
   {
-   "id": "foot-trim-t10-s1",
-   "name": "foot-trim-t10 2",
+   "id": "foot-trim-t22-s1",
+   "name": "foot-trim-t22 2",
    "plane": {
     "origin": [
      {
@@ -8647,8 +8775,8 @@
    }
   },
   {
-   "id": "foot-trim-t10-s2",
-   "name": "foot-trim-t10 3",
+   "id": "foot-trim-t22-s2",
+   "name": "foot-trim-t22 3",
    "plane": {
     "origin": [
      {
@@ -8827,8 +8955,8 @@
    }
   },
   {
-   "id": "foot-trim-t10-s3",
-   "name": "foot-trim-t10 4",
+   "id": "foot-trim-t22-s3",
+   "name": "foot-trim-t22 4",
    "plane": {
     "origin": [
      {
@@ -9007,8 +9135,8 @@
    }
   },
   {
-   "id": "foot-trim-t12-s0",
-   "name": "foot-trim-t12 1",
+   "id": "foot-trim-t24-s0",
+   "name": "foot-trim-t24 1",
    "plane": {
     "origin": [
      {
@@ -9187,8 +9315,8 @@
    }
   },
   {
-   "id": "foot-trim-t12-s1",
-   "name": "foot-trim-t12 2",
+   "id": "foot-trim-t24-s1",
+   "name": "foot-trim-t24 2",
    "plane": {
     "origin": [
      {
@@ -9367,8 +9495,8 @@
    }
   },
   {
-   "id": "foot-trim-t12-s2",
-   "name": "foot-trim-t12 3",
+   "id": "foot-trim-t24-s2",
+   "name": "foot-trim-t24 3",
    "plane": {
     "origin": [
      {
@@ -9547,8 +9675,8 @@
    }
   },
   {
-   "id": "foot-trim-t12-s3",
-   "name": "foot-trim-t12 4",
+   "id": "foot-trim-t24-s3",
+   "name": "foot-trim-t24 4",
    "plane": {
     "origin": [
      {
@@ -9727,8 +9855,8 @@
    }
   },
   {
-   "id": "foot-trim-t14-s0",
-   "name": "foot-trim-t14 1",
+   "id": "foot-trim-t26-s0",
+   "name": "foot-trim-t26 1",
    "plane": {
     "origin": [
      {
@@ -9907,8 +10035,8 @@
    }
   },
   {
-   "id": "foot-trim-t14-s1",
-   "name": "foot-trim-t14 2",
+   "id": "foot-trim-t26-s1",
+   "name": "foot-trim-t26 2",
    "plane": {
     "origin": [
      {
@@ -10087,8 +10215,8 @@
    }
   },
   {
-   "id": "foot-trim-t14-s2",
-   "name": "foot-trim-t14 3",
+   "id": "foot-trim-t26-s2",
+   "name": "foot-trim-t26 3",
    "plane": {
     "origin": [
      {
@@ -10267,8 +10395,8 @@
    }
   },
   {
-   "id": "foot-trim-t14-s3",
-   "name": "foot-trim-t14 4",
+   "id": "foot-trim-t26-s3",
+   "name": "foot-trim-t26 4",
    "plane": {
     "origin": [
      {
@@ -11707,8 +11835,8 @@
    }
   },
   {
-   "id": "foot-upper-t16-s0",
-   "name": "foot-upper-t16 1",
+   "id": "foot-upper-t28-s0",
+   "name": "foot-upper-t28 1",
    "plane": {
     "origin": [
      {
@@ -11887,8 +12015,8 @@
    }
   },
   {
-   "id": "foot-upper-t16-s1",
-   "name": "foot-upper-t16 2",
+   "id": "foot-upper-t28-s1",
+   "name": "foot-upper-t28 2",
    "plane": {
     "origin": [
      {
@@ -12067,8 +12195,8 @@
    }
   },
   {
-   "id": "foot-upper-t16-s2",
-   "name": "foot-upper-t16 3",
+   "id": "foot-upper-t28-s2",
+   "name": "foot-upper-t28 3",
    "plane": {
     "origin": [
      {
@@ -12247,8 +12375,8 @@
    }
   },
   {
-   "id": "foot-upper-t16-s3",
-   "name": "foot-upper-t16 4",
+   "id": "foot-upper-t28-s3",
+   "name": "foot-upper-t28 4",
    "plane": {
     "origin": [
      {
@@ -24009,53 +24137,6 @@
    }
   },
   {
-   "id": "foot-sole-t4-loft",
-   "name": "foot-sole-t4",
-   "type": "loft",
-   "inputFeatureIds": [],
-   "args": {
-    "sections": [
-     {
-      "sketchId": "foot-sole-t4-s0",
-      "region": {
-       "outer": [
-        "e"
-       ],
-       "holes": []
-      }
-     },
-     {
-      "sketchId": "foot-sole-t4-s1",
-      "region": {
-       "outer": [
-        "e"
-       ],
-       "holes": []
-      }
-     },
-     {
-      "sketchId": "foot-sole-t4-s2",
-      "region": {
-       "outer": [
-        "e"
-       ],
-       "holes": []
-      }
-     },
-     {
-      "sketchId": "foot-sole-t4-s3",
-      "region": {
-       "outer": [
-        "e"
-       ],
-       "holes": []
-      }
-     }
-    ],
-    "ruled": false
-   }
-  },
-  {
    "id": "foot-sole-t6-loft",
    "name": "foot-sole-t6",
    "type": "loft",
@@ -24091,6 +24172,53 @@
      },
      {
       "sketchId": "foot-sole-t6-s3",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   }
+  },
+  {
+   "id": "foot-sole-t10-loft",
+   "name": "foot-sole-t10",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "foot-sole-t10-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "foot-sole-t10-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "foot-sole-t10-s2",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "foot-sole-t10-s3",
       "region": {
        "outer": [
         "e"
@@ -24177,14 +24305,14 @@
    }
   },
   {
-   "id": "foot-trim-t10-loft",
-   "name": "foot-trim-t10",
+   "id": "foot-trim-t22-loft",
+   "name": "foot-trim-t22",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "foot-trim-t10-s0",
+      "sketchId": "foot-trim-t22-s0",
       "region": {
        "outer": [
         "e"
@@ -24193,7 +24321,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t10-s1",
+      "sketchId": "foot-trim-t22-s1",
       "region": {
        "outer": [
         "e"
@@ -24202,7 +24330,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t10-s2",
+      "sketchId": "foot-trim-t22-s2",
       "region": {
        "outer": [
         "e"
@@ -24211,7 +24339,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t10-s3",
+      "sketchId": "foot-trim-t22-s3",
       "region": {
        "outer": [
         "e"
@@ -24224,14 +24352,14 @@
    }
   },
   {
-   "id": "foot-trim-t12-loft",
-   "name": "foot-trim-t12",
+   "id": "foot-trim-t24-loft",
+   "name": "foot-trim-t24",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "foot-trim-t12-s0",
+      "sketchId": "foot-trim-t24-s0",
       "region": {
        "outer": [
         "e"
@@ -24240,7 +24368,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t12-s1",
+      "sketchId": "foot-trim-t24-s1",
       "region": {
        "outer": [
         "e"
@@ -24249,7 +24377,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t12-s2",
+      "sketchId": "foot-trim-t24-s2",
       "region": {
        "outer": [
         "e"
@@ -24258,7 +24386,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t12-s3",
+      "sketchId": "foot-trim-t24-s3",
       "region": {
        "outer": [
         "e"
@@ -24271,14 +24399,14 @@
    }
   },
   {
-   "id": "foot-trim-t14-loft",
-   "name": "foot-trim-t14",
+   "id": "foot-trim-t26-loft",
+   "name": "foot-trim-t26",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "foot-trim-t14-s0",
+      "sketchId": "foot-trim-t26-s0",
       "region": {
        "outer": [
         "e"
@@ -24287,7 +24415,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t14-s1",
+      "sketchId": "foot-trim-t26-s1",
       "region": {
        "outer": [
         "e"
@@ -24296,7 +24424,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t14-s2",
+      "sketchId": "foot-trim-t26-s2",
       "region": {
        "outer": [
         "e"
@@ -24305,7 +24433,7 @@
       }
      },
      {
-      "sketchId": "foot-trim-t14-s3",
+      "sketchId": "foot-trim-t26-s3",
       "region": {
        "outer": [
         "e"
@@ -24392,14 +24520,14 @@
    }
   },
   {
-   "id": "foot-upper-t16-loft",
-   "name": "foot-upper-t16",
+   "id": "foot-upper-t28-loft",
+   "name": "foot-upper-t28",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "foot-upper-t16-s0",
+      "sketchId": "foot-upper-t28-s0",
       "region": {
        "outer": [
         "e"
@@ -24408,7 +24536,7 @@
       }
      },
      {
-      "sketchId": "foot-upper-t16-s1",
+      "sketchId": "foot-upper-t28-s1",
       "region": {
        "outer": [
         "e"
@@ -24417,7 +24545,7 @@
       }
      },
      {
-      "sketchId": "foot-upper-t16-s2",
+      "sketchId": "foot-upper-t28-s2",
       "region": {
        "outer": [
         "e"
@@ -24426,7 +24554,7 @@
       }
      },
      {
-      "sketchId": "foot-upper-t16-s3",
+      "sketchId": "foot-upper-t28-s3",
       "region": {
        "outer": [
         "e"
@@ -25083,12 +25211,38 @@
    }
   },
   {
-   "id": "ankle-cup-t27-extrude",
-   "name": "ankle-cup-t27",
+   "id": "ankle-cup-t39-extrude",
+   "name": "ankle-cup-t39",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "ankle-cup-t27-profile",
+    "profileId": "ankle-cup-t39-profile",
+    "distance": {
+     "literalMm": 1000
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t48-extrude",
+   "name": "ankle-cheek-in-t48",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "ankle-cheek-in-t48-profile",
+    "distance": {
+     "literalMm": 1000
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t76-extrude",
+   "name": "ankle-cheek-out-t76",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "ankle-cheek-out-t76-profile",
     "distance": {
      "literalMm": 1000
     },
@@ -25148,12 +25302,43 @@
    }
   },
   {
+   "id": "foot-sole-t4",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 130
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 929
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "foot-sole-t4"
+  },
+  {
    "id": "foot-sole-b5",
    "name": "foot-sole-b5",
    "type": "boolean",
    "inputFeatureIds": [
     "foot-sole-b3",
-    "foot-sole-t4-loft"
+    "foot-sole-t4"
    ],
    "args": {
     "mode": "cut"
@@ -25174,35 +25359,30 @@
   {
    "id": "foot-sole-t8",
    "inputFeatureIds": [],
-   "type": "box",
+   "type": "cylinder",
    "args": {
-    "size": [
-     {
-      "literalMm": 240
-     },
-     {
-      "literalMm": 352
-     },
-     {
-      "literalMm": 655
-     }
-    ],
+    "radius": {
+     "literalMm": 130
+    },
+    "height": {
+     "literalMm": 112
+    },
     "origin": [
      {
-      "literalMm": 1120
+      "literalMm": 1184
      },
      {
-      "literalMm": 68
+      "literalMm": -700
      },
      {
-      "literalMm": 20
+      "literalMm": 390
      }
     ],
     "orientation": [
      0,
+     0.7071067811865475,
      0,
-     0,
-     1
+     0.7071067811865475
     ]
    },
    "name": "foot-sole-t8"
@@ -25220,55 +25400,292 @@
    }
   },
   {
-   "id": "foot-trim-b11",
-   "name": "foot-trim-b11",
+   "id": "foot-sole-b11",
+   "name": "foot-sole-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b9",
+    "foot-sole-t10-loft"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-sole-t12",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 130
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 1439
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "foot-sole-t12"
+  },
+  {
+   "id": "foot-sole-b13",
+   "name": "foot-sole-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b11",
+    "foot-sole-t12"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-sole-t14",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 57
+    },
+    "height": {
+     "literalMm": 800
+    },
+    "origin": [
+     {
+      "literalMm": 840
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "foot-sole-t14"
+  },
+  {
+   "id": "foot-sole-b15",
+   "name": "foot-sole-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b13",
+    "foot-sole-t14"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-sole-t16",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 240
+     },
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 450
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1120
+     },
+     {
+      "literalMm": 20
+     },
+     {
+      "literalMm": 20
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "foot-sole-t16"
+  },
+  {
+   "id": "foot-sole-b17",
+   "name": "foot-sole-b17",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b15",
+    "foot-sole-t16"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-sole-t18",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 240
+     },
+     {
+      "literalMm": 314
+     },
+     {
+      "literalMm": 215
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1120
+     },
+     {
+      "literalMm": 106
+     },
+     {
+      "literalMm": 460
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "foot-sole-t18"
+  },
+  {
+   "id": "foot-sole-b19",
+   "name": "foot-sole-b19",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b17",
+    "foot-sole-t18"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-sole-t20",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 66
+    },
+    "height": {
+     "literalMm": 680
+    },
+    "origin": [
+     {
+      "literalMm": 1060
+     },
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 340
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "foot-sole-t20"
+  },
+  {
+   "id": "foot-sole-b21",
+   "name": "foot-sole-b21",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "foot-sole-b19",
+    "foot-sole-t20"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "foot-trim-b23",
+   "name": "foot-trim-b23",
    "type": "boolean",
    "inputFeatureIds": [
     "foot-trim-loft",
-    "foot-trim-t10-loft"
+    "foot-trim-t22-loft"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "foot-trim-b13",
-   "name": "foot-trim-b13",
+   "id": "foot-trim-b25",
+   "name": "foot-trim-b25",
    "type": "boolean",
    "inputFeatureIds": [
-    "foot-trim-b11",
-    "foot-trim-t12-loft"
+    "foot-trim-b23",
+    "foot-trim-t24-loft"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "foot-trim-b15",
-   "name": "foot-trim-b15",
+   "id": "foot-trim-b27",
+   "name": "foot-trim-b27",
    "type": "boolean",
    "inputFeatureIds": [
-    "foot-trim-b13",
-    "foot-trim-t14-loft"
+    "foot-trim-b25",
+    "foot-trim-t26-loft"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "foot-upper-b17",
-   "name": "foot-upper-b17",
+   "id": "foot-upper-b29",
+   "name": "foot-upper-b29",
    "type": "boolean",
    "inputFeatureIds": [
     "foot-upper-loft",
-    "foot-upper-t16-loft"
+    "foot-upper-t28-loft"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "shin-rear-plate-t18",
+   "id": "shin-rear-plate-t30",
    "inputFeatureIds": [],
    "type": "box",
    "args": {
@@ -25301,22 +25718,22 @@
      1
     ]
    },
-   "name": "shin-rear-plate-t18"
+   "name": "shin-rear-plate-t30"
   },
   {
-   "id": "shin-rear-plate-b19",
-   "name": "shin-rear-plate-b19",
+   "id": "shin-rear-plate-b31",
+   "name": "shin-rear-plate-b31",
    "type": "boolean",
    "inputFeatureIds": [
     "shin-rear-plate-loft",
-    "shin-rear-plate-t18"
+    "shin-rear-plate-t30"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "heel-rim-t20",
+   "id": "heel-rim-t32",
    "inputFeatureIds": [],
    "type": "box",
    "args": {
@@ -25349,22 +25766,22 @@
      1
     ]
    },
-   "name": "heel-rim-t20"
+   "name": "heel-rim-t32"
   },
   {
-   "id": "heel-rim-b21",
-   "name": "heel-rim-b21",
+   "id": "heel-rim-b33",
+   "name": "heel-rim-b33",
    "type": "boolean",
    "inputFeatureIds": [
     "heel-rim-loft",
-    "heel-rim-t20"
+    "heel-rim-t32"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "heel-plate-t22",
+   "id": "heel-plate-t34",
    "inputFeatureIds": [],
    "type": "box",
    "args": {
@@ -25397,22 +25814,22 @@
      1
     ]
    },
-   "name": "heel-plate-t22"
+   "name": "heel-plate-t34"
   },
   {
-   "id": "heel-plate-b23",
-   "name": "heel-plate-b23",
+   "id": "heel-plate-b35",
+   "name": "heel-plate-b35",
    "type": "boolean",
    "inputFeatureIds": [
     "heel-plate-loft",
-    "heel-plate-t22"
+    "heel-plate-t34"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "ankle-cup-t24",
+   "id": "ankle-cup-t36",
    "inputFeatureIds": [],
    "type": "sphere",
    "args": {
@@ -25437,10 +25854,10 @@
      1
     ]
    },
-   "name": "ankle-cup-t24"
+   "name": "ankle-cup-t36"
   },
   {
-   "id": "ankle-cup-t25",
+   "id": "ankle-cup-t37",
    "inputFeatureIds": [],
    "type": "sphere",
    "args": {
@@ -25465,110 +25882,1408 @@
      1
     ]
    },
-   "name": "ankle-cup-t25"
+   "name": "ankle-cup-t37"
   },
   {
-   "id": "ankle-cup-b26",
-   "name": "ankle-cup-b26",
+   "id": "ankle-cup-b38",
+   "name": "ankle-cup-b38",
    "type": "boolean",
    "inputFeatureIds": [
-    "ankle-cup-t24",
-    "ankle-cup-t25"
+    "ankle-cup-t36",
+    "ankle-cup-t37"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "ankle-cup-b28",
-   "name": "ankle-cup-b28",
+   "id": "ankle-cup-b40",
+   "name": "ankle-cup-b40",
    "type": "boolean",
    "inputFeatureIds": [
-    "ankle-cup-b26",
-    "ankle-cup-t27-extrude"
+    "ankle-cup-b38",
+    "ankle-cup-t39-extrude"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "toe-pin-0-t29",
+   "id": "ankle-cup-t41",
    "inputFeatureIds": [],
-   "type": "cylinder",
+   "type": "box",
    "args": {
-    "radius": {
-     "literalMm": 28
-    },
-    "height": {
-     "literalMm": 250
-    },
+    "size": [
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 1000
+     },
+     {
+      "literalMm": 400
+     }
+    ],
     "origin": [
      {
-      "literalMm": 890
+      "literalMm": 740
      },
      {
-      "literalMm": -700
+      "literalMm": -800
      },
      {
-      "literalMm": 390
+      "literalMm": 1650
      }
     ],
     "orientation": [
      0,
-     0.7071067811865475,
      0,
-     0.7071067811865475
+     0,
+     1
     ]
    },
-   "name": "toe-pin-0-t29"
+   "name": "ankle-cup-t41"
   },
   {
-   "id": "toe-pin-1-t30",
-   "inputFeatureIds": [],
-   "type": "cylinder",
+   "id": "ankle-cup-b42",
+   "name": "ankle-cup-b42",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cup-b40",
+    "ankle-cup-t41"
+   ],
    "args": {
-    "radius": {
-     "literalMm": 28
-    },
-    "height": {
-     "literalMm": 250
-    },
-    "origin": [
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cup-t43",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
      {
-      "literalMm": 1115
+      "literalMm": 400
      },
      {
-      "literalMm": -700
+      "literalMm": 1000
      },
      {
-      "literalMm": 390
+      "literalMm": 400
      }
     ],
-    "orientation": [
-     0,
-     0.7071067811865475,
-     0,
-     0.7071067811865475
-    ]
-   },
-   "name": "toe-pin-1-t30"
-  },
-  {
-   "id": "toe-pin-2-t31",
-   "inputFeatureIds": [],
-   "type": "cylinder",
-   "args": {
-    "radius": {
-     "literalMm": 28
-    },
-    "height": {
-     "literalMm": 250
-    },
     "origin": [
      {
       "literalMm": 1340
      },
      {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cup-t43"
+  },
+  {
+   "id": "ankle-cup-b44",
+   "name": "ankle-cup-b44",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cup-b42",
+    "ankle-cup-t43"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t45",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 325
+    },
+    "origin": [
+     {
+      "literalMm": 1240
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t45"
+  },
+  {
+   "id": "ankle-cheek-in-t46",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 278
+    },
+    "origin": [
+     {
+      "literalMm": 1240
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t46"
+  },
+  {
+   "id": "ankle-cheek-in-b47",
+   "name": "ankle-cheek-in-b47",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-t45",
+    "ankle-cheek-in-t46"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-b49",
+   "name": "ankle-cheek-in-b49",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b47",
+    "ankle-cheek-in-t48-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t50",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 1000
+     },
+     {
+      "literalMm": 400
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 740
+     },
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t50"
+  },
+  {
+   "id": "ankle-cheek-in-b51",
+   "name": "ankle-cheek-in-b51",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b49",
+    "ankle-cheek-in-t50"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t52",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t52"
+  },
+  {
+   "id": "ankle-cheek-in-b53",
+   "name": "ankle-cheek-in-b53",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b51",
+    "ankle-cheek-in-t52"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t54",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t54"
+  },
+  {
+   "id": "ankle-cheek-in-b55",
+   "name": "ankle-cheek-in-b55",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b53",
+    "ankle-cheek-in-t54"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t56",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 938.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t56"
+  },
+  {
+   "id": "ankle-cheek-in-b57",
+   "name": "ankle-cheek-in-b57",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b55",
+    "ankle-cheek-in-t56"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t58",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 938.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t58"
+  },
+  {
+   "id": "ankle-cheek-in-b59",
+   "name": "ankle-cheek-in-b59",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b57",
+    "ankle-cheek-in-t58"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t60",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t60"
+  },
+  {
+   "id": "ankle-cheek-in-b61",
+   "name": "ankle-cheek-in-b61",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b59",
+    "ankle-cheek-in-t60"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-in-t62",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-in-t62"
+  },
+  {
+   "id": "ankle-cheek-in-b63",
+   "name": "ankle-cheek-in-b63",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-in-b61",
+    "ankle-cheek-in-t62"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-bolt-in-0-t64",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-0-t64"
+  },
+  {
+   "id": "ankle-bolt-in-0-t65",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-0-t65"
+  },
+  {
+   "id": "ankle-bolt-in-0-b66",
+   "name": "ankle-bolt-in-0-b66",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-in-0-t64",
+    "ankle-bolt-in-0-t65"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "ankle-bolt-in-1-t67",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 938.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-1-t67"
+  },
+  {
+   "id": "ankle-bolt-in-1-t68",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 938.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-1-t68"
+  },
+  {
+   "id": "ankle-bolt-in-1-b69",
+   "name": "ankle-bolt-in-1-b69",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-in-1-t67",
+    "ankle-bolt-in-1-t68"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "ankle-bolt-in-2-t70",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-2-t70"
+  },
+  {
+   "id": "ankle-bolt-in-2-t71",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 984.313
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-in-2-t71"
+  },
+  {
+   "id": "ankle-bolt-in-2-b72",
+   "name": "ankle-bolt-in-2-b72",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-in-2-t70",
+    "ankle-bolt-in-2-t71"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t73",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 325
+    },
+    "origin": [
+     {
+      "literalMm": 1240
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t73"
+  },
+  {
+   "id": "ankle-cheek-out-t74",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 278
+    },
+    "origin": [
+     {
+      "literalMm": 1240
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t74"
+  },
+  {
+   "id": "ankle-cheek-out-b75",
+   "name": "ankle-cheek-out-b75",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-t73",
+    "ankle-cheek-out-t74"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-b77",
+   "name": "ankle-cheek-out-b77",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b75",
+    "ankle-cheek-out-t76-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t78",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 1000
+     },
+     {
+      "literalMm": 400
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 740
+     },
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t78"
+  },
+  {
+   "id": "ankle-cheek-out-b79",
+   "name": "ankle-cheek-out-b79",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b77",
+    "ankle-cheek-out-t78"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t80",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 1000
+     },
+     {
+      "literalMm": 400
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1340
+     },
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 1650
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t80"
+  },
+  {
+   "id": "ankle-cheek-out-b81",
+   "name": "ankle-cheek-out-b81",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b79",
+    "ankle-cheek-out-t80"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t82",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t82"
+  },
+  {
+   "id": "ankle-cheek-out-b83",
+   "name": "ankle-cheek-out-b83",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b81",
+    "ankle-cheek-out-t82"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t84",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t84"
+  },
+  {
+   "id": "ankle-cheek-out-b85",
+   "name": "ankle-cheek-out-b85",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b83",
+    "ankle-cheek-out-t84"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t86",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 1541.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t86"
+  },
+  {
+   "id": "ankle-cheek-out-b87",
+   "name": "ankle-cheek-out-b87",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b85",
+    "ankle-cheek-out-t86"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t88",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1541.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t88"
+  },
+  {
+   "id": "ankle-cheek-out-b89",
+   "name": "ankle-cheek-out-b89",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b87",
+    "ankle-cheek-out-t88"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t90",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 101
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t90"
+  },
+  {
+   "id": "ankle-cheek-out-b91",
+   "name": "ankle-cheek-out-b91",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b89",
+    "ankle-cheek-out-t90"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-cheek-out-t92",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 18
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-cheek-out-t92"
+  },
+  {
+   "id": "ankle-cheek-out-b93",
+   "name": "ankle-cheek-out-b93",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b91",
+    "ankle-cheek-out-t92"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "ankle-bolt-out-0-t94",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-0-t94"
+  },
+  {
+   "id": "ankle-bolt-out-0-t95",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -459.771
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-0-t95"
+  },
+  {
+   "id": "ankle-bolt-out-0-b96",
+   "name": "ankle-bolt-out-0-b96",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-out-0-t94",
+    "ankle-bolt-out-0-t95"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "ankle-bolt-out-1-t97",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 1541.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-1-t97"
+  },
+  {
+   "id": "ankle-bolt-out-1-t98",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 1541.5
+     },
+     {
+      "literalMm": -300
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-1-t98"
+  },
+  {
+   "id": "ankle-bolt-out-1-b99",
+   "name": "ankle-bolt-out-1-b99",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-out-1-t97",
+    "ankle-bolt-out-1-t98"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "ankle-bolt-out-2-t100",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 102
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1585
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-2-t100"
+  },
+  {
+   "id": "ankle-bolt-out-2-t101",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 13
+    },
+    "origin": [
+     {
+      "literalMm": 1495.687
+     },
+     {
+      "literalMm": -140.229
+     },
+     {
+      "literalMm": 1685
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "ankle-bolt-out-2-t101"
+  },
+  {
+   "id": "ankle-bolt-out-2-b102",
+   "name": "ankle-bolt-out-2-b102",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "ankle-bolt-out-2-t100",
+    "ankle-bolt-out-2-t101"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-lug-0-t103",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 45
+    },
+    "origin": [
+     {
+      "literalMm": 884
+     },
+     {
       "literalMm": -700
      },
      {
@@ -25582,22 +27297,572 @@
      0.7071067811865475
     ]
    },
-   "name": "toe-pin-2-t31"
+   "name": "toe-lug-0-t103"
   },
   {
-   "id": "rear-pin-t32",
+   "id": "toe-lug-0-t104",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 45
+     },
+     {
+      "literalMm": 260
+     },
+     {
+      "literalMm": 160
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 884
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 345
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-lug-0-t104"
+  },
+  {
+   "id": "toe-lug-0-b105",
+   "name": "toe-lug-0-b105",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-0-t103",
+    "toe-lug-0-t104"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-lug-0-t106",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 30
+     "literalMm": 56
     },
     "height": {
-     "literalMm": 330
+     "literalMm": 1000
     },
     "origin": [
      {
-      "literalMm": 1075
+      "literalMm": 740
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-0-t106"
+  },
+  {
+   "id": "toe-lug-0-b107",
+   "name": "toe-lug-0-b107",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-0-b105",
+    "toe-lug-0-t106"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-lug-1-t108",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 143
+    },
+    "origin": [
+     {
+      "literalMm": 1041
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-1-t108"
+  },
+  {
+   "id": "toe-lug-1-t109",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 143
+     },
+     {
+      "literalMm": 260
+     },
+     {
+      "literalMm": 160
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1041
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 345
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-lug-1-t109"
+  },
+  {
+   "id": "toe-lug-1-b110",
+   "name": "toe-lug-1-b110",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-1-t108",
+    "toe-lug-1-t109"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-lug-1-t111",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 56
+    },
+    "height": {
+     "literalMm": 1000
+    },
+    "origin": [
+     {
+      "literalMm": 740
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-1-t111"
+  },
+  {
+   "id": "toe-lug-1-b112",
+   "name": "toe-lug-1-b112",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-1-b110",
+    "toe-lug-1-t111"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-lug-2-t113",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 143
+    },
+    "origin": [
+     {
+      "literalMm": 1296
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-2-t113"
+  },
+  {
+   "id": "toe-lug-2-t114",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 143
+     },
+     {
+      "literalMm": 260
+     },
+     {
+      "literalMm": 160
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1296
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 345
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-lug-2-t114"
+  },
+  {
+   "id": "toe-lug-2-b115",
+   "name": "toe-lug-2-b115",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-2-t113",
+    "toe-lug-2-t114"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-lug-2-t116",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 56
+    },
+    "height": {
+     "literalMm": 1000
+    },
+    "origin": [
+     {
+      "literalMm": 740
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-2-t116"
+  },
+  {
+   "id": "toe-lug-2-b117",
+   "name": "toe-lug-2-b117",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-2-b115",
+    "toe-lug-2-t116"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-lug-3-t118",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 45
+    },
+    "origin": [
+     {
+      "literalMm": 1551
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-3-t118"
+  },
+  {
+   "id": "toe-lug-3-t119",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 45
+     },
+     {
+      "literalMm": 260
+     },
+     {
+      "literalMm": 160
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1551
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 345
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-lug-3-t119"
+  },
+  {
+   "id": "toe-lug-3-b120",
+   "name": "toe-lug-3-b120",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-3-t118",
+    "toe-lug-3-t119"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-lug-3-t121",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 56
+    },
+    "height": {
+     "literalMm": 1000
+    },
+    "origin": [
+     {
+      "literalMm": 740
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-lug-3-t121"
+  },
+  {
+   "id": "toe-lug-3-b122",
+   "name": "toe-lug-3-b122",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-lug-3-b120",
+    "toe-lug-3-t121"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-shaft-t123",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 55
+    },
+    "height": {
+     "literalMm": 711
+    },
+    "origin": [
+     {
+      "literalMm": 884.5
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-shaft-t123"
+  },
+  {
+   "id": "toe-nut-0-t124",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 72
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": 873.5
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-nut-0-t124"
+  },
+  {
+   "id": "toe-nut-1-t125",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 72
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": 1596.5
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-nut-1-t125"
+  },
+  {
+   "id": "rear-pin-t126",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 65
+    },
+    "height": {
+     "literalMm": 342
+    },
+    "origin": [
+     {
+      "literalMm": 1062
      },
      {
       "literalMm": 150
@@ -25613,7 +27878,38 @@
      0.7071067811865475
     ]
    },
-   "name": "rear-pin-t32"
+   "name": "rear-pin-t126"
+  },
+  {
+   "id": "rear-pin-cap-t127",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 65
+    },
+    "height": {
+     "literalMm": 15
+    },
+    "origin": [
+     {
+      "literalMm": 1405
+     },
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 340
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "rear-pin-cap-t127"
   },
   {
    "id": "foot-core-placement",
@@ -25647,7 +27943,7 @@
    "name": "foot-sole placement",
    "type": "transform",
    "inputFeatureIds": [
-    "foot-sole-b9"
+    "foot-sole-b21"
    ],
    "args": {
     "translation": [
@@ -25674,7 +27970,7 @@
    "name": "foot-trim placement",
    "type": "transform",
    "inputFeatureIds": [
-    "foot-trim-b15"
+    "foot-trim-b27"
    ],
    "args": {
     "translation": [
@@ -25701,7 +27997,7 @@
    "name": "foot-upper placement",
    "type": "transform",
    "inputFeatureIds": [
-    "foot-upper-b17"
+    "foot-upper-b29"
    ],
    "args": {
     "translation": [
@@ -25782,7 +28078,7 @@
    "name": "shin-rear-plate placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shin-rear-plate-b19"
+    "shin-rear-plate-b31"
    ],
    "args": {
     "translation": [
@@ -25809,7 +28105,7 @@
    "name": "heel-rim placement",
    "type": "transform",
    "inputFeatureIds": [
-    "heel-rim-b21"
+    "heel-rim-b33"
    ],
    "args": {
     "translation": [
@@ -25836,7 +28132,7 @@
    "name": "heel-plate placement",
    "type": "transform",
    "inputFeatureIds": [
-    "heel-plate-b23"
+    "heel-plate-b35"
    ],
    "args": {
     "translation": [
@@ -25917,7 +28213,7 @@
    "name": "ankle-cup placement",
    "type": "transform",
    "inputFeatureIds": [
-    "ankle-cup-b28"
+    "ankle-cup-b44"
    ],
    "args": {
     "translation": [
@@ -25940,11 +28236,11 @@
    }
   },
   {
-   "id": "toe-pin-0-placement",
-   "name": "toe-pin-0 placement",
+   "id": "ankle-cheek-in-placement",
+   "name": "ankle-cheek-in placement",
    "type": "transform",
    "inputFeatureIds": [
-    "toe-pin-0-t29"
+    "ankle-cheek-in-b63"
    ],
    "args": {
     "translation": [
@@ -25967,11 +28263,11 @@
    }
   },
   {
-   "id": "toe-pin-1-placement",
-   "name": "toe-pin-1 placement",
+   "id": "ankle-bolt-in-0-placement",
+   "name": "ankle-bolt-in-0 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "toe-pin-1-t30"
+    "ankle-bolt-in-0-b66"
    ],
    "args": {
     "translation": [
@@ -25994,11 +28290,335 @@
    }
   },
   {
-   "id": "toe-pin-2-placement",
-   "name": "toe-pin-2 placement",
+   "id": "ankle-bolt-in-1-placement",
+   "name": "ankle-bolt-in-1 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "toe-pin-2-t31"
+    "ankle-bolt-in-1-b69"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ankle-bolt-in-2-placement",
+   "name": "ankle-bolt-in-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "ankle-bolt-in-2-b72"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ankle-cheek-out-placement",
+   "name": "ankle-cheek-out placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "ankle-cheek-out-b93"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ankle-bolt-out-0-placement",
+   "name": "ankle-bolt-out-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "ankle-bolt-out-0-b96"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ankle-bolt-out-1-placement",
+   "name": "ankle-bolt-out-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "ankle-bolt-out-1-b99"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "ankle-bolt-out-2-placement",
+   "name": "ankle-bolt-out-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "ankle-bolt-out-2-b102"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-lug-0-placement",
+   "name": "toe-lug-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-lug-0-b107"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-lug-1-placement",
+   "name": "toe-lug-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-lug-1-b112"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-lug-2-placement",
+   "name": "toe-lug-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-lug-2-b117"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-lug-3-placement",
+   "name": "toe-lug-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-lug-3-b122"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-shaft-placement",
+   "name": "toe-shaft placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-shaft-t123"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-nut-0-placement",
+   "name": "toe-nut-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-nut-0-t124"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "toe-nut-1-placement",
+   "name": "toe-nut-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-nut-1-t125"
    ],
    "args": {
     "translation": [
@@ -26025,7 +28645,34 @@
    "name": "rear-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "rear-pin-t32"
+    "rear-pin-t126"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rear-pin-cap-placement",
+   "name": "rear-pin-cap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rear-pin-cap-t127"
    ],
    "args": {
     "translation": [
@@ -26182,10 +28829,21 @@
    }
   },
   {
-   "id": "toe-pin-0",
-   "name": "toe-pin-0",
+   "id": "ankle-cheek-in",
+   "name": "ankle-cheek-in",
    "kind": "solid",
-   "resultFeatureId": "toe-pin-0-placement",
+   "resultFeatureId": "ankle-cheek-in-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "ankle-bolt-in-0",
+   "name": "ankle-bolt-in-0",
+   "kind": "solid",
+   "resultFeatureId": "ankle-bolt-in-0-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",
@@ -26193,10 +28851,10 @@
    }
   },
   {
-   "id": "toe-pin-1",
-   "name": "toe-pin-1",
+   "id": "ankle-bolt-in-1",
+   "name": "ankle-bolt-in-1",
    "kind": "solid",
-   "resultFeatureId": "toe-pin-1-placement",
+   "resultFeatureId": "ankle-bolt-in-1-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",
@@ -26204,13 +28862,134 @@
    }
   },
   {
-   "id": "toe-pin-2",
-   "name": "toe-pin-2",
+   "id": "ankle-bolt-in-2",
+   "name": "ankle-bolt-in-2",
    "kind": "solid",
-   "resultFeatureId": "toe-pin-2-placement",
+   "resultFeatureId": "ankle-bolt-in-2-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "ankle-cheek-out",
+   "name": "ankle-cheek-out",
+   "kind": "solid",
+   "resultFeatureId": "ankle-cheek-out-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "ankle-bolt-out-0",
+   "name": "ankle-bolt-out-0",
+   "kind": "solid",
+   "resultFeatureId": "ankle-bolt-out-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "ankle-bolt-out-1",
+   "name": "ankle-bolt-out-1",
+   "kind": "solid",
+   "resultFeatureId": "ankle-bolt-out-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "ankle-bolt-out-2",
+   "name": "ankle-bolt-out-2",
+   "kind": "solid",
+   "resultFeatureId": "ankle-bolt-out-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-lug-0",
+   "name": "toe-lug-0",
+   "kind": "solid",
+   "resultFeatureId": "toe-lug-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-lug-1",
+   "name": "toe-lug-1",
+   "kind": "solid",
+   "resultFeatureId": "toe-lug-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-lug-2",
+   "name": "toe-lug-2",
+   "kind": "solid",
+   "resultFeatureId": "toe-lug-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-lug-3",
+   "name": "toe-lug-3",
+   "kind": "solid",
+   "resultFeatureId": "toe-lug-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-shaft",
+   "name": "toe-shaft",
+   "kind": "solid",
+   "resultFeatureId": "toe-shaft-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-nut-0",
+   "name": "toe-nut-0",
+   "kind": "solid",
+   "resultFeatureId": "toe-nut-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-nut-1",
+   "name": "toe-nut-1",
+   "kind": "solid",
+   "resultFeatureId": "toe-nut-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
     "opacity": 1
    }
   },
@@ -26222,6 +29001,17 @@
    "state": "active",
    "appearance": {
     "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rear-pin-cap",
+   "name": "rear-pin-cap",
+   "kind": "solid",
+   "resultFeatureId": "rear-pin-cap-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
     "opacity": 1
    }
   }

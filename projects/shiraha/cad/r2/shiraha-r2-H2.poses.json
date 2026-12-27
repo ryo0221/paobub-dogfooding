@@ -4,8 +4,8 @@
   "pose": "H-00 人型自然直立",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -52,
-   1009
+   -51,
+   1011
   ],
   "abd": {
    "l": 0,
@@ -73,8 +73,8 @@
   "pose": "H-01 軽い膝屈曲（膝 30°）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
-   4
+   -48,
+   6
   ],
   "abd": {
    "l": 0,
@@ -142,11 +142,11 @@
   "pose": "H-02 歩行開始（左で支え、右を振り出す）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   12,
-   -7
+   -11,
+   -6
   ],
   "abd": {
-   "l": 5.3,
+   "l": 5.2,
    "r": 0
   },
   "lean": 4,
@@ -164,7 +164,7 @@
   },
   "footAboveGroundMm": {
    "l": 0,
-   "r": 990
+   "r": 992
   },
   "toes": {
    "l": {
@@ -186,15 +186,15 @@
     }
    }
   },
-  "bodyDownMm": 92.8
+  "bodyDownMm": 90.8
  },
  {
   "id": "H-03",
   "pose": "H-03 片脚支持（左で立ち、右の膝を上げる）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -1,
-   -3
+   1,
+   -2
   ],
   "abd": {
    "l": 5.2,
@@ -244,7 +244,7 @@
   "pose": "H-04 着地直前（両脚を前に、つま先を下げる）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
+   -48,
    3778
   ],
   "abd": {
@@ -313,7 +313,7 @@
   "pose": "H-05 片脚初回接地（左、膝 75°）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -9,
+   -8,
    8
   ],
   "abd": {
@@ -364,8 +364,8 @@
   "pose": "H-06 両脚接地（膝 60°）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
-   10
+   -48,
+   -9
   ],
   "abd": {
    "l": 0,
@@ -373,16 +373,16 @@
   },
   "lean": 5,
   "hip": {
-   "l": -31.9,
-   "r": -31.9
+   "l": -31.8,
+   "r": -31.8
   },
   "flex": {
    "l": 60,
    "r": 60
   },
   "ankle": {
-   "l": -33.1,
-   "r": -33.1
+   "l": -33.2,
+   "r": -33.2
   },
   "footAboveGroundMm": {
    "l": 0,
@@ -426,14 +426,14 @@
     }
    }
   },
-  "bodyDownMm": 1578.7
+  "bodyDownMm": 1579.5
  },
  {
   "id": "H-07",
   "pose": "H-07 最大衝撃吸収（膝 110°）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
+   -48,
    7
   ],
   "abd": {
@@ -502,8 +502,8 @@
   "pose": "H-08 片膝着地（右の膝を地面に）",
   "lowest": "c-shin-r",
   "cogFromFeetCentreMm": [
-   -50,
-   -3497
+   -48,
+   -3495
   ],
   "abd": {
    "l": 0,
@@ -560,7 +560,7 @@
     },
     "rear-toe": {
      "deg": -0.5,
-     "gapMm": 1737.1
+     "gapMm": 1737
     }
    }
   },
@@ -571,7 +571,7 @@
   "pose": "H-09 起立途中（膝 90°）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
+   -48,
    -3
   ],
   "abd": {
@@ -640,8 +640,8 @@
   "pose": "H-10 守護者（脚を開いて構える）",
   "lowest": "c-toe-1-l",
   "cogFromFeetCentreMm": [
-   -50,
-   -12
+   -48,
+   -9
   ],
   "abd": {
    "l": -10,
@@ -709,8 +709,8 @@
   "pose": "H-11 戦闘準備（左を前に踏み出す）",
   "lowest": "c-toe-1-r",
   "cogFromFeetCentreMm": [
-   90,
-   -2394
+   92,
+   -2391
   ],
   "abd": {
    "l": -6,
@@ -778,8 +778,8 @@
   "pose": "H-12 白鳥の騎士（左を前に、右を伸ばす）",
   "lowest": "c-toe-1-r",
   "cogFromFeetCentreMm": [
-   6,
-   -1135
+   8,
+   -1132
   ],
   "abd": {
    "l": -4,

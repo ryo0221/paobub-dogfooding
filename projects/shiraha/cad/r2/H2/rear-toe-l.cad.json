@@ -2689,7 +2689,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 36
+     "literalMm": 69
     },
     "height": {
      "literalMm": 600
@@ -2721,6 +2721,128 @@
    "inputFeatureIds": [
     "rear-body-loft",
     "rear-body-t0"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "rear-hub-t2",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 115
+    },
+    "height": {
+     "literalMm": 216
+    },
+    "origin": [
+     {
+      "literalMm": 1132
+     },
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 340
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "rear-hub-t2"
+  },
+  {
+   "id": "rear-hub-t3",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 120
+     },
+     {
+      "literalMm": 170
+     },
+     {
+      "literalMm": 180
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1180
+     },
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 250
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "rear-hub-t3"
+  },
+  {
+   "id": "rear-hub-b4",
+   "name": "rear-hub-b4",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "rear-hub-t2",
+    "rear-hub-t3"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "rear-hub-t5",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 69
+    },
+    "height": {
+     "literalMm": 600
+    },
+    "origin": [
+     {
+      "literalMm": 940
+     },
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 340
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "rear-hub-t5"
+  },
+  {
+   "id": "rear-hub-b6",
+   "name": "rear-hub-b6",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "rear-hub-b4",
+    "rear-hub-t5"
    ],
    "args": {
     "mode": "cut"
@@ -2779,6 +2901,33 @@
      1
     ]
    }
+  },
+  {
+   "id": "rear-hub-placement",
+   "name": "rear-hub placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rear-hub-b6"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
   }
  ],
  "bodies": [
@@ -2801,6 +2950,17 @@
    "state": "active",
    "appearance": {
     "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rear-hub",
+   "name": "rear-hub",
+   "kind": "solid",
+   "resultFeatureId": "rear-hub-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
     "opacity": 1
    }
   }

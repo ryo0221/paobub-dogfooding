@@ -123,8 +123,8 @@
    }
   },
   {
-   "id": "shoulder-end-t8-profile",
-   "name": "shoulder-end-t8",
+   "id": "shoulder-end-t10-profile",
+   "name": "shoulder-end-t10",
    "plane": {
     "origin": [
      {
@@ -148,7 +148,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "shoulder-end-t8-v0",
+      "id": "shoulder-end-t10-v0",
       "u": {
        "literalMm": 1850
       },
@@ -157,7 +157,7 @@
       }
      },
      {
-      "id": "shoulder-end-t8-v1",
+      "id": "shoulder-end-t10-v1",
       "u": {
        "literalMm": 2020
       },
@@ -166,7 +166,7 @@
       }
      },
      {
-      "id": "shoulder-end-t8-v2",
+      "id": "shoulder-end-t10-v2",
       "u": {
        "literalMm": 2190
       },
@@ -175,7 +175,7 @@
       }
      },
      {
-      "id": "shoulder-end-t8-v3",
+      "id": "shoulder-end-t10-v3",
       "u": {
        "literalMm": 2190
       },
@@ -184,7 +184,7 @@
       }
      },
      {
-      "id": "shoulder-end-t8-v4",
+      "id": "shoulder-end-t10-v4",
       "u": {
        "literalMm": 1120
       },
@@ -193,7 +193,7 @@
       }
      },
      {
-      "id": "shoulder-end-t8-v5",
+      "id": "shoulder-end-t10-v5",
       "u": {
        "literalMm": 1120
       },
@@ -205,8 +205,8 @@
    }
   },
   {
-   "id": "elbow-ear-t14-profile",
-   "name": "elbow-ear-t14",
+   "id": "elbow-ear-t77-profile",
+   "name": "elbow-ear-t77",
    "plane": {
     "origin": [
      {
@@ -230,7 +230,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "elbow-ear-t14-v0",
+      "id": "elbow-ear-t77-v0",
       "u": {
        "literalMm": -396.2
       },
@@ -239,7 +239,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v1",
+      "id": "elbow-ear-t77-v1",
       "u": {
        "literalMm": -384.8
       },
@@ -248,7 +248,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v2",
+      "id": "elbow-ear-t77-v2",
       "u": {
        "literalMm": -366.3
       },
@@ -257,7 +257,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v3",
+      "id": "elbow-ear-t77-v3",
       "u": {
        "literalMm": -341.4
       },
@@ -266,7 +266,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v4",
+      "id": "elbow-ear-t77-v4",
       "u": {
        "literalMm": -311.1
       },
@@ -275,7 +275,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v5",
+      "id": "elbow-ear-t77-v5",
       "u": {
        "literalMm": -276.5
       },
@@ -284,7 +284,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v6",
+      "id": "elbow-ear-t77-v6",
       "u": {
        "literalMm": -239
       },
@@ -293,7 +293,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v7",
+      "id": "elbow-ear-t77-v7",
       "u": {
        "literalMm": -200
       },
@@ -302,7 +302,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v8",
+      "id": "elbow-ear-t77-v8",
       "u": {
        "literalMm": -161
       },
@@ -311,7 +311,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v9",
+      "id": "elbow-ear-t77-v9",
       "u": {
        "literalMm": -123.5
       },
@@ -320,7 +320,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v10",
+      "id": "elbow-ear-t77-v10",
       "u": {
        "literalMm": -88.9
       },
@@ -329,7 +329,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v11",
+      "id": "elbow-ear-t77-v11",
       "u": {
        "literalMm": -58.6
       },
@@ -338,7 +338,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v12",
+      "id": "elbow-ear-t77-v12",
       "u": {
        "literalMm": -33.7
       },
@@ -347,7 +347,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v13",
+      "id": "elbow-ear-t77-v13",
       "u": {
        "literalMm": -15.2
       },
@@ -356,7 +356,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v14",
+      "id": "elbow-ear-t77-v14",
       "u": {
        "literalMm": -3.8
       },
@@ -365,7 +365,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v15",
+      "id": "elbow-ear-t77-v15",
       "u": {
        "literalMm": 0
       },
@@ -374,7 +374,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v16",
+      "id": "elbow-ear-t77-v16",
       "u": {
        "literalMm": -50
       },
@@ -383,7 +383,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v17",
+      "id": "elbow-ear-t77-v17",
       "u": {
        "literalMm": -370
       },
@@ -392,7 +392,7 @@
       }
      },
      {
-      "id": "elbow-ear-t14-v18",
+      "id": "elbow-ear-t77-v18",
       "u": {
        "literalMm": -400
       },
@@ -27564,12 +27564,12 @@
    }
   },
   {
-   "id": "shoulder-end-t8-extrude",
-   "name": "shoulder-end-t8",
+   "id": "shoulder-end-t10-extrude",
+   "name": "shoulder-end-t10",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "shoulder-end-t8-profile",
+    "profileId": "shoulder-end-t10-profile",
     "distance": {
      "literalMm": 400
     },
@@ -27577,12 +27577,12 @@
    }
   },
   {
-   "id": "elbow-ear-t14-extrude",
-   "name": "elbow-ear-t14",
+   "id": "elbow-ear-t77-extrude",
+   "name": "elbow-ear-t77",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "elbow-ear-t14-profile",
+    "profileId": "elbow-ear-t77-profile",
     "distance": {
      "literalMm": 100
     },
@@ -27657,7 +27657,55 @@
    }
   },
   {
-   "id": "shoulder-end-t6",
+   "id": "elbow-end-t6",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 700
+     },
+     {
+      "literalMm": 210
+     },
+     {
+      "literalMm": 110
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1950
+     },
+     {
+      "literalMm": -650
+     },
+     {
+      "literalMm": 19880
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "elbow-end-t6"
+  },
+  {
+   "id": "elbow-end-b7",
+   "name": "elbow-end-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-end-b5",
+    "elbow-end-t6"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-end-t8",
    "inputFeatureIds": [],
    "type": "sphere",
    "args": {
@@ -27682,34 +27730,120 @@
      1
     ]
    },
-   "name": "shoulder-end-t6"
-  },
-  {
-   "id": "shoulder-end-b7",
-   "name": "shoulder-end-b7",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "shoulder-end-loft",
-    "shoulder-end-t6"
-   ],
-   "args": {
-    "mode": "cut"
-   }
+   "name": "shoulder-end-t8"
   },
   {
    "id": "shoulder-end-b9",
    "name": "shoulder-end-b9",
    "type": "boolean",
    "inputFeatureIds": [
-    "shoulder-end-b7",
-    "shoulder-end-t8-extrude"
+    "shoulder-end-loft",
+    "shoulder-end-t8"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "biceps-t10",
+   "id": "shoulder-end-b11",
+   "name": "shoulder-end-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-end-b9",
+    "shoulder-end-t10-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-end-t12",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 287
+    },
+    "height": {
+     "literalMm": 680
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-end-t12"
+  },
+  {
+   "id": "shoulder-end-b13",
+   "name": "shoulder-end-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-end-b11",
+    "shoulder-end-t12"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-end-t14",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 366
+    },
+    "height": {
+     "literalMm": 370
+    },
+    "origin": [
+     {
+      "literalMm": 2330
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-end-t14"
+  },
+  {
+   "id": "shoulder-end-b15",
+   "name": "shoulder-end-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-end-b13",
+    "shoulder-end-t14"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "biceps-t16",
    "inputFeatureIds": [],
    "type": "sphere",
    "args": {
@@ -27734,22 +27868,108 @@
      1
     ]
    },
-   "name": "biceps-t10"
+   "name": "biceps-t16"
   },
   {
-   "id": "biceps-b11",
-   "name": "biceps-b11",
+   "id": "biceps-b17",
+   "name": "biceps-b17",
    "type": "boolean",
    "inputFeatureIds": [
     "biceps-loft",
-    "biceps-t10"
+    "biceps-t16"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "shoulder-front-fairing-t12",
+   "id": "biceps-t18",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 287
+    },
+    "height": {
+     "literalMm": 680
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "biceps-t18"
+  },
+  {
+   "id": "biceps-b19",
+   "name": "biceps-b19",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "biceps-b17",
+    "biceps-t18"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "biceps-t20",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 366
+    },
+    "height": {
+     "literalMm": 370
+    },
+    "origin": [
+     {
+      "literalMm": 2330
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "biceps-t20"
+  },
+  {
+   "id": "biceps-b21",
+   "name": "biceps-b21",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "biceps-b19",
+    "biceps-t20"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-front-fairing-t22",
    "inputFeatureIds": [],
    "type": "sphere",
    "args": {
@@ -27774,22 +27994,1225 @@
      1
     ]
    },
-   "name": "shoulder-front-fairing-t12"
+   "name": "shoulder-front-fairing-t22"
   },
   {
-   "id": "shoulder-front-fairing-b13",
-   "name": "shoulder-front-fairing-b13",
+   "id": "shoulder-front-fairing-b23",
+   "name": "shoulder-front-fairing-b23",
    "type": "boolean",
    "inputFeatureIds": [
     "shoulder-front-fairing-loft",
-    "shoulder-front-fairing-t12"
+    "shoulder-front-fairing-t22"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "elbow-ear-t15",
+   "id": "shoulder-front-fairing-t24",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 287
+    },
+    "height": {
+     "literalMm": 680
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-front-fairing-t24"
+  },
+  {
+   "id": "shoulder-front-fairing-b25",
+   "name": "shoulder-front-fairing-b25",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-front-fairing-b23",
+    "shoulder-front-fairing-t24"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-front-fairing-t26",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 366
+    },
+    "height": {
+     "literalMm": 370
+    },
+    "origin": [
+     {
+      "literalMm": 2330
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-front-fairing-t26"
+  },
+  {
+   "id": "shoulder-front-fairing-b27",
+   "name": "shoulder-front-fairing-b27",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-front-fairing-b25",
+    "shoulder-front-fairing-t26"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-front-base-t28",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 287
+    },
+    "height": {
+     "literalMm": 680
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-front-base-t28"
+  },
+  {
+   "id": "shoulder-front-base-b29",
+   "name": "shoulder-front-base-b29",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-front-base-loft",
+    "shoulder-front-base-t28"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-front-base-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 366
+    },
+    "height": {
+     "literalMm": 370
+    },
+    "origin": [
+     {
+      "literalMm": 2330
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-front-base-t30"
+  },
+  {
+   "id": "shoulder-front-base-b31",
+   "name": "shoulder-front-base-b31",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-front-base-b29",
+    "shoulder-front-base-t30"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t32",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23980.13
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t32"
+  },
+  {
+   "id": "shoulder-side-base-b33",
+   "name": "shoulder-side-base-b33",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-loft",
+    "shoulder-side-base-t32"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t34",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23980.13
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t34"
+  },
+  {
+   "id": "shoulder-side-base-b35",
+   "name": "shoulder-side-base-b35",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b33",
+    "shoulder-side-base-t34"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t36",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -481
+     },
+     {
+      "literalMm": 23591.14
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t36"
+  },
+  {
+   "id": "shoulder-side-base-b37",
+   "name": "shoulder-side-base-b37",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b35",
+    "shoulder-side-base-t36"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t38",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -481
+     },
+     {
+      "literalMm": 23591.14
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t38"
+  },
+  {
+   "id": "shoulder-side-base-b39",
+   "name": "shoulder-side-base-b39",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b37",
+    "shoulder-side-base-t38"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t40",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -364.814
+     },
+     {
+      "literalMm": 23551.134
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t40"
+  },
+  {
+   "id": "shoulder-side-base-b41",
+   "name": "shoulder-side-base-b41",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b39",
+    "shoulder-side-base-t40"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t42",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -364.814
+     },
+     {
+      "literalMm": 23551.134
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t42"
+  },
+  {
+   "id": "shoulder-side-base-b43",
+   "name": "shoulder-side-base-b43",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b41",
+    "shoulder-side-base-t42"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t44",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -220.497
+     },
+     {
+      "literalMm": 23563.76
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t44"
+  },
+  {
+   "id": "shoulder-side-base-b45",
+   "name": "shoulder-side-base-b45",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b43",
+    "shoulder-side-base-t44"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t46",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -220.497
+     },
+     {
+      "literalMm": 23563.76
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t46"
+  },
+  {
+   "id": "shoulder-side-base-b47",
+   "name": "shoulder-side-base-b47",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b45",
+    "shoulder-side-base-t46"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t48",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -92.312
+     },
+     {
+      "literalMm": 23642.312
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t48"
+  },
+  {
+   "id": "shoulder-side-base-b49",
+   "name": "shoulder-side-base-b49",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b47",
+    "shoulder-side-base-t48"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t50",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -92.312
+     },
+     {
+      "literalMm": 23642.312
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t50"
+  },
+  {
+   "id": "shoulder-side-base-b51",
+   "name": "shoulder-side-base-b51",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b49",
+    "shoulder-side-base-t50"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t52",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16
+    },
+    "height": {
+     "literalMm": 221
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23759.87
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t52"
+  },
+  {
+   "id": "shoulder-side-base-b53",
+   "name": "shoulder-side-base-b53",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b51",
+    "shoulder-side-base-t52"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-side-base-t54",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 24
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23759.87
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-side-base-t54"
+  },
+  {
+   "id": "shoulder-side-base-b55",
+   "name": "shoulder-side-base-b55",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-side-base-b53",
+    "shoulder-side-base-t54"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-cap-t56",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 283
+    },
+    "height": {
+     "literalMm": 309
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-cap-t56"
+  },
+  {
+   "id": "shoulder-cap-t57",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 280
+    },
+    "origin": [
+     {
+      "literalMm": 2020
+     },
+     {
+      "literalMm": -320
+     },
+     {
+      "literalMm": 23870
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "shoulder-cap-t57"
+  },
+  {
+   "id": "shoulder-cap-b58",
+   "name": "shoulder-cap-b58",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-cap-t56",
+    "shoulder-cap-t57"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "shoulder-bolt-0-t59",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23980.13
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-0-t59"
+  },
+  {
+   "id": "shoulder-bolt-0-t60",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23980.13
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-0-t60"
+  },
+  {
+   "id": "shoulder-bolt-0-b61",
+   "name": "shoulder-bolt-0-b61",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-0-t59",
+    "shoulder-bolt-0-t60"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "shoulder-bolt-1-t62",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -481
+     },
+     {
+      "literalMm": 23591.14
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-1-t62"
+  },
+  {
+   "id": "shoulder-bolt-1-t63",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -481
+     },
+     {
+      "literalMm": 23591.14
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-1-t63"
+  },
+  {
+   "id": "shoulder-bolt-1-b64",
+   "name": "shoulder-bolt-1-b64",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-1-t62",
+    "shoulder-bolt-1-t63"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "shoulder-bolt-2-t65",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -364.814
+     },
+     {
+      "literalMm": 23551.134
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-2-t65"
+  },
+  {
+   "id": "shoulder-bolt-2-t66",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -364.814
+     },
+     {
+      "literalMm": 23551.134
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-2-t66"
+  },
+  {
+   "id": "shoulder-bolt-2-b67",
+   "name": "shoulder-bolt-2-b67",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-2-t65",
+    "shoulder-bolt-2-t66"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "shoulder-bolt-3-t68",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -220.497
+     },
+     {
+      "literalMm": 23563.76
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-3-t68"
+  },
+  {
+   "id": "shoulder-bolt-3-t69",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -220.497
+     },
+     {
+      "literalMm": 23563.76
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-3-t69"
+  },
+  {
+   "id": "shoulder-bolt-3-b70",
+   "name": "shoulder-bolt-3-b70",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-3-t68",
+    "shoulder-bolt-3-t69"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "shoulder-bolt-4-t71",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -92.312
+     },
+     {
+      "literalMm": 23642.312
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-4-t71"
+  },
+  {
+   "id": "shoulder-bolt-4-t72",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -92.312
+     },
+     {
+      "literalMm": 23642.312
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-4-t72"
+  },
+  {
+   "id": "shoulder-bolt-4-b73",
+   "name": "shoulder-bolt-4-b73",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-4-t71",
+    "shoulder-bolt-4-t72"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "shoulder-bolt-5-t74",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 222
+    },
+    "origin": [
+     {
+      "literalMm": 2180
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23759.87
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-5-t74"
+  },
+  {
+   "id": "shoulder-bolt-5-t75",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 22
+    },
+    "height": {
+     "literalMm": 30
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -17.419
+     },
+     {
+      "literalMm": 23759.87
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shoulder-bolt-5-t75"
+  },
+  {
+   "id": "shoulder-bolt-5-b76",
+   "name": "shoulder-bolt-5-b76",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shoulder-bolt-5-t74",
+    "shoulder-bolt-5-t75"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "elbow-ear-t78",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -27817,18 +29240,92 @@
      0.7071067811865475
     ]
    },
-   "name": "elbow-ear-t15"
+   "name": "elbow-ear-t78"
   },
   {
-   "id": "elbow-ear-b16",
-   "name": "elbow-ear-b16",
+   "id": "elbow-ear-b79",
+   "name": "elbow-ear-b79",
    "type": "boolean",
    "inputFeatureIds": [
-    "elbow-ear-t14-extrude",
-    "elbow-ear-t15"
+    "elbow-ear-t77-extrude",
+    "elbow-ear-t78"
    ],
    "args": {
     "mode": "union"
+   }
+  },
+  {
+   "id": "elbow-nut-t80",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 150
+    },
+    "height": {
+     "literalMm": 44
+    },
+    "origin": [
+     {
+      "literalMm": 2466
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-nut-t80"
+  },
+  {
+   "id": "elbow-nut-t81",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 110
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": 2400
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-nut-t81"
+  },
+  {
+   "id": "elbow-nut-b82",
+   "name": "elbow-nut-b82",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-nut-t80",
+    "elbow-nut-t81"
+   ],
+   "args": {
+    "mode": "cut"
    }
   },
   {
@@ -27863,7 +29360,7 @@
    "name": "elbow-end placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-end-b5"
+    "elbow-end-b7"
    ],
    "args": {
     "translation": [
@@ -27890,7 +29387,7 @@
    "name": "shoulder-end placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shoulder-end-b9"
+    "shoulder-end-b15"
    ],
    "args": {
     "translation": [
@@ -27917,7 +29414,7 @@
    "name": "biceps placement",
    "type": "transform",
    "inputFeatureIds": [
-    "biceps-b11"
+    "biceps-b21"
    ],
    "args": {
     "translation": [
@@ -27971,7 +29468,7 @@
    "name": "shoulder-front-fairing placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shoulder-front-fairing-b13"
+    "shoulder-front-fairing-b27"
    ],
    "args": {
     "translation": [
@@ -27998,7 +29495,7 @@
    "name": "shoulder-front-base placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shoulder-front-base-loft"
+    "shoulder-front-base-b31"
    ],
    "args": {
     "translation": [
@@ -28187,7 +29684,7 @@
    "name": "shoulder-side-base placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shoulder-side-base-loft"
+    "shoulder-side-base-b55"
    ],
    "args": {
     "translation": [
@@ -28372,11 +29869,227 @@
    }
   },
   {
+   "id": "shoulder-cap-placement",
+   "name": "shoulder-cap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-cap-b58"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-0-placement",
+   "name": "shoulder-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-0-b61"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-1-placement",
+   "name": "shoulder-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-1-b64"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-2-placement",
+   "name": "shoulder-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-2-b67"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-3-placement",
+   "name": "shoulder-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-3-b70"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-4-placement",
+   "name": "shoulder-bolt-4 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-4-b73"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "shoulder-bolt-5-placement",
+   "name": "shoulder-bolt-5 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "shoulder-bolt-5-b76"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
    "id": "elbow-ear-placement",
    "name": "elbow-ear placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-ear-b16"
+    "elbow-ear-b79"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "elbow-nut-placement",
+   "name": "elbow-nut placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "elbow-nut-b82"
    ],
    "args": {
     "translation": [
@@ -28621,10 +30334,98 @@
    }
   },
   {
+   "id": "shoulder-cap",
+   "name": "shoulder-cap",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-cap-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-0",
+   "name": "shoulder-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-1",
+   "name": "shoulder-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-2",
+   "name": "shoulder-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-3",
+   "name": "shoulder-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-4",
+   "name": "shoulder-bolt-4",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-4-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "shoulder-bolt-5",
+   "name": "shoulder-bolt-5",
+   "kind": "solid",
+   "resultFeatureId": "shoulder-bolt-5-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
    "id": "elbow-ear",
    "name": "elbow-ear",
    "kind": "solid",
    "resultFeatureId": "elbow-ear-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "elbow-nut",
+   "name": "elbow-nut",
+   "kind": "solid",
+   "resultFeatureId": "elbow-nut-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",

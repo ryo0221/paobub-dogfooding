@@ -31936,6 +31936,49 @@
    "name": "wrist-tenon-t0"
   },
   {
+   "id": "wrist-tenon-t1",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 34
+    },
+    "height": {
+     "literalMm": 600
+    },
+    "origin": [
+     {
+      "literalMm": -2200
+     },
+     {
+      "literalMm": -330
+     },
+     {
+      "literalMm": 17350
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wrist-tenon-t1"
+  },
+  {
+   "id": "wrist-tenon-b2",
+   "name": "wrist-tenon-b2",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wrist-tenon-t0",
+    "wrist-tenon-t1"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
    "id": "palm-placement",
    "name": "palm placement",
    "type": "transform",
@@ -33182,7 +33225,7 @@
    "name": "wrist-tenon placement",
    "type": "transform",
    "inputFeatureIds": [
-    "wrist-tenon-t0"
+    "wrist-tenon-b2"
    ],
    "args": {
     "translation": [

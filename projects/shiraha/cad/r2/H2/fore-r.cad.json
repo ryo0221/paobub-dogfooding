@@ -13,8 +13,8 @@
  "parameters": [],
  "profiles": [
   {
-   "id": "forearm-end-t2-profile",
-   "name": "forearm-end-t2",
+   "id": "forearm-end-t4-profile",
+   "name": "forearm-end-t4",
    "plane": {
     "origin": [
      {
@@ -38,7 +38,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "forearm-end-t2-v0",
+      "id": "forearm-end-t4-v0",
       "u": {
        "literalMm": 300
       },
@@ -47,7 +47,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v1",
+      "id": "forearm-end-t4-v1",
       "u": {
        "literalMm": 295.7
       },
@@ -56,7 +56,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v2",
+      "id": "forearm-end-t4-v2",
       "u": {
        "literalMm": 283
       },
@@ -65,7 +65,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v3",
+      "id": "forearm-end-t4-v3",
       "u": {
        "literalMm": 261.9
       },
@@ -74,7 +74,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v4",
+      "id": "forearm-end-t4-v4",
       "u": {
        "literalMm": 233
       },
@@ -83,7 +83,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v5",
+      "id": "forearm-end-t4-v5",
       "u": {
        "literalMm": 196.7
       },
@@ -92,7 +92,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v6",
+      "id": "forearm-end-t4-v6",
       "u": {
        "literalMm": 153.6
       },
@@ -101,7 +101,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v7",
+      "id": "forearm-end-t4-v7",
       "u": {
        "literalMm": 104.4
       },
@@ -110,7 +110,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v8",
+      "id": "forearm-end-t4-v8",
       "u": {
        "literalMm": 50
       },
@@ -119,7 +119,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v9",
+      "id": "forearm-end-t4-v9",
       "u": {
        "literalMm": -8.7
       },
@@ -128,7 +128,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v10",
+      "id": "forearm-end-t4-v10",
       "u": {
        "literalMm": -70.6
       },
@@ -137,7 +137,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v11",
+      "id": "forearm-end-t4-v11",
       "u": {
        "literalMm": -134.7
       },
@@ -146,7 +146,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v12",
+      "id": "forearm-end-t4-v12",
       "u": {
        "literalMm": -200
       },
@@ -155,7 +155,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v13",
+      "id": "forearm-end-t4-v13",
       "u": {
        "literalMm": -265.3
       },
@@ -164,7 +164,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v14",
+      "id": "forearm-end-t4-v14",
       "u": {
        "literalMm": -329.4
       },
@@ -173,7 +173,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v15",
+      "id": "forearm-end-t4-v15",
       "u": {
        "literalMm": -391.3
       },
@@ -182,7 +182,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v16",
+      "id": "forearm-end-t4-v16",
       "u": {
        "literalMm": -450
       },
@@ -191,7 +191,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v17",
+      "id": "forearm-end-t4-v17",
       "u": {
        "literalMm": -504.4
       },
@@ -200,7 +200,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v18",
+      "id": "forearm-end-t4-v18",
       "u": {
        "literalMm": -553.6
       },
@@ -209,7 +209,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v19",
+      "id": "forearm-end-t4-v19",
       "u": {
        "literalMm": -596.7
       },
@@ -218,7 +218,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v20",
+      "id": "forearm-end-t4-v20",
       "u": {
        "literalMm": -633
       },
@@ -227,7 +227,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v21",
+      "id": "forearm-end-t4-v21",
       "u": {
        "literalMm": -661.9
       },
@@ -236,7 +236,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v22",
+      "id": "forearm-end-t4-v22",
       "u": {
        "literalMm": -683
       },
@@ -245,7 +245,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v23",
+      "id": "forearm-end-t4-v23",
       "u": {
        "literalMm": -695.7
       },
@@ -254,7 +254,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v24",
+      "id": "forearm-end-t4-v24",
       "u": {
        "literalMm": -700
       },
@@ -263,7 +263,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v25",
+      "id": "forearm-end-t4-v25",
       "u": {
        "literalMm": -695.7
       },
@@ -272,7 +272,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v26",
+      "id": "forearm-end-t4-v26",
       "u": {
        "literalMm": -683
       },
@@ -281,7 +281,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v27",
+      "id": "forearm-end-t4-v27",
       "u": {
        "literalMm": -661.9
       },
@@ -290,7 +290,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v28",
+      "id": "forearm-end-t4-v28",
       "u": {
        "literalMm": -633
       },
@@ -299,7 +299,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v29",
+      "id": "forearm-end-t4-v29",
       "u": {
        "literalMm": -596.7
       },
@@ -308,7 +308,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v30",
+      "id": "forearm-end-t4-v30",
       "u": {
        "literalMm": -553.6
       },
@@ -317,7 +317,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v31",
+      "id": "forearm-end-t4-v31",
       "u": {
        "literalMm": -504.4
       },
@@ -326,7 +326,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v32",
+      "id": "forearm-end-t4-v32",
       "u": {
        "literalMm": -450
       },
@@ -335,7 +335,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v33",
+      "id": "forearm-end-t4-v33",
       "u": {
        "literalMm": -391.3
       },
@@ -344,7 +344,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v34",
+      "id": "forearm-end-t4-v34",
       "u": {
        "literalMm": -329.4
       },
@@ -353,7 +353,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v35",
+      "id": "forearm-end-t4-v35",
       "u": {
        "literalMm": -265.3
       },
@@ -362,7 +362,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v36",
+      "id": "forearm-end-t4-v36",
       "u": {
        "literalMm": -200
       },
@@ -371,7 +371,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v37",
+      "id": "forearm-end-t4-v37",
       "u": {
        "literalMm": -134.7
       },
@@ -380,7 +380,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v38",
+      "id": "forearm-end-t4-v38",
       "u": {
        "literalMm": -70.6
       },
@@ -389,7 +389,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v39",
+      "id": "forearm-end-t4-v39",
       "u": {
        "literalMm": -8.7
       },
@@ -398,7 +398,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v40",
+      "id": "forearm-end-t4-v40",
       "u": {
        "literalMm": 50
       },
@@ -407,7 +407,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v41",
+      "id": "forearm-end-t4-v41",
       "u": {
        "literalMm": 104.4
       },
@@ -416,7 +416,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v42",
+      "id": "forearm-end-t4-v42",
       "u": {
        "literalMm": 153.6
       },
@@ -425,7 +425,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v43",
+      "id": "forearm-end-t4-v43",
       "u": {
        "literalMm": 196.7
       },
@@ -434,7 +434,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v44",
+      "id": "forearm-end-t4-v44",
       "u": {
        "literalMm": 233
       },
@@ -443,7 +443,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v45",
+      "id": "forearm-end-t4-v45",
       "u": {
        "literalMm": 261.9
       },
@@ -452,7 +452,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v46",
+      "id": "forearm-end-t4-v46",
       "u": {
        "literalMm": 283
       },
@@ -461,7 +461,7 @@
       }
      },
      {
-      "id": "forearm-end-t2-v47",
+      "id": "forearm-end-t4-v47",
       "u": {
        "literalMm": 295.7
       },
@@ -473,8 +473,8 @@
    }
   },
   {
-   "id": "elbow-front-fairing-t6-profile",
-   "name": "elbow-front-fairing-t6",
+   "id": "elbow-front-fairing-t12-profile",
+   "name": "elbow-front-fairing-t12",
    "plane": {
     "origin": [
      {
@@ -498,7 +498,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "elbow-front-fairing-t6-v0",
+      "id": "elbow-front-fairing-t12-v0",
       "u": {
        "literalMm": 300
       },
@@ -507,7 +507,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v1",
+      "id": "elbow-front-fairing-t12-v1",
       "u": {
        "literalMm": 295.7
       },
@@ -516,7 +516,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v2",
+      "id": "elbow-front-fairing-t12-v2",
       "u": {
        "literalMm": 283
       },
@@ -525,7 +525,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v3",
+      "id": "elbow-front-fairing-t12-v3",
       "u": {
        "literalMm": 261.9
       },
@@ -534,7 +534,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v4",
+      "id": "elbow-front-fairing-t12-v4",
       "u": {
        "literalMm": 233
       },
@@ -543,7 +543,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v5",
+      "id": "elbow-front-fairing-t12-v5",
       "u": {
        "literalMm": 196.7
       },
@@ -552,7 +552,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v6",
+      "id": "elbow-front-fairing-t12-v6",
       "u": {
        "literalMm": 153.6
       },
@@ -561,7 +561,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v7",
+      "id": "elbow-front-fairing-t12-v7",
       "u": {
        "literalMm": 104.4
       },
@@ -570,7 +570,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v8",
+      "id": "elbow-front-fairing-t12-v8",
       "u": {
        "literalMm": 50
       },
@@ -579,7 +579,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v9",
+      "id": "elbow-front-fairing-t12-v9",
       "u": {
        "literalMm": -8.7
       },
@@ -588,7 +588,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v10",
+      "id": "elbow-front-fairing-t12-v10",
       "u": {
        "literalMm": -70.6
       },
@@ -597,7 +597,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v11",
+      "id": "elbow-front-fairing-t12-v11",
       "u": {
        "literalMm": -134.7
       },
@@ -606,7 +606,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v12",
+      "id": "elbow-front-fairing-t12-v12",
       "u": {
        "literalMm": -200
       },
@@ -615,7 +615,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v13",
+      "id": "elbow-front-fairing-t12-v13",
       "u": {
        "literalMm": -265.3
       },
@@ -624,7 +624,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v14",
+      "id": "elbow-front-fairing-t12-v14",
       "u": {
        "literalMm": -329.4
       },
@@ -633,7 +633,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v15",
+      "id": "elbow-front-fairing-t12-v15",
       "u": {
        "literalMm": -391.3
       },
@@ -642,7 +642,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v16",
+      "id": "elbow-front-fairing-t12-v16",
       "u": {
        "literalMm": -450
       },
@@ -651,7 +651,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v17",
+      "id": "elbow-front-fairing-t12-v17",
       "u": {
        "literalMm": -504.4
       },
@@ -660,7 +660,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v18",
+      "id": "elbow-front-fairing-t12-v18",
       "u": {
        "literalMm": -553.6
       },
@@ -669,7 +669,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v19",
+      "id": "elbow-front-fairing-t12-v19",
       "u": {
        "literalMm": -596.7
       },
@@ -678,7 +678,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v20",
+      "id": "elbow-front-fairing-t12-v20",
       "u": {
        "literalMm": -633
       },
@@ -687,7 +687,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v21",
+      "id": "elbow-front-fairing-t12-v21",
       "u": {
        "literalMm": -661.9
       },
@@ -696,7 +696,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v22",
+      "id": "elbow-front-fairing-t12-v22",
       "u": {
        "literalMm": -683
       },
@@ -705,7 +705,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v23",
+      "id": "elbow-front-fairing-t12-v23",
       "u": {
        "literalMm": -695.7
       },
@@ -714,7 +714,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v24",
+      "id": "elbow-front-fairing-t12-v24",
       "u": {
        "literalMm": -700
       },
@@ -723,7 +723,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v25",
+      "id": "elbow-front-fairing-t12-v25",
       "u": {
        "literalMm": -695.7
       },
@@ -732,7 +732,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v26",
+      "id": "elbow-front-fairing-t12-v26",
       "u": {
        "literalMm": -683
       },
@@ -741,7 +741,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v27",
+      "id": "elbow-front-fairing-t12-v27",
       "u": {
        "literalMm": -661.9
       },
@@ -750,7 +750,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v28",
+      "id": "elbow-front-fairing-t12-v28",
       "u": {
        "literalMm": -633
       },
@@ -759,7 +759,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v29",
+      "id": "elbow-front-fairing-t12-v29",
       "u": {
        "literalMm": -596.7
       },
@@ -768,7 +768,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v30",
+      "id": "elbow-front-fairing-t12-v30",
       "u": {
        "literalMm": -553.6
       },
@@ -777,7 +777,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v31",
+      "id": "elbow-front-fairing-t12-v31",
       "u": {
        "literalMm": -504.4
       },
@@ -786,7 +786,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v32",
+      "id": "elbow-front-fairing-t12-v32",
       "u": {
        "literalMm": -450
       },
@@ -795,7 +795,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v33",
+      "id": "elbow-front-fairing-t12-v33",
       "u": {
        "literalMm": -391.3
       },
@@ -804,7 +804,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v34",
+      "id": "elbow-front-fairing-t12-v34",
       "u": {
        "literalMm": -329.4
       },
@@ -813,7 +813,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v35",
+      "id": "elbow-front-fairing-t12-v35",
       "u": {
        "literalMm": -265.3
       },
@@ -822,7 +822,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v36",
+      "id": "elbow-front-fairing-t12-v36",
       "u": {
        "literalMm": -200
       },
@@ -831,7 +831,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v37",
+      "id": "elbow-front-fairing-t12-v37",
       "u": {
        "literalMm": -134.7
       },
@@ -840,7 +840,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v38",
+      "id": "elbow-front-fairing-t12-v38",
       "u": {
        "literalMm": -70.6
       },
@@ -849,7 +849,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v39",
+      "id": "elbow-front-fairing-t12-v39",
       "u": {
        "literalMm": -8.7
       },
@@ -858,7 +858,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v40",
+      "id": "elbow-front-fairing-t12-v40",
       "u": {
        "literalMm": 50
       },
@@ -867,7 +867,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v41",
+      "id": "elbow-front-fairing-t12-v41",
       "u": {
        "literalMm": 104.4
       },
@@ -876,7 +876,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v42",
+      "id": "elbow-front-fairing-t12-v42",
       "u": {
        "literalMm": 153.6
       },
@@ -885,7 +885,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v43",
+      "id": "elbow-front-fairing-t12-v43",
       "u": {
        "literalMm": 196.7
       },
@@ -894,7 +894,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v44",
+      "id": "elbow-front-fairing-t12-v44",
       "u": {
        "literalMm": 233
       },
@@ -903,7 +903,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v45",
+      "id": "elbow-front-fairing-t12-v45",
       "u": {
        "literalMm": 261.9
       },
@@ -912,7 +912,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v46",
+      "id": "elbow-front-fairing-t12-v46",
       "u": {
        "literalMm": 283
       },
@@ -921,7 +921,7 @@
       }
      },
      {
-      "id": "elbow-front-fairing-t6-v47",
+      "id": "elbow-front-fairing-t12-v47",
       "u": {
        "literalMm": 295.7
       },
@@ -933,8 +933,8 @@
    }
   },
   {
-   "id": "elbow-back-fairing-t8-profile",
-   "name": "elbow-back-fairing-t8",
+   "id": "elbow-back-fairing-t14-profile",
+   "name": "elbow-back-fairing-t14",
    "plane": {
     "origin": [
      {
@@ -958,7 +958,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "elbow-back-fairing-t8-v0",
+      "id": "elbow-back-fairing-t14-v0",
       "u": {
        "literalMm": 300
       },
@@ -967,7 +967,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v1",
+      "id": "elbow-back-fairing-t14-v1",
       "u": {
        "literalMm": 295.7
       },
@@ -976,7 +976,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v2",
+      "id": "elbow-back-fairing-t14-v2",
       "u": {
        "literalMm": 283
       },
@@ -985,7 +985,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v3",
+      "id": "elbow-back-fairing-t14-v3",
       "u": {
        "literalMm": 261.9
       },
@@ -994,7 +994,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v4",
+      "id": "elbow-back-fairing-t14-v4",
       "u": {
        "literalMm": 233
       },
@@ -1003,7 +1003,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v5",
+      "id": "elbow-back-fairing-t14-v5",
       "u": {
        "literalMm": 196.7
       },
@@ -1012,7 +1012,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v6",
+      "id": "elbow-back-fairing-t14-v6",
       "u": {
        "literalMm": 153.6
       },
@@ -1021,7 +1021,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v7",
+      "id": "elbow-back-fairing-t14-v7",
       "u": {
        "literalMm": 104.4
       },
@@ -1030,7 +1030,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v8",
+      "id": "elbow-back-fairing-t14-v8",
       "u": {
        "literalMm": 50
       },
@@ -1039,7 +1039,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v9",
+      "id": "elbow-back-fairing-t14-v9",
       "u": {
        "literalMm": -8.7
       },
@@ -1048,7 +1048,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v10",
+      "id": "elbow-back-fairing-t14-v10",
       "u": {
        "literalMm": -70.6
       },
@@ -1057,7 +1057,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v11",
+      "id": "elbow-back-fairing-t14-v11",
       "u": {
        "literalMm": -134.7
       },
@@ -1066,7 +1066,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v12",
+      "id": "elbow-back-fairing-t14-v12",
       "u": {
        "literalMm": -200
       },
@@ -1075,7 +1075,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v13",
+      "id": "elbow-back-fairing-t14-v13",
       "u": {
        "literalMm": -265.3
       },
@@ -1084,7 +1084,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v14",
+      "id": "elbow-back-fairing-t14-v14",
       "u": {
        "literalMm": -329.4
       },
@@ -1093,7 +1093,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v15",
+      "id": "elbow-back-fairing-t14-v15",
       "u": {
        "literalMm": -391.3
       },
@@ -1102,7 +1102,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v16",
+      "id": "elbow-back-fairing-t14-v16",
       "u": {
        "literalMm": -450
       },
@@ -1111,7 +1111,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v17",
+      "id": "elbow-back-fairing-t14-v17",
       "u": {
        "literalMm": -504.4
       },
@@ -1120,7 +1120,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v18",
+      "id": "elbow-back-fairing-t14-v18",
       "u": {
        "literalMm": -553.6
       },
@@ -1129,7 +1129,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v19",
+      "id": "elbow-back-fairing-t14-v19",
       "u": {
        "literalMm": -596.7
       },
@@ -1138,7 +1138,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v20",
+      "id": "elbow-back-fairing-t14-v20",
       "u": {
        "literalMm": -633
       },
@@ -1147,7 +1147,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v21",
+      "id": "elbow-back-fairing-t14-v21",
       "u": {
        "literalMm": -661.9
       },
@@ -1156,7 +1156,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v22",
+      "id": "elbow-back-fairing-t14-v22",
       "u": {
        "literalMm": -683
       },
@@ -1165,7 +1165,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v23",
+      "id": "elbow-back-fairing-t14-v23",
       "u": {
        "literalMm": -695.7
       },
@@ -1174,7 +1174,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v24",
+      "id": "elbow-back-fairing-t14-v24",
       "u": {
        "literalMm": -700
       },
@@ -1183,7 +1183,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v25",
+      "id": "elbow-back-fairing-t14-v25",
       "u": {
        "literalMm": -695.7
       },
@@ -1192,7 +1192,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v26",
+      "id": "elbow-back-fairing-t14-v26",
       "u": {
        "literalMm": -683
       },
@@ -1201,7 +1201,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v27",
+      "id": "elbow-back-fairing-t14-v27",
       "u": {
        "literalMm": -661.9
       },
@@ -1210,7 +1210,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v28",
+      "id": "elbow-back-fairing-t14-v28",
       "u": {
        "literalMm": -633
       },
@@ -1219,7 +1219,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v29",
+      "id": "elbow-back-fairing-t14-v29",
       "u": {
        "literalMm": -596.7
       },
@@ -1228,7 +1228,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v30",
+      "id": "elbow-back-fairing-t14-v30",
       "u": {
        "literalMm": -553.6
       },
@@ -1237,7 +1237,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v31",
+      "id": "elbow-back-fairing-t14-v31",
       "u": {
        "literalMm": -504.4
       },
@@ -1246,7 +1246,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v32",
+      "id": "elbow-back-fairing-t14-v32",
       "u": {
        "literalMm": -450
       },
@@ -1255,7 +1255,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v33",
+      "id": "elbow-back-fairing-t14-v33",
       "u": {
        "literalMm": -391.3
       },
@@ -1264,7 +1264,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v34",
+      "id": "elbow-back-fairing-t14-v34",
       "u": {
        "literalMm": -329.4
       },
@@ -1273,7 +1273,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v35",
+      "id": "elbow-back-fairing-t14-v35",
       "u": {
        "literalMm": -265.3
       },
@@ -1282,7 +1282,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v36",
+      "id": "elbow-back-fairing-t14-v36",
       "u": {
        "literalMm": -200
       },
@@ -1291,7 +1291,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v37",
+      "id": "elbow-back-fairing-t14-v37",
       "u": {
        "literalMm": -134.7
       },
@@ -1300,7 +1300,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v38",
+      "id": "elbow-back-fairing-t14-v38",
       "u": {
        "literalMm": -70.6
       },
@@ -1309,7 +1309,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v39",
+      "id": "elbow-back-fairing-t14-v39",
       "u": {
        "literalMm": -8.7
       },
@@ -1318,7 +1318,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v40",
+      "id": "elbow-back-fairing-t14-v40",
       "u": {
        "literalMm": 50
       },
@@ -1327,7 +1327,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v41",
+      "id": "elbow-back-fairing-t14-v41",
       "u": {
        "literalMm": 104.4
       },
@@ -1336,7 +1336,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v42",
+      "id": "elbow-back-fairing-t14-v42",
       "u": {
        "literalMm": 153.6
       },
@@ -1345,7 +1345,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v43",
+      "id": "elbow-back-fairing-t14-v43",
       "u": {
        "literalMm": 196.7
       },
@@ -1354,7 +1354,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v44",
+      "id": "elbow-back-fairing-t14-v44",
       "u": {
        "literalMm": 233
       },
@@ -1363,7 +1363,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v45",
+      "id": "elbow-back-fairing-t14-v45",
       "u": {
        "literalMm": 261.9
       },
@@ -1372,7 +1372,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v46",
+      "id": "elbow-back-fairing-t14-v46",
       "u": {
        "literalMm": 283
       },
@@ -1381,7 +1381,7 @@
       }
      },
      {
-      "id": "elbow-back-fairing-t8-v47",
+      "id": "elbow-back-fairing-t14-v47",
       "u": {
        "literalMm": 295.7
       },
@@ -1393,8 +1393,8 @@
    }
   },
   {
-   "id": "elbow-front-rim-t10-profile",
-   "name": "elbow-front-rim-t10",
+   "id": "elbow-front-rim-t16-profile",
+   "name": "elbow-front-rim-t16",
    "plane": {
     "origin": [
      {
@@ -1418,7 +1418,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "elbow-front-rim-t10-v0",
+      "id": "elbow-front-rim-t16-v0",
       "u": {
        "literalMm": 300
       },
@@ -1427,7 +1427,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v1",
+      "id": "elbow-front-rim-t16-v1",
       "u": {
        "literalMm": 295.7
       },
@@ -1436,7 +1436,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v2",
+      "id": "elbow-front-rim-t16-v2",
       "u": {
        "literalMm": 283
       },
@@ -1445,7 +1445,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v3",
+      "id": "elbow-front-rim-t16-v3",
       "u": {
        "literalMm": 261.9
       },
@@ -1454,7 +1454,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v4",
+      "id": "elbow-front-rim-t16-v4",
       "u": {
        "literalMm": 233
       },
@@ -1463,7 +1463,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v5",
+      "id": "elbow-front-rim-t16-v5",
       "u": {
        "literalMm": 196.7
       },
@@ -1472,7 +1472,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v6",
+      "id": "elbow-front-rim-t16-v6",
       "u": {
        "literalMm": 153.6
       },
@@ -1481,7 +1481,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v7",
+      "id": "elbow-front-rim-t16-v7",
       "u": {
        "literalMm": 104.4
       },
@@ -1490,7 +1490,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v8",
+      "id": "elbow-front-rim-t16-v8",
       "u": {
        "literalMm": 50
       },
@@ -1499,7 +1499,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v9",
+      "id": "elbow-front-rim-t16-v9",
       "u": {
        "literalMm": -8.7
       },
@@ -1508,7 +1508,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v10",
+      "id": "elbow-front-rim-t16-v10",
       "u": {
        "literalMm": -70.6
       },
@@ -1517,7 +1517,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v11",
+      "id": "elbow-front-rim-t16-v11",
       "u": {
        "literalMm": -134.7
       },
@@ -1526,7 +1526,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v12",
+      "id": "elbow-front-rim-t16-v12",
       "u": {
        "literalMm": -200
       },
@@ -1535,7 +1535,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v13",
+      "id": "elbow-front-rim-t16-v13",
       "u": {
        "literalMm": -265.3
       },
@@ -1544,7 +1544,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v14",
+      "id": "elbow-front-rim-t16-v14",
       "u": {
        "literalMm": -329.4
       },
@@ -1553,7 +1553,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v15",
+      "id": "elbow-front-rim-t16-v15",
       "u": {
        "literalMm": -391.3
       },
@@ -1562,7 +1562,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v16",
+      "id": "elbow-front-rim-t16-v16",
       "u": {
        "literalMm": -450
       },
@@ -1571,7 +1571,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v17",
+      "id": "elbow-front-rim-t16-v17",
       "u": {
        "literalMm": -504.4
       },
@@ -1580,7 +1580,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v18",
+      "id": "elbow-front-rim-t16-v18",
       "u": {
        "literalMm": -553.6
       },
@@ -1589,7 +1589,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v19",
+      "id": "elbow-front-rim-t16-v19",
       "u": {
        "literalMm": -596.7
       },
@@ -1598,7 +1598,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v20",
+      "id": "elbow-front-rim-t16-v20",
       "u": {
        "literalMm": -633
       },
@@ -1607,7 +1607,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v21",
+      "id": "elbow-front-rim-t16-v21",
       "u": {
        "literalMm": -661.9
       },
@@ -1616,7 +1616,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v22",
+      "id": "elbow-front-rim-t16-v22",
       "u": {
        "literalMm": -683
       },
@@ -1625,7 +1625,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v23",
+      "id": "elbow-front-rim-t16-v23",
       "u": {
        "literalMm": -695.7
       },
@@ -1634,7 +1634,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v24",
+      "id": "elbow-front-rim-t16-v24",
       "u": {
        "literalMm": -700
       },
@@ -1643,7 +1643,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v25",
+      "id": "elbow-front-rim-t16-v25",
       "u": {
        "literalMm": -695.7
       },
@@ -1652,7 +1652,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v26",
+      "id": "elbow-front-rim-t16-v26",
       "u": {
        "literalMm": -683
       },
@@ -1661,7 +1661,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v27",
+      "id": "elbow-front-rim-t16-v27",
       "u": {
        "literalMm": -661.9
       },
@@ -1670,7 +1670,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v28",
+      "id": "elbow-front-rim-t16-v28",
       "u": {
        "literalMm": -633
       },
@@ -1679,7 +1679,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v29",
+      "id": "elbow-front-rim-t16-v29",
       "u": {
        "literalMm": -596.7
       },
@@ -1688,7 +1688,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v30",
+      "id": "elbow-front-rim-t16-v30",
       "u": {
        "literalMm": -553.6
       },
@@ -1697,7 +1697,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v31",
+      "id": "elbow-front-rim-t16-v31",
       "u": {
        "literalMm": -504.4
       },
@@ -1706,7 +1706,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v32",
+      "id": "elbow-front-rim-t16-v32",
       "u": {
        "literalMm": -450
       },
@@ -1715,7 +1715,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v33",
+      "id": "elbow-front-rim-t16-v33",
       "u": {
        "literalMm": -391.3
       },
@@ -1724,7 +1724,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v34",
+      "id": "elbow-front-rim-t16-v34",
       "u": {
        "literalMm": -329.4
       },
@@ -1733,7 +1733,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v35",
+      "id": "elbow-front-rim-t16-v35",
       "u": {
        "literalMm": -265.3
       },
@@ -1742,7 +1742,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v36",
+      "id": "elbow-front-rim-t16-v36",
       "u": {
        "literalMm": -200
       },
@@ -1751,7 +1751,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v37",
+      "id": "elbow-front-rim-t16-v37",
       "u": {
        "literalMm": -134.7
       },
@@ -1760,7 +1760,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v38",
+      "id": "elbow-front-rim-t16-v38",
       "u": {
        "literalMm": -70.6
       },
@@ -1769,7 +1769,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v39",
+      "id": "elbow-front-rim-t16-v39",
       "u": {
        "literalMm": -8.7
       },
@@ -1778,7 +1778,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v40",
+      "id": "elbow-front-rim-t16-v40",
       "u": {
        "literalMm": 50
       },
@@ -1787,7 +1787,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v41",
+      "id": "elbow-front-rim-t16-v41",
       "u": {
        "literalMm": 104.4
       },
@@ -1796,7 +1796,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v42",
+      "id": "elbow-front-rim-t16-v42",
       "u": {
        "literalMm": 153.6
       },
@@ -1805,7 +1805,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v43",
+      "id": "elbow-front-rim-t16-v43",
       "u": {
        "literalMm": 196.7
       },
@@ -1814,7 +1814,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v44",
+      "id": "elbow-front-rim-t16-v44",
       "u": {
        "literalMm": 233
       },
@@ -1823,7 +1823,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v45",
+      "id": "elbow-front-rim-t16-v45",
       "u": {
        "literalMm": 261.9
       },
@@ -1832,7 +1832,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v46",
+      "id": "elbow-front-rim-t16-v46",
       "u": {
        "literalMm": 283
       },
@@ -1841,7 +1841,7 @@
       }
      },
      {
-      "id": "elbow-front-rim-t10-v47",
+      "id": "elbow-front-rim-t16-v47",
       "u": {
        "literalMm": 295.7
       },
@@ -1853,8 +1853,8 @@
    }
   },
   {
-   "id": "elbow-back-rim-t12-profile",
-   "name": "elbow-back-rim-t12",
+   "id": "elbow-back-rim-t18-profile",
+   "name": "elbow-back-rim-t18",
    "plane": {
     "origin": [
      {
@@ -1878,7 +1878,7 @@
     "type": "polyline",
     "vertices": [
      {
-      "id": "elbow-back-rim-t12-v0",
+      "id": "elbow-back-rim-t18-v0",
       "u": {
        "literalMm": 300
       },
@@ -1887,7 +1887,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v1",
+      "id": "elbow-back-rim-t18-v1",
       "u": {
        "literalMm": 295.7
       },
@@ -1896,7 +1896,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v2",
+      "id": "elbow-back-rim-t18-v2",
       "u": {
        "literalMm": 283
       },
@@ -1905,7 +1905,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v3",
+      "id": "elbow-back-rim-t18-v3",
       "u": {
        "literalMm": 261.9
       },
@@ -1914,7 +1914,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v4",
+      "id": "elbow-back-rim-t18-v4",
       "u": {
        "literalMm": 233
       },
@@ -1923,7 +1923,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v5",
+      "id": "elbow-back-rim-t18-v5",
       "u": {
        "literalMm": 196.7
       },
@@ -1932,7 +1932,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v6",
+      "id": "elbow-back-rim-t18-v6",
       "u": {
        "literalMm": 153.6
       },
@@ -1941,7 +1941,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v7",
+      "id": "elbow-back-rim-t18-v7",
       "u": {
        "literalMm": 104.4
       },
@@ -1950,7 +1950,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v8",
+      "id": "elbow-back-rim-t18-v8",
       "u": {
        "literalMm": 50
       },
@@ -1959,7 +1959,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v9",
+      "id": "elbow-back-rim-t18-v9",
       "u": {
        "literalMm": -8.7
       },
@@ -1968,7 +1968,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v10",
+      "id": "elbow-back-rim-t18-v10",
       "u": {
        "literalMm": -70.6
       },
@@ -1977,7 +1977,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v11",
+      "id": "elbow-back-rim-t18-v11",
       "u": {
        "literalMm": -134.7
       },
@@ -1986,7 +1986,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v12",
+      "id": "elbow-back-rim-t18-v12",
       "u": {
        "literalMm": -200
       },
@@ -1995,7 +1995,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v13",
+      "id": "elbow-back-rim-t18-v13",
       "u": {
        "literalMm": -265.3
       },
@@ -2004,7 +2004,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v14",
+      "id": "elbow-back-rim-t18-v14",
       "u": {
        "literalMm": -329.4
       },
@@ -2013,7 +2013,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v15",
+      "id": "elbow-back-rim-t18-v15",
       "u": {
        "literalMm": -391.3
       },
@@ -2022,7 +2022,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v16",
+      "id": "elbow-back-rim-t18-v16",
       "u": {
        "literalMm": -450
       },
@@ -2031,7 +2031,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v17",
+      "id": "elbow-back-rim-t18-v17",
       "u": {
        "literalMm": -504.4
       },
@@ -2040,7 +2040,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v18",
+      "id": "elbow-back-rim-t18-v18",
       "u": {
        "literalMm": -553.6
       },
@@ -2049,7 +2049,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v19",
+      "id": "elbow-back-rim-t18-v19",
       "u": {
        "literalMm": -596.7
       },
@@ -2058,7 +2058,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v20",
+      "id": "elbow-back-rim-t18-v20",
       "u": {
        "literalMm": -633
       },
@@ -2067,7 +2067,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v21",
+      "id": "elbow-back-rim-t18-v21",
       "u": {
        "literalMm": -661.9
       },
@@ -2076,7 +2076,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v22",
+      "id": "elbow-back-rim-t18-v22",
       "u": {
        "literalMm": -683
       },
@@ -2085,7 +2085,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v23",
+      "id": "elbow-back-rim-t18-v23",
       "u": {
        "literalMm": -695.7
       },
@@ -2094,7 +2094,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v24",
+      "id": "elbow-back-rim-t18-v24",
       "u": {
        "literalMm": -700
       },
@@ -2103,7 +2103,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v25",
+      "id": "elbow-back-rim-t18-v25",
       "u": {
        "literalMm": -695.7
       },
@@ -2112,7 +2112,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v26",
+      "id": "elbow-back-rim-t18-v26",
       "u": {
        "literalMm": -683
       },
@@ -2121,7 +2121,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v27",
+      "id": "elbow-back-rim-t18-v27",
       "u": {
        "literalMm": -661.9
       },
@@ -2130,7 +2130,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v28",
+      "id": "elbow-back-rim-t18-v28",
       "u": {
        "literalMm": -633
       },
@@ -2139,7 +2139,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v29",
+      "id": "elbow-back-rim-t18-v29",
       "u": {
        "literalMm": -596.7
       },
@@ -2148,7 +2148,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v30",
+      "id": "elbow-back-rim-t18-v30",
       "u": {
        "literalMm": -553.6
       },
@@ -2157,7 +2157,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v31",
+      "id": "elbow-back-rim-t18-v31",
       "u": {
        "literalMm": -504.4
       },
@@ -2166,7 +2166,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v32",
+      "id": "elbow-back-rim-t18-v32",
       "u": {
        "literalMm": -450
       },
@@ -2175,7 +2175,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v33",
+      "id": "elbow-back-rim-t18-v33",
       "u": {
        "literalMm": -391.3
       },
@@ -2184,7 +2184,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v34",
+      "id": "elbow-back-rim-t18-v34",
       "u": {
        "literalMm": -329.4
       },
@@ -2193,7 +2193,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v35",
+      "id": "elbow-back-rim-t18-v35",
       "u": {
        "literalMm": -265.3
       },
@@ -2202,7 +2202,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v36",
+      "id": "elbow-back-rim-t18-v36",
       "u": {
        "literalMm": -200
       },
@@ -2211,7 +2211,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v37",
+      "id": "elbow-back-rim-t18-v37",
       "u": {
        "literalMm": -134.7
       },
@@ -2220,7 +2220,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v38",
+      "id": "elbow-back-rim-t18-v38",
       "u": {
        "literalMm": -70.6
       },
@@ -2229,7 +2229,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v39",
+      "id": "elbow-back-rim-t18-v39",
       "u": {
        "literalMm": -8.7
       },
@@ -2238,7 +2238,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v40",
+      "id": "elbow-back-rim-t18-v40",
       "u": {
        "literalMm": 50
       },
@@ -2247,7 +2247,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v41",
+      "id": "elbow-back-rim-t18-v41",
       "u": {
        "literalMm": 104.4
       },
@@ -2256,7 +2256,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v42",
+      "id": "elbow-back-rim-t18-v42",
       "u": {
        "literalMm": 153.6
       },
@@ -2265,7 +2265,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v43",
+      "id": "elbow-back-rim-t18-v43",
       "u": {
        "literalMm": 196.7
       },
@@ -2274,7 +2274,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v44",
+      "id": "elbow-back-rim-t18-v44",
       "u": {
        "literalMm": 233
       },
@@ -2283,7 +2283,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v45",
+      "id": "elbow-back-rim-t18-v45",
       "u": {
        "literalMm": 261.9
       },
@@ -2292,7 +2292,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v46",
+      "id": "elbow-back-rim-t18-v46",
       "u": {
        "literalMm": 283
       },
@@ -2301,7 +2301,7 @@
       }
      },
      {
-      "id": "elbow-back-rim-t12-v47",
+      "id": "elbow-back-rim-t18-v47",
       "u": {
        "literalMm": 295.7
       },
@@ -15491,8 +15491,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s0",
-   "name": "elbow-drum-t16 1",
+   "id": "elbow-drum-t42-s0",
+   "name": "elbow-drum-t42 1",
    "plane": {
     "origin": [
      {
@@ -15743,8 +15743,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s1",
-   "name": "elbow-drum-t16 2",
+   "id": "elbow-drum-t42-s1",
+   "name": "elbow-drum-t42 2",
    "plane": {
     "origin": [
      {
@@ -15995,8 +15995,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s2",
-   "name": "elbow-drum-t16 3",
+   "id": "elbow-drum-t42-s2",
+   "name": "elbow-drum-t42 3",
    "plane": {
     "origin": [
      {
@@ -16247,8 +16247,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s3",
-   "name": "elbow-drum-t16 4",
+   "id": "elbow-drum-t42-s3",
+   "name": "elbow-drum-t42 4",
    "plane": {
     "origin": [
      {
@@ -16499,8 +16499,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s4",
-   "name": "elbow-drum-t16 5",
+   "id": "elbow-drum-t42-s4",
+   "name": "elbow-drum-t42 5",
    "plane": {
     "origin": [
      {
@@ -16751,8 +16751,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s5",
-   "name": "elbow-drum-t16 6",
+   "id": "elbow-drum-t42-s5",
+   "name": "elbow-drum-t42 6",
    "plane": {
     "origin": [
      {
@@ -17003,8 +17003,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s6",
-   "name": "elbow-drum-t16 7",
+   "id": "elbow-drum-t42-s6",
+   "name": "elbow-drum-t42 7",
    "plane": {
     "origin": [
      {
@@ -17255,8 +17255,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s7",
-   "name": "elbow-drum-t16 8",
+   "id": "elbow-drum-t42-s7",
+   "name": "elbow-drum-t42 8",
    "plane": {
     "origin": [
      {
@@ -17507,8 +17507,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s8",
-   "name": "elbow-drum-t16 9",
+   "id": "elbow-drum-t42-s8",
+   "name": "elbow-drum-t42 9",
    "plane": {
     "origin": [
      {
@@ -17759,8 +17759,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s9",
-   "name": "elbow-drum-t16 10",
+   "id": "elbow-drum-t42-s9",
+   "name": "elbow-drum-t42 10",
    "plane": {
     "origin": [
      {
@@ -18011,8 +18011,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s10",
-   "name": "elbow-drum-t16 11",
+   "id": "elbow-drum-t42-s10",
+   "name": "elbow-drum-t42 11",
    "plane": {
     "origin": [
      {
@@ -18263,8 +18263,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s11",
-   "name": "elbow-drum-t16 12",
+   "id": "elbow-drum-t42-s11",
+   "name": "elbow-drum-t42 12",
    "plane": {
     "origin": [
      {
@@ -18515,8 +18515,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s12",
-   "name": "elbow-drum-t16 13",
+   "id": "elbow-drum-t42-s12",
+   "name": "elbow-drum-t42 13",
    "plane": {
     "origin": [
      {
@@ -18767,8 +18767,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s13",
-   "name": "elbow-drum-t16 14",
+   "id": "elbow-drum-t42-s13",
+   "name": "elbow-drum-t42 14",
    "plane": {
     "origin": [
      {
@@ -19019,8 +19019,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s14",
-   "name": "elbow-drum-t16 15",
+   "id": "elbow-drum-t42-s14",
+   "name": "elbow-drum-t42 15",
    "plane": {
     "origin": [
      {
@@ -19271,8 +19271,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s15",
-   "name": "elbow-drum-t16 16",
+   "id": "elbow-drum-t42-s15",
+   "name": "elbow-drum-t42 16",
    "plane": {
     "origin": [
      {
@@ -19523,8 +19523,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s16",
-   "name": "elbow-drum-t16 17",
+   "id": "elbow-drum-t42-s16",
+   "name": "elbow-drum-t42 17",
    "plane": {
     "origin": [
      {
@@ -19775,8 +19775,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s17",
-   "name": "elbow-drum-t16 18",
+   "id": "elbow-drum-t42-s17",
+   "name": "elbow-drum-t42 18",
    "plane": {
     "origin": [
      {
@@ -20027,8 +20027,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s18",
-   "name": "elbow-drum-t16 19",
+   "id": "elbow-drum-t42-s18",
+   "name": "elbow-drum-t42 19",
    "plane": {
     "origin": [
      {
@@ -20279,8 +20279,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s19",
-   "name": "elbow-drum-t16 20",
+   "id": "elbow-drum-t42-s19",
+   "name": "elbow-drum-t42 20",
    "plane": {
     "origin": [
      {
@@ -20531,8 +20531,8 @@
    }
   },
   {
-   "id": "elbow-drum-t16-s20",
-   "name": "elbow-drum-t16 21",
+   "id": "elbow-drum-t42-s20",
+   "name": "elbow-drum-t42 21",
    "plane": {
     "origin": [
      {
@@ -21499,14 +21499,14 @@
    }
   },
   {
-   "id": "elbow-drum-t16-loft",
-   "name": "elbow-drum-t16",
+   "id": "elbow-drum-t42-loft",
+   "name": "elbow-drum-t42",
    "type": "loft",
    "inputFeatureIds": [],
    "args": {
     "sections": [
      {
-      "sketchId": "elbow-drum-t16-s0",
+      "sketchId": "elbow-drum-t42-s0",
       "region": {
        "outer": [
         "e"
@@ -21515,7 +21515,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s1",
+      "sketchId": "elbow-drum-t42-s1",
       "region": {
        "outer": [
         "e"
@@ -21524,7 +21524,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s2",
+      "sketchId": "elbow-drum-t42-s2",
       "region": {
        "outer": [
         "e"
@@ -21533,7 +21533,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s3",
+      "sketchId": "elbow-drum-t42-s3",
       "region": {
        "outer": [
         "e"
@@ -21542,7 +21542,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s4",
+      "sketchId": "elbow-drum-t42-s4",
       "region": {
        "outer": [
         "e"
@@ -21551,7 +21551,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s5",
+      "sketchId": "elbow-drum-t42-s5",
       "region": {
        "outer": [
         "e"
@@ -21560,7 +21560,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s6",
+      "sketchId": "elbow-drum-t42-s6",
       "region": {
        "outer": [
         "e"
@@ -21569,7 +21569,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s7",
+      "sketchId": "elbow-drum-t42-s7",
       "region": {
        "outer": [
         "e"
@@ -21578,7 +21578,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s8",
+      "sketchId": "elbow-drum-t42-s8",
       "region": {
        "outer": [
         "e"
@@ -21587,7 +21587,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s9",
+      "sketchId": "elbow-drum-t42-s9",
       "region": {
        "outer": [
         "e"
@@ -21596,7 +21596,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s10",
+      "sketchId": "elbow-drum-t42-s10",
       "region": {
        "outer": [
         "e"
@@ -21605,7 +21605,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s11",
+      "sketchId": "elbow-drum-t42-s11",
       "region": {
        "outer": [
         "e"
@@ -21614,7 +21614,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s12",
+      "sketchId": "elbow-drum-t42-s12",
       "region": {
        "outer": [
         "e"
@@ -21623,7 +21623,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s13",
+      "sketchId": "elbow-drum-t42-s13",
       "region": {
        "outer": [
         "e"
@@ -21632,7 +21632,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s14",
+      "sketchId": "elbow-drum-t42-s14",
       "region": {
        "outer": [
         "e"
@@ -21641,7 +21641,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s15",
+      "sketchId": "elbow-drum-t42-s15",
       "region": {
        "outer": [
         "e"
@@ -21650,7 +21650,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s16",
+      "sketchId": "elbow-drum-t42-s16",
       "region": {
        "outer": [
         "e"
@@ -21659,7 +21659,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s17",
+      "sketchId": "elbow-drum-t42-s17",
       "region": {
        "outer": [
         "e"
@@ -21668,7 +21668,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s18",
+      "sketchId": "elbow-drum-t42-s18",
       "region": {
        "outer": [
         "e"
@@ -21677,7 +21677,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s19",
+      "sketchId": "elbow-drum-t42-s19",
       "region": {
        "outer": [
         "e"
@@ -21686,7 +21686,7 @@
       }
      },
      {
-      "sketchId": "elbow-drum-t16-s20",
+      "sketchId": "elbow-drum-t42-s20",
       "region": {
        "outer": [
         "e"
@@ -21699,12 +21699,12 @@
    }
   },
   {
-   "id": "forearm-end-t2-extrude",
-   "name": "forearm-end-t2",
+   "id": "forearm-end-t4-extrude",
+   "name": "forearm-end-t4",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "forearm-end-t2-profile",
+    "profileId": "forearm-end-t4-profile",
     "distance": {
      "literalMm": 325
     },
@@ -21712,12 +21712,12 @@
    }
   },
   {
-   "id": "elbow-front-fairing-t6-extrude",
-   "name": "elbow-front-fairing-t6",
+   "id": "elbow-front-fairing-t12-extrude",
+   "name": "elbow-front-fairing-t12",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "elbow-front-fairing-t6-profile",
+    "profileId": "elbow-front-fairing-t12-profile",
     "distance": {
      "literalMm": 325
     },
@@ -21725,12 +21725,12 @@
    }
   },
   {
-   "id": "elbow-back-fairing-t8-extrude",
-   "name": "elbow-back-fairing-t8",
+   "id": "elbow-back-fairing-t14-extrude",
+   "name": "elbow-back-fairing-t14",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "elbow-back-fairing-t8-profile",
+    "profileId": "elbow-back-fairing-t14-profile",
     "distance": {
      "literalMm": 325
     },
@@ -21738,12 +21738,12 @@
    }
   },
   {
-   "id": "elbow-front-rim-t10-extrude",
-   "name": "elbow-front-rim-t10",
+   "id": "elbow-front-rim-t16-extrude",
+   "name": "elbow-front-rim-t16",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "elbow-front-rim-t10-profile",
+    "profileId": "elbow-front-rim-t16-profile",
     "distance": {
      "literalMm": 325
     },
@@ -21751,12 +21751,12 @@
    }
   },
   {
-   "id": "elbow-back-rim-t12-extrude",
-   "name": "elbow-back-rim-t12",
+   "id": "elbow-back-rim-t18-extrude",
+   "name": "elbow-back-rim-t18",
    "type": "extrude",
    "inputFeatureIds": [],
    "args": {
-    "profileId": "elbow-back-rim-t12-profile",
+    "profileId": "elbow-back-rim-t18-profile",
     "distance": {
      "literalMm": 325
     },
@@ -21807,37 +21807,25 @@
    }
   },
   {
-   "id": "forearm-end-b3",
-   "name": "forearm-end-b3",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "forearm-end-loft",
-    "forearm-end-t2-extrude"
-   ],
-   "args": {
-    "mode": "cut"
-   }
-  },
-  {
-   "id": "forearm-end-t4",
+   "id": "forearm-t2",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 118
+     "literalMm": 30.5
     },
     "height": {
-     "literalMm": 700
+     "literalMm": 444
     },
     "origin": [
      {
-      "literalMm": -1800
+      "literalMm": -2306
      },
      {
-      "literalMm": -200
+      "literalMm": -330
      },
      {
-      "literalMm": 19570
+      "literalMm": 17350
      }
     ],
     "orientation": [
@@ -21847,70 +21835,34 @@
      0.7071067811865475
     ]
    },
-   "name": "forearm-end-t4"
+   "name": "forearm-t2"
+  },
+  {
+   "id": "forearm-b3",
+   "name": "forearm-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "forearm-b1",
+    "forearm-t2"
+   ],
+   "args": {
+    "mode": "cut"
+   }
   },
   {
    "id": "forearm-end-b5",
    "name": "forearm-end-b5",
    "type": "boolean",
    "inputFeatureIds": [
-    "forearm-end-b3",
-    "forearm-end-t4"
+    "forearm-end-loft",
+    "forearm-end-t4-extrude"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "elbow-front-fairing-b7",
-   "name": "elbow-front-fairing-b7",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "elbow-front-fairing-loft",
-    "elbow-front-fairing-t6-extrude"
-   ],
-   "args": {
-    "mode": "cut"
-   }
-  },
-  {
-   "id": "elbow-back-fairing-b9",
-   "name": "elbow-back-fairing-b9",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "elbow-back-fairing-loft",
-    "elbow-back-fairing-t8-extrude"
-   ],
-   "args": {
-    "mode": "cut"
-   }
-  },
-  {
-   "id": "elbow-front-rim-b11",
-   "name": "elbow-front-rim-b11",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "elbow-front-rim-loft",
-    "elbow-front-rim-t10-extrude"
-   ],
-   "args": {
-    "mode": "cut"
-   }
-  },
-  {
-   "id": "elbow-back-rim-b13",
-   "name": "elbow-back-rim-b13",
-   "type": "boolean",
-   "inputFeatureIds": [
-    "elbow-back-rim-loft",
-    "elbow-back-rim-t12-extrude"
-   ],
-   "args": {
-    "mode": "cut"
-   }
-  },
-  {
-   "id": "elbow-side-seat-t14",
+   "id": "forearm-end-t6",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -21938,22 +21890,629 @@
      0.7071067811865475
     ]
    },
-   "name": "elbow-side-seat-t14"
+   "name": "forearm-end-t6"
   },
   {
-   "id": "elbow-side-seat-b15",
-   "name": "elbow-side-seat-b15",
+   "id": "forearm-end-b7",
+   "name": "forearm-end-b7",
    "type": "boolean",
    "inputFeatureIds": [
-    "elbow-side-seat-loft",
-    "elbow-side-seat-t14"
+    "forearm-end-b5",
+    "forearm-end-t6"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "elbow-drum-t17",
+   "id": "forearm-end-t8",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 160
+    },
+    "height": {
+     "literalMm": 292
+    },
+    "origin": [
+     {
+      "literalMm": -2458
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "forearm-end-t8"
+  },
+  {
+   "id": "forearm-end-b9",
+   "name": "forearm-end-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "forearm-end-b7",
+    "forearm-end-t8"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "forearm-end-t10",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 226
+    },
+    "height": {
+     "literalMm": 204
+    },
+    "origin": [
+     {
+      "literalMm": -2546
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "forearm-end-t10"
+  },
+  {
+   "id": "forearm-end-b11",
+   "name": "forearm-end-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "forearm-end-b9",
+    "forearm-end-t10"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-front-fairing-b13",
+   "name": "elbow-front-fairing-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-front-fairing-loft",
+    "elbow-front-fairing-t12-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-back-fairing-b15",
+   "name": "elbow-back-fairing-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-back-fairing-loft",
+    "elbow-back-fairing-t14-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-front-rim-b17",
+   "name": "elbow-front-rim-b17",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-front-rim-loft",
+    "elbow-front-rim-t16-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-back-rim-b19",
+   "name": "elbow-back-rim-b19",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-back-rim-loft",
+    "elbow-back-rim-t18-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-seat-t20",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 118
+    },
+    "height": {
+     "literalMm": 700
+    },
+    "origin": [
+     {
+      "literalMm": -1800
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-seat-t20"
+  },
+  {
+   "id": "elbow-side-seat-b21",
+   "name": "elbow-side-seat-b21",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-seat-loft",
+    "elbow-side-seat-t20"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-seat-t22",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 160
+    },
+    "height": {
+     "literalMm": 292
+    },
+    "origin": [
+     {
+      "literalMm": -2458
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-seat-t22"
+  },
+  {
+   "id": "elbow-side-seat-b23",
+   "name": "elbow-side-seat-b23",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-seat-b21",
+    "elbow-side-seat-t22"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-seat-t24",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 226
+    },
+    "height": {
+     "literalMm": 204
+    },
+    "origin": [
+     {
+      "literalMm": -2546
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-seat-t24"
+  },
+  {
+   "id": "elbow-side-seat-b25",
+   "name": "elbow-side-seat-b25",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-seat-b23",
+    "elbow-side-seat-t24"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t26",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 111
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t26"
+  },
+  {
+   "id": "elbow-side-rim-b27",
+   "name": "elbow-side-rim-b27",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-loft",
+    "elbow-side-rim-t26"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t28",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t28"
+  },
+  {
+   "id": "elbow-side-rim-b29",
+   "name": "elbow-side-rim-b29",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b27",
+    "elbow-side-rim-t28"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 111
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t30"
+  },
+  {
+   "id": "elbow-side-rim-b31",
+   "name": "elbow-side-rim-b31",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b29",
+    "elbow-side-rim-t30"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t32",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t32"
+  },
+  {
+   "id": "elbow-side-rim-b33",
+   "name": "elbow-side-rim-b33",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b31",
+    "elbow-side-rim-t32"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t34",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 111
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t34"
+  },
+  {
+   "id": "elbow-side-rim-b35",
+   "name": "elbow-side-rim-b35",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b33",
+    "elbow-side-rim-t34"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t36",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t36"
+  },
+  {
+   "id": "elbow-side-rim-b37",
+   "name": "elbow-side-rim-b37",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b35",
+    "elbow-side-rim-t36"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t38",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 111
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t38"
+  },
+  {
+   "id": "elbow-side-rim-b39",
+   "name": "elbow-side-rim-b39",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b37",
+    "elbow-side-rim-t38"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-side-rim-t40",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-side-rim-t40"
+  },
+  {
+   "id": "elbow-side-rim-b41",
+   "name": "elbow-side-rim-b41",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-side-rim-b39",
+    "elbow-side-rim-t40"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-drum-t43",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -21981,22 +22540,22 @@
      0.7071067811865475
     ]
    },
-   "name": "elbow-drum-t17"
+   "name": "elbow-drum-t43"
   },
   {
-   "id": "elbow-drum-b18",
-   "name": "elbow-drum-b18",
+   "id": "elbow-drum-b44",
+   "name": "elbow-drum-b44",
    "type": "boolean",
    "inputFeatureIds": [
-    "elbow-drum-t16-loft",
-    "elbow-drum-t17"
+    "elbow-drum-t42-loft",
+    "elbow-drum-t43"
    ],
    "args": {
     "mode": "common"
    }
   },
   {
-   "id": "elbow-drum-t19",
+   "id": "elbow-drum-t45",
    "inputFeatureIds": [],
    "type": "box",
    "args": {
@@ -22029,22 +22588,22 @@
      1
     ]
    },
-   "name": "elbow-drum-t19"
+   "name": "elbow-drum-t45"
   },
   {
-   "id": "elbow-drum-b20",
-   "name": "elbow-drum-b20",
+   "id": "elbow-drum-b46",
+   "name": "elbow-drum-b46",
    "type": "boolean",
    "inputFeatureIds": [
-    "elbow-drum-b18",
-    "elbow-drum-t19"
+    "elbow-drum-b44",
+    "elbow-drum-t45"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
-   "id": "elbow-drum-t21",
+   "id": "elbow-drum-t47",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22072,26 +22631,470 @@
      0.7071067811865475
     ]
    },
-   "name": "elbow-drum-t21"
+   "name": "elbow-drum-t47"
   },
   {
-   "id": "elbow-drum-b22",
-   "name": "elbow-drum-b22",
+   "id": "elbow-drum-b48",
+   "name": "elbow-drum-b48",
    "type": "boolean",
    "inputFeatureIds": [
-    "elbow-drum-b20",
-    "elbow-drum-t21"
+    "elbow-drum-b46",
+    "elbow-drum-t47"
    ],
    "args": {
     "mode": "cut"
    }
   },
   {
+   "id": "elbow-drum-t49",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 160
+    },
+    "height": {
+     "literalMm": 292
+    },
+    "origin": [
+     {
+      "literalMm": -2458
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-drum-t49"
+  },
+  {
+   "id": "elbow-drum-b50",
+   "name": "elbow-drum-b50",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-drum-b48",
+    "elbow-drum-t49"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-drum-t51",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 226
+    },
+    "height": {
+     "literalMm": 204
+    },
+    "origin": [
+     {
+      "literalMm": -2546
+     },
+     {
+      "literalMm": -200
+     },
+     {
+      "literalMm": 19570
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-drum-t51"
+  },
+  {
+   "id": "elbow-drum-b52",
+   "name": "elbow-drum-b52",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-drum-b50",
+    "elbow-drum-t51"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "elbow-bolt-0-t53",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-0-t53"
+  },
+  {
+   "id": "elbow-bolt-0-t54",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-0-t54"
+  },
+  {
+   "id": "elbow-bolt-0-b55",
+   "name": "elbow-bolt-0-b55",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-bolt-0-t53",
+    "elbow-bolt-0-t54"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "elbow-bolt-1-t56",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-1-t56"
+  },
+  {
+   "id": "elbow-bolt-1-t57",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19711.421
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-1-t57"
+  },
+  {
+   "id": "elbow-bolt-1-b58",
+   "name": "elbow-bolt-1-b58",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-bolt-1-t56",
+    "elbow-bolt-1-t57"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "elbow-bolt-2-t59",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-2-t59"
+  },
+  {
+   "id": "elbow-bolt-2-t60",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -341.421
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-2-t60"
+  },
+  {
+   "id": "elbow-bolt-2-b61",
+   "name": "elbow-bolt-2-b61",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-bolt-2-t59",
+    "elbow-bolt-2-t60"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "elbow-bolt-3-t62",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -2488
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-3-t62"
+  },
+  {
+   "id": "elbow-bolt-3-t63",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -2598
+     },
+     {
+      "literalMm": -58.579
+     },
+     {
+      "literalMm": 19428.579
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "elbow-bolt-3-t63"
+  },
+  {
+   "id": "elbow-bolt-3-b64",
+   "name": "elbow-bolt-3-b64",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "elbow-bolt-3-t62",
+    "elbow-bolt-3-t63"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wrist-key-t65",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 30
+    },
+    "height": {
+     "literalMm": 293
+    },
+    "origin": [
+     {
+      "literalMm": -2307
+     },
+     {
+      "literalMm": -330
+     },
+     {
+      "literalMm": 17350
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wrist-key-t65"
+  },
+  {
+   "id": "wrist-key-cap-t66",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 30
+    },
+    "height": {
+     "literalMm": 24
+    },
+    "origin": [
+     {
+      "literalMm": -2601
+     },
+     {
+      "literalMm": -330
+     },
+     {
+      "literalMm": 17350
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wrist-key-cap-t66"
+  },
+  {
    "id": "forearm-placement",
    "name": "forearm placement",
    "type": "transform",
    "inputFeatureIds": [
-    "forearm-b1"
+    "forearm-b3"
    ],
    "args": {
     "translation": [
@@ -22118,7 +23121,7 @@
    "name": "forearm-end placement",
    "type": "transform",
    "inputFeatureIds": [
-    "forearm-end-b5"
+    "forearm-end-b11"
    ],
    "args": {
     "translation": [
@@ -22199,7 +23202,7 @@
    "name": "elbow-front-fairing placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-front-fairing-b7"
+    "elbow-front-fairing-b13"
    ],
    "args": {
     "translation": [
@@ -22226,7 +23229,7 @@
    "name": "elbow-back-fairing placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-back-fairing-b9"
+    "elbow-back-fairing-b15"
    ],
    "args": {
     "translation": [
@@ -22253,7 +23256,7 @@
    "name": "elbow-front-rim placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-front-rim-b11"
+    "elbow-front-rim-b17"
    ],
    "args": {
     "translation": [
@@ -22334,7 +23337,7 @@
    "name": "elbow-back-rim placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-back-rim-b13"
+    "elbow-back-rim-b19"
    ],
    "args": {
     "translation": [
@@ -22415,7 +23418,7 @@
    "name": "elbow-side-seat placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-side-seat-b15"
+    "elbow-side-seat-b25"
    ],
    "args": {
     "translation": [
@@ -22442,7 +23445,7 @@
    "name": "elbow-side-rim placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-side-rim-loft"
+    "elbow-side-rim-b41"
    ],
    "args": {
     "translation": [
@@ -22496,7 +23499,169 @@
    "name": "elbow-drum placement",
    "type": "transform",
    "inputFeatureIds": [
-    "elbow-drum-b22"
+    "elbow-drum-b52"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "elbow-bolt-0-placement",
+   "name": "elbow-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "elbow-bolt-0-b55"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "elbow-bolt-1-placement",
+   "name": "elbow-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "elbow-bolt-1-b58"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "elbow-bolt-2-placement",
+   "name": "elbow-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "elbow-bolt-2-b61"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "elbow-bolt-3-placement",
+   "name": "elbow-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "elbow-bolt-3-b64"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wrist-key-placement",
+   "name": "wrist-key placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wrist-key-t65"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wrist-key-cap-placement",
+   "name": "wrist-key-cap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wrist-key-cap-t66"
    ],
    "args": {
     "translation": [
@@ -22693,6 +23858,72 @@
    "state": "active",
    "appearance": {
     "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "elbow-bolt-0",
+   "name": "elbow-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "elbow-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "elbow-bolt-1",
+   "name": "elbow-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "elbow-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "elbow-bolt-2",
+   "name": "elbow-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "elbow-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "elbow-bolt-3",
+   "name": "elbow-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "elbow-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wrist-key",
+   "name": "wrist-key",
+   "kind": "solid",
+   "resultFeatureId": "wrist-key-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wrist-key-cap",
+   "name": "wrist-key-cap",
+   "kind": "solid",
+   "resultFeatureId": "wrist-key-cap-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
     "opacity": 1
    }
   }

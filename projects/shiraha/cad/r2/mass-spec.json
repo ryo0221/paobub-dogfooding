@@ -8,6 +8,9 @@
   "sandwich": {"name": "CFRP 表皮 + 発泡芯（羽）", "rho": 1600, "core": 80, "yield": 6.0e8, "status": "assumed"}
  },
  "rules": [
+  {"part": "^flight-feather", "body": "^quill-bolt", "material": "steel", "wall": null, "why": "ボルト"},
+  {"part": ".", "body": "(-bolt-|-lock-|-nut(-|$)|^wrist-key|^toe-shaft$|-pin-cap$)", "material": "steel", "wall": null, "why": "ボルト・ナット・キー・軸は中実"},
+  {"part": ".", "body": "^(hip-ring|shoulder-cap|j2-plug$|ankle-cheek|j1-cap)", "material": "ti", "wall": 0.045, "why": "抜け止めの輪・栓・頬。肉厚 45 mm（それより薄い所は中実）"},
   {"part": ".", "body": "^(hip-shaft|shoulder-shaft|ankle-ball|ankle-neck)", "material": "steel", "wall": 0.09, "why": "球と首は中ぐり。肉厚 90 mm"},
   {"part": ".", "body": "(-pin|-tenon$|^neck-tongue$|^rectrix-pin|^toe-pin|^elbow-ear$|^axle-)", "material": "steel", "wall": null, "why": "中実"},
   {"part": ".", "body": "^(ankle-cup|knee-knuckle|knee-lug|link-core|link-cheek)", "material": "ti", "wall": 0.045, "why": "軸受を受ける所。肉厚 45 mm"},

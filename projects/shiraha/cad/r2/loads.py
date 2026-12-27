@@ -110,6 +110,16 @@ def sec(c,b,z,t): # 殻の断面係数（x 軸まわり・前後の曲げ）
   P=max(A.body(c,b).slice(z).to_polygons(),key=len)/1000; Q=np.roll(P,-1,0); ds=np.linalg.norm(Q-P,axis=1); y=(P[:,1]+Q[:,1])/2; y0=(y*ds).sum()/ds.sum(); return (t*ds*(y-y0)**2).sum()/abs(P[:,1]-y0).max(),t*ds.sum()
 for c,b,z,j in(('thigh-l','thigh-hi',14500,'j-hip'),('thigh-l','thigh-hi',10800,'j-knee-flex'),('shin-l','shin-lo',6500,'j-knee-flex'),('shin-l','shin-lo',3000,'j-foot')):
   w,a=sec(c,b,z,.020); chk(f'{"もも" if c[0]=="t" else "すね"}の殻 z {z/1000} m（Al 20 mm）曲げ+圧縮',des[j]/w+F/a,Y['al'],'座屈は見ていない')
+# 足の指の付け根：体重は 4 本の爪の先に掛かる（足裏は床から 0.26 m 浮く）。軸まわりのモーメントを、軸と、軸より上の止まり（腕 e）の組で受ける
+#   作用点は、前へ寄る場合 = 設計の足首トルク ÷ 1 脚の力だけ前、後ろへ寄る場合 = 足首の真下。前の 3 本は等分と仮定
+ya,yf,yr=-.30,-2.15,.85; zmp=ya-des['j-foot']/F; Ff=F*(yr-zmp)/(yr-yf)/3; Fr=F*(ya-yf)/(yr-yf)
+for n,f,arm,e,rp,span,b in(('前の指',Ff,1.45,.20,.055,.006+.045/2,.10),('後ろ指',Fr,.70,.22,.065,.010+.055/2,.216)):
+  R=f*arm/e; chk(f'{n}の軸（半径 {rp*1000:.0f} mm・両側支持）曲げ',R/2*(span+b/4)/tube(rp,0),Y['steel'],'爪の力 %.2f MN、腕 %.2f m、軸の力 %.1f MN'%(f/1e6,arm,R/1e6)); chk(f'{n}の軸のせん断',R/2/area(rp,0)*4/3,Y['steel']*.577,''); chk(f'{n}の目の面圧（金属の座）',R/(2*rp*b),Y['ti'],'荷重が掛かる間は動かないので、樹脂の内張りの上限は使わない')
+# 抜け止め：関節から先の重さの 3 倍で引き抜く力（仮定）。膝の軸方向は 1 脚の力の 0.2 倍
+mm_=lambda *c:sum(M[f'{k}-l']['m'] for k in c); leg_=mm_('thigh','knee-link','shin','foot','toe-0','toe-1','toe-2','rear-toe'); arm_=mm_('upper','fore','hand'); foot_=mm_('foot','toe-0','toe-1','toe-2','rear-toe')
+As=lambda r:np.pi*(r*.89)**2   # ねじの有効断面
+for n,p,k,r in(('股の輪のボルト M48×12',leg_*3*G,12,.024),('足首の頬のボルト M20×6',foot_*3*G,6,.010),('膝の上のふた M30×6',.2*F,6,.015),('膝の下の栓 M16×4',.2*F,4,.008),('肩の栓 M30×6',arm_*3*G,6,.015),('手首のキー（半径 30 mm、せん断 2 面）',mm_('hand')*3*G,2,.03/.89)):
+  chk(n,p/(k*As(r)),Y['steel']*(.577 if 'キー' in n else .6),'引き抜く力 %.0f kN（ボルトは降伏の 6 割まで）'%(p/1e3))
 res['strength']=S; print('強度の手計算（安全率 %.1f。使用率 1 以下で成り立つ）'%ASM['safety'])
 for s in S: print(f"  {s['item']:40s} {s['MPa']:5d} MPa / {s['limit']}  使用率 {s['use']:.2f}  {s['note']}")
 js=lambda o:float(o)

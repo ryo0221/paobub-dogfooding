@@ -1642,7 +1642,7 @@
       "literalMm": 0
      },
      {
-      "literalMm": -570
+      "literalMm": -665
      },
      {
       "literalMm": 0
@@ -1748,68 +1748,68 @@
    "constraints": [],
    "solved": {
     "p0": [
-     -1126.7438799816011,
-     602.8050776420605
+     -1076.1908795970508,
+     617.6884109753936
     ],
     "p1": [
-     -1120.9335296267045,
-     593.6111982602088
+     -1067.6038860574054,
+     608.4945315935422
     ],
     "p2": [
-     -1112.3372524046736,
-     587.3969198057744
+     -1054.8996302962403,
+     602.2802531391076
     ],
     "p3": [
-     -1099.9999999999993,
-     585.3015400971127
+     -1036.666666666666,
+     600.1848734304461
     ],
     "p4": [
-     -1087.6627475953264,
-     587.3969198057742
+     -1018.4337030370931,
+     602.2802531391076
     ],
     "p5": [
-     -1079.066470373295,
-     593.6111982602088
+     -1005.7294472759272,
+     608.4945315935421
     ],
     "p6": [
-     -1073.256120018399,
-     602.8050776420604
+     -997.1424537362826,
+     617.6884109753937
     ],
     "p7": [
-     -1071.2969399908006,
-     616
+     -994.2470231318587,
+     630.8833333333336
     ],
     "p8": [
-     -1073.256120018399,
-     629.1949223579395
+     -997.1424537362826,
+     644.0782556912727
     ],
     "p9": [
-     -1079.066470373295,
-     638.3888017397912
+     -1005.7294472759274,
+     653.2721350731246
     ],
     "p10": [
-     -1087.6627475953264,
-     644.6030801942254
+     -1018.4337030370931,
+     659.4864135275587
     ],
     "p11": [
-     -1099.9999999999998,
-     646.6984599028872
+     -1036.6666666666665,
+     661.5817932362205
     ],
     "p12": [
-     -1112.3372524046738,
-     644.6030801942254
+     -1054.8996302962403,
+     659.4864135275587
     ],
     "p13": [
-     -1120.9335296267045,
-     638.3888017397911
+     -1067.6038860574058,
+     653.2721350731244
     ],
     "p14": [
-     -1126.743879981601,
-     629.1949223579395
+     -1076.1908795970505,
+     644.0782556912727
     ],
     "p15": [
-     -1128.7030600091994,
-     615.9999999999999
+     -1079.0863102014746,
+     630.8833333333334
     ]
    }
   },
@@ -3078,14 +3078,14 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 34
+     "literalMm": 135
     },
     "height": {
-     "literalMm": 400
+     "literalMm": 1400
     },
     "origin": [
      {
-      "literalMm": -815
+      "literalMm": -540
      },
      {
       "literalMm": -700
@@ -3116,11 +3116,229 @@
    }
   },
   {
+   "id": "toe-0-body-t2",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 1400
+     },
+     {
+      "literalMm": 300
+     },
+     {
+      "literalMm": 505
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -1940
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 20
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-0-body-t2"
+  },
+  {
+   "id": "toe-0-body-b3",
+   "name": "toe-0-body-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-0-body-b1",
+    "toe-0-body-t2"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-0-body-t4",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 166
+     },
+     {
+      "literalMm": 400
+     },
+     {
+      "literalMm": 260
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -1240
+     },
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 500
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-0-body-t4"
+  },
+  {
+   "id": "toe-0-body-b5",
+   "name": "toe-0-body-b5",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-0-body-b3",
+    "toe-0-body-t4"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-hub-t6",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 100
+    },
+    "origin": [
+     {
+      "literalMm": -935
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-hub-t6"
+  },
+  {
+   "id": "toe-hub-t7",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 100
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 190
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -1035
+     },
+     {
+      "literalMm": -900
+     },
+     {
+      "literalMm": 300
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-hub-t7"
+  },
+  {
+   "id": "toe-hub-b8",
+   "name": "toe-hub-b8",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-hub-t6",
+    "toe-hub-t7"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-hub-t9",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 59
+    },
+    "height": {
+     "literalMm": 400
+    },
+    "origin": [
+     {
+      "literalMm": -785
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-hub-t9"
+  },
+  {
+   "id": "toe-hub-b10",
+   "name": "toe-hub-b10",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-hub-b8",
+    "toe-hub-t9"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
    "id": "toe-0-body-placement",
    "name": "toe-0-body placement",
    "type": "transform",
    "inputFeatureIds": [
-    "toe-0-body-b1"
+    "toe-0-body-b5"
    ],
    "args": {
     "translation": [
@@ -3195,6 +3413,33 @@
      1
     ]
    }
+  },
+  {
+   "id": "toe-hub-placement",
+   "name": "toe-hub placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-hub-b10"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
   }
  ],
  "bodies": [
@@ -3228,6 +3473,17 @@
    "state": "active",
    "appearance": {
     "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-hub",
+   "name": "toe-hub",
+   "kind": "solid",
+   "resultFeatureId": "toe-hub-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
     "opacity": 1
    }
   }

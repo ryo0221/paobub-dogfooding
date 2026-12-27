@@ -3267,14 +3267,14 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 34
+     "literalMm": 135
     },
     "height": {
-     "literalMm": 400
+     "literalMm": 1400
     },
     "origin": [
      {
-      "literalMm": 1040
+      "literalMm": 540
      },
      {
       "literalMm": -700
@@ -3305,11 +3305,181 @@
    }
   },
   {
+   "id": "toe-1-body-t2",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 1400
+     },
+     {
+      "literalMm": 300
+     },
+     {
+      "literalMm": 509
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 540
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 20
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-1-body-t2"
+  },
+  {
+   "id": "toe-1-body-b3",
+   "name": "toe-1-body-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-1-body-b1",
+    "toe-1-body-t2"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "toe-hub-t4",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 120
+    },
+    "height": {
+     "literalMm": 100
+    },
+    "origin": [
+     {
+      "literalMm": 1190
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-hub-t4"
+  },
+  {
+   "id": "toe-hub-t5",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 100
+     },
+     {
+      "literalMm": 200
+     },
+     {
+      "literalMm": 190
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": 1190
+     },
+     {
+      "literalMm": -900
+     },
+     {
+      "literalMm": 300
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "toe-hub-t5"
+  },
+  {
+   "id": "toe-hub-b6",
+   "name": "toe-hub-b6",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-hub-t4",
+    "toe-hub-t5"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "toe-hub-t7",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 59
+    },
+    "height": {
+     "literalMm": 400
+    },
+    "origin": [
+     {
+      "literalMm": 1040
+     },
+     {
+      "literalMm": -700
+     },
+     {
+      "literalMm": 390
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "toe-hub-t7"
+  },
+  {
+   "id": "toe-hub-b8",
+   "name": "toe-hub-b8",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "toe-hub-b6",
+    "toe-hub-t7"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
    "id": "toe-1-body-placement",
    "name": "toe-1-body placement",
    "type": "transform",
    "inputFeatureIds": [
-    "toe-1-body-b1"
+    "toe-1-body-b3"
    ],
    "args": {
     "translation": [
@@ -3384,6 +3554,33 @@
      1
     ]
    }
+  },
+  {
+   "id": "toe-hub-placement",
+   "name": "toe-hub placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "toe-hub-b8"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
   }
  ],
  "bodies": [
@@ -3417,6 +3614,17 @@
    "state": "active",
    "appearance": {
     "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "toe-hub",
+   "name": "toe-hub",
+   "kind": "solid",
+   "resultFeatureId": "toe-hub-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
     "opacity": 1
    }
   }

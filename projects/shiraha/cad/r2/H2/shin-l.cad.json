@@ -1591,6 +1591,322 @@
      }
     ]
    }
+  },
+  {
+   "id": "j2-plug-t8-profile",
+   "name": "j2-plug-t8",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 1490
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "j2-plug-t8-v0",
+      "u": {
+       "literalMm": 260
+      },
+      "v": {
+       "literalMm": 8750
+      }
+     },
+     {
+      "id": "j2-plug-t8-v1",
+      "u": {
+       "literalMm": 256
+      },
+      "v": {
+       "literalMm": 8791
+      }
+     },
+     {
+      "id": "j2-plug-t8-v2",
+      "u": {
+       "literalMm": 244
+      },
+      "v": {
+       "literalMm": 8830.4
+      }
+     },
+     {
+      "id": "j2-plug-t8-v3",
+      "u": {
+       "literalMm": 224.6
+      },
+      "v": {
+       "literalMm": 8866.7
+      }
+     },
+     {
+      "id": "j2-plug-t8-v4",
+      "u": {
+       "literalMm": 198.5
+      },
+      "v": {
+       "literalMm": 8898.5
+      }
+     },
+     {
+      "id": "j2-plug-t8-v5",
+      "u": {
+       "literalMm": 166.7
+      },
+      "v": {
+       "literalMm": 8924.6
+      }
+     },
+     {
+      "id": "j2-plug-t8-v6",
+      "u": {
+       "literalMm": 130.4
+      },
+      "v": {
+       "literalMm": 8944
+      }
+     },
+     {
+      "id": "j2-plug-t8-v7",
+      "u": {
+       "literalMm": 91
+      },
+      "v": {
+       "literalMm": 8956
+      }
+     },
+     {
+      "id": "j2-plug-t8-v8",
+      "u": {
+       "literalMm": 50
+      },
+      "v": {
+       "literalMm": 8960
+      }
+     },
+     {
+      "id": "j2-plug-t8-v9",
+      "u": {
+       "literalMm": 9
+      },
+      "v": {
+       "literalMm": 8956
+      }
+     },
+     {
+      "id": "j2-plug-t8-v10",
+      "u": {
+       "literalMm": -30.4
+      },
+      "v": {
+       "literalMm": 8944
+      }
+     },
+     {
+      "id": "j2-plug-t8-v11",
+      "u": {
+       "literalMm": -66.7
+      },
+      "v": {
+       "literalMm": 8924.6
+      }
+     },
+     {
+      "id": "j2-plug-t8-v12",
+      "u": {
+       "literalMm": -98.5
+      },
+      "v": {
+       "literalMm": 8898.5
+      }
+     },
+     {
+      "id": "j2-plug-t8-v13",
+      "u": {
+       "literalMm": -124.6
+      },
+      "v": {
+       "literalMm": 8866.7
+      }
+     },
+     {
+      "id": "j2-plug-t8-v14",
+      "u": {
+       "literalMm": -144
+      },
+      "v": {
+       "literalMm": 8830.4
+      }
+     },
+     {
+      "id": "j2-plug-t8-v15",
+      "u": {
+       "literalMm": -156
+      },
+      "v": {
+       "literalMm": 8791
+      }
+     },
+     {
+      "id": "j2-plug-t8-v16",
+      "u": {
+       "literalMm": -160
+      },
+      "v": {
+       "literalMm": 8750
+      }
+     },
+     {
+      "id": "j2-plug-t8-v17",
+      "u": {
+       "literalMm": -156
+      },
+      "v": {
+       "literalMm": 8709
+      }
+     },
+     {
+      "id": "j2-plug-t8-v18",
+      "u": {
+       "literalMm": -144
+      },
+      "v": {
+       "literalMm": 8669.6
+      }
+     },
+     {
+      "id": "j2-plug-t8-v19",
+      "u": {
+       "literalMm": -124.6
+      },
+      "v": {
+       "literalMm": 8633.3
+      }
+     },
+     {
+      "id": "j2-plug-t8-v20",
+      "u": {
+       "literalMm": -98.5
+      },
+      "v": {
+       "literalMm": 8601.5
+      }
+     },
+     {
+      "id": "j2-plug-t8-v21",
+      "u": {
+       "literalMm": -66.7
+      },
+      "v": {
+       "literalMm": 8575.4
+      }
+     },
+     {
+      "id": "j2-plug-t8-v22",
+      "u": {
+       "literalMm": -30.4
+      },
+      "v": {
+       "literalMm": 8556
+      }
+     },
+     {
+      "id": "j2-plug-t8-v23",
+      "u": {
+       "literalMm": 9
+      },
+      "v": {
+       "literalMm": 8544
+      }
+     },
+     {
+      "id": "j2-plug-t8-v24",
+      "u": {
+       "literalMm": 50
+      },
+      "v": {
+       "literalMm": 8540
+      }
+     },
+     {
+      "id": "j2-plug-t8-v25",
+      "u": {
+       "literalMm": 91
+      },
+      "v": {
+       "literalMm": 8544
+      }
+     },
+     {
+      "id": "j2-plug-t8-v26",
+      "u": {
+       "literalMm": 130.4
+      },
+      "v": {
+       "literalMm": 8556
+      }
+     },
+     {
+      "id": "j2-plug-t8-v27",
+      "u": {
+       "literalMm": 166.7
+      },
+      "v": {
+       "literalMm": 8575.4
+      }
+     },
+     {
+      "id": "j2-plug-t8-v28",
+      "u": {
+       "literalMm": 198.5
+      },
+      "v": {
+       "literalMm": 8601.5
+      }
+     },
+     {
+      "id": "j2-plug-t8-v29",
+      "u": {
+       "literalMm": 224.6
+      },
+      "v": {
+       "literalMm": 8633.3
+      }
+     },
+     {
+      "id": "j2-plug-t8-v30",
+      "u": {
+       "literalMm": 244
+      },
+      "v": {
+       "literalMm": 8669.6
+      }
+     },
+     {
+      "id": "j2-plug-t8-v31",
+      "u": {
+       "literalMm": 256
+      },
+      "v": {
+       "literalMm": 8709
+      }
+     }
+    ]
+   }
   }
  ],
  "sketches": [
@@ -32481,6 +32797,510 @@
      -396.7627639582231
     ]
    }
+  },
+  {
+   "id": "j2-plug-skin-t29-s0",
+   "name": "j2-plug-skin-t29 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 8400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "point",
+     "id": "p16"
+    },
+    {
+     "type": "point",
+     "id": "p17"
+    },
+    {
+     "type": "point",
+     "id": "p18"
+    },
+    {
+     "type": "point",
+     "id": "p19"
+    },
+    {
+     "type": "point",
+     "id": "p20"
+    },
+    {
+     "type": "point",
+     "id": "p21"
+    },
+    {
+     "type": "point",
+     "id": "p22"
+    },
+    {
+     "type": "point",
+     "id": "p23"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     1486.3996730023864,
+     397.8021635179277
+    ],
+    "p1": [
+     1506.1800798520833,
+     275.9544906377522
+    ],
+    "p2": [
+     1500.88000758928,
+     213.05434139051988
+    ],
+    "p3": [
+     1502.2998897907955,
+     134.35856363138632
+    ],
+    "p4": [
+     1501.9204332475363,
+     59.89777628691501
+    ],
+    "p5": [
+     1502.0183772190583,
+     -15.707344204304384
+    ],
+    "p6": [
+     1502.006057876229,
+     -90.97012252319345
+    ],
+    "p7": [
+     1501.957391276024,
+     -166.45793638465577
+    ],
+    "p8": [
+     1502.1643770196742,
+     -241.38795024815505
+    ],
+    "p9": [
+     1501.3851006452785,
+     -318.32412856093424
+    ],
+    "p10": [
+     1504.2952203992113,
+     -387.7934490745561
+    ],
+    "p11": [
+     1493.4340177578763,
+     -485.1240363355273
+    ],
+    "p12": [
+     1533.968708569282,
+     -478.4764144062583
+    ],
+    "p13": [
+     1576.0544086768978,
+     -400.61469735544983
+    ],
+    "p14": [
+     1615.4775755810035,
+     -340.84542504185396
+    ],
+    "p15": [
+     1638.1627139595553,
+     -267.08348506865184
+    ],
+    "p16": [
+     1659.1557297905172,
+     -195.7715686079723
+    ],
+    "p17": [
+     1665.8670936743076,
+     -119.940918105444
+    ],
+    "p18": [
+     1668.683969002913,
+     -45.27790079745825
+    ],
+    "p19": [
+     1659.950499683767,
+     29.986899861515322
+    ],
+    "p20": [
+     1651.187620435126,
+     104.55689073078715
+    ],
+    "p21": [
+     1625.9975138596592,
+     175.51477087889972
+    ],
+    "p22": [
+     1595.0469333094138,
+     246.88218236228718
+    ],
+    "p23": [
+     1560.2212281383704,
+     299.65537037823145
+    ]
+   }
+  },
+  {
+   "id": "j2-plug-skin-t29-s1",
+   "name": "j2-plug-skin-t29 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 8770
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "point",
+     "id": "p16"
+    },
+    {
+     "type": "point",
+     "id": "p17"
+    },
+    {
+     "type": "point",
+     "id": "p18"
+    },
+    {
+     "type": "point",
+     "id": "p19"
+    },
+    {
+     "type": "point",
+     "id": "p20"
+    },
+    {
+     "type": "point",
+     "id": "p21"
+    },
+    {
+     "type": "point",
+     "id": "p22"
+    },
+    {
+     "type": "point",
+     "id": "p23"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     1493.6529273760716,
+     228.10854939932585
+    ],
+    "p1": [
+     1504.2365885021102,
+     149.4769748957647
+    ],
+    "p2": [
+     1501.4007186154868,
+     110.47548350051888
+    ],
+    "p3": [
+     1502.1605370359405,
+     60.85495488378823
+    ],
+    "p4": [
+     1501.9571332407497,
+     14.08049204468177
+    ],
+    "p5": [
+     1502.0109300010604,
+     -33.4591966834366
+    ],
+    "p6": [
+     1501.9991467550076,
+     -80.78404763313185
+    ],
+    "p7": [
+     1501.992482978908,
+     -128.2030238075072
+    ],
+    "p8": [
+     1502.0309213293606,
+     -175.46033686158526
+    ],
+    "p9": [
+     1501.8838317036498,
+     -223.27017717217274
+    ],
+    "p10": [
+     1502.4337518560405,
+     -269.03157157702
+    ],
+    "p11": [
+     1500.381160872188,
+     -322.4342223483187
+    ],
+    "p12": [
+     1508.041604655207,
+     -347.32029355955063
+    ],
+    "p13": [
+     1538.8617036108856,
+     -290.5478424650321
+    ],
+    "p14": [
+     1551.0043063948171,
+     -249.37232101284394
+    ],
+    "p15": [
+     1572.3114682437824,
+     -205.02242621810825
+    ],
+    "p16": [
+     1575.637890004359,
+     -157.77309515123167
+    ],
+    "p17": [
+     1582.7973852586567,
+     -110.81549052726982
+    ],
+    "p18": [
+     1584.8124743902865,
+     -63.67539005928127
+    ],
+    "p19": [
+     1577.9450478697304,
+     -16.676581487878572
+    ],
+    "p20": [
+     1575.9691152308899,
+     31.11954996721418
+    ],
+    "p21": [
+     1563.3097227173705,
+     75.86768178413269
+    ],
+    "p22": [
+     1546.3556196853422,
+     122.75392740200347
+    ],
+    "p23": [
+     1533.1517019936034,
+     158.83882869111036
+    ]
+   }
   }
  ],
  "features": [
@@ -34036,6 +34856,35 @@
    }
   },
   {
+   "id": "j2-plug-skin-t29-loft",
+   "name": "j2-plug-skin-t29",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "j2-plug-skin-t29-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "j2-plug-skin-t29-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   }
+  },
+  {
    "id": "knee-knuckle-extrude",
    "name": "knee-knuckle",
    "type": "extrude",
@@ -34101,7 +34950,63 @@
    }
   },
   {
-   "id": "knee-knuckle-t0",
+   "id": "j2-plug-t8-extrude",
+   "name": "j2-plug-t8",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "j2-plug-t8-profile",
+    "distance": {
+     "literalMm": 50
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "shin-ch2-t0",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 191.5
+    },
+    "height": {
+     "literalMm": 400
+    },
+    "origin": [
+     {
+      "literalMm": 1400
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "shin-ch2-t0"
+  },
+  {
+   "id": "shin-ch2-b1",
+   "name": "shin-ch2-b1",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "shin-ch2-loft",
+    "shin-ch2-t0"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "knee-knuckle-t2",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -34129,18 +35034,873 @@
      0.7071067811865475
     ]
    },
-   "name": "knee-knuckle-t0"
+   "name": "knee-knuckle-t2"
   },
   {
-   "id": "knee-knuckle-b1",
-   "name": "knee-knuckle-b1",
+   "id": "knee-knuckle-b3",
+   "name": "knee-knuckle-b3",
    "type": "boolean",
    "inputFeatureIds": [
     "knee-knuckle-extrude",
-    "knee-knuckle-t0"
+    "knee-knuckle-t2"
    ],
    "args": {
     "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-cap-out-t4",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 138
+    },
+    "height": {
+     "literalMm": 320
+    },
+    "origin": [
+     {
+      "literalMm": 1480
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-cap-out-t4"
+  },
+  {
+   "id": "j2-cap-out-t5",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 190
+    },
+    "height": {
+     "literalMm": 285
+    },
+    "origin": [
+     {
+      "literalMm": 1515
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-cap-out-t5"
+  },
+  {
+   "id": "j2-cap-out-b6",
+   "name": "j2-cap-out-b6",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-cap-out-t4",
+    "j2-cap-out-t5"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "j2-cap-out-b7",
+   "name": "j2-cap-out-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-cap-out-extrude",
+    "j2-cap-out-b6"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t9",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 136
+    },
+    "height": {
+     "literalMm": 308
+    },
+    "origin": [
+     {
+      "literalMm": 1492
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t9"
+  },
+  {
+   "id": "j2-plug-t10",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 187
+    },
+    "height": {
+     "literalMm": 284
+    },
+    "origin": [
+     {
+      "literalMm": 1516
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t10"
+  },
+  {
+   "id": "j2-plug-b11",
+   "name": "j2-plug-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-t9",
+    "j2-plug-t10"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "j2-plug-b12",
+   "name": "j2-plug-b12",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-t8-extrude",
+    "j2-plug-b11"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "j2-plug-t13",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 33
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": 204.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t13"
+  },
+  {
+   "id": "j2-plug-b14",
+   "name": "j2-plug-b14",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b12",
+    "j2-plug-t13"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t15",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": 204.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t15"
+  },
+  {
+   "id": "j2-plug-b16",
+   "name": "j2-plug-b16",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b14",
+    "j2-plug-t15"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t17",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 33
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": 132
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t17"
+  },
+  {
+   "id": "j2-plug-b18",
+   "name": "j2-plug-b18",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b16",
+    "j2-plug-t17"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t19",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": 132
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t19"
+  },
+  {
+   "id": "j2-plug-b20",
+   "name": "j2-plug-b20",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b18",
+    "j2-plug-t19"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t21",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 33
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": -32
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t21"
+  },
+  {
+   "id": "j2-plug-b22",
+   "name": "j2-plug-b22",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b20",
+    "j2-plug-t21"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t23",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": -32
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t23"
+  },
+  {
+   "id": "j2-plug-b24",
+   "name": "j2-plug-b24",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b22",
+    "j2-plug-t23"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t25",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9
+    },
+    "height": {
+     "literalMm": 33
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": -104.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t25"
+  },
+  {
+   "id": "j2-plug-b26",
+   "name": "j2-plug-b26",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b24",
+    "j2-plug-t25"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-t27",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.8
+    },
+    "height": {
+     "literalMm": 250
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": -104.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-t27"
+  },
+  {
+   "id": "j2-plug-b28",
+   "name": "j2-plug-b28",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-b26",
+    "j2-plug-t27"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j2-plug-skin-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 189
+    },
+    "height": {
+     "literalMm": 259
+    },
+    "origin": [
+     {
+      "literalMm": 1541
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-plug-skin-t30"
+  },
+  {
+   "id": "j2-plug-skin-b31",
+   "name": "j2-plug-skin-b31",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-plug-skin-t29-loft",
+    "j2-plug-skin-t30"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "j2-bolt-0-t32",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 34
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": 204.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-0-t32"
+  },
+  {
+   "id": "j2-bolt-0-t33",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": 204.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-0-t33"
+  },
+  {
+   "id": "j2-bolt-0-b34",
+   "name": "j2-bolt-0-b34",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-bolt-0-t32",
+    "j2-bolt-0-t33"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "j2-bolt-1-t35",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 34
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": 132
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-1-t35"
+  },
+  {
+   "id": "j2-bolt-1-t36",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": 132
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-1-t36"
+  },
+  {
+   "id": "j2-bolt-1-b37",
+   "name": "j2-bolt-1-b37",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-bolt-1-t35",
+    "j2-bolt-1-t36"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "j2-bolt-2-t38",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 34
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": -32
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-2-t38"
+  },
+  {
+   "id": "j2-bolt-2-t39",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": -32
+     },
+     {
+      "literalMm": 8892.028
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-2-t39"
+  },
+  {
+   "id": "j2-bolt-2-b40",
+   "name": "j2-bolt-2-b40",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-bolt-2-t38",
+    "j2-bolt-2-t39"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "j2-bolt-3-t41",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 34
+    },
+    "origin": [
+     {
+      "literalMm": 1493
+     },
+     {
+      "literalMm": -104.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-3-t41"
+  },
+  {
+   "id": "j2-bolt-3-t42",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12.8
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 1525
+     },
+     {
+      "literalMm": -104.11
+     },
+     {
+      "literalMm": 8806.091
+     }
+    ],
+    "orientation": [
+     0,
+     0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-bolt-3-t42"
+  },
+  {
+   "id": "j2-bolt-3-b43",
+   "name": "j2-bolt-3-b43",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-bolt-3-t41",
+    "j2-bolt-3-t42"
+   ],
+   "args": {
+    "mode": "union"
    }
   },
   {
@@ -34202,7 +35962,7 @@
    "name": "shin-ch2 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "shin-ch2-loft"
+    "shin-ch2-b1"
    ],
    "args": {
     "translation": [
@@ -34742,7 +36502,7 @@
    "name": "knee-knuckle placement",
    "type": "transform",
    "inputFeatureIds": [
-    "knee-knuckle-b1"
+    "knee-knuckle-b3"
    ],
    "args": {
     "translation": [
@@ -34769,7 +36529,7 @@
    "name": "j2-cap-out placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j2-cap-out-extrude"
+    "j2-cap-out-b7"
    ],
    "args": {
     "translation": [
@@ -34905,6 +36665,168 @@
    "type": "transform",
    "inputFeatureIds": [
     "ankle-neck-loft"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-plug-placement",
+   "name": "j2-plug placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-plug-b28"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-plug-skin-placement",
+   "name": "j2-plug-skin placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-plug-skin-b31"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-bolt-0-placement",
+   "name": "j2-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-bolt-0-b34"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-bolt-1-placement",
+   "name": "j2-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-bolt-1-b37"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-bolt-2-placement",
+   "name": "j2-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-bolt-2-b40"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j2-bolt-3-placement",
+   "name": "j2-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "j2-bolt-3-b43"
    ],
    "args": {
     "translation": [
@@ -35244,6 +37166,72 @@
    "state": "active",
    "appearance": {
     "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-plug",
+   "name": "j2-plug",
+   "kind": "solid",
+   "resultFeatureId": "j2-plug-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-plug-skin",
+   "name": "j2-plug-skin",
+   "kind": "solid",
+   "resultFeatureId": "j2-plug-skin-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-bolt-0",
+   "name": "j2-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "j2-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-bolt-1",
+   "name": "j2-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "j2-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-bolt-2",
+   "name": "j2-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "j2-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "j2-bolt-3",
+   "name": "j2-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "j2-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
     "opacity": 1
    }
   }

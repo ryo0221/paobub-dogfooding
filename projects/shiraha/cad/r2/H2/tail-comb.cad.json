@@ -4069,6 +4069,694 @@
    }
   },
   {
+   "id": "socket-t6",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 420
+     },
+     {
+      "literalMm": 610
+     },
+     {
+      "literalMm": 192
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -210
+     },
+     {
+      "literalMm": 1090
+     },
+     {
+      "literalMm": 19408
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "socket-t6"
+  },
+  {
+   "id": "socket-b7",
+   "name": "socket-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "socket-b5",
+    "socket-t6"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t8",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t8"
+  },
+  {
+   "id": "comb-bridge-b9",
+   "name": "comb-bridge-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-extrude",
+    "comb-bridge-t8"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t10",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t10"
+  },
+  {
+   "id": "comb-bridge-b11",
+   "name": "comb-bridge-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b9",
+    "comb-bridge-t10"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t12",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t12"
+  },
+  {
+   "id": "comb-bridge-b13",
+   "name": "comb-bridge-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b11",
+    "comb-bridge-t12"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t14",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t14"
+  },
+  {
+   "id": "comb-bridge-b15",
+   "name": "comb-bridge-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b13",
+    "comb-bridge-t14"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t16",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t16"
+  },
+  {
+   "id": "comb-bridge-b17",
+   "name": "comb-bridge-b17",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b15",
+    "comb-bridge-t16"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t18",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t18"
+  },
+  {
+   "id": "comb-bridge-b19",
+   "name": "comb-bridge-b19",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b17",
+    "comb-bridge-t18"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t20",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t20"
+  },
+  {
+   "id": "comb-bridge-b21",
+   "name": "comb-bridge-b21",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b19",
+    "comb-bridge-t20"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t22",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t22"
+  },
+  {
+   "id": "comb-bridge-b23",
+   "name": "comb-bridge-b23",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b21",
+    "comb-bridge-t22"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bolt-0-t24",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-0-t24"
+  },
+  {
+   "id": "comb-bolt-0-t25",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-0-t25"
+  },
+  {
+   "id": "comb-bolt-0-b26",
+   "name": "comb-bolt-0-b26",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-0-t24",
+    "comb-bolt-0-t25"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-1-t27",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-1-t27"
+  },
+  {
+   "id": "comb-bolt-1-t28",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-1-t28"
+  },
+  {
+   "id": "comb-bolt-1-b29",
+   "name": "comb-bolt-1-b29",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-1-t27",
+    "comb-bolt-1-t28"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-2-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-2-t30"
+  },
+  {
+   "id": "comb-bolt-2-t31",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-2-t31"
+  },
+  {
+   "id": "comb-bolt-2-b32",
+   "name": "comb-bolt-2-b32",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-2-t30",
+    "comb-bolt-2-t31"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-3-t33",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-3-t33"
+  },
+  {
+   "id": "comb-bolt-3-t34",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-3-t34"
+  },
+  {
+   "id": "comb-bolt-3-b35",
+   "name": "comb-bolt-3-b35",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-3-t33",
+    "comb-bolt-3-t34"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
    "id": "tail-rail-placement",
    "name": "tail-rail placement",
    "type": "transform",
@@ -4100,7 +4788,7 @@
    "name": "socket placement",
    "type": "transform",
    "inputFeatureIds": [
-    "socket-b5"
+    "socket-b7"
    ],
    "args": {
     "translation": [
@@ -4127,7 +4815,7 @@
    "name": "comb-bridge placement",
    "type": "transform",
    "inputFeatureIds": [
-    "comb-bridge-extrude"
+    "comb-bridge-b23"
    ],
    "args": {
     "translation": [
@@ -4155,6 +4843,114 @@
    "type": "transform",
    "inputFeatureIds": [
     "comb-back-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-0-placement",
+   "name": "comb-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-0-b26"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-1-placement",
+   "name": "comb-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-1-b29"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-2-placement",
+   "name": "comb-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-2-b32"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-3-placement",
+   "name": "comb-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-3-b35"
    ],
    "args": {
     "translation": [
@@ -4543,6 +5339,50 @@
    "state": "active",
    "appearance": {
     "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-0",
+   "name": "comb-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-1",
+   "name": "comb-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-2",
+   "name": "comb-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-3",
+   "name": "comb-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
     "opacity": 1
    }
   },

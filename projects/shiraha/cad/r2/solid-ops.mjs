@@ -21,7 +21,7 @@ export function mechDoc(partDoc, shapes, kernel) {
   const apply = (input, ops, id) => { for (const o of ops) { const t = solid(o.with, id), fid = `${id}-b${n++}`;
     extra.push({id: fid, name: fid, type: 'boolean', inputFeatureIds: [input, t], args: {mode: o.op}}); input = fid; } return input; };
   for (const s of shapes) {
-    if (s.solid) { final.set(s.id, {color: s.color, from: solid(s.solid, s.id)}); continue; }
+    if (s.solid) { final.set(s.id, {color: s.color, from: solid(s.ops?.length ? {base: s.solid, ops: s.ops} : s.solid, s.id)}); continue; }
     const {ops, ...leaf} = s; leaves.push(leaf);
     if (ops?.length) final.set(s.id, {color: s.color, from: apply(leaf.cuts?.length ? `${s.id}-cut${leaf.cuts.length - 1}` : leafFeature(leaf), ops, s.id)});
   }
