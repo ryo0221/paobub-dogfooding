@@ -122,7 +122,8 @@ doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses
 // 股の軸を上げた案（F・G・H）の飛ぶ形：軸からももまでの腕が長くなるので、同じ角度では B より脚が大きく動く。膝が B とほぼ同じ所に来る角度に直し、開きは B の輪郭との差が一番小さかった 1/4 にし、すねの向きは収納の軸で戻す
 if (spec.hipPivot) { const k = (13.2 - 9.55) / (spec.hipPivot[2] - 9.55);
   for (const form of doc.configurations) { const v = form.values, a = v['j-hip-l']?.angle3?.literalRad; if (!form.name.startsWith('FM-01') || !a) continue;
-    for (const s of ['l', 'r']) { const h = v['j-hip-' + s]; h.angle3 = {literalRad: a * k}; h.angle2 = {literalRad: h.angle2.literalRad * .25};
+    for (const s of ['l', 'r']) { const h = v['j-hip-' + s]; h.angle3 = {literalRad: a * k}; h.angle2 = {literalRad: h.angle2.literalRad * (option === 'H' ? .5 : .25)};
+      if (option === 'H') h.angle = {literalRad: (s === 'l' ? -2.4 : 2.4) * deg};   // 股のひねり。すねと足の点のずれ（2 乗平均）が B から 58 mm・38 mm になる値（ひねりなしでは 142・230 mm）
       v['j-knee-' + s] = {angle: {literalRad: v['j-knee-' + s].angle.literalRad + a * (1 - k)}}; } } }
 for (const form of doc.configurations) for (const j of doc.joints) for (const l of j.limits ?? []) {
   const v = form.values[j.id]?.[l.of]; const x = v?.literalRad ?? v?.literalMm;
@@ -190,9 +191,9 @@ async function integrate(doc, I) {
     }
     return {low, who};
   };
-  // 体を下げる（しゃがむ・着地）ために、体の高さ（j-body の u：下向きが正）の上限を 6 m に広げる。体を運ぶ仮の関節で、機構ではない
+  // 体を下げる（しゃがむ・着地）ために、体の高さ（j-body の u：下向きが正）の上限を 9 m に広げる。体を運ぶ仮の関節で、機構ではない
   const body = doc.joints.find(j => j.id === 'j-body');
-  body.limits = body.limits.map(l => l.of === 'u' ? {...l, max: 6000} : l);
+  body.limits = body.limits.map(l => l.of === 'u' ? {...l, max: 9000} : l);
   const ground = 33.5, report = [];
   const footIds = s => [`foot-${s}`, `toe-0-${s}`, `toe-1-${s}`, `toe-2-${s}`, `rear-toe-${s}`];
   const build = (P, strict = true) => {   // strict：足首の範囲を確かめる（二分法の途中では確かめない）
@@ -206,7 +207,7 @@ async function integrate(doc, I) {
       values['j-hip-' + s] = {angle: {literalRad: 0}, angle2: {literalRad: (s === 'l' ? 1 : -1) * (L.abd ?? 0) * deg}, angle3: {literalRad: L.hip * deg}};
       values['j-knee-' + s] = {angle: {literalRad: (L.knee ?? 0) * deg}};
       values['j-knee-flex-' + s] = {angle: {literalRad: L.flex * deg}};
-      values['j-foot-' + s] = {angle: {literalRad: a * deg}, angle2: {literalRad: 0}};
+      values['j-foot-' + s] = {angle: {literalRad: a * deg}, angle2: {literalRad: L.roll ? -(s === 'l' ? 1 : -1) * L.abd * deg : 0}};   // roll：開いた分を足首のロールで戻し、足裏を平らにする
     }
     if (spec.fairing) for (const s of ['l', 'r']) {
       // 股の装甲：股の曲げの ratio 倍のピッチと、股の開きと同じロール（P.fairingRoll で向きを決める）
@@ -217,8 +218,41 @@ async function integrate(doc, I) {
     if (P.tail != null) values['j-tail'] = {angle: {literalRad: P.tail * deg}};
     return {values, ankle};
   };
+  // 重心（一様な密度とみなした仮の値。質量は未定義）と、足の中央（足と指の網の外接の中央）
+  const mass = {}; let total = 0;
+  const point = (pose, q) => composePoses(pose, {...identityPose(), translationMm: q}).translationMm;
+  const at = (m, k) => [0, 1, 2].map(i => m.positions[3 * k + i] + m.origin[i]);
+  for (const c of doc.components) { if (c.id === 'c-ground') continue;
+    let V = 0; const C = [0, 0, 0];
+    for (const m of meshes.get(c.partId)) for (let i = 0; i < m.indices.length; i += 3) {
+      const [a, b, d] = [0, 1, 2].map(k => at(m, m.indices[i + k]));
+      const v = (a[0] * (b[1] * d[2] - b[2] * d[1]) - a[1] * (b[0] * d[2] - b[2] * d[0]) + a[2] * (b[0] * d[1] - b[1] * d[0])) / 6;
+      V += v; for (let k = 0; k < 3; k++) C[k] += v * (a[k] + b[k] + d[k]) / 4; }
+    mass[c.id] = {v: V, c: C.map(x => x / V)}; total += V; }
+  const solvedAt = values => solve({...doc, joints: doc.joints.map(j => ({...j, values: values[j.id] ?? j.values}))}, params(doc), h => closure.get(h), () => undefined, () => true).poses;
+  const offset = (values, sides) => {   // 重心 − 支える足の中央（x, y）
+    const poses = solvedAt(values), G = [0, 0];
+    for (const [id, x] of Object.entries(mass)) { const w = point(poses[id], x.c); G[0] += w[0] * x.v / total; G[1] += w[1] * x.v / total; }
+    const lo = [1e9, 1e9], hi = [-1e9, -1e9];
+    for (const c of doc.components) { if (!sides.some(s => footIds(s).some(i => c.id === 'c-' + i))) continue;
+      for (const m of meshes.get(c.partId)) for (let k = 0; k < m.positions.length / 3; k += 3) { const w = point(poses[c.id], at(m, k)); for (const i of [0, 1]) { lo[i] = Math.min(lo[i], w[i]); hi[i] = Math.max(hi[i], w[i]); } } }
+    return [G[0] - (lo[0] + hi[0]) / 2, G[1] - (lo[1] + hi[1]) / 2];
+  };
+  const bisect = (f, lo, hi) => { const up = f(hi) > f(lo); for (let k = 0; k < 14; k++) { const m = (lo + hi) / 2; if ((f(m) > 0) === up) hi = m; else lo = m; } return Math.round((lo + hi) / 2 * 10) / 10; };
   for (const P0 of I.poses) {
     const P = structuredClone(P0);
+    if (P.balance) {
+      const sides = P.balance === 'both' ? ['l', 'r'] : [P.balance];
+      // 足裏を平らに保てる範囲（足首の背屈）の中で、股の角度を探す
+      const lead = P[sides[0]], hipMax = -P.lean - lead.flex - I.ankle.pitch[0], hipMin = -98;
+      const setHip = a => { for (const s of sides) P[s].hip = a; };
+      const fy = a => { setHip(a); return offset(build(P, false).values, sides)[1]; };
+      const fx = a => { lead.abd = a; lead.roll = true; return offset(build(P, false).values, sides)[0]; };
+      for (let k = 0; k < (sides.length > 1 ? 1 : 3); k++) { setHip(bisect(fy, hipMin, Math.min(hipMax, 40))); if (sides.length === 1) lead.abd = bisect(fx, -5, 18); }
+    }
+    // kneel：片膝着地の後ろの脚。つま先と膝が同じ高さになる足首の角度を探す（膝とつま先の両方で支える）
+    for (const s of ['l', 'r']) if (P[s].kneel) { const f = a => { P[s].ankle = a; const {values} = build(P, false); return lowest(values, ['toe-0', 'toe-1', 'toe-2'].map(t => `${t}-${s}`)).low - lowest(values, [`shin-${s}`, `knee-link-${s}`]).low; };
+      let lo = 0, hi = 50; for (let k = 0; k < 14; k++) { const m = (lo + hi) / 2; if (f(m) > 0) hi = m; else lo = m; } P[s].ankle = Math.round(hi * 100) / 100; }
     // reach：後ろの脚の股を伸ばして（ふくらはぎ・足首はそのまま）、足が地面に着く角度を二分法で探す
     const reachSide = ['l', 'r'].find(s => P[s].reach);
     if (reachSide) {
@@ -226,17 +260,18 @@ async function integrate(doc, I) {
       const other = reachSide === 'l' ? 'r' : 'l', R = P[reachSide].reach;
       const ids = R.ids ? R.ids.map(i => `${i}-${reachSide}`) : footIds(reachSide);
       const key = R.key ?? 'hip';   // 探す角度（既定は股。key: 'flex' なら膝の屈曲）
-      const gapAt = a => { P[reachSide][key] = a; const {values} = build(P, false); return lowest(values, ids).low - lowest(values, footIds(other)).low; };
+      const gapAt = a => { P[reachSide][key] = a; const {values} = build(P, false); return lowest(values, ids).low - lowest(values, R.otherIds ? R.otherIds.map(i => `${i}-${other}`) : footIds(other)).low; };
       let [lo, hi] = R.range ?? [-40, 58];
       const up = gapAt(hi) > gapAt(lo);   // 股の角度を増やすと高くなるか
       for (let k = 0; k < 14; k++) {
         const mid = (lo + hi) / 2;
         if ((gapAt(mid) > 0) === up) hi = mid; else lo = mid;
       }
-      P[reachSide][key] = Math.round((up ? lo : hi) * 10) / 10;
+      P[reachSide][key] = Math.round((up ? lo : hi) * (option === 'H' ? 100 : 10)) / (option === 'H' ? 100 : 10);
     }
     const {values, ankle} = build(P);
-    const {low} = lowest(values);
+    const cog = offset(values, P.balance === 'l' ? ['l'] : ['l', 'r']).map(Math.round);
+    const {low, who} = lowest(values);
     values['j-body'].u.literalMm = Math.round((low - ground) * 10) / 10;
     const feet = Object.fromEntries(['l', 'r'].map(s => [s, Math.round(lowest(values, footIds(s)).low - ground)]));
     // 指を曲げて地面に着ける（spec.toeContact）：地面に着いた足の 4 本の指それぞれで、指先が地面の高さになる曲げを二分法で探す
@@ -256,7 +291,7 @@ async function integrate(doc, I) {
       }
     }
     doc.configurations.push({id: P.id, name: P.name, values});
-    report.push({id: P.id, pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, toes, bodyDownMm: values['j-body'].u.literalMm});
+    report.push({id: P.id, pose: P.name, lowest: who, cogFromFeetCentreMm: cog, abd: {l: P.l.abd ?? 0, r: P.r.abd ?? 0}, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, toes, bodyDownMm: values['j-body'].u.literalMm});
   }
   wf(`cad/r2/shiraha-r2-${option}.poses.json`, JSON.stringify(report, null, 1) + '\n');
 }

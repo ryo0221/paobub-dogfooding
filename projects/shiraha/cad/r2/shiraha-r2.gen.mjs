@@ -31,7 +31,7 @@ const OPTIONS = {
   // 外観比較（Ryo 2026-12-27）：B の輪郭が基準。3 案とも股の軸を見た目の股の付け根（z 16.6 m）へ上げる。look.mjs が胴・もも・装甲の形を作る
   F: {title: '左右分割式サイドアーマー', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
   G: {title: '白鳥の羽毛を模した多層スライド装甲', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
-  H: {title: '太もも一体型装甲と骨盤側の逃げ', look: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
+  H: {title: '太もも一体型装甲と骨盤側の逃げ', look: true, kneeFork: true, axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}]},
   E: {title: 'B ＋ 股の装甲を分ける（ももの股より上の延長部を胴に付ける）',
     axes: [{at: FRONT, range: [-150, 0], role: '収納'}, {at: BACK, range: [0, 130], role: '屈曲'}], hipCut: 13.8, kneeFork: true, fairingClip: Number(process.env.FAIRING_CLIP || 1.39), hipGap: Number(process.env.HIP_GAP || 0.3), clipIds: (process.env.CLIP_IDS || 'thigh,thigh-hi,thigh-guard,thigh-guard-rim,hamstring').split(',')},
 };
@@ -111,8 +111,9 @@ function truncate(shapes, z, keep) {
  * 胴の腰の殻の中に埋まっていた部分を外すのに使う（Boolean は使わない）
  */
 function clipInner(shapes, xc, sx, ids) {
-  const X = xc * K.mm, keep = ([x]) => sx * x >= X;
-  const cut = pts => {
+  const XC = typeof xc === 'function' ? xc : () => xc; let X = 0; const keep = ([x]) => sx * x >= X;   // xc は高さ z（m）の関数でもよい
+  const cut = (pts, w) => {
+    X = XC(w / K.mm) * K.mm;
     const out = [];
     for (let i = 0; i < pts.length; i++) {
       const p = pts[i], q = pts[(i + 1) % pts.length];
@@ -136,10 +137,10 @@ function clipInner(shapes, xc, sx, ids) {
   const area = pts => Math.abs(pts.reduce((a, p, i) => { const q = pts[(i + 1) % pts.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0)) / 2;
   return shapes.flatMap(s => {
     if (!s.loft || s.loft.some(sec => sec.plane !== 'xy')) return [s];
-    if (s.loft.every(sec => sec.pts.every(keep)) || (ids && !ids.includes(s.id))) return [s];
+    if (s.loft.every(sec => { X = XC(sec.w / K.mm) * K.mm; return sec.pts.every(keep); }) || (ids && !ids.includes(s.id))) return [s];
     const N = Math.max(...s.loft.map(sec => sec.pts.length));
     const orient = Math.sign(signed(s.loft[0].pts));
-    const secs = s.loft.map(sec => ({...sec, pts: cut(sec.pts)})).filter(sec => sec.pts.length >= 3 && area(sec.pts) > 2000)
+    const secs = s.loft.map(sec => ({...sec, pts: cut(sec.pts, sec.w)})).filter(sec => sec.pts.length >= 3 && area(sec.pts) > 2000)
       .map(sec => ({...sec, pts: resample(signed(sec.pts) * orient < 0 ? [...sec.pts].reverse() : sec.pts, N)}));
     return secs.length >= 2 ? [{...s, loft: secs}] : [];
   });
@@ -276,7 +277,7 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
     shin.shapes = frontChannel(shin.shapes, sx * legX, W, a2.at[0] - .55, a2.at[1] - .35, a2.at[1] + .10, true);
     thigh.shapes = frontChannel(thigh.shapes, sx * legX, W, a1.at[0] + .35, a1.at[1] - .30, a1.at[1] + .55);
     const link = out.components.find(c => c.id === 'knee-link-' + side);
-    link.shapes = kneeLinkFork(a1.at, a2.at, sx);
+    link.shapes = kneeLinkFork(a1.at, a2.at, sx).map(s => spec.look && /^link-cheek/.test(s.id) ? {...s, color: white} : s);
     shin.shapes.push(...bearing('j2', a2.at, sx, .21));   // 屈曲の軸の蓋はすね側に付ける（膝リンクの耳の外）
   }
   if (spec.hipCut) {
@@ -292,7 +293,7 @@ for (const [side, sx] of [['l', 1], ['r', -1]]) {
     // 許容は置かない（内側を切り、継ぎ目に隙間を設けたので、胴とも ももとも重ならない。許容を外した検査で確かめる）
     out.fairing = {ratio: .9};
   }
-  if (spec.look) lookHip({K, option, side, sx, jp, thigh, thighLine: slimThigh, out, color: {pearl, white, gold, frame}});
+  if (spec.look) lookHip({K, truncate, clipInner, shin, foot: option === 'H' ? comp('foot-' + side) : null, option, side, sx, jp, thigh, thighLine: slimThigh, out, color: {pearl, white, gold, frame}});
   out.components.push(thigh, shin);
 }
 if (spec.look) lookTorso({K, option, torso: comp('torso'), out, color: {pearl, white, gold, frame}, prism, circle});
@@ -348,6 +349,28 @@ if (option === 'E') {
   out.integrated.ankle.pitch = [-55, 50];
   for (const P of out.integrated.poses) if (P.id === 'H-07') { P.lean = 8; for (const s of ['l', 'r']) delete P[s].heel; }   // 立つ足の 4 本の指を曲げて地面に着ける（OEP の検査で、中央の指先しか着いていなかった）
   out.fairing.forms = {'f-16': {pitch: -5, roll: -1}};   // 決めのポーズ：スイープで 0 になった値（ピッチ −5°、開きと逆向きのロール）
+}
+// 案 H（Ryo 2026-12-27 に外観を選んだ案）：股の軸が z 16.6 m なので、もも（股〜膝）が約 7 m、すね（膝〜足首）が約 7 m で、人に近い比になる。
+//   両足・片足で立つ姿勢は、前傾 lean と膝 flex を決め、股の角度を「重心（一様な密度とみなした仮の値）が足の中央の上に来る」ように build が探す（balance）。
+//   片足で立つ姿勢（balance: 'l'）は、支える脚を内へ寄せ（股の開き）、足首のロールで足裏を平らに保って、重心を足の上へ運ぶ。
+if (option === 'H') {
+  const W = {wings: '決めのポーズ（扇）', tail: 0};
+  out.toeContact = true;
+  out.integrated = {ankle: {pitch: [-55, 50], roll: [-20, 20]}, poses: [
+    {id: 'H-00', name: 'H-00 人型自然直立', lean: 0, l: {hip: 0, knee: 0, flex: 0}, r: {hip: 0, knee: 0, flex: 0}},
+    {...W, id: 'H-01', name: 'H-01 軽い膝屈曲（膝 30°）', balance: 'both', lean: 3, l: {hip: -20, flex: 30}, r: {hip: -20, flex: 30}},
+    {...W, id: 'H-02', name: 'H-02 歩行開始（左で支え、右を振り出す）', balance: 'l', lean: 4, l: {hip: -12, flex: 18}, r: {hip: -38, flex: 62, foot: 22}},
+    {...W, id: 'H-03', name: 'H-03 片脚支持（左で立ち、右の膝を上げる）', balance: 'l', lean: 2, l: {hip: -5, flex: 10}, r: {hip: -60, flex: 90, foot: 20}},
+    {...W, id: 'H-04', name: 'H-04 着地直前（両脚を前に、つま先を下げる）', lean: 3, l: {hip: -30, flex: 25, foot: 15}, r: {hip: -30, flex: 25, foot: 15}},
+    {...W, id: 'H-05', name: 'H-05 片脚初回接地（左、膝 75°）', balance: 'l', lean: 6, l: {hip: -45, flex: 75}, r: {hip: -75, flex: 105, foot: 35, abd: 6}},
+    {...W, id: 'H-06', name: 'H-06 両脚接地（膝 60°）', balance: 'both', lean: 5, l: {hip: -40, flex: 60}, r: {hip: -40, flex: 60}},
+    {...W, id: 'H-07', name: 'H-07 最大衝撃吸収（膝 110°）', balance: 'both', lean: 16, l: {hip: -80, flex: 110}, r: {hip: -80, flex: 110}},
+    {...W, id: 'H-08', name: 'H-08 片膝着地（右の膝を地面に）', lean: 15, l: {hip: -90, flex: 126, reach: {range: [-100, -60], otherIds: ['shin', 'knee-link', 'toe-0', 'toe-1', 'toe-2']}}, r: {hip: -17, flex: 94, kneel: true}},
+    {...W, id: 'H-09', name: 'H-09 起立途中（膝 90°）', balance: 'both', lean: 12, l: {hip: -65, flex: 90}, r: {hip: -65, flex: 90}},
+    {...W, id: 'H-10', name: 'H-10 守護者（脚を開いて構える）', balance: 'both', lean: 0, l: {hip: -15, flex: 25, abd: -10, roll: true}, r: {hip: -15, flex: 25, abd: -10, roll: true}},
+    {...W, id: 'H-11', name: 'H-11 戦闘準備（左を前に踏み出す）', lean: 8, l: {hip: -45, flex: 55, abd: -6, roll: true}, r: {hip: 12, flex: 10, heel: 30, abd: -6, reach: {key: 'flex', range: [0, 90]}}},
+    {...W, id: 'H-12', name: 'H-12 白鳥の騎士（左を前に、右を伸ばす）', lean: 2, l: {hip: -32, flex: 40, abd: -4, roll: true}, r: {hip: 12, flex: 0, heel: 25, abd: -4, reach: {key: 'flex', range: [0, 90]}}},
+  ]};
 }
 writeFileSync(`.paobub/cad/shiraha-r2-${option}.model.json`, JSON.stringify(out));
 console.log(`.paobub/cad/shiraha-r2-${option}.model.json`, out.components.map(c => c.id).join(' '));
