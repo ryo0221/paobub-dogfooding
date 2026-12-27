@@ -1,0 +1,204 @@
+// 白羽 改訂版（r2）の組立を書く。PaoBub の tsx で実行する（projects/shiraha で）：
+//   npx tsx cad/r2/shiraha-r2.build.mjs <PaoBub のルート> <案>
+// 元の組立 cad/shiraha.cad.json と部品 cad/shiraha/ は読むだけで、書き換えない。
+// 変更した部品と新しい部品は PaoBub の cad_build と同じ部品の作り方（runner の partDoc）で cad/r2/<案>/ に書き、
+// 組立は元の組立を写して、部品・関節・干渉の許容・形態だけを差し替えた cad/r2/shiraha-r2-<案>.cad.json に書く。
+import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+const [runner, option] = process.argv.slice(2);
+if (!runner || !option) throw new Error('PaoBub のルートと案（A・B・C・D）を指定してください');
+const packages = createRequire(resolve(runner, 'package.json'));
+const load = path => import(pathToFileURL(path).href);
+const {assertCad, cadContentHash, solveJoints, parameterValues} = await load(packages.resolve('@editor-platform/cad-core'));
+const {partDoc} = await load(resolve(runner, 'packages/runner/src/cad/kit.ts'));
+const read = path => JSON.parse(readFileSync(path, 'utf8'));
+const write = (path, value) => writeFileSync(path, JSON.stringify(value, null, 1) + '\n');
+
+const asm = read('cad/shiraha.cad.json');
+const spec = read(`.paobub/cad/shiraha-r2-${option}.model.json`);
+const baseSpec = read('.paobub/cad/shiraha.model.json');
+const kernel = asm.kernelProfile;
+
+// 元の生成と部品の作り方が今の部品と同じ文書になることを先に確かめる（ずれていれば差分が比べられない）
+for (const id of ['thigh-l', 'shin-r']) {
+  const {doc} = partDoc(baseSpec.components.find(c => c.id === id).shapes, kernel);
+  const current = asm.parts.find(p => p.id === 'p-' + id).source.contentHash;
+  if (cadContentHash(doc) !== current) throw new Error(`元の生成から作った ${id} が今の部品と違います`);
+}
+
+const dir = `cad/r2/${option}`;
+mkdirSync(dir, {recursive: true});
+const deg = Math.PI / 180;
+const doc = structuredClone(asm);
+for (const c of spec.components) {
+  const {doc: part, bounds} = partDoc(c.shapes, kernel);
+  const path = `${dir}/${c.id}.cad.json`;
+  write(path, part);
+  const def = {id: 'p-' + c.id, name: c.name, source: {kind: 'version', artifactId: path, versionId: 'v1', contentHash: cadContentHash(part)},
+    hint: {boundsMm: bounds}};
+  const at = doc.parts.findIndex(p => p.id === def.id);
+  if (at >= 0) doc.parts[at] = def; else doc.parts.push(def);
+  if (!doc.components.some(x => x.id === 'c-' + c.id)) {
+    doc.components.push({id: 'c-' + c.id, name: c.name, partId: def.id, placement: null, bom: 'include'});
+  }
+}
+
+const AXIS = {x: [0, Math.SQRT1_2, 0, Math.SQRT1_2]};
+const literal = v => ({literalMm: v});
+const connector = (path, at) => ({componentPath: path, ref: {origin: true}, flip: false,
+  offset: {translation: at.map(v => literal(v * 1000)), rotation: AXIS.x}});
+for (const j of spec.joints) {
+  const joint = {
+    id: j.id, name: j.name, type: j.type,
+    parent: connector(['c-' + j.parent], j.at),
+    child: {componentId: 'c-' + j.child, connector: connector([], j.at)},
+    values: j.coupling ? {} : {angle: {literalRad: 0}},
+    limits: [{of: 'angle', min: j.limits.angle[0] * deg, max: j.limits.angle[1] * deg}],
+    ...(j.coupling ? {couplings: [{of: 'angle', from: {joint: j.coupling.from, of: 'angle'}, ratio: j.coupling.ratio, offset: j.coupling.offset}]} : {}),
+  };
+  const at = doc.joints.findIndex(x => x.id === j.id);
+  if (at >= 0) doc.joints[at] = joint;
+  else {
+    // 親の関節の直後に置く（関節の並びは親から子へ）
+    const after = doc.joints.findIndex(x => x.child.componentId === 'c-' + j.parent);
+    doc.joints.splice(after + 1, 0, joint);
+  }
+}
+
+const pair = (a, b) => [a, b].sort().join('/');
+const removed = new Set(spec.removeAllow.map(([a, b]) => pair('c-' + a, 'c-' + b)));
+doc.interferenceAllowances = doc.interferenceAllowances.filter(x => !removed.has(pair(x.a[0], x.b[0])));
+for (const x of spec.addAllow) {
+  doc.interferenceAllowances.push({id: `allow-${x.a}-${x.b}`, a: ['c-' + x.a], b: ['c-' + x.b],
+    region: {kind: 'joint-sphere', joint: x.joint, radiusMm: x.radius * 1000}});
+}
+
+// 形態：元の 21 の姿勢を残し、新しい関節の値を足す
+const value = (j, v) => ({angle: {literalRad: v * deg}});
+for (const form of doc.configurations) {
+  for (const [id, v] of Object.entries(spec.poses.all ?? {})) form.values[id] = value(id, v);
+  if (spec.poses.scaleKnee) {
+    for (const s of ['l', 'r']) {
+      const k = form.values['j-knee-' + s].angle.literalRad;
+      form.values['j-knee-' + s] = {angle: {literalRad: k * spec.poses.scaleKnee}};
+    }
+  }
+  if (spec.poses.flight && form.name.startsWith('FM-01')) {
+    for (const [id, v] of Object.entries(spec.poses.flight)) {
+      form.values[id] = Array.isArray(v)
+        ? {angle: {literalRad: v[0] * deg}, angle2: {literalRad: v[1] * deg}, angle3: {literalRad: v[2] * deg}}
+        : value(id, v);
+    }
+  }
+  if (option === 'D') {
+    // D の膝は屈曲だけ。元の値（負＝収納の向き）は 0 にそろえ、飛ぶ形だけ上で後ろへたたむ
+    for (const s of ['l', 'r']) if (form.values['j-knee-' + s].angle.literalRad < 0) form.values['j-knee-' + s] = value('', 0);
+  }
+  for (const j of doc.joints) if (j.couplings) delete form.values[j.id];
+}
+const closure = new Map(doc.parts.map(p => { const d = read(p.source.artifactId); return [cadContentHash(d), d]; }));
+const solved = solveJoints(doc, parameterValues(doc), h => closure.get(h), () => undefined, () => true);
+ 
+if (spec.integrated) await integrate(doc, spec.integrated);
+doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
+assertCad(doc);
+const path = `cad/r2/shiraha-r2-${option}.cad.json`;
+write(path, doc);
+console.log(JSON.stringify({path, parts: spec.components.map(c => c.id), joints: spec.joints.map(j => j.id)}));
+
+// K04：足首を 2 軸にし、股と足首の許容を軸の回りの球にし、H 姿勢を足が地面に着く高さで足す
+async function integrate(doc, I) {
+  const {existsSync, writeFileSync: wf} = await import('node:fs');
+  const {gzipSync, gunzipSync} = await import('node:zlib');
+  const {composePoses, identityPose} = await load(packages.resolve('@editor-platform/cad-core'));
+  const {evaluateParts} = await load(resolve(runner, 'packages/runner/src/cad/check.ts'));
+  const PITCH_ROLL = [.5, .5, .5, .5];   // 接続の z を x（ピッチ）に、回した x を y（ロール）に向ける
+  for (const s of ['l', 'r']) {
+    const j = doc.joints.find(x => x.id === 'j-foot-' + s);
+    j.name = (s === 'l' ? '左' : '右') + 'の足首';
+    j.type = 'universal';
+    j.parent.offset.rotation = PITCH_ROLL; j.child.connector.offset.rotation = PITCH_ROLL;
+    j.values = {angle: {literalRad: 0}, angle2: {literalRad: 0}};
+    j.limits = [{of: 'angle', min: I.ankle.pitch[0] * deg, max: I.ankle.pitch[1] * deg},
+      {of: 'angle2', min: I.ankle.roll[0] * deg, max: I.ankle.roll[1] * deg}];
+    // 股（胴×もも）と足首（すね×足）の許容は元のまま（組ごと）にする。軸の回りの球にすると、元の形でも
+    // 胴にももが 716 mm、すねに足が 119 mm 入っていて通らない（K04 の未検証の項目。股と足首の形の見直しは Phase 2）
+  }
+  for (const form of doc.configurations) for (const s of ['l', 'r']) form.values['j-foot-' + s] = {angle: {literalRad: 0}, angle2: {literalRad: 0}};
+
+  // 網（部品の内容の hash ごとに .paobub/cad/evaluated に覚える）
+  const cache = '.paobub/cad/evaluated', meshes = new Map(), closure = new Map();
+  for (const p of doc.parts) {
+    const part = read(p.source.artifactId), h = cadContentHash(part), file = `${cache}/${h}.json.gz`;
+    closure.set(h, part);
+    if (!existsSync(file)) {
+      const ev = await evaluateParts(new Map([[p.source.artifactId, part]]));
+      if (ev.failures.length) throw new Error(JSON.stringify(ev.failures));
+      wf(file, gzipSync(JSON.stringify(ev.meshes.get(h))));
+    }
+    meshes.set(p.id, JSON.parse(gunzipSync(readFileSync(file))));
+  }
+  const {solveJoints: solve, parameterValues: params} = await load(packages.resolve('@editor-platform/cad-core'));
+  const byName = new Map(doc.configurations.map(c => [c.name, c]));
+  const lowest = (values, ids) => {
+    const solved = solve({...doc, joints: doc.joints.map(j => ({...j, values: values[j.id] ?? j.values}))}, params(doc), h => closure.get(h), () => undefined, () => true);
+    let low = Infinity, who = '';
+    for (const c of doc.components) {
+      if (c.id === 'c-ground' || (ids && !ids.some(i => c.id.includes(i)))) continue;
+      const pose = solved.poses[c.id];
+      for (const m of meshes.get(c.partId)) for (let i = 0; i < m.positions.length; i += 3) {
+        const p = composePoses(pose, {...identityPose(), translationMm: [m.positions[i] + m.origin[0], m.positions[i + 1] + m.origin[1], m.positions[i + 2] + m.origin[2]]}).translationMm;
+        if (p[2] < low) { low = p[2]; who = c.id; }
+      }
+    }
+    return {low, who};
+  };
+  // 体を下げる（しゃがむ・着地）ために、体の高さ（j-body の u：下向きが正）の上限を 6 m に広げる。体を運ぶ仮の関節で、機構ではない
+  const body = doc.joints.find(j => j.id === 'j-body');
+  body.limits = body.limits.map(l => l.of === 'u' ? {...l, max: 6000} : l);
+  const ground = 33.5, report = [];
+  const footIds = s => [`foot-${s}`, `toe-0-${s}`, `toe-1-${s}`, `toe-2-${s}`, `rear-toe-${s}`];
+  const build = P => {
+    const values = structuredClone((byName.get(P.wings ?? 'FM-02 人の形') ?? byName.get('FM-02 人の形')).values);
+    const ankle = {};
+    for (const s of ['l', 'r']) {
+      const L = P[s], target = L.foot ?? L.heel ?? 0;
+      const a = target - P.lean - L.hip - (L.knee ?? 0) - L.flex;
+      ankle[s] = a;
+      if (a < I.ankle.pitch[0] || a > I.ankle.pitch[1]) throw new Error(`${P.name}：${s} の足首 ${a.toFixed(1)}° が範囲の外`);
+      values['j-hip-' + s] = {angle: {literalRad: 0}, angle2: {literalRad: (s === 'l' ? 1 : -1) * (L.abd ?? 0) * deg}, angle3: {literalRad: L.hip * deg}};
+      values['j-knee-' + s] = {angle: {literalRad: (L.knee ?? 0) * deg}};
+      values['j-knee-flex-' + s] = {angle: {literalRad: L.flex * deg}};
+      values['j-foot-' + s] = {angle: {literalRad: a * deg}, angle2: {literalRad: 0}};
+    }
+    values['j-body'] = {u: {literalMm: 0}, v: {literalMm: 0}, angle: {literalRad: P.lean * deg}};
+    if (P.tail != null) values['j-tail'] = {angle: {literalRad: P.tail * deg}};
+    return {values, ankle};
+  };
+  for (const P0 of I.poses) {
+    const P = structuredClone(P0);
+    // reach：後ろの脚の股を伸ばして（ふくらはぎ・足首はそのまま）、足が地面に着く角度を二分法で探す
+    const reachSide = ['l', 'r'].find(s => P[s].reach);
+    if (reachSide) {
+      const other = reachSide === 'l' ? 'r' : 'l';
+      let lo = -40, hi = 58;   // 股を伸ばすほど足は上がる（gap が増える）
+      for (let k = 0; k < 14; k++) {
+        P[reachSide].hip = (lo + hi) / 2;
+        const {values} = build(P);
+        const gap = lowest(values, footIds(reachSide)).low - lowest(values, footIds(other)).low;
+        if (gap > 0) hi = P[reachSide].hip; else lo = P[reachSide].hip;
+      }
+      P[reachSide].hip = Math.round(lo * 10) / 10;
+    }
+    const {values, ankle} = build(P);
+    const {low} = lowest(values);
+    values['j-body'].u.literalMm = Math.round((low - ground) * 10) / 10;
+    const feet = Object.fromEntries(['l', 'r'].map(s => [s, Math.round(lowest(values, footIds(s)).low - ground)]));
+    doc.configurations.push({id: P.id, name: P.name, values});
+    report.push({pose: P.name, lean: P.lean, hip: {l: P.l.hip, r: P.r.hip}, flex: {l: P.l.flex, r: P.r.flex}, ankle, footAboveGroundMm: feet, bodyDownMm: values['j-body'].u.literalMm});
+  }
+  wf(`cad/r2/shiraha-r2-${option}.poses.json`, JSON.stringify(report, null, 1) + '\n');
+}

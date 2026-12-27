@@ -1,0 +1,49 @@
+{
+ "schema": "shiraha-r2-joint-map/0.1",
+ "assembly": "cad/r2/shiraha-r2-B.cad.json",
+ "base": "cad/shiraha.cad.json",
+ "status": "案（正式採用前。元の組立には統合しない）",
+ "units": {"length": "mm", "angle": "deg（CAD の値は rad）"},
+ "notes": [
+  "人の形の座標：z が上、正面が −y、+x が左。膝の軸はどれも人の形で +x 回り（connector rotation [0, 0.7071, 0, 0.7071]）。",
+  "+x 回りの正の角度で、すねの下の端が後ろ（+y）へ回る：人の膝の屈曲の向き。負の角度は前へたたむ（飛ぶ形の収納）。",
+  "元の j-knee は収納の向き（−140°〜+0.5°）だけで、人の向きの屈曲は可動域の外だった。"
+ ],
+ "joints": [
+  {"old": "j-knee-l", "new": "j-knee-l", "change": "子が c-shin-l → c-knee-link-l。軸を (y −200, z 9400) から膝の前 (y −580, z 9550) へ移す。範囲 −140〜+0.5° → −150〜0°",
+   "role": "収納の軸（変形だけで使う）", "type": "revolute", "parent": "c-thigh-l", "child": "c-knee-link-l",
+   "originMm": [1160, -580, 9550], "axis": "+x", "rangeDeg": [-150, 0]},
+  {"old": null, "new": "j-knee-flex-l", "change": "新しい関節",
+   "role": "屈曲の軸（人の形の膝。歩く・着地・立ち上がる）", "type": "revolute", "parent": "c-knee-link-l", "child": "c-shin-l",
+   "originMm": [1160, 50, 8750], "axis": "+x", "rangeDeg": [0, 130]},
+  {"old": "j-knee-r", "new": "j-knee-r", "change": "左と同じ（x を反転）", "role": "収納の軸", "type": "revolute", "parent": "c-thigh-r", "child": "c-knee-link-r",
+   "originMm": [-1160, -580, 9550], "axis": "+x", "rangeDeg": [-150, 0]},
+  {"old": null, "new": "j-knee-flex-r", "change": "新しい関節", "role": "屈曲の軸", "type": "revolute", "parent": "c-knee-link-r", "child": "c-shin-r",
+   "originMm": [-1160, 50, 8750], "axis": "+x", "rangeDeg": [0, 130]},
+  {"old": "j-foot-l", "new": "j-foot-l", "change": "固定（0〜0°）→ 2 軸（universal）。connector rotation [0.5, 0.5, 0.5, 0.5]：angle が +x 回りのピッチ、angle2 が +y 回りのロール",
+   "role": "足首", "type": "universal", "parent": "c-shin-l", "child": "c-foot-l", "originMm": [1240, -300, 1650],
+   "rangeDeg": {"angle（ピッチ、正 = 底屈）": [-35, 50], "angle2（ロール）": [-20, 20]}},
+  {"old": "j-foot-r", "new": "j-foot-r", "change": "左と同じ", "role": "足首", "type": "universal", "parent": "c-shin-r", "child": "c-foot-r", "originMm": [-1240, -300, 1650],
+   "rangeDeg": {"angle": [-35, 50], "angle2": [-20, 20]}},
+  {"old": "j-body", "new": "j-body", "change": "u（下向きが正）の上限 +1 mm → +6000 mm。しゃがむ・着地で体を下げるため。体を運ぶ仮の関節で、機構ではない", "role": "体の位置"}
+ ],
+ "parts": {
+  "added": ["c-knee-link-l", "c-knee-link-r"],
+  "changed": ["c-thigh-l", "c-thigh-r", "c-shin-l", "c-shin-r"],
+  "unchanged": "ほかの 147 部品は元の cad/shiraha/ の文書をそのまま参照する"
+ },
+ "formJoints": {
+  "_": "形態ごとに、動かしてよい関節（IK・姿勢づくりで使う）と、固定する関節。humanoid の IK は収納の軸 j-knee-* を使わない",
+  "Flight": {"fixed": {"j-knee-l": -140, "j-knee-r": -140, "j-knee-flex-l": 0, "j-knee-flex-r": 0, "j-foot-l": [0, 0], "j-foot-r": [0, 0]}, "free": ["j-hip-*（飛行の姿勢の微調整だけ）"]},
+  "Transformation": {"free": ["j-knee-l", "j-knee-r"], "fixed": {"j-knee-flex-l": 0, "j-knee-flex-r": 0}, "path": "j-knee: −140 → 0（元の SP-01〜SP-04 と同じ値）。flex は 0 のまま"},
+  "Humanoid": {"fixed": {"j-knee-l": 0, "j-knee-r": 0}, "free": ["j-hip-*", "j-knee-flex-*", "j-foot-*"]},
+  "Landing": {"fixed": {"j-knee-l": 0, "j-knee-r": 0}, "free": ["j-hip-*", "j-knee-flex-*（30〜120°）", "j-foot-*"], "contacts": ["foot-*", "toe-*-*", "rear-toe-*"]},
+  "Standing/Walking": {"fixed": {"j-knee-l": 0, "j-knee-r": 0}, "free": ["j-hip-*", "j-knee-flex-*（0〜65°）", "j-foot-*"]}
+ },
+ "migration": {
+  "_": "元の組立の姿勢・動きを B に移す",
+  "flightAndTransformation": "j-knee の値はそのまま（収納の軸）。j-knee-flex = 0 を足す。j-foot = [0, 0]",
+  "humanoidMotionsWithReversedKnee": "元の j-knee の負の値で人の膝を曲げていた動き（OEP PR の 06i〜06l の着地など）は、膝が逆に折れているので移さない。人の向きの屈曲 θ（> 0）は j-knee-flex = θ、j-knee = 0 で作り直す",
+  "flightFormShift": "同じ j-knee = −140° でも軸の位置が変わったので、飛ぶ形の足首は元より 768 mm 下がる（足先の向きは同じ）"
+ }
+}
