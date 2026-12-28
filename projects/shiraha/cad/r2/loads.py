@@ -120,6 +120,22 @@ mm_=lambda *c:sum(M[f'{k}-l']['m'] for k in c); leg_=mm_('thigh','knee-link','sh
 As=lambda r:np.pi*(r*.89)**2   # ねじの有効断面
 for n,p,k,r in(('股の輪のボルト M48×12',leg_*3*G,12,.024),('足首の頬のボルト M20×6',foot_*3*G,6,.010),('膝の上のふた M30×6',.2*F,6,.015),('膝の下の栓 M16×4',.2*F,4,.008),('肩の栓 M30×6',arm_*3*G,6,.015),('手首のキー（半径 30 mm、せん断 2 面）',mm_('hand')*3*G,2,.03/.89)):
   chk(n,p/(k*As(r)),Y['steel']*(.577 if 'キー' in n else .6),'引き抜く力 %.0f kN（ボルトは降伏の 6 割まで）'%(p/1e3))
+# 翼の付け根：翼（羽を含む）の重さと揚力を、球の首・腕・座のつばとボルトで受ける。曲げは断面の中心までの腕、向きは問わず大きさで見る。関節の駆動は球の中で受けると仮定
+WC=[c for c in M if re.match('(wing|carpus|(flight-feather|feather-[a-z]+)-\\d+)-l$',c)]; mw=sum(M[c]['m'] for c in WC); u_=lambda v:np.array(v)/np.linalg.norm(v)
+WO_,WD_,WS_=np.array([2.0,.90,24.2]),u_([-.67,-.66,.34]),np.array([1.18,.22,24.194])   # shiraha-mech.mjs の WING と同じ
+def wingArm(B,f): # 翼の重心から、首が球から出る所・座のつばまでの水平の距離 m
+  t={c:T(p) for c,p in B.forms[f].items()}; g=sum(M[c]['m']*X(t[c],np.array(M[c]['g'])*1000) for c in WC)/1000/mw
+  return [float(np.linalg.norm((g-X(t['torso'],p*1000)/1000)[:2])) for p in(WO_+WD_*.27,WS_)]
+flt=[]; Fd=D.rstrip('/').removesuffix('-humanoid')
+if os.path.exists(Fd+'/index.json') and Fd!=D: B=Asm(Fd); flt=[(wingArm(B,f),f) for f in B.forms if f.startswith('FM-01')]
+far=max((wingArm(A,f),f) for f in order); dg=max(c['decel'] for c in dc)
+wing=[('人の形で立つ（'+far[1][:4]+'）',mw*G,far[0]),('設計の着地（減速 %.2f g）'%dg,mw*G*(1+dg),far[0])]+([('水平飛行（揚力はすべて翼、左右半分ずつ、作用点は翼の重心と仮定）',W/2-mw*G,max(flt)[0])] if flt else [])
+res['wing']=dict(mass=mw,cases=[dict(name=n,N=f,neckArm=a[0],seatArm=a[1]) for n,f,a in wing]); print('翼 1 枚 %.1f t'%(mw/1e3),[(n,round(f/1e3),'kN',np.round(a,2)) for n,f,a in wing])
+for n,f,a in wing:
+  chk('翼の球の首（半径 170・肉厚 70 mm）：'+n,f*a[0]/tube(.17,.10)+f/area(.17,.10),Y['steel'],'力 %.0f kN、腕 %.2f m'%(f/1e3,a[0]))
+  chk('翼の腕の根元（半径 178・肉厚 70 mm）：'+n,f*a[1]/tube(.178,.108)+f/area(.178,.108),Y['steel'],'腕 %.2f m'%a[1])
+  chk('翼の腕の差し込み（半径 175 mm、深さ 0.40 m）の面圧：'+n,6*f*a[1]/(.35*.40**2),Y['ti'],'曲げは差し込みだけで受けるとする（つばとボルトの助けは数えない）')
+  chk('翼の腕のボルト M30×8 の引き抜き：'+n,f/(8*As(.015)),Y['steel']*.6,'力の全部が引き抜きに向くとして')
 res['strength']=S; print('強度の手計算（安全率 %.1f。使用率 1 以下で成り立つ）'%ASM['safety'])
 for s in S: print(f"  {s['item']:40s} {s['MPa']:5d} MPa / {s['limit']}  使用率 {s['use']:.2f}  {s['note']}")
 js=lambda o:float(o)

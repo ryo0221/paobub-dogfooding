@@ -3,14 +3,16 @@
 //   値は m。x は左側で書き、右は sx = −1 で反転する。すき間（clear）は部品の網の誤差（約 3 mm）より大きく取る。
 //   軸受の内張り（ライナー）は形にせず、すき間に含める：半径のすき間 = ライナー厚 + 走りすき間（FITS を参照）
 export const FITS = {   // 軸 = 半径、gap = 形の上の半径のすき間（mm）。liner = 自己潤滑のライナー厚、run = 走りすき間（直径）。仮定値
-  hip: {ball: 420, gap: 20, liner: 19.5, run: 1.0}, ankle: {ball: 270, gap: 8, liner: 7.6, run: .8}, shoulder: {ball: 270, gap: 10, liner: 9.6, run: .8},
+  hip: {ball: 420, gap: 20, liner: 19.5, run: 1.0}, ankle: {ball: 270, gap: 8, liner: 7.6, run: .8}, shoulder: {ball: 270, gap: 10, liner: 9.6, run: .8}, wing: {ball: 265, gap: 5, liner: 4.6, run: .8},
   knee: {pin: 130, gap: 8, liner: 7.7, run: .6}, elbow: {pin: 110, gap: 8, liner: 7.7, run: .6}, neck: {pin: 45, gap: 8, liner: 7.8, run: .4},
   toe: {pin: 55, gap: 4, liner: 3.8, run: .4}, rearToe: {pin: 65, gap: 4, liner: 3.8, run: .4}, tailFeather: {pin: 8, gap: 4, liner: 3.9, run: .2}, wingFeather: {pin: 26, gap: 5, liner: 4.9, run: .2},
 };
 export const PIVOT = {hip: [1.05, -.40, 16.6], ankle: [1.24, -.30, 1.65],
   shoulder: [2.02, -.32, 23.87],   // 元は (2.35, −.20, 23.70) で、肩の円板の中心からずれ、上腕の外の面の近くにあった。円板（前・横）の中心へ移す
   elbow: [2.28, -.20, 19.57],      // 元は z 19.40。ひじの円板（前・後ろ・横）の中心 z 19.57 へ移す
-  neck: [0, .20, 24.50]};
+  neck: [0, .20, 24.50], wing: [2.0, .90, 24.2]};
+/** 翼の付け根の球：dir = 球から胴へ向かう首の向き（胴の座標）、cone = 首が振れる円錐の中心（翼の座標）。飛ぶ形と人の形は軸 (1, 1, −1) のまわりの 120° で行き来する */
+export const WING = {ball: .265, neck: .17, dir: [-.67, -.66, .34], cone: [-.42, -.64, .64], swing: 23.5, seat: [1.18, .22, 24.194], normal: [Math.sin(44 * Math.PI / 180) * Math.cos(10 * Math.PI / 180), Math.sin(44 * Math.PI / 180) * Math.sin(10 * Math.PI / 180), Math.cos(44 * Math.PI / 180)]};
 /** 受けと口の形で決まる範囲（°、左側の符号）。干渉の実測は README の可動域の表 */
 export const RANGE = {hip: {angle: [-15, 15], angle2: [-15, 15], angle3: [-100, 60]},
   shoulder: {angle: [-25, 25], angle2: [-90, 0], angle3: [-180, process.env.FLIGHT_ARM === 'folded' ? 25 : 15]}, elbow: {angle: [-80, 131]}};
@@ -183,6 +185,81 @@ export function mech({K, out, base, truncate, a1, a2}) {
       solid(rear, 'rear-hub', W, {base: rod(.115, ax - .108, ax + .108, R), ops: [{op: 'union', with: box([ax - .06, .15, .25], [ax + .06, .32, .43])}, {op: 'cut', with: rod(.069, ax - .3, ax + .3, R)}]});
       cut(foot, /^foot-sole$/, rod(.066, ax - .180, ax + .5, R)); solid(foot, 'rear-pin', C, rod(.065, ax - .178, ax + .164, R)); solid(foot, 'rear-pin-cap', W, rod(.065, ax + .165, ax + .180, R)); }
   }
+  // ---- 翼・首の外筒・胸の覆いを胴につなぐ（2026-12-28 の決定：白い覆いを付けた腕）
+  { const torso = comp('torso'), n1 = comp('neck1'), c0 = [0, .20];
+    const oval = (a, b, z0, z1) => ({shape: {ruled: true, loft: [z0, z1].map(z => ({plane: 'xy', w: mm(z), pts: Array.from({length: 24}, (_, i) => [mm(c0[0] + a * Math.cos(Math.PI * i / 12)), mm(c0[1] + b * Math.sin(Math.PI * i / 12))])}))}});
+    const vert = (r, z0, z1) => ({cylinder: r, from: [...c0, z0], to: [...c0, z1]});
+    // 首の外筒：下に足を延ばし、だ円の輪 2 つで胸の穴（断面では半径 .719 × .619 のだ円だが、滑らかなロフトの面は断面の間で 5 % 内へ膨らむ）を滑る。だ円なので回らない。伸ばし切っても .67 m が胴の中に残る
+    n1.shapes.push({id: 'neck-foot', color: C, solid: {base: vert(.40, 20.50, 21.02), ops: [{op: 'union', with: oval(.668, .574, 20.50, 20.60)}, {op: 'union', with: oval(.668, .574, 20.90, 21.00)}, {op: 'cut', with: vert(.335, 20.4, 21.1)}]}});
+    { const i = torso.shapes.findIndex(s => s.id === 'lower-body-shell-top'), q = torso.shapes[i], top = q.loft.at(-1).w / K.mm;
+      torso.shapes.splice(i, 1, truncate([q], 20.40, 'below')[0], {...fine(q, 20.40, top), id: 'lower-body-shell-mouth', ops: [{op: 'cut', with: oval(.725, .625, 20.47, 21.2)}]}); }
+    // 胴の口を一段下げる：4 枚の殻の上の端（z 24.326 から上）を別の体に分け、断面の内側の点をだ円の外まで動かす
+    { const lip = (id, name) => { const i = torso.shapes.findIndex(s => s.id === id), q = torso.shapes[i], up = truncate([q], 24.326, 'above')[0];
+        torso.shapes.splice(i, 1, {...truncate([q], 24.326, 'below')[0], id: name ?? id}, {...up, id: id.replace(/-top$/, '') + '-lip', ruled: true, loft: fine(up, 24.326, up.loft.at(-1).w / K.mm, .03).loft.map(l => ({...l, pts: l.pts.map(([x, y]) => { const u = x / 775, v = (y - 200) / 675, m = Math.hypot(u, v); return m >= 1 ? [x, y] : [Math.round(x / m * 10) / 10, Math.round((200 + (y - 200) / m) * 10) / 10]; })}))}); };
+      for (const id of ['chest-shell-0-top', 'chest-shell-90', 'chest-shell-180-top', 'chest-shell-270']) lip(id); }
+    // 胴の口の輪：伸びた首の抜け止め。胴の口を一段下げて座らせ、M20 × 8 で留める
+    const fit = {id: 'torso-fit', name: '胴の口の輪と、胸の覆いの滑り受け', shapes: []}; out.components.push(fit); out.joints.push({id: 'j-torso-fit', name: '胴の口の輪と滑り受け（固定）', type: 'fastened', parent: 'torso', child: 'torso-fit', at: [0, .20, 24.33], limits: {}});
+    const tops = {'chest-shell-0-top': [7, 0], 'chest-shell-90': [1, 2], 'chest-shell-180-top': [3, 4], 'chest-shell-270': [5, 6]};
+    const spot = k => [.742 * Math.cos((k + .5) * Math.PI / 4), .20 + .642 * Math.sin((k + .5) * Math.PI / 4)];
+    const lip = {id: 'mouth-ring', color: C, solid: {base: oval(.766, .666, 24.33, 24.42), ops: [{op: 'cut', with: vert(.492, 24.2, 24.6)}]}}; fit.shapes.push(lip);
+    for (const [id, ks] of Object.entries(tops)) { cut(torso, new RegExp(`^${id}$`), ...ks.map(k => ({cylinder: .0115, from: [...spot(k), 24.20], to: [...spot(k), 24.34]}))); }
+    for (let k = 0; k < 8; k++) { const [x, y] = spot(k); lip.solid.ops.push({op: 'cut', with: {cylinder: .011, from: [x, y, 24.2], to: [x, y, 24.5]}}, {op: 'cut', with: {cylinder: .0185, from: [x, y, 24.40], to: [x, y, 24.5]}});
+      fit.shapes.push({id: 'mouth-bolt-' + k, color: C, solid: {base: {cylinder: .010, from: [x, y, 24.21], to: [x, y, 24.402]}, ops: [{op: 'union', with: {cylinder: .016, from: [x, y, 24.40], to: [x, y, 24.418]}}]}}); }
+    // 胸の覆い：裏に T 形の棒を 2 本ずつ付け、胸の殻の受けを滑る。左右の棒は高さをずらして交わす。胸板の真ん中の板には棒の通る窓を開ける
+    for (const [side, sx, rails] of [['l', 1, [[23.65, -.960, 1.30], [23.05, -.918, .85]]], ['r', -1, [[23.40, -.940, 1.15], [22.80, -.902, .70]]]]) {
+      const B = (x0, x1, y0, y1, z0, z1) => ({box: sx > 0 ? [[x0, y0, z0], [x1, y1, z1]] : [[-x1, y0, z0], [-x0, y1, z1]]}), cov = comp('shoulder-covert-' + side);
+      rails.forEach(([z, y, e], i) => {
+        cov.shapes.push({id: 'rail-' + i, color: P, solid: {base: B(-.85, e, y - .015, y + .015, z - .07, z + .07), ops: [{op: 'union', with: B(-.85, e, y - .075, y - .01, z - .035, z + .035)}, {op: 'union', with: B(.33, .45, y - .19, y - .06, z - .035, z + .035)}, {op: 'union', with: B(e - .22, e - .10, y - .19, y - .06, z - .035, z + .035)}]}});
+        const g = {id: `guide-${side}-${i}`, color: P, solid: {base: B(.62, 1.10, y - .035, y + .035, z - .13, z + .13), ops: [...[.66, .98].flatMap(x => [-.102, .102].map(dz => ({op: 'union', with: {cylinder: .027, from: [sx * x, y, z + dz], to: [sx * x, -.77, z + dz]}}))), {op: 'cut', with: B(.4, 1.2, y - .019, y + .019, z - .074, z + .074)}, {op: 'cut', with: B(.4, 1.2, y - .08, y - .01, z - .039, z + .039)}]}}; fit.shapes.push(g);
+                cut(torso, /^breastplate-spine$/, {box: [[-.03, y - .085, z - .08], [.03, y + .025, z + .08]]});
+        [.66, .98].forEach((x, a) => [-.102, .102].forEach((dz, b) => { const at = v => [sx * x, v, z + dz];
+          g.solid.ops.push({op: 'cut', with: {cylinder: .011, from: at(y - .05), to: at(-.70)}}, {op: 'cut', with: {cylinder: .0185, from: at(y - .05), to: at(y - .013)}});
+          for (const s of torso.shapes) if (s.id === 'chest-shell-270') (s.ops ??= []).push({op: 'cut', with: {cylinder: ({'0.98/23.548': .0317, '0.98/23.752': .0317, '-0.66/23.502': .0303, '-0.98/23.298': .0317, '-0.98/22.698': .0317, '-0.98/22.902': .0317})[`${sx * x}/${(z + dz).toFixed(3)}`] ?? .031, from: at(-1.0), to: at(-.768)}}, {op: 'cut', with: {cylinder: .0115, from: at(-.78), to: at(-.61)}});
+          fit.shapes.push({id: `guide-bolt-${side}-${i}${a}${b}`, color: C, solid: {base: {cylinder: .010, from: at(x > .9 ? -.71 : -.62), to: at(y - .014)}, ops: [{op: 'union', with: {cylinder: .016, from: at(y - .013), to: at(y - .031)}}]}}); }));
+      }); }
+    // 翼：球付きの腕（別の部品）を胸の上の座に留め、翼の付け根の受けで球を包む
+    const V3 = (p, u, t) => p.map((v, i) => v + u[i] * t), unit = u => { const m = Math.hypot(...u); return u.map(v => v / m); }, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const O = PIVOT.wing, D = unit(WING.dir), E = unit(WING.cone), S = WING.seat, N = WING.normal, X = unit(cross(N, [0, 1, 0])), Y = cross(N, X);
+    const half = WING.swing * Math.PI / 180 + Math.asin(WING.neck / (WING.ball + .005));
+    // 腕の中心線：座から法線の向きに出て、球の首の向きへなめらかにつなぐ（エルミート）
+    const A0 = V3(S, N, .08), A1 = V3(O, D, .62), m = .62, path = t => { const h = [2 * t ** 3 - 3 * t ** 2 + 1, t ** 3 - 2 * t ** 2 + t, -2 * t ** 3 + 3 * t ** 2, t ** 3 - t ** 2], g = [6 * t * t - 6 * t, 3 * t * t - 4 * t + 1, -6 * t * t + 6 * t, 3 * t * t - 2 * t];
+      const f = k => [0, 1, 2].map(i => k[0] * A0[i] + k[1] * m * N[i] + k[2] * A1[i] - k[3] * m * D[i]); return {at: f(h), dir: unit(f(g))}; };
+    const T = [0, .2, .4, .6, .8, 1].map(path), back = D.map(v => -v);
+    for (const [side, sx] of [['l', 1], ['r', -1]]) {
+      const at = ([x, y, z]) => [sx * x, y, z], cyl = (r, p, q) => ({cylinder: r, from: at(p), to: at(q)}), pipe = (Q, ruled) => ({tube: Q.map(q => ({at: at(q.at), dir: at(q.dir), r: q.r})), ruled}), n = sx > 0 ? '0' : '180';
+      const arm = {id: 'wing-arm-' + side, name: (sx > 0 ? '左' : '右') + 'の翼を支える腕', shapes: []}; out.components.push(arm);
+      out.joints.push({id: 'j-wing-arm-' + side, name: arm.name + '（固定）', type: 'fastened', parent: 'torso', child: arm.id, at: at(S), limits: {}});
+      const add = (id, color, solid) => arm.shapes.push({id, color, solid}), bolts = Array.from({length: 8}, (_, k) => { const a = k * Math.PI / 4; return V3(V3(S, X, .207 * Math.cos(a)), Y, .207 * Math.sin(a)); });
+      add('wing-shaft', C, {base: cyl(.175, V3(S, N, -.45), V3(S, N, -.03)), ops: [{op: 'union', with: cyl(.236, V3(S, N, -.05), V3(S, N, 0))}, {op: 'union', with: pipe([{at: V3(S, N, -.02), dir: N, r: .178}, {at: A0, dir: N, r: .178}, ...T.slice(1, 5).map((q, i) => ({...q, r: [.180, .184, .184, .178][i]})), ...[.62, .45, .28, .10].map(t => ({at: V3(O, D, t), dir: back, r: WING.neck}))])},   // 面が重なって接すると網が閉じないので、つばと球の中から始めて終える
+        {op: 'union', with: {sphere: WING.ball, at: at(O)}}, ...bolts.map(q => ({op: 'cut', with: cyl(.0165, V3(q, N, -.1), V3(q, N, .1))}))]});
+      const seat = cyl(.290, V3(S, N, -.054), V3(S, N, .25)), bore = cyl(.178, V3(S, N, -.456), V3(S, N, 0));
+      cut(torso, new RegExp(`^chest-shell-${n}-(band|top)$`), seat, bore); cut(torso, new RegExp(`^chest-shell-${n}-lip$`), seat);
+      bolts.forEach((q, k) => { const z0 = V3(q, N, -.215)[2] - .012, z1 = q[2] - .05; for (const [b, hit] of [['band', z0 < 24.118], ['top', z1 > 24.122]]) if (hit) cut(torso, new RegExp(`^chest-shell-${n}-${b}$`), cyl(.0165, V3(q, N, -.215), V3(q, N, 0)));
+        add('wing-arm-bolt-' + k, C, {base: cyl(.015, V3(q, N, -.19), V3(q, N, .002)), ops: [{op: 'union', with: cyl(.023, q, V3(q, N, .02))}]}); });
+      // 白い覆い：腕の中心線に沿った筒を、縦の面で前後 2 つに割る。くぼみに入る根元は輪に分け、球を翼に入れる前に腕へ通しておく（割った覆いは胸と腕に挟まれて、くぼみへ入らない）
+      const O2 = {at: V3(S, N, .047), dir: N, r: .272}, tip = {at: V3(O, D, .56), dir: back, r: .206}, rs = [.262, .252, .242, .230];
+      const shell = pipe([O2, ...T.slice(1, 5).map((q, i) => ({...q, r: rs[i]})), {at: A1, dir: back, r: .216}, tip]), hollow = [pipe([{at: V3(S, N, .02), dir: N, r: .190}, {at: A0, dir: N, r: .190}, ...T.slice(1, 5).map(q => ({...q, r: .193})), {at: A1, dir: back, r: .180}, {at: V3(O, D, .54), dir: back, r: .180}])];
+      add('wing-cover-foot', P, {base: cyl(.272, V3(S, N, -.046), V3(S, N, .045)), ops: [{op: 'cut', with: cyl(.241, V3(S, N, -.2), V3(S, N, .2))}]});
+      const w = unit([tip.at[0] - S[0], tip.at[1] - S[1], 0]), q = [w[1], -w[0], 0], M = V3([0, 1, 2].map(i => (S[i] + tip.at[i]) / 2), q, -.012), slab = (a, b) => { const P4 = [[-1, a], [1, a], [1, b], [-1, b]].map(([u, v]) => [sx * (M[0] + w[0] * u + q[0] * v), M[1] + w[1] * u + q[1] * v]); return {shape: {plane: 'xy', pts: (sx > 0 ? P4 : P4.reverse()).map(p => p.map(mm)), span: [mm(23.6), mm(25.2)]}}; };
+      const pins = [[T[1], 1, .222], [T[3], 1, .215], [T[2], -1, .219], [T[4], -1, .206]].map(([t, d, h]) => V3(V3(t.at, unit(cross(t.dir, q)), -d * h), q, 0)).map(p => V3(p, q, -((p[0] - M[0]) * q[0] + (p[1] - M[1]) * q[1])));
+      for (const [name, a, b] of [['front', .001, 1], ['back', -1, -.001]]) add('wing-cover-' + name, P, {base: shell, ops: [...hollow.map(h => ({op: 'cut', with: h})), {op: 'common', with: slab(a, b)}, ...pins.map(p => name === 'front' ? {op: 'cut', with: cyl(.0065, V3(p, q, -.01), V3(p, q, .3))} : {op: 'cut', with: cyl(.0065, V3(p, q, -.045), V3(p, q, .01))}), ...(name === 'front' ? pins.map(p => ({op: 'cut', with: cyl(.011, V3(p, q, .035), V3(p, q, .3))})) : [])]});
+      pins.forEach((p, k) => add('wing-cover-bolt-' + k, C, {base: cyl(.006, V3(p, q, -.043), V3(p, q, .037)), ops: [{op: 'union', with: cyl(.0095, V3(p, q, .036), V3(p, q, .046))}]}));
+      // 翼の側：球の受け。胴の側の口は輪にして、球を入れてから M32 × 3 で留める。口の半径は .236 m で、球（.265）は抜けない
+      const wing = comp('wing-' + side), hole = {sphere: WING.ball + .005, at: at(O), axis: [sx, 1, -1]}, cone = pipe([.05, .75].map(t => ({at: V3(O, E, t), dir: E, r: t * Math.tan(half)})), true), mouth = cyl(.356, V3(O, E, .018), V3(O, E, .19)), deep = cyl(.362, V3(O, E, .017), V3(O, E, .60));
+      // 前縁と上の当て板は、滑らかなロフトのまま削ると核がつぶす（loftcheck.py で見つかる）。断面を細かく補った、直線でつなぐロフトにする。上の当て板は、削る上の端だけ別の体に分ける
+        { const i = wing.shapes.findIndex(s => s.id === 'leading-edge'), q = wing.shapes[i], a = q.loft[0].w / K.mm, b = q.loft.at(-1).w / K.mm, c = 23.60;
+          const lo = fine(q, a, c, (c - a) / 21), hi = fine(q, c, b, (b - c) / 10); wing.shapes[i] = {...lo, loft: [...lo.loft, ...hi.loft.slice(1)]}; }   // 断面は 1 体に 32 枚まで
+        { const i = wing.shapes.findIndex(s => s.id === 'leading-edge-upper-cover'), q = wing.shapes[i];
+          wing.shapes.splice(i, 1, truncate([q], 23.60, 'below')[0], {...fine(q, 23.60, q.loft.at(-1).w / K.mm, .06), id: 'leading-edge-upper-cover-tip'}); }
+        { if (sx < 0) { const k = wing.shapes.findIndex(s => s.id === 'covert-1'), v = wing.shapes[k]; wing.shapes[k] = fine(v, v.loft[0].w / K.mm, v.loft.at(-1).w / K.mm, .10); } }   // 右の 1 枚は、滑らかなロフトのままでは球で削れない
+      cut(wing, /^leading-edge$/, {...hole, sphere: .30}, deep);   // 受けの厚みの中まで広く抜く（網の弦が球に触れないように）
+      cut(wing, /^leading-edge-upper-cover-tip$/, hole); cut(wing, /^(covert-1|humerus|wing-root-seat)$/, hole, mouth); cut(wing, /^(front-covert-upper|wing-root-rim)$/, hole); cut(wing, /^(leading-edge-upper-cover-tip|covert-1|wing-root-seat)$/, cone);
+      const ball = {base: {sphere: .35, at: at(O)}, ops: [{op: 'cut', with: hole}]}, Z = unit(cross(E, [0, 0, 1])), Zz = cross(E, Z), ring4 = [90, 210, 330].map(a => V3(V3(O, Z, .309 * Math.cos(a * Math.PI / 180)), Zz, .309 * Math.sin(a * Math.PI / 180)));
+      wing.shapes.push({id: 'wing-ball-seat', color: P, solid: {base: {sphere: .35, at: at(O)}, ops: [{op: 'union', with: pipe([{at: V3(O, E, -.23), dir: E.map(v => -v), r: .250}, {at: V3(O, E, -.39), dir: E.map(v => -v), r: .19}], true)}, {op: 'cut', with: hole}, {op: 'cut', with: cyl(.40, V3(O, E, .02), V3(O, E, .5))}]}},
+        {id: 'wing-ball-ring', color: P, solid: {...ball, ops: [...ball.ops, {op: 'common', with: cyl(.40, V3(O, E, .021), V3(O, E, .5))}, {op: 'cut', with: cone}, ...ring4.flatMap(p => [{op: 'cut', with: cyl(.017, V3(p, E, 0), V3(p, E, .3))}, {op: 'cut', with: cyl(.026, V3(p, E, .10), V3(p, E, .3))}])]}},
+        ...ring4.map((p, k) => ({id: 'wing-ball-bolt-' + k, color: C, solid: {base: cyl(.016, V3(p, E, -.16), V3(p, E, .102)), ops: [{op: 'union', with: cyl(.024, V3(p, E, .10), V3(p, E, .12))}]}})));
+      // 翼をたたむ途中で前縁の先が触れる、背中の板の角を、付け根を中心とする球で落とす
+      { const q = torso.shapes.find(s => s.id === (sx > 0 ? 'back-1' : 'back--1')); q.ruled = false; (q.ops ??= []).push({op: 'cut', with: {sphere: .818, at: at(O), axis: [sx, 1, -1]}}); } } }
   // ---- 首：上の筒（neck2）の上の端の後ろ半分を、頭の付け根が倒れて入る形に落とす。真ん中の舌とピンで受ける。えり（neck-collar）の内側は筒の穴にそろえる
   { const N = PIVOT.neck, n1 = comp('neck1'), n2 = comp('neck2'), n3 = comp('neck3');
     const yz = (pts, x0, x1) => ({plane: 'yz', pts: pts.map(p => p.map(mm)), span: [mm(x0), mm(x1)]});

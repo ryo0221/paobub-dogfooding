@@ -10,7 +10,8 @@ def sel(spec):   # 'thigh-l:!^hip-ring$' = その体を除く、'thigh-l:^hip-ri
         c, _, q = t.partition(':'); neg = q[:1] == '!'; q = q[neg:]
         o += [(c, b) for b in A.names(c) if (not q) or (bool(re.search(q, b)) != neg)]
     return o
-def step(name, move, fixed, frm, screw=None): S.append((name, sel(move), sel(fixed), frm, screw))   # screw = ねじが入る体。ねじ部の重なりだけは数えない
+def step(name, move, fixed, frm, screw=None, pre=()): S.append((name, sel(move), sel(fixed), frm, screw, pre))   # pre = 先に別の所へ寄せておく体（正規表現と置き方）
+#   # screw = ねじが入る体。ねじ部の重なりだけは数えない
 # 股
 RB = '^hip-(ring|bolt)'; ST = '^hip-shaft-1$'
 step('股1 輪を軸に通す', ['thigh-l:^hip-ring$'], ['torso:' + ST], (-900, 0, 0))
@@ -56,6 +57,50 @@ step('ひじ4 ふたのボルト', ['fore-l:^elbow-bolt'], ['upper-l', 'fore-l:!
 step('手首1 手を前腕へ', ['hand-l'], ['fore-l:!^wrist'], (0, 0, -600))
 step('手首2 キー', ['fore-l:^wrist-key$'], ['fore-l:!^wrist', 'hand-l'], (600, 0, 0))
 step('手首3 キーの栓', ['fore-l:^wrist-key-cap$'], ['fore-l:!^wrist-key-cap$', 'hand-l'], (300, 0, 0))
+# 首の外筒・胸の口・胸の覆い
+step('首01 外筒を胸へ上から', ['neck1'], ['torso'], (0, 0, 4200))
+step('首02 口の輪を外筒に通して座へ', ['torso-fit:^mouth-ring$'], ['torso', 'neck1'], (0, 0, 700))
+step('首03 口の輪のボルト', ['torso-fit:^mouth-bolt'], ['torso', 'neck1', 'torso-fit:^mouth-ring$'], (0, 0, 300))
+step('首04 内筒を外筒へ上から', ['neck2'], ['neck1', 'torso', 'torso-fit:^mouth-'], (0, 0, 3600))
+def side(y, x): T = lambda *d: np.hstack([np.eye(3), np.array(d, float).reshape(3, 1)]); return [T(x * k / 80, -y, 0) for k in range(80, 0, -1)] + [T(0, -h, 0) for h in range(y, -1, -20)]   # 胸板の裏へ横から入れて、前から後ろへ差す
+for s, k in (('l', 1), ('r', -1)):
+    step(f'胸1 {s} 滑り受けを胸板の裏へ', [f'torso-fit:^guide-{s}-.$'], ['torso', 'torso-fit:^mouth-'], side(180, k * 1600))
+    step(f'胸2 {s} 受けのボルト', [f'torso-fit:^guide-bolt-{s}'], ['torso', 'torso-fit:!^guide-bolt'], side(380, k * 1600))
+step('胸4 左の覆いを横から', ['shoulder-covert-l'], ['torso', 'torso-fit'], (2300, 0, 0))
+step('胸5 右の覆いを横から', ['shoulder-covert-r'], ['torso', 'torso-fit', 'shoulder-covert-l'], (-2300, 0, 0))
+# 翼を支える腕。座と球の向きは shiraha-mech.mjs の WING と同じ（m → mm）
+unit = lambda v: np.array(v, float) / np.linalg.norm(v)
+WS, WO, WD, WE = np.array([1180, 220, 24194.]), np.array([2000, 900, 24200.]), unit([-.67, -.66, .34]), unit([-.42, -.64, .64]); a, b = np.radians([44, 10]); WN = np.array([np.sin(a) * np.cos(b), np.sin(a) * np.sin(b), np.cos(a)])
+def turn(u, v):   # 向き u を v へ回す回転
+    c, w = u @ v, np.cross(u, v); K = np.array([[0, -w[2], w[1]], [w[2], 0, -w[0]], [-w[1], w[0], 0]]); return np.eye(3) + K + K @ K / (1 + c)
+def about(Rm, p, d): return np.hstack([Rm, (p - Rm @ p + d).reshape(3, 1)])
+def center():   # 輪を腕の根元の側から通す：いちばん狭い口の真ん中を腕の中心線に、軸を中心線の向きに合わせて送る
+    A0, A1, m, t0 = WS + WN * 80, WO + WD * 620, 620, .27 * 1000 * np.cos(np.radians(23.5) + np.arcsin(170 / 270)); out = []
+    c = [(WS + WN * h, WN) for h in np.arange(-900, 80, 20)]
+    for t in np.linspace(0, 1, 40): c.append(((2*t**3-3*t*t+1)*A0+(t**3-2*t*t+t)*m*WN+(3*t*t-2*t**3)*A1-(t**3-t*t)*m*WD, (6*t*t-6*t)*(A0-A1)+(3*t*t-4*t+1)*m*WN-(3*t*t-2*t)*m*WD))
+    c += [(WO + WD * h, -WD) for h in np.arange(600, t0, -20)] + [(WO + WD * t0, -WD)]; q = WO + WE * t0
+    for p, v in c: Rm = turn(WE, -unit(v)); out.append(np.hstack([Rm, (p - Rm @ q).reshape(3, 1)]))
+    foot = [np.hstack([Rm, (p - Rm @ WS).reshape(3, 1)]) for p, v in c for Rm in [turn(WN, unit(v))]]
+    return out, foot[:49 + PARK + 1], foot[45:49 + PARK + 1][::-1]
+PARK = 24   # 根元の輪を待たせる所（中心線の 40 分割の番号）
+RP, FOOT_ON, FOOT_DOWN = center()
+for s, k in (('l', 1), ('r', -1)):
+    F = np.diag([k, 1, 1]); fl = lambda M: np.hstack([F @ M[:, :3] @ F, (F @ M[:, 3]).reshape(3, 1)]); v = lambda u, t: tuple(F @ u * t); tip = turn(WD, WE); W = f'wing-{s}'; AR = f'wing-arm-{s}'; RG = '^wing-ball-(ring|bolt)'
+    step(f'翼1 {s} 口の輪を腕の根元から球まで', [W + ':^wing-ball-ring$'], [AR + ':^wing-shaft$'], [fl(M) for M in RP])
+    AB = '^wing-arm-bolt'; FT = '^wing-cover-foot$'; up = np.hstack([np.eye(3), (WN * 170).reshape(3, 1)]); pf = (FT, fl(FOOT_ON[-1])); pb = (AB, fl(up))
+    ux = unit(np.cross(WN, [0, 1, 0])); uy = np.cross(WN, ux)
+    for b in range(8): rad = ux * np.cos(b * np.pi / 4) + uy * np.sin(b * np.pi / 4); step(f'翼1b {s}{b} 腕のボルトをつばの穴へ（横から寄せて差す）', [AR + f':^wing-arm-bolt-{b}$'], [AR + ':^wing-shaft$'], [np.hstack([np.eye(3), (F @ (WN * h + rad * r)).reshape(3, 1)]) for h, r in [(193, r) for r in range(300, 0, -20)] + [(h, 0) for h in (193, *range(180, -1, -20))]])
+    step(f'翼1c {s} 覆いの根元の輪を腕の途中まで', [AR + ':' + FT], [AR + ':^wing-(shaft|arm-bolt)'], [fl(M) for M in FOOT_ON])
+    step(f'翼2 {s} 腕の球を翼の受けへ（首を受けの真ん中へ向けて）', [AR + ':^wing-(shaft|arm-bolt|cover-foot)'], [W + ':!' + RG], [fl(about(tip, WO, WE * h)) for h in range(1600, -1, -20)], None, [pf])
+    step(f'翼3 {s} 口の輪を座へ', [W + ':^wing-ball-ring$'], [W + ':!' + RG], [fl(about(np.eye(3), WO, WE * h)) for h in range(300, -1, -20)])
+    step(f'翼4 {s} 口の輪のボルト', [W + ':^wing-ball-bolt'], [W + ':!^wing-ball-bolt', AR + ':^wing-shaft$'], v(WE, 200), '^(wing-ball-seat|humerus|wing-root-seat|leading-edge)$')
+    q = unit([*(WO + WD * 560 - WS)[:2], 0]); q = np.array([q[1], -q[0], 0]); tilt = lambda t, d: tuple(F @ (np.cos(np.radians(t)) * WN + np.sin(np.radians(t)) * q * d) * 600)
+    step(f'翼5 {s} 腕の付いた翼を胸へ（ボルトは 170 mm 引いておく）', [W, AR + ':^wing-(shaft|arm-bolt|cover-foot)'], ['torso', 'torso-fit'], v(WN, 700), None, [pf, pb])
+    step(f'翼6 {s} 腕のボルトを締める', [AR + ':' + AB], ['torso', 'torso-fit', W, AR + ':^wing-(shaft|cover-foot)$'], v(WN, 170), None, [pf])
+    step(f'翼7 {s} 根元の輪を座へ下ろす', [AR + ':' + FT], ['torso', W, AR + ':^wing-(shaft|arm-bolt)'], [fl(M) for M in FOOT_DOWN])
+    step(f'翼7a {s} 白い覆いの前', [AR + ':^wing-cover-front$'], ['torso', 'torso-fit', W, AR + ':^wing-(shaft|arm-bolt|cover-foot)'], tilt(70, 1))
+    step(f'翼7b {s} 白い覆いの後ろ', [AR + ':^wing-cover-back$'], ['torso', 'torso-fit', W, AR + ':^wing-(shaft|arm-bolt|cover-foot|cover-front$)'], tilt(60, -1))
+    step(f'翼8 {s} 覆いのボルト', [AR + ':^wing-cover-bolt'], ['torso', W, AR + ':^wing-(shaft|cover-(front|back))$'], v(q, 200), '^wing-cover-back$')
 step('首1 頭を内筒の舌へ', ['neck3:!^neck-pin'], ['neck2'], (0, 0, 600))
 step('首2 ピン', ['neck3:^neck-pin$'], ['neck3:!^neck-pin', 'neck2'], (1100, 0, 0))
 step('首3 栓', ['neck3:^neck-pin-cap$'], ['neck3:!^neck-pin', 'neck2'], (700, 0, 0))
@@ -70,12 +115,18 @@ step('尾2 ふた', ['tail-comb:^comb-(bridge|back)$'], ['tail-comb:!' + BR] + [
 step('尾3 ふたのボルト', ['tail-comb:^comb-bolt'], ['tail-comb:!^comb-bolt'], (0, 0, 200), 'socket|tail-rail')
 
 def run(q):
-    name, mv, fx, frm, screw = q; F = [(c, b, A.body(c, b)) for c, b in fx]; F = [(c, b, m, m.bounding_box()) for c, b, m in F]
-    n = max(1, int(np.ceil(max(map(abs, frm)) / STEP))); worst = {}
-    for k in range(n + 1):
-        d = np.array(frm) * k / n; M = np.hstack([np.eye(3), d.reshape(3, 1)])
+    name, mv, fx, frm, screw, pre = q
+    def place(b, m):
+        for x, M in pre:
+            if re.search(x, b): return m.transform(M)
+        return m
+    F = [(c, b, place(b, A.body(c, b))) for c, b in fx]; F = [(c, b, m, m.bounding_box()) for c, b, m in F]
+    if isinstance(frm, list): Ms = frm[::-1]   # 置き方の列（外から順）
+    else: n = max(1, int(np.ceil(max(map(abs, frm)) / STEP))); Ms = [np.hstack([np.eye(3), (np.array(frm) * k / n).reshape(3, 1)]) for k in range(n + 1)]
+    worst = {}; n = max(1, len(Ms) - 1)
+    for k, M in enumerate(Ms):
         for c, b in mv:
-            m = A.body(c, b).transform(M); x = m.bounding_box()
+            m = place(b, A.body(c, b)).transform(M); x = m.bounding_box()
             for c2, b2, m2, y in F:
                 if (c, b) == (c2, b2) or (screw and re.search(screw, b2)) or any(x[i] > y[i + 3] or y[i] > x[i + 3] for i in range(3)): continue
                 v = (m ^ m2).volume() / 1e6

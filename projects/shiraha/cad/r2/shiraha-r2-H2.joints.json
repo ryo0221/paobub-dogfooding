@@ -60,6 +60,69 @@
    }
   },
   {
+   "id": "j-wing-arm-r",
+   "name": "右の翼を支える腕（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-wing-arm-r",
+   "originMm": [
+    -1180,
+    220,
+    24194
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
+   "id": "j-wing-arm-l",
+   "name": "左の翼を支える腕（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-wing-arm-l",
+   "originMm": [
+    1180,
+    220,
+    24194
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
+   "id": "j-torso-fit",
+   "name": "胴の口の輪と滑り受け（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-torso-fit",
+   "originMm": [
+    0,
+    200,
+    24330
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
    "id": "j-neck1",
    "name": "JT-01 首の外の筒が伸びる",
    "old": "j-neck1",
@@ -4108,7 +4171,7 @@
    "name": "胴（胸と腰）",
    "new": "cad/r2/H2/torso.cad.json",
    "old": "cad/shiraha/torso.cad.json",
-   "contentHash": "014689316395be1f0b7b4c8856283e14006bb0a26499ffb3555095ddfd4612db",
+   "contentHash": "b1cda110cf9012e50f8873db46c57919c31ac5a8f40c6e419163819cda39709c",
    "change": "形を変更"
   },
   {
@@ -4116,7 +4179,7 @@
    "name": "首の外筒",
    "new": "cad/r2/H2/neck1.cad.json",
    "old": "cad/shiraha/neck1.cad.json",
-   "contentHash": "3ad0631d8893f9248578a1af56ca361ac5b8c04fb7913a3f20b4e6c1ad33ce39",
+   "contentHash": "c69fe6b49b76e31693314247f1f1a81f72637e307928e4c2e753e402b2f9ed4a",
    "change": "形を変更"
   },
   {
@@ -4172,7 +4235,7 @@
    "name": "左の翼／外套",
    "new": "cad/r2/H2/wing-l.cad.json",
    "old": "cad/shiraha/wing-l.cad.json",
-   "contentHash": "ed7343cc31f5d104b0087dcf322f8dbec6913fe609a5bd3163cd681df971bd50",
+   "contentHash": "cdc15c8b6ca4d0a190a516e8bd2dd95cbd5e275d32cafa81ae59dbd2f8c8ea42",
    "change": "形を変更"
   },
   {
@@ -4690,10 +4753,10 @@
   {
    "id": "c-shoulder-covert-l",
    "name": "左の胸脇の雨覆",
-   "new": "cad/shiraha/shoulder-covert-l.cad.json",
+   "new": "cad/r2/H2/shoulder-covert-l.cad.json",
    "old": "cad/shiraha/shoulder-covert-l.cad.json",
-   "contentHash": "a2f88e4b33e3f5fa0d4446e02952685016df7a15609c3a85b10c8032bbe80f79",
-   "change": null
+   "contentHash": "7b26dc211531d530856350eff390dcfd3641676749f414ec1e1102340ab58704",
+   "change": "形を変更"
   },
   {
    "id": "c-hand-l",
@@ -4748,7 +4811,7 @@
    "name": "右の翼／外套",
    "new": "cad/r2/H2/wing-r.cad.json",
    "old": "cad/shiraha/wing-r.cad.json",
-   "contentHash": "dbb23fb1127612781a8407328bc1b16e973681875f26d07f10c35990d6d7eed7",
+   "contentHash": "95c3d2df3226ea014f27fd03262e193f96a76f93fe05141441ff5e67d292a149",
    "change": "形を変更"
   },
   {
@@ -5266,10 +5329,10 @@
   {
    "id": "c-shoulder-covert-r",
    "name": "右の胸脇の雨覆",
-   "new": "cad/shiraha/shoulder-covert-r.cad.json",
+   "new": "cad/r2/H2/shoulder-covert-r.cad.json",
    "old": "cad/shiraha/shoulder-covert-r.cad.json",
-   "contentHash": "577e79195b7c5c4f746303720032520ad34f09b3c5da2eda539ed43aed138dba",
-   "change": null
+   "contentHash": "1880d161aaab6a3405ea97bfbf9dd60e9a751d1c7048ad76f0f30b9da5e794b6",
+   "change": "形を変更"
   },
   {
    "id": "c-hand-r",
@@ -5333,6 +5396,30 @@
    "new": "cad/r2/H2/knee-link-r.cad.json",
    "old": null,
    "contentHash": "8467d715fbcc2957ee7eb5c678152f2f3d39b5ae0c8b705631a2db4a456f30fc",
+   "change": "新規"
+  },
+  {
+   "id": "c-torso-fit",
+   "name": "胴の口の輪と、胸の覆いの滑り受け",
+   "new": "cad/r2/H2/torso-fit.cad.json",
+   "old": null,
+   "contentHash": "d6d5c44110dfc54e90b5bece7bb4f10cebd7299f50b756c28d18ed01774efb20",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-arm-l",
+   "name": "左の翼を支える腕",
+   "new": "cad/r2/H2/wing-arm-l.cad.json",
+   "old": null,
+   "contentHash": "3b3e215e4de9ab128e3a097fb3f96c07e491579337c565f65df61468467fb4a1",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-arm-r",
+   "name": "右の翼を支える腕",
+   "new": "cad/r2/H2/wing-arm-r.cad.json",
+   "old": null,
+   "contentHash": "c31cb01cbdc15a9680e1ef5cf72b75862d0d0255842f7bf5a0b0e3b599349d8d",
    "change": "新規"
   }
  ],

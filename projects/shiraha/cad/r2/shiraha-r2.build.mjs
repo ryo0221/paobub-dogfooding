@@ -57,7 +57,7 @@ for (const j of spec.joints) {
     id: j.id, name: j.name, type: j.type,
     parent: connector(['c-' + j.parent], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x),
     child: {componentId: 'c-' + j.child, connector: connector([], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x)},
-    values: j.coupling ? {} : j.type === 'universal' ? {angle: {literalRad: 0}, angle2: {literalRad: 0}} : {angle: {literalRad: 0}},
+    values: j.coupling || j.type === 'fastened' ? {} : j.type === 'universal' ? {angle: {literalRad: 0}, angle2: {literalRad: 0}} : {angle: {literalRad: 0}},
     limits: Object.entries(j.limits).map(([of, [min, max]]) => ({of, min: min * deg, max: max * deg})),
     ...(j.coupling ? {couplings: [{of: 'angle', from: {joint: j.coupling.from, of: 'angle'}, ratio: j.coupling.ratio, offset: j.coupling.offset}]} : {}),
   };
@@ -132,9 +132,11 @@ const solved = solveJoints(doc, parameterValues(doc), h => closure.get(h), () =>
 if (spec.mech) for (const form of doc.configurations) if (form.name.startsWith('FM-01')) for (const s of ['l', 'r']) {
   const m = s === 'l' ? 1 : -1, F = spec.mech.flight[form.name.includes('扇') ? 'fan' : 'plain'], [a, b, c] = F.arm;
   form.values['j-arm-' + s] = {angle: {literalRad: m * a * deg}, angle2: {literalRad: m * b * deg}, angle3: {literalRad: c * deg}}; form.values['j-elbow-' + s] = {angle: {literalRad: F.elbow * deg}}; }
-// H2：翼を外套にする途中（25 %）で、前縁が背の板に 0.004 L 触れていた。傾きを 21.2° から 20° に直す
-if (spec.mech) for (const form of doc.configurations) if (/^SP-03.* 25%/.test(form.name)) for (const s of ['l', 'r']) form.values['j-wing-' + s].angle2 = {literalRad: (s === 'l' ? -20 : 20) * deg};
-if (spec.mech) for (const form of doc.configurations) if (/^SP-03.* 75%/.test(form.name)) for (const s of ['l', 'r']) form.values['j-wing-' + s].angle2 = {literalRad: (s === 'l' ? -18 : 18) * deg};   // 元の 21.2° では翼の前縁が背の板に触れる。18° で 25 mm 空く
+// H2：翼をたたむ途中（25・50・75 %）は、付け根の斜めの軸 (1, 1, −1) のまわりの回転（90・60・30°）に置き換える。球の首が受けの口に当たらない道筋
+if (spec.mech) for (const form of doc.configurations) { const m = /^SP-03.* (25|50|75)%/.exec(form.name); if (!m) continue;
+  const a = 120 * (1 - m[1] / 100) * deg, c = Math.cos(a), k = (1 - c) / 3, q = Math.sin(a) / Math.sqrt(3);   // Rz(angle)·Ry(angle2)·Rx(angle3) に分ける
+  const y = Math.asin(k - q) , z = Math.atan2(k + q, c + k), x = Math.atan2(k + q, c + k);
+  for (const s of ['l', 'r']) form.values['j-wing-' + s] = {angle: {literalRad: (s === 'l' ? 1 : -1) * z}, angle2: {literalRad: (s === 'l' ? 1 : -1) * y}, angle3: {literalRad: -x}}; }
 if (spec.integrated) await integrate(doc, spec.integrated);
 doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
 // 範囲の外の値があれば、どの姿勢のどの関節かを示して止める（assertCad はどこが外れたかを言わない）

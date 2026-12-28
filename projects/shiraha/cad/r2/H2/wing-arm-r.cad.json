@@ -1,0 +1,5006 @@
+{
+ "schemaVersion": 2,
+ "units": "mm",
+ "axes": "right-handed-z-up",
+ "kernelProfile": {
+  "id": "occt",
+  "buildHash": "sha256:443e3d7b6a1c68c44735833fd96c10380d5a63072f0bb36e30d366bc8c7c29c9",
+  "semanticsVersion": 2,
+  "linearToleranceMm": 0.000001,
+  "angularToleranceRad": 1e-9,
+  "maxResultLinearToleranceMm": 0.0001
+ },
+ "parameters": [],
+ "profiles": [
+  {
+   "id": "wing-cover-front-t53-profile",
+   "name": "wing-cover-front-t53",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 23600
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "wing-cover-front-t53-v0",
+      "u": {
+       "literalMm": -576.1
+      },
+      "v": {
+       "literalMm": -188.1
+      }
+     },
+     {
+      "id": "wing-cover-front-t53-v1",
+      "u": {
+       "literalMm": -2216.2
+      },
+      "v": {
+       "literalMm": 956.5
+      }
+     },
+     {
+      "id": "wing-cover-front-t53-v2",
+      "u": {
+       "literalMm": -2787.9
+      },
+      "v": {
+       "literalMm": 137.3
+      }
+     },
+     {
+      "id": "wing-cover-front-t53-v3",
+      "u": {
+       "literalMm": -1147.8
+      },
+      "v": {
+       "literalMm": -1007.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t74-profile",
+   "name": "wing-cover-back-t74",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 23600
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "wing-cover-back-t74-v0",
+      "u": {
+       "literalMm": -3.2
+      },
+      "v": {
+       "literalMm": 632.8
+      }
+     },
+     {
+      "id": "wing-cover-back-t74-v1",
+      "u": {
+       "literalMm": -1643.3
+      },
+      "v": {
+       "literalMm": 1777.4
+      }
+     },
+     {
+      "id": "wing-cover-back-t74-v2",
+      "u": {
+       "literalMm": -2215
+      },
+      "v": {
+       "literalMm": 958.2
+      }
+     },
+     {
+      "id": "wing-cover-back-t74-v3",
+      "u": {
+       "literalMm": -574.9
+      },
+      "v": {
+       "literalMm": -186.4
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "sketches": [
+  {
+   "id": "wing-shaft-t3-s0",
+   "name": "wing-shaft-t3 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1166.318
+     },
+     {
+      "literalMm": 217.587
+     },
+     {
+      "literalMm": 24179.613
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     178,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s1",
+   "name": "wing-shaft-t3 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1234.728
+     },
+     {
+      "literalMm": 229.65
+     },
+     {
+      "literalMm": 24251.547
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     178,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s2",
+   "name": "wing-shaft-t3 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1312.116
+     },
+     {
+      "literalMm": 253.291
+     },
+     {
+      "literalMm": 24331.94
+     }
+    ],
+    "orientation": [
+     0.1112703920867083,
+     -0.3887336745033602,
+     -0.5906658364143941,
+     0.6982971429447998
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     180,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s3",
+   "name": "wing-shaft-t3 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1379.091
+     },
+     {
+      "literalMm": 293.07
+     },
+     {
+      "literalMm": 24392.059
+     }
+    ],
+    "orientation": [
+     -0.004981398247972764,
+     -0.4889874307670193,
+     -0.510775187878062,
+     0.707089234588885
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     184,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s4",
+   "name": "wing-shaft-t3 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1442.362
+     },
+     {
+      "literalMm": 347.146
+     },
+     {
+      "literalMm": 24427.905
+     }
+    ],
+    "orientation": [
+     -0.1540234355136602,
+     -0.5940674265855562,
+     -0.3835151791911433,
+     0.6901280905111523
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     184,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s5",
+   "name": "wing-shaft-t3 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1508.636
+     },
+     {
+      "literalMm": 413.677
+     },
+     {
+      "literalMm": 24435.481
+     }
+    ],
+    "orientation": [
+     -0.31148419526613447,
+     -0.664910862555452,
+     -0.24061077460447397,
+     0.6348051638884239
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     178,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s6",
+   "name": "wing-shaft-t3 7",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1584.621
+     },
+     {
+      "literalMm": 490.82
+     },
+     {
+      "literalMm": 24410.789
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     170,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s7",
+   "name": "wing-shaft-t3 8",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1698.515
+     },
+     {
+      "literalMm": 603.015
+     },
+     {
+      "literalMm": 24352.992
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     170,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s8",
+   "name": "wing-shaft-t3 9",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1812.409
+     },
+     {
+      "literalMm": 715.209
+     },
+     {
+      "literalMm": 24295.195
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     170,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-shaft-t3-s9",
+   "name": "wing-shaft-t3 10",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1933.003
+     },
+     {
+      "literalMm": 834.003
+     },
+     {
+      "literalMm": 24233.998
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     170,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s0",
+   "name": "wing-cover-front-t50 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1212.153
+     },
+     {
+      "literalMm": 225.669
+     },
+     {
+      "literalMm": 24227.809
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     272,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s1",
+   "name": "wing-cover-front-t50 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1312.116
+     },
+     {
+      "literalMm": 253.291
+     },
+     {
+      "literalMm": 24331.94
+     }
+    ],
+    "orientation": [
+     0.1112703920867083,
+     -0.3887336745033602,
+     -0.5906658364143941,
+     0.6982971429447998
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     262,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s2",
+   "name": "wing-cover-front-t50 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1379.091
+     },
+     {
+      "literalMm": 293.07
+     },
+     {
+      "literalMm": 24392.059
+     }
+    ],
+    "orientation": [
+     -0.004981398247972764,
+     -0.4889874307670193,
+     -0.510775187878062,
+     0.707089234588885
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     252,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s3",
+   "name": "wing-cover-front-t50 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1442.362
+     },
+     {
+      "literalMm": 347.146
+     },
+     {
+      "literalMm": 24427.905
+     }
+    ],
+    "orientation": [
+     -0.1540234355136602,
+     -0.5940674265855562,
+     -0.3835151791911433,
+     0.6901280905111523
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     242,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s4",
+   "name": "wing-cover-front-t50 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1508.636
+     },
+     {
+      "literalMm": 413.677
+     },
+     {
+      "literalMm": 24435.481
+     }
+    ],
+    "orientation": [
+     -0.31148419526613447,
+     -0.664910862555452,
+     -0.24061077460447397,
+     0.6348051638884239
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     230,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s5",
+   "name": "wing-cover-front-t50 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1584.621
+     },
+     {
+      "literalMm": 490.82
+     },
+     {
+      "literalMm": 24410.789
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     216,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t50-s6",
+   "name": "wing-cover-front-t50 7",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1624.819
+     },
+     {
+      "literalMm": 530.418
+     },
+     {
+      "literalMm": 24390.39
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     206,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s0",
+   "name": "wing-cover-front-t51 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1193.682
+     },
+     {
+      "literalMm": 222.413
+     },
+     {
+      "literalMm": 24208.387
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     190,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s1",
+   "name": "wing-cover-front-t51 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1234.728
+     },
+     {
+      "literalMm": 229.65
+     },
+     {
+      "literalMm": 24251.547
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     190,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s2",
+   "name": "wing-cover-front-t51 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1312.116
+     },
+     {
+      "literalMm": 253.291
+     },
+     {
+      "literalMm": 24331.94
+     }
+    ],
+    "orientation": [
+     0.1112703920867083,
+     -0.3887336745033602,
+     -0.5906658364143941,
+     0.6982971429447998
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s3",
+   "name": "wing-cover-front-t51 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1379.091
+     },
+     {
+      "literalMm": 293.07
+     },
+     {
+      "literalMm": 24392.059
+     }
+    ],
+    "orientation": [
+     -0.004981398247972764,
+     -0.4889874307670193,
+     -0.510775187878062,
+     0.707089234588885
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s4",
+   "name": "wing-cover-front-t51 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1442.362
+     },
+     {
+      "literalMm": 347.146
+     },
+     {
+      "literalMm": 24427.905
+     }
+    ],
+    "orientation": [
+     -0.1540234355136602,
+     -0.5940674265855562,
+     -0.3835151791911433,
+     0.6901280905111523
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s5",
+   "name": "wing-cover-front-t51 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1508.636
+     },
+     {
+      "literalMm": 413.677
+     },
+     {
+      "literalMm": 24435.481
+     }
+    ],
+    "orientation": [
+     -0.31148419526613447,
+     -0.664910862555452,
+     -0.24061077460447397,
+     0.6348051638884239
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s6",
+   "name": "wing-cover-front-t51 7",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1584.621
+     },
+     {
+      "literalMm": 490.82
+     },
+     {
+      "literalMm": 24410.789
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     180,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-t51-s7",
+   "name": "wing-cover-front-t51 8",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1638.218
+     },
+     {
+      "literalMm": 543.618
+     },
+     {
+      "literalMm": 24383.591
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     180,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s0",
+   "name": "wing-cover-back-t71 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1212.153
+     },
+     {
+      "literalMm": 225.669
+     },
+     {
+      "literalMm": 24227.809
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     272,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s1",
+   "name": "wing-cover-back-t71 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1312.116
+     },
+     {
+      "literalMm": 253.291
+     },
+     {
+      "literalMm": 24331.94
+     }
+    ],
+    "orientation": [
+     0.1112703920867083,
+     -0.3887336745033602,
+     -0.5906658364143941,
+     0.6982971429447998
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     262,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s2",
+   "name": "wing-cover-back-t71 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1379.091
+     },
+     {
+      "literalMm": 293.07
+     },
+     {
+      "literalMm": 24392.059
+     }
+    ],
+    "orientation": [
+     -0.004981398247972764,
+     -0.4889874307670193,
+     -0.510775187878062,
+     0.707089234588885
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     252,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s3",
+   "name": "wing-cover-back-t71 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1442.362
+     },
+     {
+      "literalMm": 347.146
+     },
+     {
+      "literalMm": 24427.905
+     }
+    ],
+    "orientation": [
+     -0.1540234355136602,
+     -0.5940674265855562,
+     -0.3835151791911433,
+     0.6901280905111523
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     242,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s4",
+   "name": "wing-cover-back-t71 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1508.636
+     },
+     {
+      "literalMm": 413.677
+     },
+     {
+      "literalMm": 24435.481
+     }
+    ],
+    "orientation": [
+     -0.31148419526613447,
+     -0.664910862555452,
+     -0.24061077460447397,
+     0.6348051638884239
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     230,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s5",
+   "name": "wing-cover-back-t71 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1584.621
+     },
+     {
+      "literalMm": 490.82
+     },
+     {
+      "literalMm": 24410.789
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     216,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t71-s6",
+   "name": "wing-cover-back-t71 7",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1624.819
+     },
+     {
+      "literalMm": 530.418
+     },
+     {
+      "literalMm": 24390.39
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     206,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s0",
+   "name": "wing-cover-back-t72 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1193.682
+     },
+     {
+      "literalMm": 222.413
+     },
+     {
+      "literalMm": 24208.387
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     190,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s1",
+   "name": "wing-cover-back-t72 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1234.728
+     },
+     {
+      "literalMm": 229.65
+     },
+     {
+      "literalMm": 24251.547
+     }
+    ],
+    "orientation": [
+     0.2046474190560086,
+     -0.3137666867345685,
+     -0.6336800977588071,
+     0.6768452067302497
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     190,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s2",
+   "name": "wing-cover-back-t72 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1312.116
+     },
+     {
+      "literalMm": 253.291
+     },
+     {
+      "literalMm": 24331.94
+     }
+    ],
+    "orientation": [
+     0.1112703920867083,
+     -0.3887336745033602,
+     -0.5906658364143941,
+     0.6982971429447998
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s3",
+   "name": "wing-cover-back-t72 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1379.091
+     },
+     {
+      "literalMm": 293.07
+     },
+     {
+      "literalMm": 24392.059
+     }
+    ],
+    "orientation": [
+     -0.004981398247972764,
+     -0.4889874307670193,
+     -0.510775187878062,
+     0.707089234588885
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s4",
+   "name": "wing-cover-back-t72 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1442.362
+     },
+     {
+      "literalMm": 347.146
+     },
+     {
+      "literalMm": 24427.905
+     }
+    ],
+    "orientation": [
+     -0.1540234355136602,
+     -0.5940674265855562,
+     -0.3835151791911433,
+     0.6901280905111523
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s5",
+   "name": "wing-cover-back-t72 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1508.636
+     },
+     {
+      "literalMm": 413.677
+     },
+     {
+      "literalMm": 24435.481
+     }
+    ],
+    "orientation": [
+     -0.31148419526613447,
+     -0.664910862555452,
+     -0.24061077460447397,
+     0.6348051638884239
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     193,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s6",
+   "name": "wing-cover-back-t72 7",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1584.621
+     },
+     {
+      "literalMm": 490.82
+     },
+     {
+      "literalMm": 24410.789
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     180,
+     0
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-t72-s7",
+   "name": "wing-cover-back-t72 8",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1638.218
+     },
+     {
+      "literalMm": 543.618
+     },
+     {
+      "literalMm": 24383.591
+     }
+    ],
+    "orientation": [
+     -0.43139304204036133,
+     -0.6956231335404323,
+     -0.1269190926669036,
+     0.5602678317368963
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     180,
+     0
+    ]
+   }
+  }
+ ],
+ "features": [
+  {
+   "id": "wing-cover-front-t53-extrude",
+   "name": "wing-cover-front-t53",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "wing-cover-front-t53-profile",
+    "distance": {
+     "literalMm": 1600
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "wing-cover-back-t74-extrude",
+   "name": "wing-cover-back-t74",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "wing-cover-back-t74-profile",
+    "distance": {
+     "literalMm": 1600
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "wing-shaft-t0",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 175
+    },
+    "height": {
+     "literalMm": 420
+    },
+    "origin": [
+     {
+      "literalMm": -872.153
+     },
+     {
+      "literalMm": 165.718
+     },
+     {
+      "literalMm": 23870.297
+     }
+    ],
+    "orientation": [
+     -0.06504975228868995,
+     -0.3689154775254831,
+     0,
+     0.9271838545667872
+    ]
+   },
+   "name": "wing-shaft-t0"
+  },
+  {
+   "id": "wing-shaft-t1",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 236
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": -1145.795
+     },
+     {
+      "literalMm": 213.969
+     },
+     {
+      "literalMm": 24158.033
+     }
+    ],
+    "orientation": [
+     -0.06504975228869175,
+     -0.3689154775254927,
+     0,
+     0.9271838545667832
+    ]
+   },
+   "name": "wing-shaft-t1"
+  },
+  {
+   "id": "wing-shaft-b2",
+   "name": "wing-shaft-b2",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-t0",
+    "wing-shaft-t1"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-shaft-t3",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "wing-shaft-t3-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s2",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s3",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s4",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s5",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s6",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s7",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s8",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-shaft-t3-s9",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   },
+   "name": "wing-shaft-t3"
+  },
+  {
+   "id": "wing-shaft-b4",
+   "name": "wing-shaft-b4",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b2",
+    "wing-shaft-t3"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-shaft-t5",
+   "inputFeatureIds": [],
+   "type": "sphere",
+   "args": {
+    "radius": {
+     "literalMm": 265
+    },
+    "origin": [
+     {
+      "literalMm": -2000
+     },
+     {
+      "literalMm": 900
+     },
+     {
+      "literalMm": 24200
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "wing-shaft-t5"
+  },
+  {
+   "id": "wing-shaft-b6",
+   "name": "wing-shaft-b6",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b4",
+    "wing-shaft-t5"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-shaft-t7",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -961.591
+     },
+     {
+      "literalMm": 207.937
+     },
+     {
+      "literalMm": 24264.717
+     }
+    ],
+    "orientation": [
+     -0.06504975228868984,
+     -0.3689154775254819,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-shaft-t7"
+  },
+  {
+   "id": "wing-shaft-b8",
+   "name": "wing-shaft-b8",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b6",
+    "wing-shaft-t7"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t9",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1017.692
+     },
+     {
+      "literalMm": 62.635
+     },
+     {
+      "literalMm": 24235.73
+     }
+    ],
+    "orientation": [
+     -0.06504975228868976,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t9"
+  },
+  {
+   "id": "wing-shaft-b10",
+   "name": "wing-shaft-b10",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b8",
+    "wing-shaft-t9"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t11",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1128.797
+     },
+     {
+      "literalMm": 2.449
+     },
+     {
+      "literalMm": 24140.16
+     }
+    ],
+    "orientation": [
+     -0.06504975228868976,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t11"
+  },
+  {
+   "id": "wing-shaft-b12",
+   "name": "wing-shaft-b12",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b10",
+    "wing-shaft-t11"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t13",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1229.822
+     },
+     {
+      "literalMm": 62.635
+     },
+     {
+      "literalMm": 24033.99
+     }
+    ],
+    "orientation": [
+     -0.06504975228868976,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t13"
+  },
+  {
+   "id": "wing-shaft-b14",
+   "name": "wing-shaft-b14",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b12",
+    "wing-shaft-t13"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t15",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1261.588
+     },
+     {
+      "literalMm": 207.937
+     },
+     {
+      "literalMm": 23979.415
+     }
+    ],
+    "orientation": [
+     -0.06504975228868967,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t15"
+  },
+  {
+   "id": "wing-shaft-b16",
+   "name": "wing-shaft-b16",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b14",
+    "wing-shaft-t15"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t17",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1205.487
+     },
+     {
+      "literalMm": 353.24
+     },
+     {
+      "literalMm": 24008.402
+     }
+    ],
+    "orientation": [
+     -0.06504975228868967,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t17"
+  },
+  {
+   "id": "wing-shaft-b18",
+   "name": "wing-shaft-b18",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b16",
+    "wing-shaft-t17"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t19",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -1094.382
+     },
+     {
+      "literalMm": 413.426
+     },
+     {
+      "literalMm": 24103.972
+     }
+    ],
+    "orientation": [
+     -0.06504975228868967,
+     -0.36891547752548215,
+     0,
+     0.9271838545667873
+    ]
+   },
+   "name": "wing-shaft-t19"
+  },
+  {
+   "id": "wing-shaft-b20",
+   "name": "wing-shaft-b20",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b18",
+    "wing-shaft-t19"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-shaft-t21",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 16.5
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": -993.357
+     },
+     {
+      "literalMm": 353.24
+     },
+     {
+      "literalMm": 24210.142
+     }
+    ],
+    "orientation": [
+     -0.06504975228868969,
+     -0.3689154775254819,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-shaft-t21"
+  },
+  {
+   "id": "wing-shaft-b22",
+   "name": "wing-shaft-b22",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-shaft-b20",
+    "wing-shaft-t21"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-0-t23",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -900.021
+     },
+     {
+      "literalMm": 197.081
+     },
+     {
+      "literalMm": 24199.977
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-0-t23"
+  },
+  {
+   "id": "wing-arm-bolt-0-t24",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1030.001
+     },
+     {
+      "literalMm": 220
+     },
+     {
+      "literalMm": 24336.651
+     }
+    ],
+    "orientation": [
+     -0.06504975228869395,
+     -0.3689154775255047,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-0-t24"
+  },
+  {
+   "id": "wing-arm-bolt-0-b25",
+   "name": "wing-arm-bolt-0-b25",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-0-t23",
+    "wing-arm-bolt-0-t24"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-1-t26",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -956.123
+     },
+     {
+      "literalMm": 51.779
+     },
+     {
+      "literalMm": 24170.989
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-1-t26"
+  },
+  {
+   "id": "wing-arm-bolt-1-t27",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1086.102
+     },
+     {
+      "literalMm": 74.698
+     },
+     {
+      "literalMm": 24307.664
+     }
+    ],
+    "orientation": [
+     -0.06504975228869359,
+     -0.36891547752550474,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-1-t27"
+  },
+  {
+   "id": "wing-arm-bolt-1-b28",
+   "name": "wing-arm-bolt-1-b28",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-1-t26",
+    "wing-arm-bolt-1-t27"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-2-t29",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -1067.228
+     },
+     {
+      "literalMm": -8.407
+     },
+     {
+      "literalMm": 24075.419
+     }
+    ],
+    "orientation": [
+     -0.06504975228868984,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-2-t29"
+  },
+  {
+   "id": "wing-arm-bolt-2-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1197.207
+     },
+     {
+      "literalMm": 14.512
+     },
+     {
+      "literalMm": 24212.094
+     }
+    ],
+    "orientation": [
+     -0.06504975228869378,
+     -0.36891547752550474,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-2-t30"
+  },
+  {
+   "id": "wing-arm-bolt-2-b31",
+   "name": "wing-arm-bolt-2-b31",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-2-t29",
+    "wing-arm-bolt-2-t30"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-3-t32",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -1168.253
+     },
+     {
+      "literalMm": 51.779
+     },
+     {
+      "literalMm": 23969.25
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-3-t32"
+  },
+  {
+   "id": "wing-arm-bolt-3-t33",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1298.233
+     },
+     {
+      "literalMm": 74.698
+     },
+     {
+      "literalMm": 24105.924
+     }
+    ],
+    "orientation": [
+     -0.06504975228869359,
+     -0.36891547752550474,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-3-t33"
+  },
+  {
+   "id": "wing-arm-bolt-3-b34",
+   "name": "wing-arm-bolt-3-b34",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-3-t32",
+    "wing-arm-bolt-3-t33"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-4-t35",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -1200.019
+     },
+     {
+      "literalMm": 197.081
+     },
+     {
+      "literalMm": 23914.674
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-4-t35"
+  },
+  {
+   "id": "wing-arm-bolt-4-t36",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1329.999
+     },
+     {
+      "literalMm": 220
+     },
+     {
+      "literalMm": 24051.349
+     }
+    ],
+    "orientation": [
+     -0.06504975228869395,
+     -0.3689154775255047,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-4-t36"
+  },
+  {
+   "id": "wing-arm-bolt-4-b37",
+   "name": "wing-arm-bolt-4-b37",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-4-t35",
+    "wing-arm-bolt-4-t36"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-5-t38",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -1143.918
+     },
+     {
+      "literalMm": 342.383
+     },
+     {
+      "literalMm": 23943.661
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-5-t38"
+  },
+  {
+   "id": "wing-arm-bolt-5-t39",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1273.898
+     },
+     {
+      "literalMm": 365.302
+     },
+     {
+      "literalMm": 24080.336
+     }
+    ],
+    "orientation": [
+     -0.06504975228869395,
+     -0.3689154775255047,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-5-t39"
+  },
+  {
+   "id": "wing-arm-bolt-5-b40",
+   "name": "wing-arm-bolt-5-b40",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-5-t38",
+    "wing-arm-bolt-5-t39"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-6-t41",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -1032.813
+     },
+     {
+      "literalMm": 402.57
+     },
+     {
+      "literalMm": 24039.232
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-6-t41"
+  },
+  {
+   "id": "wing-arm-bolt-6-t42",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1162.793
+     },
+     {
+      "literalMm": 425.488
+     },
+     {
+      "literalMm": 24175.906
+     }
+    ],
+    "orientation": [
+     -0.06504975228869395,
+     -0.3689154775255047,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-6-t42"
+  },
+  {
+   "id": "wing-arm-bolt-6-b43",
+   "name": "wing-arm-bolt-6-b43",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-6-t41",
+    "wing-arm-bolt-6-t42"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-arm-bolt-7-t44",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 15
+    },
+    "height": {
+     "literalMm": 192
+    },
+    "origin": [
+     {
+      "literalMm": -931.787
+     },
+     {
+      "literalMm": 342.383
+     },
+     {
+      "literalMm": 24145.401
+     }
+    ],
+    "orientation": [
+     -0.06504975228868981,
+     -0.368915477525482,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-arm-bolt-7-t44"
+  },
+  {
+   "id": "wing-arm-bolt-7-t45",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 23
+    },
+    "height": {
+     "literalMm": 20
+    },
+    "origin": [
+     {
+      "literalMm": -1061.767
+     },
+     {
+      "literalMm": 365.302
+     },
+     {
+      "literalMm": 24282.076
+     }
+    ],
+    "orientation": [
+     -0.06504975228869395,
+     -0.3689154775255047,
+     0,
+     0.9271838545667781
+    ]
+   },
+   "name": "wing-arm-bolt-7-t45"
+  },
+  {
+   "id": "wing-arm-bolt-7-b46",
+   "name": "wing-arm-bolt-7-b46",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-arm-bolt-7-t44",
+    "wing-arm-bolt-7-t45"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-cover-foot-t47",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 272
+    },
+    "height": {
+     "literalMm": 91
+    },
+    "origin": [
+     {
+      "literalMm": -1148.531
+     },
+     {
+      "literalMm": 214.451
+     },
+     {
+      "literalMm": 24160.91
+     }
+    ],
+    "orientation": [
+     -0.06504975228868916,
+     -0.3689154775254775,
+     0,
+     0.9271838545667894
+    ]
+   },
+   "name": "wing-cover-foot-t47"
+  },
+  {
+   "id": "wing-cover-foot-t48",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 241
+    },
+    "height": {
+     "literalMm": 400
+    },
+    "origin": [
+     {
+      "literalMm": -1043.179
+     },
+     {
+      "literalMm": 195.875
+     },
+     {
+      "literalMm": 24050.132
+     }
+    ],
+    "orientation": [
+     -0.06504975228868978,
+     -0.3689154775254817,
+     0,
+     0.9271838545667874
+    ]
+   },
+   "name": "wing-cover-foot-t48"
+  },
+  {
+   "id": "wing-cover-foot-b49",
+   "name": "wing-cover-foot-b49",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-foot-t47",
+    "wing-cover-foot-t48"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t50",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "wing-cover-front-t50-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s2",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s3",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s4",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s5",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t50-s6",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   },
+   "name": "wing-cover-front-t50"
+  },
+  {
+   "id": "wing-cover-front-t51",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "wing-cover-front-t51-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s2",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s3",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s4",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s5",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s6",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-front-t51-s7",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   },
+   "name": "wing-cover-front-t51"
+  },
+  {
+   "id": "wing-cover-front-b52",
+   "name": "wing-cover-front-b52",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-t50",
+    "wing-cover-front-t51"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-b54",
+   "name": "wing-cover-front-b54",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b52",
+    "wing-cover-front-t53-extrude"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "wing-cover-front-t55",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 310
+    },
+    "origin": [
+     {
+      "literalMm": -1148.195
+     },
+     {
+      "literalMm": 224.632
+     },
+     {
+      "literalMm": 24494.838
+     }
+    ],
+    "orientation": [
+     0.5798685043499788,
+     -0.4046634622287,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t55"
+  },
+  {
+   "id": "wing-cover-front-b56",
+   "name": "wing-cover-front-b56",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b54",
+    "wing-cover-front-t55"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t57",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 310
+    },
+    "origin": [
+     {
+      "literalMm": -1359.543
+     },
+     {
+      "literalMm": 372.122
+     },
+     {
+      "literalMm": 24636.111
+     }
+    ],
+    "orientation": [
+     0.5798685043499788,
+     -0.4046634622287,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t57"
+  },
+  {
+   "id": "wing-cover-front-b58",
+   "name": "wing-cover-front-b58",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b56",
+    "wing-cover-front-t57"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t59",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 310
+    },
+    "origin": [
+     {
+      "literalMm": -1429.313
+     },
+     {
+      "literalMm": 420.811
+     },
+     {
+      "literalMm": 24205.246
+     }
+    ],
+    "orientation": [
+     0.5798685043499788,
+     -0.4046634622287,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t59"
+  },
+  {
+   "id": "wing-cover-front-b60",
+   "name": "wing-cover-front-b60",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b58",
+    "wing-cover-front-t59"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t61",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 310
+    },
+    "origin": [
+     {
+      "literalMm": -1465.845
+     },
+     {
+      "literalMm": 446.306
+     },
+     {
+      "literalMm": 24230.136
+     }
+    ],
+    "orientation": [
+     0.5798685043499788,
+     -0.4046634622287,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t61"
+  },
+  {
+   "id": "wing-cover-front-b62",
+   "name": "wing-cover-front-b62",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b60",
+    "wing-cover-front-t61"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t63",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 265
+    },
+    "origin": [
+     {
+      "literalMm": -1173.948
+     },
+     {
+      "literalMm": 187.729
+     },
+     {
+      "literalMm": 24494.838
+     }
+    ],
+    "orientation": [
+     0.579868504349979,
+     -0.40466346222869987,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t63"
+  },
+  {
+   "id": "wing-cover-front-b64",
+   "name": "wing-cover-front-b64",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b62",
+    "wing-cover-front-t63"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t65",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 265
+    },
+    "origin": [
+     {
+      "literalMm": -1385.296
+     },
+     {
+      "literalMm": 335.22
+     },
+     {
+      "literalMm": 24636.111
+     }
+    ],
+    "orientation": [
+     0.579868504349979,
+     -0.40466346222869987,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t65"
+  },
+  {
+   "id": "wing-cover-front-b66",
+   "name": "wing-cover-front-b66",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b64",
+    "wing-cover-front-t65"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t67",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 265
+    },
+    "origin": [
+     {
+      "literalMm": -1455.066
+     },
+     {
+      "literalMm": 383.909
+     },
+     {
+      "literalMm": 24205.246
+     }
+    ],
+    "orientation": [
+     0.579868504349979,
+     -0.40466346222869987,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t67"
+  },
+  {
+   "id": "wing-cover-front-b68",
+   "name": "wing-cover-front-b68",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b66",
+    "wing-cover-front-t67"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-front-t69",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 11
+    },
+    "height": {
+     "literalMm": 265
+    },
+    "origin": [
+     {
+      "literalMm": -1491.598
+     },
+     {
+      "literalMm": 409.403
+     },
+     {
+      "literalMm": 24230.136
+     }
+    ],
+    "orientation": [
+     0.579868504349979,
+     -0.40466346222869987,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-front-t69"
+  },
+  {
+   "id": "wing-cover-front-b70",
+   "name": "wing-cover-front-b70",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-front-b68",
+    "wing-cover-front-t69"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-back-t71",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "wing-cover-back-t71-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s2",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s3",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s4",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s5",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t71-s6",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   },
+   "name": "wing-cover-back-t71"
+  },
+  {
+   "id": "wing-cover-back-t72",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "wing-cover-back-t72-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s2",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s3",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s4",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s5",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s6",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "wing-cover-back-t72-s7",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   },
+   "name": "wing-cover-back-t72"
+  },
+  {
+   "id": "wing-cover-back-b73",
+   "name": "wing-cover-back-b73",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-t71",
+    "wing-cover-back-t72"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-back-b75",
+   "name": "wing-cover-back-b75",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-b73",
+    "wing-cover-back-t74-extrude"
+   ],
+   "args": {
+    "mode": "common"
+   }
+  },
+  {
+   "id": "wing-cover-back-t76",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 55
+    },
+    "origin": [
+     {
+      "literalMm": -1128.165
+     },
+     {
+      "literalMm": 253.334
+     },
+     {
+      "literalMm": 24494.838
+     }
+    ],
+    "orientation": [
+     0.579868504349978,
+     -0.40466346222870114,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-back-t76"
+  },
+  {
+   "id": "wing-cover-back-b77",
+   "name": "wing-cover-back-b77",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-b75",
+    "wing-cover-back-t76"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-back-t78",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 55
+    },
+    "origin": [
+     {
+      "literalMm": -1339.514
+     },
+     {
+      "literalMm": 400.824
+     },
+     {
+      "literalMm": 24636.111
+     }
+    ],
+    "orientation": [
+     0.579868504349978,
+     -0.40466346222870114,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-back-t78"
+  },
+  {
+   "id": "wing-cover-back-b79",
+   "name": "wing-cover-back-b79",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-b77",
+    "wing-cover-back-t78"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-back-t80",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 55
+    },
+    "origin": [
+     {
+      "literalMm": -1409.283
+     },
+     {
+      "literalMm": 449.513
+     },
+     {
+      "literalMm": 24205.246
+     }
+    ],
+    "orientation": [
+     0.579868504349978,
+     -0.40466346222870114,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-back-t80"
+  },
+  {
+   "id": "wing-cover-back-b81",
+   "name": "wing-cover-back-b81",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-b79",
+    "wing-cover-back-t80"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-back-t82",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6.5
+    },
+    "height": {
+     "literalMm": 55
+    },
+    "origin": [
+     {
+      "literalMm": -1445.815
+     },
+     {
+      "literalMm": 475.008
+     },
+     {
+      "literalMm": 24230.136
+     }
+    ],
+    "orientation": [
+     0.579868504349978,
+     -0.40466346222870114,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-back-t82"
+  },
+  {
+   "id": "wing-cover-back-b83",
+   "name": "wing-cover-back-b83",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-back-b81",
+    "wing-cover-back-t82"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "wing-cover-bolt-0-t84",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -1129.31
+     },
+     {
+      "literalMm": 251.694
+     },
+     {
+      "literalMm": 24494.838
+     }
+    ],
+    "orientation": [
+     0.5798685043499786,
+     -0.4046634622287004,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-0-t84"
+  },
+  {
+   "id": "wing-cover-bolt-0-t85",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9.5
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": -1174.52
+     },
+     {
+      "literalMm": 186.909
+     },
+     {
+      "literalMm": 24494.838
+     }
+    ],
+    "orientation": [
+     0.579868504349984,
+     -0.4046634622286925,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-0-t85"
+  },
+  {
+   "id": "wing-cover-bolt-0-b86",
+   "name": "wing-cover-bolt-0-b86",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-bolt-0-t84",
+    "wing-cover-bolt-0-t85"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-cover-bolt-1-t87",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -1340.658
+     },
+     {
+      "literalMm": 399.184
+     },
+     {
+      "literalMm": 24636.111
+     }
+    ],
+    "orientation": [
+     0.5798685043499786,
+     -0.4046634622287004,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-1-t87"
+  },
+  {
+   "id": "wing-cover-bolt-1-t88",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9.5
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": -1385.868
+     },
+     {
+      "literalMm": 334.4
+     },
+     {
+      "literalMm": 24636.111
+     }
+    ],
+    "orientation": [
+     0.579868504349984,
+     -0.4046634622286925,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-1-t88"
+  },
+  {
+   "id": "wing-cover-bolt-1-b89",
+   "name": "wing-cover-bolt-1-b89",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-bolt-1-t87",
+    "wing-cover-bolt-1-t88"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-cover-bolt-2-t90",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -1410.428
+     },
+     {
+      "literalMm": 447.873
+     },
+     {
+      "literalMm": 24205.246
+     }
+    ],
+    "orientation": [
+     0.5798685043499786,
+     -0.4046634622287004,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-2-t90"
+  },
+  {
+   "id": "wing-cover-bolt-2-t91",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9.5
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": -1455.638
+     },
+     {
+      "literalMm": 383.089
+     },
+     {
+      "literalMm": 24205.246
+     }
+    ],
+    "orientation": [
+     0.579868504349984,
+     -0.4046634622286925,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-2-t91"
+  },
+  {
+   "id": "wing-cover-bolt-2-b92",
+   "name": "wing-cover-bolt-2-b92",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-bolt-2-t90",
+    "wing-cover-bolt-2-t91"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-cover-bolt-3-t93",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 6
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -1446.96
+     },
+     {
+      "literalMm": 473.368
+     },
+     {
+      "literalMm": 24230.136
+     }
+    ],
+    "orientation": [
+     0.5798685043499786,
+     -0.4046634622287004,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-3-t93"
+  },
+  {
+   "id": "wing-cover-bolt-3-t94",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 9.5
+    },
+    "height": {
+     "literalMm": 10
+    },
+    "origin": [
+     {
+      "literalMm": -1492.17
+     },
+     {
+      "literalMm": 408.583
+     },
+     {
+      "literalMm": 24230.136
+     }
+    ],
+    "orientation": [
+     0.579868504349984,
+     -0.4046634622286925,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "wing-cover-bolt-3-t94"
+  },
+  {
+   "id": "wing-cover-bolt-3-b95",
+   "name": "wing-cover-bolt-3-b95",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "wing-cover-bolt-3-t93",
+    "wing-cover-bolt-3-t94"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "wing-shaft-placement",
+   "name": "wing-shaft placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-shaft-b22"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-0-placement",
+   "name": "wing-arm-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-0-b25"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-1-placement",
+   "name": "wing-arm-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-1-b28"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-2-placement",
+   "name": "wing-arm-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-2-b31"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-3-placement",
+   "name": "wing-arm-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-3-b34"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-4-placement",
+   "name": "wing-arm-bolt-4 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-4-b37"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-5-placement",
+   "name": "wing-arm-bolt-5 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-5-b40"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-6-placement",
+   "name": "wing-arm-bolt-6 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-6-b43"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-arm-bolt-7-placement",
+   "name": "wing-arm-bolt-7 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-arm-bolt-7-b46"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-foot-placement",
+   "name": "wing-cover-foot placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-foot-b49"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-front-placement",
+   "name": "wing-cover-front placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-front-b70"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-back-placement",
+   "name": "wing-cover-back placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-back-b83"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-bolt-0-placement",
+   "name": "wing-cover-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-bolt-0-b86"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-bolt-1-placement",
+   "name": "wing-cover-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-bolt-1-b89"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-bolt-2-placement",
+   "name": "wing-cover-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-bolt-2-b92"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "wing-cover-bolt-3-placement",
+   "name": "wing-cover-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "wing-cover-bolt-3-b95"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "bodies": [
+  {
+   "id": "wing-shaft",
+   "name": "wing-shaft",
+   "kind": "solid",
+   "resultFeatureId": "wing-shaft-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-0",
+   "name": "wing-arm-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-1",
+   "name": "wing-arm-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-2",
+   "name": "wing-arm-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-3",
+   "name": "wing-arm-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-4",
+   "name": "wing-arm-bolt-4",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-4-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-5",
+   "name": "wing-arm-bolt-5",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-5-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-6",
+   "name": "wing-arm-bolt-6",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-6-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-arm-bolt-7",
+   "name": "wing-arm-bolt-7",
+   "kind": "solid",
+   "resultFeatureId": "wing-arm-bolt-7-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-foot",
+   "name": "wing-cover-foot",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-foot-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-front",
+   "name": "wing-cover-front",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-front-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-back",
+   "name": "wing-cover-back",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-back-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-bolt-0",
+   "name": "wing-cover-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-bolt-1",
+   "name": "wing-cover-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-bolt-2",
+   "name": "wing-cover-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "wing-cover-bolt-3",
+   "name": "wing-cover-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "wing-cover-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  }
+ ],
+ "namedViews": [],
+ "assets": [],
+ "partProperties": {
+  "partNumber": "",
+  "description": ""
+ },
+ "parts": [],
+ "components": [],
+ "componentPatterns": [],
+ "joints": [],
+ "solvedPoses": {}
+}

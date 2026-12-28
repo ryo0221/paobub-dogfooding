@@ -53,7 +53,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/torso.cad.json",
     "versionId": "v1",
-    "contentHash": "014689316395be1f0b7b4c8856283e14006bb0a26499ffb3555095ddfd4612db"
+    "contentHash": "b1cda110cf9012e50f8873db46c57919c31ac5a8f40c6e419163819cda39709c"
    },
    "hint": {
     "boundsMm": [
@@ -77,18 +77,18 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/neck1.cad.json",
     "versionId": "v1",
-    "contentHash": "3ad0631d8893f9248578a1af56ca361ac5b8c04fb7913a3f20b4e6c1ad33ce39"
+    "contentHash": "c69fe6b49b76e31693314247f1f1a81f72637e307928e4c2e753e402b2f9ed4a"
    },
    "hint": {
     "boundsMm": [
      [
-      -466.5077004712909,
-      -276.3210866501433,
-      20980
+      -668,
+      -374,
+      20500
      ],
      [
-      466.50770047129095,
-      648.4268581539442,
+      668,
+      774,
       24470
      ]
     ]
@@ -245,7 +245,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-l.cad.json",
     "versionId": "v1",
-    "contentHash": "ed7343cc31f5d104b0087dcf322f8dbec6913fe609a5bd3163cd681df971bd50"
+    "contentHash": "cdc15c8b6ca4d0a190a516e8bd2dd95cbd5e275d32cafa81ae59dbd2f8c8ea42"
    },
    "hint": {
     "boundsMm": [
@@ -1803,9 +1803,9 @@
    "name": "左の胸脇の雨覆",
    "source": {
     "kind": "version",
-    "artifactId": "cad/shiraha/shoulder-covert-l.cad.json",
+    "artifactId": "cad/r2/H2/shoulder-covert-l.cad.json",
     "versionId": "v1",
-    "contentHash": "a2f88e4b33e3f5fa0d4446e02952685016df7a15609c3a85b10c8032bbe80f79"
+    "contentHash": "7b26dc211531d530856350eff390dcfd3641676749f414ec1e1102340ab58704"
    },
    "hint": {
     "boundsMm": [
@@ -1973,7 +1973,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-r.cad.json",
     "versionId": "v1",
-    "contentHash": "dbb23fb1127612781a8407328bc1b16e973681875f26d07f10c35990d6d7eed7"
+    "contentHash": "95c3d2df3226ea014f27fd03262e193f96a76f93fe05141441ff5e67d292a149"
    },
    "hint": {
     "boundsMm": [
@@ -3531,9 +3531,9 @@
    "name": "右の胸脇の雨覆",
    "source": {
     "kind": "version",
-    "artifactId": "cad/shiraha/shoulder-covert-r.cad.json",
+    "artifactId": "cad/r2/H2/shoulder-covert-r.cad.json",
     "versionId": "v1",
-    "contentHash": "577e79195b7c5c4f746303720032520ad34f09b3c5da2eda539ed43aed138dba"
+    "contentHash": "1880d161aaab6a3405ea97bfbf9dd60e9a751d1c7048ad76f0f30b9da5e794b6"
    },
    "hint": {
     "boundsMm": [
@@ -3738,6 +3738,78 @@
       -829.9999999999999,
       289.3,
       9874
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-torso-fit",
+   "name": "胴の口の輪と、胸の覆いの滑り受け",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/torso-fit.cad.json",
+    "versionId": "v1",
+    "contentHash": "d6d5c44110dfc54e90b5bece7bb4f10cebd7299f50b756c28d18ed01774efb20"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      -766,
+      -466,
+      24330
+     ],
+     [
+      766,
+      866,
+      24420
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-arm-l",
+   "name": "左の翼を支える腕",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-arm-l.cad.json",
+    "versionId": "v1",
+    "contentHash": "3b3e215e4de9ab128e3a097fb3f96c07e491579337c565f65df61468467fb4a1"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      3.2,
+      -1007.3,
+      23600
+     ],
+     [
+      2787.9,
+      1777.4,
+      25200
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-arm-r",
+   "name": "右の翼を支える腕",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-arm-r.cad.json",
+    "versionId": "v1",
+    "contentHash": "c31cb01cbdc15a9680e1ef5cf72b75862d0d0255842f7bf5a0b0e3b599349d8d"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      -2787.9,
+      -1007.3,
+      23600
+     ],
+     [
+      -3.2,
+      1777.4,
+      25200
      ]
     ]
    }
@@ -4846,6 +4918,27 @@
    "partId": "p-knee-link-r",
    "placement": null,
    "bom": "include"
+  },
+  {
+   "id": "c-torso-fit",
+   "name": "胴の口の輪と、胸の覆いの滑り受け",
+   "partId": "p-torso-fit",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-arm-l",
+   "name": "左の翼を支える腕",
+   "partId": "p-wing-arm-l",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-arm-r",
+   "name": "右の翼を支える腕",
+   "partId": "p-wing-arm-r",
+   "placement": null,
+   "bom": "include"
   }
  ],
  "componentPatterns": [],
@@ -4939,6 +5032,198 @@
      "max": 1.5969762655748114
     }
    ]
+  },
+  {
+   "id": "j-wing-arm-r",
+   "name": "右の翼を支える腕（固定）",
+   "type": "fastened",
+   "parent": {
+    "componentPath": [
+     "c-torso"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": -1180
+      },
+      {
+       "literalMm": 220
+      },
+      {
+       "literalMm": 24194
+      }
+     ],
+     "rotation": [
+      0,
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-arm-r",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": -1180
+       },
+       {
+        "literalMm": 220
+       },
+       {
+        "literalMm": 24194
+       }
+      ],
+      "rotation": [
+       0,
+       0.7071067811865476,
+       0,
+       0.7071067811865476
+      ]
+     }
+    }
+   },
+   "values": {},
+   "limits": []
+  },
+  {
+   "id": "j-wing-arm-l",
+   "name": "左の翼を支える腕（固定）",
+   "type": "fastened",
+   "parent": {
+    "componentPath": [
+     "c-torso"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": 1180
+      },
+      {
+       "literalMm": 220
+      },
+      {
+       "literalMm": 24194
+      }
+     ],
+     "rotation": [
+      0,
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-arm-l",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": 1180
+       },
+       {
+        "literalMm": 220
+       },
+       {
+        "literalMm": 24194
+       }
+      ],
+      "rotation": [
+       0,
+       0.7071067811865476,
+       0,
+       0.7071067811865476
+      ]
+     }
+    }
+   },
+   "values": {},
+   "limits": []
+  },
+  {
+   "id": "j-torso-fit",
+   "name": "胴の口の輪と滑り受け（固定）",
+   "type": "fastened",
+   "parent": {
+    "componentPath": [
+     "c-torso"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": 0
+      },
+      {
+       "literalMm": 200
+      },
+      {
+       "literalMm": 24330
+      }
+     ],
+     "rotation": [
+      0,
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-torso-fit",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": 0
+       },
+       {
+        "literalMm": 200
+       },
+       {
+        "literalMm": 24330
+       }
+      ],
+      "rotation": [
+       0,
+       0.7071067811865476,
+       0,
+       0.7071067811865476
+      ]
+     }
+    }
+   },
+   "values": {},
+   "limits": []
   },
   {
    "id": "j-neck1",
@@ -18390,6 +18675,45 @@
     0,
     1
    ]
+  },
+  "c-torso-fit": {
+   "translationMm": [
+    3.637978807091713e-12,
+    0,
+    1.0913936421275139e-11
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-arm-l": {
+   "translationMm": [
+    0,
+    0,
+    7.275957614183426e-12
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-arm-r": {
+   "translationMm": [
+    0,
+    0,
+    7.275957614183426e-12
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
   }
  },
  "configurations": [
@@ -21695,7 +22019,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 306.3
+      "literalMm": 309.3
      },
      "v": {
       "literalMm": 0
@@ -21769,7 +22093,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.25132741228718347
+      "literalRad": -0.24783675378319478
      }
     },
     "j-knee-l": {
@@ -21812,7 +22136,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.25132741228718347
+      "literalRad": -0.24783675378319478
      }
     },
     "j-knee-r": {
@@ -21832,7 +22156,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.3246312408709453
+      "literalRad": -0.32812189937493397
      },
      "angle2": {
       "literalRad": 0
@@ -21840,22 +22164,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.01284495856967018
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0.00001704423097650616
+      "literalRad": -0.000002130528872064354
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.01284495856967018
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.012969594508685886
+      "literalRad": 0.012912070229140177
      }
     },
     "j-hand-r": {
@@ -21865,7 +22189,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.3246312408709453
+      "literalRad": -0.32812189937493397
      },
      "angle2": {
       "literalRad": 0
@@ -21873,22 +22197,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.012777846910200182
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0.00004580637074936193
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.012777846910200182
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.012969594508685886
+      "literalRad": 0.012912070229140177
      }
     },
     "j-shoulder-covert-l": {
@@ -22519,7 +22843,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 90.8
+      "literalMm": 80.7
      },
      "v": {
       "literalMm": 0
@@ -22590,10 +22914,10 @@
       "literalRad": 0
      },
      "angle2": {
-      "literalRad": 0.09075712110370514
+      "literalRad": 0.08028514559173916
      },
      "angle3": {
-      "literalRad": -0.18500490071139894
+      "literalRad": -0.1832595714594046
      }
     },
     "j-knee-l": {
@@ -22656,15 +22980,15 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.19896753472735357
+      "literalRad": -0.2007128639793479
      },
      "angle2": {
-      "literalRad": -0.09075712110370514
+      "literalRad": -0.08028514559173916
      }
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.012749084770427327
+      "literalRad": 0.012758672150351612
      }
     },
     "bend-1-l": {
@@ -22674,12 +22998,12 @@
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.013027118788231599
+      "literalRad": 0.01299835664845874
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.014244716038615823
+      "literalRad": 0.013966682020811551
      }
     },
     "j-hand-r": {
@@ -23343,7 +23667,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 31.4
+      "literalMm": 20.6
      },
      "v": {
       "literalMm": 0
@@ -23414,10 +23738,10 @@
       "literalRad": 0
      },
      "angle2": {
-      "literalRad": 0.09075712110370514
+      "literalRad": 0.07853981633974483
      },
      "angle3": {
-      "literalRad": -0.08203047484373349
+      "literalRad": -0.07853981633974483
      }
     },
     "j-knee-l": {
@@ -23480,30 +23804,30 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.12740903539558607
+      "literalRad": -0.1308996938995747
      },
      "angle2": {
-      "literalRad": -0.09075712110370514
+      "literalRad": -0.07853981633974483
      }
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.012787434290124468
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": -0.000021305288720634867
+      "literalRad": -0.000002130528872064354
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.012864133329518749
+      "literalRad": 0.012883308089367319
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.01352566254429443
+      "literalRad": 0.013429788745051578
      }
     },
     "j-hand-r": {
@@ -24991,7 +25315,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 2614.6
+      "literalMm": 2600.5
      },
      "v": {
       "literalMm": 0
@@ -25062,10 +25386,10 @@
       "literalRad": 0
      },
      "angle2": {
-      "literalRad": 0.10821041362364843
+      "literalRad": 0.0942477796076938
      },
      "angle3": {
-      "literalRad": -0.7260569688296411
+      "literalRad": -0.7225663103256524
      }
     },
     "j-knee-l": {
@@ -25128,10 +25452,10 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.6876597252857658
+      "literalRad": -0.6911503837897546
      },
      "angle2": {
-      "literalRad": -0.10821041362364843
+      "literalRad": -0.0942477796076938
      }
     },
     "bend-0-l": {
@@ -25141,17 +25465,17 @@
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": -0.000002130528872064354
+      "literalRad": -0.00001171790879634961
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.01334350232573301
+      "literalRad": 0.01324762852649016
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.015740347306804323
+      "literalRad": 0.015050055952255784
      }
     },
     "j-hand-r": {
@@ -25815,7 +26139,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 1579.5
+      "literalMm": 1580.3
      },
      "v": {
       "literalMm": 0
@@ -25889,7 +26213,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.5550147021341968
+      "literalRad": -0.5532693728822025
      }
     },
     "j-knee-l": {
@@ -25932,7 +26256,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.5550147021341968
+      "literalRad": -0.5532693728822025
      }
     },
     "j-knee-r": {
@@ -25952,7 +26276,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.5794493116621174
+      "literalRad": -0.5811946409141117
      },
      "angle2": {
       "literalRad": 0
@@ -25960,22 +26284,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.01284495856967018
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": 0.00001704423097650616
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.01284495856967018
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.012969594508685886
+      "literalRad": 0.01299835664845874
      }
     },
     "j-hand-r": {
@@ -25985,7 +26309,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.5794493116621174
+      "literalRad": -0.5811946409141117
      },
      "angle2": {
       "literalRad": 0
@@ -25993,22 +26317,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.01282578380982161
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0.00004580637074936193
+      "literalRad": 0.00005539375067364718
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.01282578380982161
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.012969594508685886
+      "literalRad": 0.012988769268534456
      }
     },
     "j-shoulder-covert-l": {
@@ -26639,7 +26963,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 5703.2
+      "literalMm": 5701.7
      },
      "v": {
       "literalMm": 0
@@ -26713,7 +27037,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -1.2688543661998777
+      "literalRad": -1.2671090369478832
      }
     },
     "j-knee-l": {
@@ -26756,7 +27080,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -1.2688543661998777
+      "literalRad": -1.2671090369478832
      }
     },
     "j-knee-r": {
@@ -26776,7 +27100,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.9302604913129776
+      "literalRad": -0.932005820564972
      },
      "angle2": {
       "literalRad": 0
@@ -26784,22 +27108,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": -0.00001171790879634961
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.01280660904997304
+      "literalRad": 0.012854545949594464
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.012883308089367319
+      "literalRad": 0.012979181888610171
      }
     },
     "j-hand-r": {
@@ -26809,7 +27133,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.9302604913129776
+      "literalRad": -0.932005820564972
      },
      "angle2": {
       "literalRad": 0
@@ -26817,22 +27141,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.012768259530275897
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0.000007456851052220902
+      "literalRad": 0.00004580637074936193
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.012768259530275897
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.012883308089367319
+      "literalRad": 0.012979181888610171
      }
     },
     "j-shoulder-covert-l": {
@@ -28287,7 +28611,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 3767.4
+      "literalMm": 3766.7
      },
      "v": {
       "literalMm": 0
@@ -28361,7 +28685,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.9861110273767962
+      "literalRad": -0.9843656981248018
      }
     },
     "j-knee-l": {
@@ -28404,7 +28728,7 @@
       "literalRad": 0
      },
      "angle3": {
-      "literalRad": -0.9861110273767962
+      "literalRad": -0.9843656981248018
      }
     },
     "j-knee-r": {
@@ -28424,7 +28748,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.7941248096574199
+      "literalRad": -0.7958701389094143
      },
      "angle2": {
       "literalRad": 0
@@ -28432,22 +28756,22 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.012797021670048755
+      "literalRad": 0.012864133329518749
      }
     },
     "bend-1-l": {
      "angle": {
-      "literalRad": -0.000021305288720634867
+      "literalRad": 0.000026631610900791416
      }
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.012797021670048755
+      "literalRad": 0.012864133329518749
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.012873720709443034
+      "literalRad": 0.01299835664845874
      }
     },
     "j-hand-r": {
@@ -28457,7 +28781,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.7941248096574199
+      "literalRad": -0.7958701389094143
      },
      "angle2": {
       "literalRad": 0
@@ -28465,22 +28789,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.012758672150351612
+      "literalRad": 0.01282578380982161
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": -0.000002130528872064354
+      "literalRad": 0.00005539375067364718
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.012758672150351612
+      "literalRad": 0.01282578380982161
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.012873720709443034
+      "literalRad": 0.01299835664845874
      }
     },
     "j-shoulder-covert-l": {
@@ -29111,7 +29435,7 @@
    "values": {
     "j-body": {
      "u": {
-      "literalMm": 481.8
+      "literalMm": 483.8
      },
      "v": {
       "literalMm": 0
@@ -29185,7 +29509,7 @@
       "literalRad": -0.17453292519943295
      },
      "angle3": {
-      "literalRad": -0.1361356816555577
+      "literalRad": -0.13439035240356337
      }
     },
     "j-knee-l": {
@@ -29228,7 +29552,7 @@
       "literalRad": 0.17453292519943295
      },
      "angle3": {
-      "literalRad": -0.1361356816555577
+      "literalRad": -0.13439035240356337
      }
     },
     "j-knee-r": {
@@ -29248,7 +29572,7 @@
     },
     "j-foot-l": {
      "angle": {
-      "literalRad": -0.30019663134302466
+      "literalRad": -0.30194196059501904
      },
      "angle2": {
       "literalRad": 0.17453292519943295
@@ -29256,7 +29580,7 @@
     },
     "bend-0-l": {
      "angle": {
-      "literalRad": 0.01282578380982161
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-1-l": {
@@ -29266,12 +29590,12 @@
     },
     "bend-2-l": {
      "angle": {
-      "literalRad": 0.01282578380982161
+      "literalRad": 0.012816196429897325
      }
     },
     "bend-rear-l": {
      "angle": {
-      "literalRad": 0.012931244988988747
+      "literalRad": 0.012912070229140177
      }
     },
     "j-hand-r": {
@@ -29281,7 +29605,7 @@
     },
     "j-foot-r": {
      "angle": {
-      "literalRad": -0.30019663134302466
+      "literalRad": -0.30194196059501904
      },
      "angle2": {
       "literalRad": -0.17453292519943295
@@ -29289,22 +29613,22 @@
     },
     "bend-0-r": {
      "angle": {
-      "literalRad": 0.012787434290124468
+      "literalRad": 0.012777846910200182
      }
     },
     "bend-1-r": {
      "angle": {
-      "literalRad": 0.000026631610900791416
+      "literalRad": 0.00001704423097650616
      }
     },
     "bend-2-r": {
      "angle": {
-      "literalRad": 0.012787434290124468
+      "literalRad": 0.012777846910200182
      }
     },
     "bend-rear-r": {
      "angle": {
-      "literalRad": 0.012931244988988747
+      "literalRad": 0.012912070229140177
      }
     },
     "j-shoulder-covert-l": {
