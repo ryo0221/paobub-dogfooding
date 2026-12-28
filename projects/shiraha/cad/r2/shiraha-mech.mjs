@@ -24,7 +24,7 @@ export const LOCK = {dirs: [[.367, .42, -.83], [.9597, .1467, -.2397], [.6214, -
 export const FLIGHT = {plain: FLIGHT_ARMS[process.env.FLIGHT_ARM ?? 'side'], fan: FLIGHT_ARMS.side};
 const C = '#4d535c', G = '#c9a96a', W = '#f4f5f7', P = '#e6e2da';
 
-export function mech({K, out, base, truncate, a1, a2}) {
+export function mech({K, out, base, truncate, a1, a2, brace = false}) {
   const comp = id => { let c = out.components.find(x => x.id === id); if (!c) out.components.push(c = structuredClone(base.components.find(x => x.id === id))); return c; };
   const cut = (c, re, ...withs) => { for (const s of c.shapes) if (re.test(s.id)) (s.ops ??= []).push(...withs.map(w => ({op: 'cut', with: w}))); };
   const ring = ([y, z], r, N = 32) => Array.from({length: N}, (_, i) => [y + r * Math.cos(2 * Math.PI * i / N), z + r * Math.sin(2 * Math.PI * i / N)]);
@@ -95,6 +95,11 @@ export function mech({K, out, base, truncate, a1, a2}) {
       const inner = [[.791, -.19], [.794, -.267], [.821, -.369], [.847, -.429], [.883, -.483], [.938, -.537], [1.002, -.576], [1.076, -.6], [1.139, -.604], [1.195, -.596], [1.25, -.577], [1.3, -.549], [1.344, -.513], [1.382, -.47], [1.415, -.418], [1.438, -.365], [1.454, -.309], [1.463, -.231], [1.458, -.143], [1.438, -.058], [1.399, .021], [1.349, .08], [1.295, .119], [1.246, .141], [1.191, .154], [1.134, .159], [1.081, .157], [1.033, .148], [.972, .126], [.914, .088], [.889, .06], [.84, -.013], [.802, -.113]].map(([x, y]) => [sx * x, y]);
       solid(thigh, 'knee-lug-web', F, block([[-.60, 9.95], [-.32, 9.84], [-.10, 10.0], [-.10, 10.098], [-.60, 10.098]], .832, 1.488));
       solid(thigh, 'knee-lug-web-top', F, {shape: {plane: 'xy', pts: (sx > 0 ? inner : inner.reverse()).map(p => p.map(mm)), span: [mm(10.06), mm(10.59)]}});
+      // 補強案 P（H2P、外観の比較用。採用していない）：耳とつなぎを後ろへ広げ、もも裏の覆いの内側 14 mm に収める（fem/README.md の 2）
+      if (brace) { const cover = [[.830, -.90], [1.490, -.90], [1.490, -.330], [1.434, -.236], [1.4309, -.1415], [1.4154, -.0772], [1.3803, -.0063], [1.3545, .0261], [1.3095, .0654], [1.2511, .0957], [1.1891, .1119], [1.1398, .1162], [1.0732, .1088], [1.0199, .0923], [.9574, .056], [.9203, .0208], [.8786, -.0398], [.8629, -.0844], [.8509, -.1661], [.850, -.236], [.830, -.330]].map(([x, y]) => [sx * x, y]);
+        const inside = {op: 'common', with: {shape: {plane: 'xy', pts: (sx > 0 ? cover : cover.reverse()).map(p => p.map(mm)), span: [mm(9.40), mm(10.30)]}}};
+        for (const [n, a, b] of [['in', .831, .929], ['out', 1.391, 1.489]]) solid(thigh, 'knee-lug-brace-' + n, F, {base: block([[-.45, 9.76], [-.33, 9.545], [-.318, 9.57], [-.24, 9.69], [-.15, 9.83], [-.095, 9.96], [-.095, 10.085], [-.45, 10.085]], a, b), ops: [inside]});
+        solid(thigh, 'knee-lug-web-rear', F, {base: block([[-.34, 9.847], [-.32, 9.84], [-.16, 9.89], [.06, 9.99], [.06, 10.092], [-.34, 10.092]], .835, 1.485), ops: [inside]}); }
       solid(shin, 'knee-knuckle-neck', P, {base: block([[-.17, 8.02], [.27, 8.02], [.27, 8.56], [-.17, 8.56]], .934, 1.386), ops: [{op: 'union', with: block([[-.30, 8.00], [.34, 8.00], [.34, 8.385], [-.30, 8.385]], .83, 1.49)}]});
       solid(shin, 'knee-knuckle-front', P, block([[-.645, 8.28], [-.52, 8.28], [-.52, 8.47], [-.645, 8.47]], 1.10, 1.26));   // 溝の前の板を下の殻へ
       for (const [n, a, b] of [['in', .775, .817], ['out', 1.503, 1.560]]) solid(shin, 'knee-knuckle-side-' + n, P, block([[-.15, 8.20], [.20, 8.20], [.20, 8.55], [-.15, 8.55]], a, b));   // 溝の左右の板（下のピンのふたを支える）を下の殻へ

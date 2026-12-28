@@ -15,7 +15,7 @@ import * as K from '../../.paobub/cad/kit.mjs';
 
 const read = path => JSON.parse(readFileSync(path, 'utf8'));
 const white = '#f4f5f7', pearl = '#e6e2da', gold = '#c9a96a', frame = '#4d535c';
-const request = process.argv[2], option = request === 'H2' ? 'H' : request;   // H2 = H 案に関節の機構を入れた版。外観の生成は H と同じ
+const request = process.argv[2], option = /^H2P?$/.test(request) ? 'H' : request;   // H2 = H 案に関節の機構を入れた版。外観の生成は H と同じ。H2P = 膝の補強案 P（比較用、採用していない）
 
 // 軸の位置（側面 y, z、m）。FRONT = 膝の前の収納の軸、BACK = 膝の後ろの屈曲の軸
 const OLD = [-.20, 9.40], FRONT = [-.58, 9.55], BACK = [.05, 8.75];
@@ -373,6 +373,6 @@ if (option === 'H') {
     {...W, id: 'H-12', name: 'H-12 白鳥の騎士（左を前に、右を伸ばす）', lean: 2, l: {hip: -32, flex: 40, abd: -4, roll: true}, r: {hip: 12, flex: 0, heel: 25, abd: -4, reach: {key: 'flex', range: [0, 90]}}},
   ]};
 }
-if (request === 'H2') { mech({K, out, base, truncate, a1, a2}); out.option = request; out.mech = {pivot: PIVOT, range: RANGE, flight: FLIGHT, lockStroke: LOCK.stroke}; }
+if (/^H2P?$/.test(request)) { mech({K, out, base, truncate, a1, a2, brace: request === 'H2P'}); out.option = request; out.mech = {pivot: PIVOT, range: RANGE, flight: FLIGHT, lockStroke: LOCK.stroke}; }
 writeFileSync(`.paobub/cad/shiraha-r2-${request}.model.json`, JSON.stringify(out));
 console.log(`.paobub/cad/shiraha-r2-${request}.model.json`, out.components.map(c => c.id).join(' '));
