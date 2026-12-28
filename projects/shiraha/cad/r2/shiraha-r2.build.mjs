@@ -140,6 +140,8 @@ if (spec.mech) for (const form of doc.configurations) { const m = /^SP-03.* (25|
   const a = 120 * (1 - m[1] / 100) * deg, c = Math.cos(a), k = (1 - c) / 3, q = Math.sin(a) / Math.sqrt(3);   // Rz(angle)·Ry(angle2)·Rx(angle3) に分ける
   const y = Math.asin(k - q) , z = Math.atan2(k + q, c + k), x = Math.atan2(k + q, c + k);
   for (const s of ['l', 'r']) form.values['j-wing-' + s] = {angle: {literalRad: (s === 'l' ? 1 : -1) * z}, angle2: {literalRad: (s === 'l' ? 1 : -1) * y}, angle3: {literalRad: -x}}; }
+// H2：翼をたたむ間（SP-03）は、腕を前へ 20° 上げておく。下ろしたままだと、たたむ終わり（残り約 22〜8°）に翼が前腕と手へ最大 75 mm 当たる（連続動作の検査、5b9dfbbc）
+if (spec.mech) for (const form of doc.configurations) if (form.name.startsWith('SP-03')) for (const s of ['l', 'r']) form.values['j-arm-' + s].angle3 = {literalRad: -20 * deg};
 // H2：翼のロックは、付け根が飛ぶ形の角度（斜めの軸で 120°）にあるときだけ差す
 if (spec.mech) for (const form of doc.configurations) for (const s of ['l', 'r']) { const w = form.values['j-wing-' + s], m = s === 'l' ? 1 : -1; if (!w) continue;
   const on = ['angle', 'angle2', 'angle3'].every((k, i) => Math.abs((w[k]?.literalRad ?? 0) - [m * 90, 0, -90][i] * deg) < 1e-6);
