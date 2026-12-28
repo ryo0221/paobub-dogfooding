@@ -9,7 +9,7 @@
 // 元の膝の軸は (y −0.20, z 9.40) で、ももの下の端とすねの上の端の境にあり、軸を受ける形がない。
 // 元の膝の飾り（前後の膝当て・横の円板）は軸から 0.64 m 上（z 10.04）にあり、軸と合っていない。
 import {lookHip, lookTorso} from './shiraha-look.mjs';
-import {mech, PIVOT, RANGE, FLIGHT} from './shiraha-mech.mjs';
+import {mech, PIVOT, RANGE, FLIGHT, LOCK} from './shiraha-mech.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as K from '../../.paobub/cad/kit.mjs';
 
@@ -373,6 +373,6 @@ if (option === 'H') {
     {...W, id: 'H-12', name: 'H-12 白鳥の騎士（左を前に、右を伸ばす）', lean: 2, l: {hip: -32, flex: 40, abd: -4, roll: true}, r: {hip: 12, flex: 0, heel: 25, abd: -4, reach: {key: 'flex', range: [0, 90]}}},
   ]};
 }
-if (request === 'H2') { mech({K, out, base, truncate, a1, a2}); out.option = request; out.mech = {pivot: PIVOT, range: RANGE, flight: FLIGHT}; }
+if (request === 'H2') { mech({K, out, base, truncate, a1, a2}); out.option = request; out.mech = {pivot: PIVOT, range: RANGE, flight: FLIGHT, lockStroke: LOCK.stroke}; }
 writeFileSync(`.paobub/cad/shiraha-r2-${request}.model.json`, JSON.stringify(out));
 console.log(`.paobub/cad/shiraha-r2-${request}.model.json`, out.components.map(c => c.id).join(' '));

@@ -2689,7 +2689,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 69
+     "literalMm": 79
     },
     "height": {
      "literalMm": 600
@@ -2811,7 +2811,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 69
+     "literalMm": 79
     },
     "height": {
      "literalMm": 600

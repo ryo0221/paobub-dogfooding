@@ -125,7 +125,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/neck3.cad.json",
     "versionId": "v1",
-    "contentHash": "e3135b872cd50320e3287a3a63fe5abda7c87e953d9416a418dd445ec43c7e07"
+    "contentHash": "8ed9da961c8f9c3486ef9361dad58b44a0fb2bab58c245ced19d5bcd3ae939fc"
    },
    "hint": {
     "boundsMm": [
@@ -245,7 +245,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-l.cad.json",
     "versionId": "v1",
-    "contentHash": "cdc15c8b6ca4d0a190a516e8bd2dd95cbd5e275d32cafa81ae59dbd2f8c8ea42"
+    "contentHash": "9e6eb76d191b505be4b85184161046da906f5ec0641aaf113526e5a4225fe4e5"
    },
    "hint": {
     "boundsMm": [
@@ -1757,7 +1757,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-l.cad.json",
     "versionId": "v1",
-    "contentHash": "455a6c17f1b6cd42ee6e11989575b4c440a5931b6d5a8bdf74a8cac5926a5cfa"
+    "contentHash": "18b5da034acb4811724354e87d33d6d3c7657be492dffd5fae7c0d69b649261b"
    },
    "hint": {
     "boundsMm": [
@@ -1781,7 +1781,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/shin-l.cad.json",
     "versionId": "v1",
-    "contentHash": "c716cd36ca0a58bc216d329d038bdb7f42d7bf7613d6db1968c191ec6d43a2bd"
+    "contentHash": "7ff79411561992bf376482d3e22f99be05ead83a90a2bdf689c53f8db186cf23"
    },
    "hint": {
     "boundsMm": [
@@ -1853,7 +1853,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/foot-l.cad.json",
     "versionId": "v1",
-    "contentHash": "d1f0ef8e4ad02d37df95e0b4f14a5432fe010a8e67ac8a44a7baa6cafd9d9fbd"
+    "contentHash": "755f56c68c6da5183d57d2e0f5555b5ff2731fa4381061d4cbf3f662317125c5"
    },
    "hint": {
     "boundsMm": [
@@ -1877,7 +1877,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-0-l.cad.json",
     "versionId": "v1",
-    "contentHash": "c0f9df6126dd7bfdbc5dcdaedae409e0cb3620bdabac522a55286cbe19e922ae"
+    "contentHash": "4142ef7553314529de4bcad58a3facf95aa632df2cb7fae22dad7d390fbf43e3"
    },
    "hint": {
     "boundsMm": [
@@ -1901,7 +1901,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-1-l.cad.json",
     "versionId": "v1",
-    "contentHash": "c9d77e8ed1439755f41f6bd1c6fd1a23ad67da34dbab5396e98da80d93dbe35e"
+    "contentHash": "e82ab293463967be5577f6031a067b2267978e8a1e7f8e514164a553c7876f3a"
    },
    "hint": {
     "boundsMm": [
@@ -1925,7 +1925,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-2-l.cad.json",
     "versionId": "v1",
-    "contentHash": "884eb5d4dee31f8b66c7025fc5ea89bf471eeaed0883cf6f1dee6515bbd53c7b"
+    "contentHash": "f714a4e85c6c7c62f39441fad18be6e015601ef4c62cc8bcf04961f02ee47f6a"
    },
    "hint": {
     "boundsMm": [
@@ -1949,7 +1949,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/rear-toe-l.cad.json",
     "versionId": "v1",
-    "contentHash": "c61d8e3c31502371407cbeaeb84911b376abb4e96f1044b10b9b702778b574c0"
+    "contentHash": "cc7bb68140bf6ad28372cb004014c1f8ed3f21b67e793df90e5fe99b663eedc7"
    },
    "hint": {
     "boundsMm": [
@@ -1973,7 +1973,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-r.cad.json",
     "versionId": "v1",
-    "contentHash": "95c3d2df3226ea014f27fd03262e193f96a76f93fe05141441ff5e67d292a149"
+    "contentHash": "020bf77a632e0dd27b380fdadc7e3ca51cc38135629518aa1e8d004036c0f113"
    },
    "hint": {
     "boundsMm": [
@@ -3485,7 +3485,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/thigh-r.cad.json",
     "versionId": "v1",
-    "contentHash": "d39a093ee9e785d1e4a6b54ac6efa7acd440b7c3a13ab345193bd6dc6ac24dc0"
+    "contentHash": "c181081db19e4179ece0238562c1e9306c90114db7696a48a76839d4a0177c42"
    },
    "hint": {
     "boundsMm": [
@@ -3509,7 +3509,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/shin-r.cad.json",
     "versionId": "v1",
-    "contentHash": "b3ea1f4c927d7fedb79339721b46fd1a061754decb5cb5b9debb31bb03facb01"
+    "contentHash": "3327bdb54877a42e9534780c4e7e3951d122c662d0c56c1a269f37176862a3c3"
    },
    "hint": {
     "boundsMm": [
@@ -3581,7 +3581,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/foot-r.cad.json",
     "versionId": "v1",
-    "contentHash": "22db44390697bb24cc49a5da17acc4437b051f4b0e7ad7c34e4e54a2f16141bb"
+    "contentHash": "7b5ecfc1a2f5858ff6819174e31e0b64855babf68807c5bb59b0a1022d59bb5d"
    },
    "hint": {
     "boundsMm": [
@@ -3605,7 +3605,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-0-r.cad.json",
     "versionId": "v1",
-    "contentHash": "1279d8c517b525a80830bbea28d58d5a69adedf70eea1a8055748b17c3f56f94"
+    "contentHash": "996dfad849154f0144d154b54a8cf0c81581e29e41ccaace937aa388884c7323"
    },
    "hint": {
     "boundsMm": [
@@ -3629,7 +3629,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-1-r.cad.json",
     "versionId": "v1",
-    "contentHash": "dc46eccdc56cea03357d2f39c4fe675bd1c630030c3537eac7e93fefd5095f14"
+    "contentHash": "d6ae9538f6705bed49c701f715c869e46b4f1aa67ca4d8e5789feecfe1d7725c"
    },
    "hint": {
     "boundsMm": [
@@ -3653,7 +3653,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/toe-2-r.cad.json",
     "versionId": "v1",
-    "contentHash": "3b2a5047b28cf0cfdd71cb73794eed9c8061fb908b4bc7f6e03fd60c124c9580"
+    "contentHash": "a82dfe5e0a9376c7d2573bdb11b186cc581b846f27392bbd0877c26881a17e53"
    },
    "hint": {
     "boundsMm": [
@@ -3677,7 +3677,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/rear-toe-r.cad.json",
     "versionId": "v1",
-    "contentHash": "066f2dd27b2432f1ee3eb03f917c3b9d88650dc4859d16f6e98339588cec2023"
+    "contentHash": "18d552de5ea9845f2e0ef32406abf8cf9368554eb3a400cd7320b7b3bf186060"
    },
    "hint": {
     "boundsMm": [
@@ -3701,7 +3701,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/knee-link-l.cad.json",
     "versionId": "v1",
-    "contentHash": "1b58bf77b2a649fb681b51c951f8eaaf8dd0f31855035b98ad631e1191390ff2"
+    "contentHash": "1fb2335e13c305c66250a8728fbc78f47d5b8a22ab60797d753e9b1846641b14"
    },
    "hint": {
     "boundsMm": [
@@ -3725,7 +3725,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/knee-link-r.cad.json",
     "versionId": "v1",
-    "contentHash": "8467d715fbcc2957ee7eb5c678152f2f3d39b5ae0c8b705631a2db4a456f30fc"
+    "contentHash": "214a32b8f5dba0dccab675b8e1819235dea02657d092b0a05f9ed32e564727be"
    },
    "hint": {
     "boundsMm": [
@@ -3773,7 +3773,7 @@
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-arm-l.cad.json",
     "versionId": "v1",
-    "contentHash": "3b3e215e4de9ab128e3a097fb3f96c07e491579337c565f65df61468467fb4a1"
+    "contentHash": "145aee033ec2c8720eb00ff1724c3d945aafb275d59390906d1771a445814579"
    },
    "hint": {
     "boundsMm": [
@@ -3791,13 +3791,85 @@
    }
   },
   {
+   "id": "p-wing-lock-0-l",
+   "name": "左の翼のロックのピン 1",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-0-l.cad.json",
+    "versionId": "v1",
+    "contentHash": "5404de1268439226a22ba62a224f978d99ea79695e9ebcaed667b8a09d4341b6"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      2155.5,
+      1082,
+      23757
+     ],
+     [
+      2211.5,
+      1138,
+      23813
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-lock-1-l",
+   "name": "左の翼のロックのピン 2",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-1-l.cad.json",
+    "versionId": "v1",
+    "contentHash": "a4bfe703600e757ddea7f1603c5bd5030ba7838334cdb13e3d87151bbf2b286d"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      2451.8,
+      945.3,
+      24052.2
+     ],
+     [
+      2507.8,
+      1001.3,
+      24108.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-lock-2-l",
+   "name": "左の翼のロックのピン 3",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-2-l.cad.json",
+    "versionId": "v1",
+    "contentHash": "52fc6332f8bd12d725af6fbf380893d0d067010dd51d445cd2276f1b36f426d0"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      2282.7,
+      738.1,
+      23803.8
+     ],
+     [
+      2338.7,
+      794.1,
+      23859.8
+     ]
+    ]
+   }
+  },
+  {
    "id": "p-wing-arm-r",
    "name": "右の翼を支える腕",
    "source": {
     "kind": "version",
     "artifactId": "cad/r2/H2/wing-arm-r.cad.json",
     "versionId": "v1",
-    "contentHash": "c31cb01cbdc15a9680e1ef5cf72b75862d0d0255842f7bf5a0b0e3b599349d8d"
+    "contentHash": "a318fe4fc0710dd342ea30b9fab0c24d3e9879816ced5f8b8d7b375321aea0ab"
    },
    "hint": {
     "boundsMm": [
@@ -3810,6 +3882,78 @@
       -3.2,
       1777.4,
       25200
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-lock-0-r",
+   "name": "右の翼のロックのピン 1",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-0-r.cad.json",
+    "versionId": "v1",
+    "contentHash": "66ff9b6534598b9bbd65cafc21fea31ce70db5f3ffccf93a951abb2e1d94d99e"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      -2211.5,
+      1082,
+      23757
+     ],
+     [
+      -2155.5,
+      1138,
+      23813
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-lock-1-r",
+   "name": "右の翼のロックのピン 2",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-1-r.cad.json",
+    "versionId": "v1",
+    "contentHash": "ffdadf21e531dc508c39aaa299bdab286fc143f8085da7c4d52ed7f7c6be969f"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      -2507.8,
+      945.3,
+      24052.2
+     ],
+     [
+      -2451.8,
+      1001.3,
+      24108.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p-wing-lock-2-r",
+   "name": "右の翼のロックのピン 3",
+   "source": {
+    "kind": "version",
+    "artifactId": "cad/r2/H2/wing-lock-2-r.cad.json",
+    "versionId": "v1",
+    "contentHash": "b54635c96ce9ffaac9f0eba357cbde66943edca8d13e5400c63ee3c6b85ceea2"
+   },
+   "hint": {
+    "boundsMm": [
+     [
+      -2338.7,
+      738.1,
+      23803.8
+     ],
+     [
+      -2282.7,
+      794.1,
+      23859.8
      ]
     ]
    }
@@ -4934,9 +5078,51 @@
    "bom": "include"
   },
   {
+   "id": "c-wing-lock-0-l",
+   "name": "左の翼のロックのピン 1",
+   "partId": "p-wing-lock-0-l",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-lock-1-l",
+   "name": "左の翼のロックのピン 2",
+   "partId": "p-wing-lock-1-l",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-lock-2-l",
+   "name": "左の翼のロックのピン 3",
+   "partId": "p-wing-lock-2-l",
+   "placement": null,
+   "bom": "include"
+  },
+  {
    "id": "c-wing-arm-r",
    "name": "右の翼を支える腕",
    "partId": "p-wing-arm-r",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-lock-0-r",
+   "name": "右の翼のロックのピン 1",
+   "partId": "p-wing-lock-0-r",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-lock-1-r",
+   "name": "右の翼のロックのピン 2",
+   "partId": "p-wing-lock-1-r",
+   "placement": null,
+   "bom": "include"
+  },
+  {
+   "id": "c-wing-lock-2-r",
+   "name": "右の翼のロックのピン 3",
+   "partId": "p-wing-lock-2-r",
    "placement": null,
    "bom": "include"
   }
@@ -5760,6 +5946,228 @@
    ]
   },
   {
+   "id": "j-wing-lock-2-l",
+   "name": "左の翼のロック 3",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-l"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": 2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      -0.14365853679827678,
+      -0.33346811642304514,
+      0,
+      0.9317517051952438
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-2-l",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": 2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       -0.14365853679827678,
+       -0.33346811642304514,
+       0,
+       0.9317517051952438
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
+    }
+   ]
+  },
+  {
+   "id": "j-wing-lock-1-l",
+   "name": "左の翼のロック 2",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-l"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": 2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      0.0931658188755814,
+      -0.6094835472044681,
+      0,
+      0.787305490823163
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-1-l",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": 2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       0.0931658188755814,
+       -0.6094835472044681,
+       0,
+       0.787305490823163
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
+    }
+   ]
+  },
+  {
+   "id": "j-wing-lock-0-l",
+   "name": "左の翼のロック 1",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-l"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": 2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      0.2195384505064978,
+      -0.19183478889496358,
+      0,
+      0.9565575165764111
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-0-l",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": 2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       0.2195384505064978,
+       -0.19183478889496358,
+       0,
+       0.9565575165764111
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
+    }
+   ]
+  },
+  {
    "id": "j-arm-l",
    "name": "左の肩",
    "type": "spherical",
@@ -6248,6 +6656,228 @@
      "of": "angle3",
      "min": -3.167772592369708,
      "max": 3.167772592369708
+    }
+   ]
+  },
+  {
+   "id": "j-wing-lock-2-r",
+   "name": "右の翼のロック 3",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-r"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": -2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      -0.14365853679827678,
+      0.33346811642304514,
+      0,
+      0.9317517051952438
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-2-r",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": -2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       -0.14365853679827678,
+       0.33346811642304514,
+       0,
+       0.9317517051952438
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
+    }
+   ]
+  },
+  {
+   "id": "j-wing-lock-1-r",
+   "name": "右の翼のロック 2",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-r"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": -2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      0.0931658188755814,
+      0.6094835472044681,
+      0,
+      0.787305490823163
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-1-r",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": -2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       0.0931658188755814,
+       0.6094835472044681,
+       0,
+       0.787305490823163
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
+    }
+   ]
+  },
+  {
+   "id": "j-wing-lock-0-r",
+   "name": "右の翼のロック 1",
+   "type": "slider",
+   "parent": {
+    "componentPath": [
+     "c-wing-r"
+    ],
+    "ref": {
+     "origin": true
+    },
+    "flip": false,
+    "offset": {
+     "translation": [
+      {
+       "literalMm": -2000
+      },
+      {
+       "literalMm": 900
+      },
+      {
+       "literalMm": 24200
+      }
+     ],
+     "rotation": [
+      0.2195384505064978,
+      0.19183478889496358,
+      0,
+      0.9565575165764111
+     ]
+    }
+   },
+   "child": {
+    "componentId": "c-wing-lock-0-r",
+    "connector": {
+     "componentPath": [],
+     "ref": {
+      "origin": true
+     },
+     "flip": false,
+     "offset": {
+      "translation": [
+       {
+        "literalMm": -2000
+       },
+       {
+        "literalMm": 900
+       },
+       {
+        "literalMm": 24200
+       }
+      ],
+      "rotation": [
+       0.2195384505064978,
+       0.19183478889496358,
+       0,
+       0.9565575165764111
+      ]
+     }
+    }
+   },
+   "values": {
+    "distance": {
+     "literalMm": 0
+    }
+   },
+   "limits": [
+    {
+     "of": "distance",
+     "min": -0.5,
+     "max": 80.5
     }
    ]
   },
@@ -18702,11 +19332,89 @@
     1
    ]
   },
+  "c-wing-lock-0-l": {
+   "translationMm": [
+    -4.547473508864641e-13,
+    -1.1368683772161603e-12,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-lock-1-l": {
+   "translationMm": [
+    0,
+    -9.094947017729282e-13,
+    -1.0913936421275139e-11
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-lock-2-l": {
+   "translationMm": [
+    3.637978807091713e-12,
+    9.094947017729282e-13,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
   "c-wing-arm-r": {
    "translationMm": [
     0,
     0,
     7.275957614183426e-12
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-lock-0-r": {
+   "translationMm": [
+    4.547473508864641e-13,
+    -1.1368683772161603e-12,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-lock-1-r": {
+   "translationMm": [
+    0,
+    -9.094947017729282e-13,
+    -1.0913936421275139e-11
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "c-wing-lock-2-r": {
+   "translationMm": [
+    -3.637978807091713e-12,
+    9.094947017729282e-13,
+    0
    ],
    "rotation": [
     0,
@@ -19538,6 +20246,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
+     }
     }
    }
   },
@@ -20361,6 +21099,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
      }
     }
    }
@@ -21186,6 +21954,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
+     }
     }
    }
   },
@@ -22009,6 +22807,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
      }
     }
    }
@@ -22834,6 +23662,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
+     }
     }
    }
   },
@@ -23657,6 +24515,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
      }
     }
    }
@@ -24482,6 +25370,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
+     }
     }
    }
   },
@@ -25305,6 +26223,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
      }
     }
    }
@@ -26130,6 +27078,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -26953,6 +27931,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }
@@ -27778,6 +28786,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -28601,6 +29639,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }
@@ -29426,6 +30494,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -30249,6 +31347,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }
@@ -31074,6 +32202,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -31897,6 +33055,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }
@@ -32722,6 +33910,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -33545,6 +34763,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }
@@ -34370,6 +35618,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
+     }
     }
    }
   },
@@ -35194,6 +36472,36 @@
      "angle": {
       "literalRad": 0
      }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 80
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 80
+     }
     }
    }
   },
@@ -36017,6 +37325,36 @@
     "j-knee-flex-r": {
      "angle": {
       "literalRad": 0
+     }
+    },
+    "j-wing-lock-2-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-l": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-2-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-1-r": {
+     "distance": {
+      "literalMm": 0
+     }
+    },
+    "j-wing-lock-0-r": {
+     "distance": {
+      "literalMm": 0
      }
     }
    }

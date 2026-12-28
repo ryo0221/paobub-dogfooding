@@ -52,8 +52,11 @@ const literal = v => ({literalMm: v});
 const PITCH_ROLL = [.5, .5, .5, .5];   // universal：接続の z を x（ピッチ）に、回した x を y（ロール）に向ける
 const connector = (path, at, rotation = AXIS.x) => ({componentPath: path, ref: {origin: true}, flip: false,
   offset: {translation: at.map(v => literal(v * 1000)), rotation}});
+// 斜めの滑り：接続の z を向き d に合わせる
+const zTo = ([x, y, z]) => { const n = Math.hypot(x, y, z), w = 1 + z / n, m = Math.hypot(x / n, y / n, w); return [-y / n / m, x / n / m, 0, w / m]; };
 for (const j of spec.joints) {
-  const joint = {
+  const joint = j.type === 'slider' ? {id: j.id, name: j.name, type: 'slider', parent: connector(['c-' + j.parent], j.at, zTo(j.dir)), child: {componentId: 'c-' + j.child, connector: connector([], j.at, zTo(j.dir))},
+    values: {distance: literal(0)}, limits: Object.entries(j.limits).map(([of, [min, max]]) => ({of, min: min - .5, max: max + .5}))} : {
     id: j.id, name: j.name, type: j.type,
     parent: connector(['c-' + j.parent], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x),
     child: {componentId: 'c-' + j.child, connector: connector([], j.at, j.type === 'universal' ? PITCH_ROLL : AXIS.x)},
@@ -137,6 +140,10 @@ if (spec.mech) for (const form of doc.configurations) { const m = /^SP-03.* (25|
   const a = 120 * (1 - m[1] / 100) * deg, c = Math.cos(a), k = (1 - c) / 3, q = Math.sin(a) / Math.sqrt(3);   // Rz(angle)·Ry(angle2)·Rx(angle3) に分ける
   const y = Math.asin(k - q) , z = Math.atan2(k + q, c + k), x = Math.atan2(k + q, c + k);
   for (const s of ['l', 'r']) form.values['j-wing-' + s] = {angle: {literalRad: (s === 'l' ? 1 : -1) * z}, angle2: {literalRad: (s === 'l' ? 1 : -1) * y}, angle3: {literalRad: -x}}; }
+// H2：翼のロックは、付け根が飛ぶ形の角度（斜めの軸で 120°）にあるときだけ差す
+if (spec.mech) for (const form of doc.configurations) for (const s of ['l', 'r']) { const w = form.values['j-wing-' + s], m = s === 'l' ? 1 : -1; if (!w) continue;
+  const on = ['angle', 'angle2', 'angle3'].every((k, i) => Math.abs((w[k]?.literalRad ?? 0) - [m * 90, 0, -90][i] * deg) < 1e-6);
+  for (const j of doc.joints) if (new RegExp(`^j-wing-lock-\\d-${s}$`).test(j.id)) form.values[j.id] = {distance: literal(on ? spec.mech.lockStroke : 0)}; }
 if (spec.integrated) await integrate(doc, spec.integrated);
 doc.solvedPoses = Object.fromEntries(doc.components.map(c => [c.id, solved.poses[c.id]]));
 // 範囲の外の値があれば、どの姿勢のどの関節かを示して止める（assertCad はどこが外れたかを言わない）

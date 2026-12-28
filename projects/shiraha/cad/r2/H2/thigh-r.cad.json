@@ -1891,6 +1891,404 @@
      }
     ]
    }
+  },
+  {
+   "id": "knee-lug-web-t144-profile",
+   "name": "knee-lug-web-t144",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1488
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "knee-lug-web-t144-v0",
+      "u": {
+       "literalMm": -600
+      },
+      "v": {
+       "literalMm": 9950
+      }
+     },
+     {
+      "id": "knee-lug-web-t144-v1",
+      "u": {
+       "literalMm": -320
+      },
+      "v": {
+       "literalMm": 9840
+      }
+     },
+     {
+      "id": "knee-lug-web-t144-v2",
+      "u": {
+       "literalMm": -100
+      },
+      "v": {
+       "literalMm": 10000
+      }
+     },
+     {
+      "id": "knee-lug-web-t144-v3",
+      "u": {
+       "literalMm": -100
+      },
+      "v": {
+       "literalMm": 10098
+      }
+     },
+     {
+      "id": "knee-lug-web-t144-v4",
+      "u": {
+       "literalMm": -600
+      },
+      "v": {
+       "literalMm": 10098
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "knee-lug-web-top-t145-profile",
+   "name": "knee-lug-web-top-t145",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 10060
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "knee-lug-web-top-t145-v0",
+      "u": {
+       "literalMm": -802
+      },
+      "v": {
+       "literalMm": -113
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v1",
+      "u": {
+       "literalMm": -840
+      },
+      "v": {
+       "literalMm": -13
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v2",
+      "u": {
+       "literalMm": -889
+      },
+      "v": {
+       "literalMm": 60
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v3",
+      "u": {
+       "literalMm": -914
+      },
+      "v": {
+       "literalMm": 88
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v4",
+      "u": {
+       "literalMm": -972
+      },
+      "v": {
+       "literalMm": 126
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v5",
+      "u": {
+       "literalMm": -1033
+      },
+      "v": {
+       "literalMm": 148
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v6",
+      "u": {
+       "literalMm": -1081
+      },
+      "v": {
+       "literalMm": 157
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v7",
+      "u": {
+       "literalMm": -1134
+      },
+      "v": {
+       "literalMm": 159
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v8",
+      "u": {
+       "literalMm": -1191
+      },
+      "v": {
+       "literalMm": 154
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v9",
+      "u": {
+       "literalMm": -1246
+      },
+      "v": {
+       "literalMm": 141
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v10",
+      "u": {
+       "literalMm": -1295
+      },
+      "v": {
+       "literalMm": 119
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v11",
+      "u": {
+       "literalMm": -1349
+      },
+      "v": {
+       "literalMm": 80
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v12",
+      "u": {
+       "literalMm": -1399
+      },
+      "v": {
+       "literalMm": 21
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v13",
+      "u": {
+       "literalMm": -1438
+      },
+      "v": {
+       "literalMm": -58
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v14",
+      "u": {
+       "literalMm": -1458
+      },
+      "v": {
+       "literalMm": -143
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v15",
+      "u": {
+       "literalMm": -1463
+      },
+      "v": {
+       "literalMm": -231
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v16",
+      "u": {
+       "literalMm": -1454
+      },
+      "v": {
+       "literalMm": -309
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v17",
+      "u": {
+       "literalMm": -1438
+      },
+      "v": {
+       "literalMm": -365
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v18",
+      "u": {
+       "literalMm": -1415
+      },
+      "v": {
+       "literalMm": -418
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v19",
+      "u": {
+       "literalMm": -1382
+      },
+      "v": {
+       "literalMm": -470
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v20",
+      "u": {
+       "literalMm": -1344
+      },
+      "v": {
+       "literalMm": -513
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v21",
+      "u": {
+       "literalMm": -1300
+      },
+      "v": {
+       "literalMm": -549
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v22",
+      "u": {
+       "literalMm": -1250
+      },
+      "v": {
+       "literalMm": -577
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v23",
+      "u": {
+       "literalMm": -1195
+      },
+      "v": {
+       "literalMm": -596
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v24",
+      "u": {
+       "literalMm": -1139
+      },
+      "v": {
+       "literalMm": -604
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v25",
+      "u": {
+       "literalMm": -1076
+      },
+      "v": {
+       "literalMm": -600
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v26",
+      "u": {
+       "literalMm": -1002
+      },
+      "v": {
+       "literalMm": -576
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v27",
+      "u": {
+       "literalMm": -938
+      },
+      "v": {
+       "literalMm": -537
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v28",
+      "u": {
+       "literalMm": -883
+      },
+      "v": {
+       "literalMm": -483
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v29",
+      "u": {
+       "literalMm": -847
+      },
+      "v": {
+       "literalMm": -429
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v30",
+      "u": {
+       "literalMm": -821
+      },
+      "v": {
+       "literalMm": -369
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v31",
+      "u": {
+       "literalMm": -794
+      },
+      "v": {
+       "literalMm": -267
+      }
+     },
+     {
+      "id": "knee-lug-web-top-t145-v32",
+      "u": {
+       "literalMm": -791
+      },
+      "v": {
+       "literalMm": -190
+      }
+     }
+    ]
+   }
   }
  ],
  "sketches": [
@@ -19520,6 +19918,32 @@
    }
   },
   {
+   "id": "knee-lug-web-t144-extrude",
+   "name": "knee-lug-web-t144",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "knee-lug-web-t144-profile",
+    "distance": {
+     "literalMm": 656
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "knee-lug-web-top-t145-extrude",
+   "name": "knee-lug-web-top-t145",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "knee-lug-web-top-t145-profile",
+    "distance": {
+     "literalMm": 530
+    },
+    "direction": 1
+   }
+  },
+  {
    "id": "thigh-hi-t0",
    "inputFeatureIds": [],
    "type": "sphere",
@@ -19663,7 +20087,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 131
+     "literalMm": 151
     },
     "height": {
      "literalMm": 760
@@ -19706,7 +20130,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 131
+     "literalMm": 151
     },
     "height": {
      "literalMm": 760
@@ -22581,7 +23005,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 130
+     "literalMm": 150
     },
     "height": {
      "literalMm": 640
@@ -22607,7 +23031,50 @@
    "name": "j1-pin-t141"
   },
   {
-   "id": "j1-bolt-0-t142",
+   "id": "j1-pin-t142",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 85
+    },
+    "height": {
+     "literalMm": 520
+    },
+    "origin": [
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": -580
+     },
+     {
+      "literalMm": 9550
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j1-pin-t142"
+  },
+  {
+   "id": "j1-pin-b143",
+   "name": "j1-pin-b143",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j1-pin-t141",
+    "j1-pin-t142"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "j1-bolt-0-t146",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22635,10 +23102,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-0-t142"
+   "name": "j1-bolt-0-t146"
   },
   {
-   "id": "j1-bolt-0-t143",
+   "id": "j1-bolt-0-t147",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22666,22 +23133,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-0-t143"
+   "name": "j1-bolt-0-t147"
   },
   {
-   "id": "j1-bolt-0-b144",
-   "name": "j1-bolt-0-b144",
+   "id": "j1-bolt-0-b148",
+   "name": "j1-bolt-0-b148",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-0-t142",
-    "j1-bolt-0-t143"
+    "j1-bolt-0-t146",
+    "j1-bolt-0-t147"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-bolt-1-t145",
+   "id": "j1-bolt-1-t149",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22709,10 +23176,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-1-t145"
+   "name": "j1-bolt-1-t149"
   },
   {
-   "id": "j1-bolt-1-t146",
+   "id": "j1-bolt-1-t150",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22740,22 +23207,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-1-t146"
+   "name": "j1-bolt-1-t150"
   },
   {
-   "id": "j1-bolt-1-b147",
-   "name": "j1-bolt-1-b147",
+   "id": "j1-bolt-1-b151",
+   "name": "j1-bolt-1-b151",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-1-t145",
-    "j1-bolt-1-t146"
+    "j1-bolt-1-t149",
+    "j1-bolt-1-t150"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-bolt-2-t148",
+   "id": "j1-bolt-2-t152",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22783,10 +23250,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-2-t148"
+   "name": "j1-bolt-2-t152"
   },
   {
-   "id": "j1-bolt-2-t149",
+   "id": "j1-bolt-2-t153",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22814,22 +23281,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-2-t149"
+   "name": "j1-bolt-2-t153"
   },
   {
-   "id": "j1-bolt-2-b150",
-   "name": "j1-bolt-2-b150",
+   "id": "j1-bolt-2-b154",
+   "name": "j1-bolt-2-b154",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-2-t148",
-    "j1-bolt-2-t149"
+    "j1-bolt-2-t152",
+    "j1-bolt-2-t153"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-bolt-3-t151",
+   "id": "j1-bolt-3-t155",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22857,10 +23324,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-3-t151"
+   "name": "j1-bolt-3-t155"
   },
   {
-   "id": "j1-bolt-3-t152",
+   "id": "j1-bolt-3-t156",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22888,22 +23355,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-3-t152"
+   "name": "j1-bolt-3-t156"
   },
   {
-   "id": "j1-bolt-3-b153",
-   "name": "j1-bolt-3-b153",
+   "id": "j1-bolt-3-b157",
+   "name": "j1-bolt-3-b157",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-3-t151",
-    "j1-bolt-3-t152"
+    "j1-bolt-3-t155",
+    "j1-bolt-3-t156"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-bolt-4-t154",
+   "id": "j1-bolt-4-t158",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22931,10 +23398,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-4-t154"
+   "name": "j1-bolt-4-t158"
   },
   {
-   "id": "j1-bolt-4-t155",
+   "id": "j1-bolt-4-t159",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -22962,22 +23429,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-4-t155"
+   "name": "j1-bolt-4-t159"
   },
   {
-   "id": "j1-bolt-4-b156",
-   "name": "j1-bolt-4-b156",
+   "id": "j1-bolt-4-b160",
+   "name": "j1-bolt-4-b160",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-4-t154",
-    "j1-bolt-4-t155"
+    "j1-bolt-4-t158",
+    "j1-bolt-4-t159"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-bolt-5-t157",
+   "id": "j1-bolt-5-t161",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23005,10 +23472,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-5-t157"
+   "name": "j1-bolt-5-t161"
   },
   {
-   "id": "j1-bolt-5-t158",
+   "id": "j1-bolt-5-t162",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23036,22 +23503,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-bolt-5-t158"
+   "name": "j1-bolt-5-t162"
   },
   {
-   "id": "j1-bolt-5-b159",
-   "name": "j1-bolt-5-b159",
+   "id": "j1-bolt-5-b163",
+   "name": "j1-bolt-5-b163",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-bolt-5-t157",
-    "j1-bolt-5-t158"
+    "j1-bolt-5-t161",
+    "j1-bolt-5-t162"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-lock-0-t160",
+   "id": "j1-lock-0-t164",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23079,10 +23546,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-lock-0-t160"
+   "name": "j1-lock-0-t164"
   },
   {
-   "id": "j1-lock-0-t161",
+   "id": "j1-lock-0-t165",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23110,22 +23577,22 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-lock-0-t161"
+   "name": "j1-lock-0-t165"
   },
   {
-   "id": "j1-lock-0-b162",
-   "name": "j1-lock-0-b162",
+   "id": "j1-lock-0-b166",
+   "name": "j1-lock-0-b166",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-lock-0-t160",
-    "j1-lock-0-t161"
+    "j1-lock-0-t164",
+    "j1-lock-0-t165"
    ],
    "args": {
     "mode": "union"
    }
   },
   {
-   "id": "j1-lock-1-t163",
+   "id": "j1-lock-1-t167",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23153,10 +23620,10 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-lock-1-t163"
+   "name": "j1-lock-1-t167"
   },
   {
-   "id": "j1-lock-1-t164",
+   "id": "j1-lock-1-t168",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -23184,15 +23651,15 @@
      0.7071067811865475
     ]
    },
-   "name": "j1-lock-1-t164"
+   "name": "j1-lock-1-t168"
   },
   {
-   "id": "j1-lock-1-b165",
-   "name": "j1-lock-1-b165",
+   "id": "j1-lock-1-b169",
+   "name": "j1-lock-1-b169",
    "type": "boolean",
    "inputFeatureIds": [
-    "j1-lock-1-t163",
-    "j1-lock-1-t164"
+    "j1-lock-1-t167",
+    "j1-lock-1-t168"
    ],
    "args": {
     "mode": "union"
@@ -23878,7 +24345,61 @@
    "name": "j1-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-pin-t141"
+    "j1-pin-b143"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "knee-lug-web-placement",
+   "name": "knee-lug-web placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "knee-lug-web-t144-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "knee-lug-web-top-placement",
+   "name": "knee-lug-web-top placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "knee-lug-web-top-t145-extrude"
    ],
    "args": {
     "translation": [
@@ -23905,7 +24426,7 @@
    "name": "j1-bolt-0 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-0-b144"
+    "j1-bolt-0-b148"
    ],
    "args": {
     "translation": [
@@ -23932,7 +24453,7 @@
    "name": "j1-bolt-1 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-1-b147"
+    "j1-bolt-1-b151"
    ],
    "args": {
     "translation": [
@@ -23959,7 +24480,7 @@
    "name": "j1-bolt-2 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-2-b150"
+    "j1-bolt-2-b154"
    ],
    "args": {
     "translation": [
@@ -23986,7 +24507,7 @@
    "name": "j1-bolt-3 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-3-b153"
+    "j1-bolt-3-b157"
    ],
    "args": {
     "translation": [
@@ -24013,7 +24534,7 @@
    "name": "j1-bolt-4 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-4-b156"
+    "j1-bolt-4-b160"
    ],
    "args": {
     "translation": [
@@ -24040,7 +24561,7 @@
    "name": "j1-bolt-5 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-bolt-5-b159"
+    "j1-bolt-5-b163"
    ],
    "args": {
     "translation": [
@@ -24067,7 +24588,7 @@
    "name": "j1-lock-0 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-lock-0-b162"
+    "j1-lock-0-b166"
    ],
    "args": {
     "translation": [
@@ -24094,7 +24615,7 @@
    "name": "j1-lock-1 placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j1-lock-1-b165"
+    "j1-lock-1-b169"
    ],
    "args": {
     "translation": [
@@ -24398,6 +24919,28 @@
    "name": "j1-pin",
    "kind": "solid",
    "resultFeatureId": "j1-pin-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "knee-lug-web",
+   "name": "knee-lug-web",
+   "kind": "solid",
+   "resultFeatureId": "knee-lug-web-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "knee-lug-web-top",
+   "name": "knee-lug-web-top",
+   "kind": "solid",
+   "resultFeatureId": "knee-lug-web-top-placement",
    "state": "active",
    "appearance": {
     "color": "#4d535c",

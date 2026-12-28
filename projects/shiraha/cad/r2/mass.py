@@ -33,13 +33,13 @@ for c in A.idx:
     f=np.vstack(face[b]); ar=np.linalg.norm(np.cross(P[f[:,1]]-P[f[:,0]],P[f[:,2]]-P[f[:,0]]),axis=1)/2
     if r['wall'] is None: me2=m.to_mesh(); x=scale(vol(me2.vert_properties[:,:3].astype(float)/1000,me2.tri_verts.astype(int)),rho)
     else:
-      w=ar*r['wall']*rho; lim=vb*rho
+      t_=r['wall'] if 'wallZ' not in r else np.interp(P[f,2].mean(1),*zip(*r['wallZ'])); w=ar*t_*rho; lim=vb*rho   # wallZ = 部品の座標の高さ z（m）ごとの肉厚
       if w.sum()>lim: w*=lim/w.sum()
       x=tris(P,f,w)
       if 'core' in q: x=add(x,tris(P,f,ar/ar.sum()*vb*q['core']))
     shell.append(x); kinds[r['material']]=kinds.get(r['material'],0)+x[0]
     if r['material'] in('al','ti') and r['wall']: fr+=x[0]*SP['frame']['ratio']
-    bodies.append([c,b,r['material'],'中実' if r['wall'] is None else r['wall']*1000,round(vb*1000,2),round(ar.sum(),3),round(x[0],1)])
+    bodies.append([c,b,r['material'],'中実' if r['wall'] is None else '高さで変化' if 'wallZ' in r else r['wall']*1000,round(vb*1000,2),round(ar.sum(),3),round(x[0],1)])
   s=add(*shell); f=scale(full,fr/full[0]); MASS[c]={'shell':s,'frame':f,'eq':(0.,np.zeros(3),np.zeros((3,3))),'V':V,'VU':VU,'kinds':kinds}
 lump=[]
 def put(c,m,at,r,name): MASS[c]['eq']=add(MASS[c]['eq'],ball(m,at,r)); lump.append([c,name,round(m),*[round(v,3) for v in at]])

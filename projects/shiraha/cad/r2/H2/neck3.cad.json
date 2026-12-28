@@ -67413,7 +67413,100 @@
    }
   },
   {
-   "id": "neck-pin-t4",
+   "id": "eye-light-post--1-t4",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 5
+    },
+    "height": {
+     "literalMm": 14.849
+    },
+    "origin": [
+     {
+      "literalMm": -101
+     },
+     {
+      "literalMm": -809
+     },
+     {
+      "literalMm": 26548
+     }
+    ],
+    "orientation": [
+     0.499999999999999,
+     -0.5000000000000009,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "eye-light-post--1-t4"
+  },
+  {
+   "id": "eye-light-post-1-t5",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 5
+    },
+    "height": {
+     "literalMm": 14.849
+    },
+    "origin": [
+     {
+      "literalMm": 101
+     },
+     {
+      "literalMm": -809
+     },
+     {
+      "literalMm": 26548
+     }
+    ],
+    "orientation": [
+     0.499999999999999,
+     0.5000000000000009,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "eye-light-post-1-t5"
+  },
+  {
+   "id": "neck-nape-post-t6",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 10
+    },
+    "height": {
+     "literalMm": 56.569
+    },
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 640
+     },
+     {
+      "literalMm": 25722
+     }
+    ],
+    "orientation": [
+     0.3826834323650949,
+     0,
+     0,
+     0.9238795325112846
+    ]
+   },
+   "name": "neck-nape-post-t6"
+  },
+  {
+   "id": "neck-pin-t7",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -67441,10 +67534,10 @@
      0.7071067811865475
     ]
    },
-   "name": "neck-pin-t4"
+   "name": "neck-pin-t7"
   },
   {
-   "id": "neck-pin-cap-t5",
+   "id": "neck-pin-cap-t8",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
@@ -67472,7 +67565,7 @@
      0.7071067811865475
     ]
    },
-   "name": "neck-pin-cap-t5"
+   "name": "neck-pin-cap-t8"
   },
   {
    "id": "neck-placement",
@@ -68825,11 +68918,92 @@
    }
   },
   {
+   "id": "eye-light-post--1-placement",
+   "name": "eye-light-post--1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "eye-light-post--1-t4"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "eye-light-post-1-placement",
+   "name": "eye-light-post-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "eye-light-post-1-t5"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "neck-nape-post-placement",
+   "name": "neck-nape-post placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "neck-nape-post-t6"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
    "id": "neck-pin-placement",
    "name": "neck-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "neck-pin-t4"
+    "neck-pin-t7"
    ],
    "args": {
     "translation": [
@@ -68856,7 +69030,7 @@
    "name": "neck-pin-cap placement",
    "type": "transform",
    "inputFeatureIds": [
-    "neck-pin-cap-t5"
+    "neck-pin-cap-t8"
    ],
    "args": {
     "translation": [
@@ -69427,6 +69601,39 @@
    "state": "active",
    "appearance": {
     "color": "#aa9590",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "eye-light-post--1",
+   "name": "eye-light-post--1",
+   "kind": "solid",
+   "resultFeatureId": "eye-light-post--1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "eye-light-post-1",
+   "name": "eye-light-post-1",
+   "kind": "solid",
+   "resultFeatureId": "eye-light-post-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "neck-nape-post",
+   "name": "neck-nape-post",
+   "kind": "solid",
+   "resultFeatureId": "neck-nape-post-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
     "opacity": 1
    }
   },

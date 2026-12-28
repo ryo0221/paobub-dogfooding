@@ -3437,7 +3437,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 59
+     "literalMm": 64
     },
     "height": {
      "literalMm": 400

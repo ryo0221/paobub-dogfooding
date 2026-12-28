@@ -18,7 +18,7 @@
    "plane": {
     "origin": [
      {
-      "literalMm": -1380
+      "literalMm": -1386
      },
      {
       "literalMm": 0
@@ -1681,6 +1681,70 @@
      }
     ]
    }
+  },
+  {
+   "id": "link-core-yoke-t13-profile",
+   "name": "link-core-yoke-t13",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1489
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "link-core-yoke-t13-v0",
+      "u": {
+       "literalMm": -226
+      },
+      "v": {
+       "literalMm": 9423.7
+      }
+     },
+     {
+      "id": "link-core-yoke-t13-v1",
+      "u": {
+       "literalMm": -540.2
+      },
+      "v": {
+       "literalMm": 9176.2
+      }
+     },
+     {
+      "id": "link-core-yoke-t13-v2",
+      "u": {
+       "literalMm": -305.1
+      },
+      "v": {
+       "literalMm": 8877.7
+      }
+     },
+     {
+      "id": "link-core-yoke-t13-v3",
+      "u": {
+       "literalMm": 9.1
+      },
+      "v": {
+       "literalMm": 9125.1
+      }
+     }
+    ]
+   }
   }
  ],
  "sketches": [],
@@ -1693,7 +1757,7 @@
    "args": {
     "profileId": "link-core-profile",
     "distance": {
-     "literalMm": 440
+     "literalMm": 452
     },
     "direction": 1
    }
@@ -1751,12 +1815,25 @@
    }
   },
   {
+   "id": "link-core-yoke-t13-extrude",
+   "name": "link-core-yoke-t13",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "link-core-yoke-t13-profile",
+    "distance": {
+     "literalMm": 658
+    },
+    "direction": 1
+   }
+  },
+  {
    "id": "link-core-t0",
    "inputFeatureIds": [],
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 138
+     "literalMm": 158
     },
     "height": {
      "literalMm": 920
@@ -1799,7 +1876,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 138
+     "literalMm": 158
     },
     "height": {
      "literalMm": 920
@@ -1842,7 +1919,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 138
+     "literalMm": 158
     },
     "height": {
      "literalMm": 920
@@ -1885,7 +1962,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 131
+     "literalMm": 151
     },
     "height": {
      "literalMm": 760
@@ -1928,7 +2005,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 131
+     "literalMm": 151
     },
     "height": {
      "literalMm": 760
@@ -1971,7 +2048,7 @@
    "type": "cylinder",
    "args": {
     "radius": {
-     "literalMm": 130
+     "literalMm": 150
     },
     "height": {
      "literalMm": 640
@@ -1995,6 +2072,49 @@
     ]
    },
    "name": "j2-pin-t10"
+  },
+  {
+   "id": "j2-pin-t11",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 85
+    },
+    "height": {
+     "literalMm": 520
+    },
+    "origin": [
+     {
+      "literalMm": -800
+     },
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 8750
+     }
+    ],
+    "orientation": [
+     0,
+     -0.7071067811865475,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "j2-pin-t11"
+  },
+  {
+   "id": "j2-pin-b12",
+   "name": "j2-pin-b12",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "j2-pin-t10",
+    "j2-pin-t11"
+   ],
+   "args": {
+    "mode": "cut"
+   }
   },
   {
    "id": "link-core-placement",
@@ -2136,7 +2256,34 @@
    "name": "j2-pin placement",
    "type": "transform",
    "inputFeatureIds": [
-    "j2-pin-t10"
+    "j2-pin-b12"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "link-core-yoke-placement",
+   "name": "link-core-yoke placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "link-core-yoke-t13-extrude"
    ],
    "args": {
     "translation": [
@@ -2223,6 +2370,17 @@
    "state": "active",
    "appearance": {
     "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "link-core-yoke",
+   "name": "link-core-yoke",
+   "kind": "solid",
+   "resultFeatureId": "link-core-yoke-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
     "opacity": 1
    }
   }
