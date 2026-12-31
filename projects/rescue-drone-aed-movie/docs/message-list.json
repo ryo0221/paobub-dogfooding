@@ -1,0 +1,84 @@
+{
+  "title": "空飛ぶAED",
+  "audience": "SNSで初めてPaoBubを見る、ものづくりや企画の仕事をしている人。",
+  "concept": "空から届く黄色い箱で目を引き、町への提案書ができたところで、その箱の重さを変える。「自分ならどこまで見直すか」を考えてもらい、48項目の印が0件に戻るまでを追う。",
+  "message": [
+    {
+      "id": "MS-01",
+      "name": "救急車が着く前に、倒れた人のそばへドローンでAEDを届けたい。",
+      "evidence": "facts/requirement-list.json の任務とRQ-07、facts/claim-list.json のCL-02は、そばの人が先に受け取れることを目標にしている。footage/film-chase-1.mp4 では黄色い箱を運び、footage/film-drop.mp4 では箱をつり下ろす。",
+      "limit": "先に届く未来を問いと願いで描く。倒れた人や受け取りの場面は映っていない。救急車の到着統計、先着の実績、救命効果は示さない。",
+      "priority": "導入"
+    },
+    {
+      "id": "MS-02",
+      "name": "町・会社・機体は架空で、飛行は3D映像。実機は飛ばしていない。",
+      "evidence": "README.md の題材と素材の説明、footage/film-studio.mp4 の機体モデル。facts/operation-plan.json は模擬運用用で、実際の出動は試作での検証を前提としている。",
+      "limit": "冒頭で架空の設定と実機の飛行がないことを明言する。会社や町で実際に運用した事例として扱わない。",
+      "priority": "必須"
+    },
+    {
+      "id": "MS-03",
+      "name": "何をどこまで運ぶか、人の依頼を受けてAIがPaoBubで設計の条件をまとめた。",
+      "evidence": "footage/screen-ai-working.mp4 のPaoBubの画面に「任務と要求」を作る依頼と作業中の表示がある。facts/requirement-list.json のRQ-09は運ぶ物の重さ、RQ-10は片道の距離。",
+      "limit": "AIが条件を整理するところまで。運ぶ物や設計方針をAIだけで決めたとは言わない。",
+      "priority": "導入"
+    },
+    {
+      "id": "MS-04",
+      "name": "PaoBubのひとつのプロジェクトで、ドローン本体と箱の渡し方を設計し、町への提案書も作った。",
+      "evidence": "README.md は設計したProject「空飛ぶAED」を示す。footage/screen-cad-editor.mp4 の機体と footage/screen-slides.mp4 の町への提案は同じプロジェクト名。facts/operation-plan.json のOP-07〜OP-12に箱を降ろして渡す手順がある。",
+      "limit": "実際に作ったものは設計や手順、提案資料。実機の製造、町への提出や採用までは示さない。",
+      "priority": "中心"
+    },
+    {
+      "id": "MS-05",
+      "name": "提案書まで作った段階で、町にあるAEDをそのまま使うために設計条件が変わった。",
+      "evidence": "footage/screen-slides.mp4 の3枚目は変更前の箱を掲載。footage/screen-approve-change.mp4 の承認理由と facts/requirement-list.json のRQ-09に、町が保有する機種をそのまま使う理由がある。",
+      "limit": "設計上の選択として伝える。実在する町からの要請や、別の機種を購入した話にはしない。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-06",
+      "name": "箱を含めて運ぶAEDの重さが、1.1 kgから1.8 kgに変わった。",
+      "evidence": "footage/screen-approve-change.mp4 の約19秒でRQ-09の変更前1,100 gと変更後1,800 gが並ぶ。変更後は facts/requirement-list.json のRQ-09と facts/mass-budget.json のMB-01も1,800 g。箱・取っ手・吊り受けを含む。",
+      "limit": "どちらも運ぶ荷物の設計条件。AED本体だけの重さや機体全体の重さではない。footage/screen-slides.mp4 の箱込み1,100 gは変更前に限って使う。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-07",
+      "name": "荷物の重さを変えると、帰りの電池の計算も、町への提案の根拠も見直す必要がある。",
+      "evidence": "facts/flight-calc.json の帰還残量PF-13は箱の重さMB-01を使い、facts/claim-list.json の町への提案CL-04はPF-13を引く。footage/screen-ripple-48.mp4 では「飛行性能」と「主張と根拠」の両方に要確認が付く。",
+      "limit": "電池がもつかは問いにとどめる。帰還残量は未実測の電力目標を前提にした試算で、往復できるとの保証はしない。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-08",
+      "name": "PaoBubがこの変更の影響を受ける48項目に「要確認」の印をつけた。",
+      "evidence": "footage/screen-ripple-48.mp4 の上部に「要確認 48件」。内訳は機体8件、電装と飛行性能19件、運用15件、導入の提案6件で計48件。",
+      "limit": "今回の見直し対象の数。48件のミス、48か所の修正、すべての影響を必ず検出できるという意味にはしない。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-09",
+      "name": "重さを変えずに飛行中の電力を抑える案を、人が選んだ。",
+      "evidence": "footage/screen-human-chooses.mp4 の約17秒に、巡航の電力を下げる提案と、試作で確かめる目標として採用する返答がある。facts/flight-calc.json のPF-05にも未実測の設計目標とある。",
+      "limit": "選んだのは設計方針。電力が実際に下がった、試作が成功したとは言わない。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-10",
+      "name": "計算や提案を作り直し、人が承認すると「要確認」は0件に戻った。",
+      "evidence": "README.md の screen-ripple-zero の説明と footage/screen-ripple-zero.mp4 の受け入れ済みの一覧。飛行性能や導入の提案に第2版があり、各工程から赤い印が消えている。",
+      "limit": "0件は残った「要確認」の数。画面では印が消える。自動で修正が済んだ、設計上の課題や危険がゼロになったとは言わない。",
+      "priority": "見せ場"
+    },
+    {
+      "id": "MS-11",
+      "name": "人が決め、AIが作り、PaoBubがつなぐ。",
+      "evidence": "footage/screen-human-chooses.mp4 では人が案を選び、footage/screen-ai-working.mp4 ではAIが要求を作る。footage/screen-ripple-48.mp4 では同じ要求の変更が機体から町への提案までつながっている。",
+      "limit": "このプロジェクトでの役割を結びの一言にする。作業時間の短縮や見落としの防止を実績としてうたわない。",
+      "priority": "結び"
+    }
+  ]
+}

@@ -1,0 +1,1242 @@
+{
+  "title": "空飛ぶAED｜公開用動画の見直し",
+  "video": "release/video.mp4",
+  "videoSha256": "a1b84dabcbff93f432593bb7711aa247128896894881a62ea168d48b828d6c9c",
+  "durationSeconds": 85.0,
+  "fps": 30,
+  "frameCount": 2550,
+  "cutCount": 14,
+  "captionCount": 31,
+  "summary": {
+    "picture": "全2,550コマを復号し、表示間隔はすべて1/30秒。各カットの頭・中央・末尾、全字幕の表示中、図の切り替わりを含む計108コマを目視。見出しと字幕に欠け・重なり・判読できない字は見当たらない。",
+    "captions": "字幕のある1,743コマすべてで字が配置枠内に収まる。残り807コマに字幕の残りなし。31枚の抽出コマで絵の文字と字幕の縦の空きは最小94 px（70.000秒）。SRTは文・改行・表示区間が焼き込みと一致。",
+    "sound": "全編を試聴。語尾まで声が音楽の上に聞こえ、音割れや音切れなし。全31区間で読み上げと動画の音の相互相関は遅延0サンプルで最大。発声はそれぞれの字幕表示区間内に収まる。",
+    "claims": "重さは箱込みの条件、電力は試作で確かめる目標、件数は要確認の残数。実機を飛ばしていない旨を絵・声・字幕で示す。",
+    "integratedLUFS": -16.01,
+    "truePeakDbTP": -3.31,
+    "clippedSamples": 0,
+    "captionFrames": 1743,
+    "minBottomMarginPx": 29,
+    "minCaptionIoU": 0.99448,
+    "maxLumaChangeWithoutCaption": 21
+  },
+  "contactSheet": {
+    "path": "release/frames.png",
+    "source": "release/video.mp4",
+    "frames": [
+      37,
+      209,
+      379,
+      553,
+      809,
+      968,
+      1164,
+      1370,
+      1537,
+      1760,
+      1908,
+      2100,
+      2315,
+      2497
+    ],
+    "sizePx": [
+      1968,
+      4272
+    ],
+    "sha256": "876dd96bd946fdef599a15226b576deeddc574d82a3bb73d1f09ee9e9b8fa4a8",
+    "layout": "各カット1コマ。左から右、上から下に2列7段。上にカット番号と動画の再生時刻を表示。",
+    "verification": "公開用動画から各代表コマを個別に取り出し、960×540 pxに縮小して一覧の映像部分とRGB値を比較。全14カットで異なる画素は0。どのコマもカット番号、再生時刻、焼き込み字幕が読める。",
+    "reproduce": "プロジェクトのルートで、次のFFmpegの引数の末尾に別の出力先を指定し、生成したPNGのSHA256を一覧の値と照合する。",
+    "ffmpegArgs": [
+      "-i",
+      "release/video.mp4",
+      "-an",
+      "-vf",
+      "select='eq(n,37)+eq(n,209)+eq(n,379)+eq(n,553)+eq(n,809)+eq(n,968)+eq(n,1164)+eq(n,1370)+eq(n,1537)+eq(n,1760)+eq(n,1908)+eq(n,2100)+eq(n,2315)+eq(n,2497)',scale=960:540:flags=lanczos:in_color_matrix=bt709:out_range=pc,format=rgb24,pad=960:592:0:52:color=0x071421,drawtext=fontfile=media/caption-font.otf:text='空飛ぶAED     /     カット %{n}                         %{pts\\:hms}':start_number=1:fontcolor=0xffda41:fontsize=26:x=22:y=12,tile=2x7:margin=16:padding=16:color=0x071421",
+      "-frames:v",
+      "1",
+      "-update",
+      "1"
+    ]
+  },
+  "method": {
+    "time": "時刻は動画の先頭からの分・秒・ミリ秒。各行の時刻は一覧に使ったコマ。コマ番号は0から始まり、区間の末尾は含まない。",
+    "picture": "字幕帯を除く上920 pxの輝度を、編集で指定した素材の同じコマと比較。各カットで最小のPSNRをdBで記録。字幕は下160 pxの輝度が素材より70を超えて増した画素で検出し、同じ書体・大きさ・配置から求めた字形と比較。IoUは両者の共通部分と和集合の面積比。各カットの最小値を記載。",
+    "gap": "各字幕の抽出コマで、画面内の最下段の文字と字幕上端の縦の空き、画面下端と字幕下端の余白を原寸で測定。絵の文字は編集時の字幕点検と同じ領域・輝度条件で公開用動画から再測定。圧縮による輪郭の濃淡を含む概算値。",
+    "audio": "動画から復号した音を全編試聴。カットごとのピークは左右のサンプル最大値と4倍に再標本化した最大値。声と音楽の差は編集の音量とフェードを適用した各素材の区間実効値の差。全体の音量と最大ピークは公開用動画で測定。",
+    "sync": "発声の始終は読み上げ単独が−50 dBFSを超える最初と最後のサンプルから求めた。各字幕区間と各カットで動画の左右平均と読み上げを48 kHzで相互相関にかけ、最大の位置と正規化した値を記録。SRTの時刻はコマ境界からミリ秒単位に丸めて照合。",
+    "numbers": "重さは変更承認の録画19.9秒と要求・質量表、要確認の件数は変更後の録画8秒・16秒と再承認後の録画13秒、電力の扱いは案の選択の録画17秒と飛行性能の計算に照合。棒の目盛りと赤い点は書き出した動画の静止画で計数。"
+  },
+  "check": [
+    {
+      "id": "CK-01",
+      "name": "黄色い箱を追う",
+      "at": "00:01.233",
+      "result": "最初のコマから「3D映像」。黄色い箱が動く間も、冒頭の問いと左下の白い字幕は紺地に収まる。声は「もし」から「飛んできたら？」まで。「3D」は映像の種別。問いかけにとどまり、配送の実績や効果は示していない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-01",
+        "LN-01",
+        "MS-01"
+      ],
+      "cutSeconds": [
+        0.0,
+        3.0
+      ],
+      "representativeFrame": 37,
+      "reviewedFrames": [
+        0,
+        37,
+        45,
+        89
+      ],
+      "picture": {
+        "minLumaPsnrDb": 45.81,
+        "minTextGapPx": 286,
+        "minBottomMarginPx": 64,
+        "minCaptionIoU": 0.99448
+      },
+      "audio": {
+        "spokenSeconds": [
+          0.121,
+          2.3918
+        ],
+        "peak4xDbTP": -3.31,
+        "peakDbFS": -3.75,
+        "voiceOverMusicDb": 12.96,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.980388
+      },
+      "captions": [
+        {
+          "number": 1,
+          "text": "もし、AEDが飛んできたら？",
+          "frames": [
+            3,
+            72
+          ],
+          "speechSeconds": [
+            0.12096,
+            2.39177
+          ],
+          "lagSamples": 0,
+          "correlation": 0.989858,
+          "sampleFrame": 37,
+          "pictureText": "箱の AED",
+          "gapPx": 286
+        }
+      ]
+    },
+    {
+      "id": "CK-02",
+      "name": "そばへ届けたい",
+      "at": "00:06.967",
+      "result": "ロープで箱が下がる右の映像と、左の「そばへ届けたい」を同時に読める。声と字幕は「救急車より先に、」で区切り、語尾は「届けたい」。先着時間や救命率の数字はない。受け取りや先着が実現したようには描いていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-02",
+        "LN-02",
+        "MS-01"
+      ],
+      "cutSeconds": [
+        3.0,
+        8.0
+      ],
+      "representativeFrame": 209,
+      "reviewedFrames": [
+        90,
+        136,
+        165,
+        209,
+        239
+      ],
+      "picture": {
+        "minLumaPsnrDb": 51.32,
+        "minTextGapPx": 176,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99767
+      },
+      "audio": {
+        "spokenSeconds": [
+          3.2217,
+          6.9872
+        ],
+        "peak4xDbTP": -4.94,
+        "peakDbFS": -4.95,
+        "voiceOverMusicDb": 14.06,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.98312
+      },
+      "captions": [
+        {
+          "number": 2,
+          "text": "救急車より先に、",
+          "frames": [
+            96,
+            137
+          ],
+          "speechSeconds": [
+            3.22173,
+            4.54931
+          ],
+          "lagSamples": 0,
+          "correlation": 0.988322,
+          "sampleFrame": 136,
+          "pictureText": "箱の AED",
+          "gapPx": 426
+        },
+        {
+          "number": 3,
+          "text": "倒れた人のそばへ届けたい。",
+          "frames": [
+            151,
+            210
+          ],
+          "speechSeconds": [
+            5.06417,
+            6.98723
+          ],
+          "lagSamples": 0,
+          "correlation": 0.989009,
+          "sampleFrame": 209,
+          "pictureText": "箱の AED",
+          "gapPx": 176
+        }
+      ]
+    },
+    {
+      "id": "CK-03",
+      "name": "架空の町と機体",
+      "at": "00:12.633",
+      "result": "回転する機体の左に「町・会社・機体は すべて架空」。12.633秒には未飛行の一文とその字幕が上下に離れて読める。声でも両方を明言。3D映像であることを継続表示。実機での試験回数や飛行実績の記載はない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-03",
+        "LN-03",
+        "MS-02"
+      ],
+      "cutSeconds": [
+        8.0,
+        14.5
+      ],
+      "representativeFrame": 379,
+      "reviewedFrames": [
+        240,
+        291,
+        330,
+        337,
+        346,
+        379,
+        434
+      ],
+      "picture": {
+        "minLumaPsnrDb": 48.82,
+        "minTextGapPx": 199,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99605
+      },
+      "audio": {
+        "spokenSeconds": [
+          8.2075,
+          13.3908
+        ],
+        "peak4xDbTP": -4.48,
+        "peakDbFS": -4.56,
+        "voiceOverMusicDb": 13.85,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.98212
+      },
+      "captions": [
+        {
+          "number": 4,
+          "text": "町も、会社も、機体も架空です。",
+          "frames": [
+            246,
+            337
+          ],
+          "speechSeconds": [
+            8.20752,
+            11.20304
+          ],
+          "lagSamples": 0,
+          "correlation": 0.986772,
+          "sampleFrame": 291,
+          "pictureText": "箱の左面の AED",
+          "gapPx": 256
+        },
+        {
+          "number": 5,
+          "text": "実機は飛ばしていません。",
+          "frames": [
+            357,
+            402
+          ],
+          "speechSeconds": [
+            11.93033,
+            13.39083
+          ],
+          "lagSamples": 0,
+          "correlation": 0.988699,
+          "sampleFrame": 379,
+          "pictureText": "実機は飛ばしていません",
+          "gapPx": 199
+        }
+      ]
+    },
+    {
+      "id": "CK-04",
+      "name": "AIが条件を整理",
+      "at": "00:18.433",
+      "result": "問いから「任務と要求」の作業中の表示へ。小さい案内文と下の字幕は離れている。PaoBubは「パオバブ」、AIは「エーアイ」と聞こえる。条件の数値は提示せず、AIの役割は整理まで。人に代わって方針を決定したとは述べていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-04",
+        "LN-04",
+        "MS-03"
+      ],
+      "cutSeconds": [
+        14.5,
+        20.5
+      ],
+      "representativeFrame": 553,
+      "reviewedFrames": [
+        435,
+        480,
+        525,
+        553,
+        614
+      ],
+      "picture": {
+        "minLumaPsnrDb": 50.01,
+        "minTextGapPx": 132,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99741
+      },
+      "audio": {
+        "spokenSeconds": [
+          14.6814,
+          19.8326
+        ],
+        "peak4xDbTP": -5.85,
+        "peakDbFS": -5.85,
+        "voiceOverMusicDb": 13.95,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.983822
+      },
+      "captions": [
+        {
+          "number": 6,
+          "text": "何を、どこまで運ぶ？",
+          "frames": [
+            440,
+            495
+          ],
+          "speechSeconds": [
+            14.68142,
+            16.49248
+          ],
+          "lagSamples": 0,
+          "correlation": 0.985504,
+          "sampleFrame": 480,
+          "pictureText": "終わると、結果と確かめの様子がこの下の対話に出ます",
+          "gapPx": 132
+        },
+        {
+          "number": 7,
+          "text": "PaoBubでAIが条件をまとめます。",
+          "frames": [
+            511,
+            595
+          ],
+          "speechSeconds": [
+            17.05062,
+            19.83265
+          ],
+          "lagSamples": 0,
+          "correlation": 0.991703,
+          "sampleFrame": 553,
+          "pictureText": "終わると、結果と確かめの様子がこの下の対話に出ます",
+          "gapPx": 132
+        }
+      ]
+    },
+    {
+      "id": "CK-05",
+      "name": "機体の形と箱の渡し方",
+      "at": "00:26.967",
+      "result": "機体の左画面に続き、「箱の渡し方まで。」の読み上げの語尾で右の映像が現れる。23.733秒からの変化を連続コマで見た。26.967秒には左右の見出しも矢印も字幕と分離。「ひとつ」は設計プロジェクトの数。機体の形と箱を渡す手順を同じプロジェクトで設計した範囲に収まる。",
+      "fixed": "編集どおり。右の映像が現れる時刻は変更なし。",
+      "cites": [
+        "SH-05",
+        "LN-05",
+        "MS-04"
+      ],
+      "cutSeconds": [
+        20.5,
+        28.0
+      ],
+      "representativeFrame": 809,
+      "reviewedFrames": [
+        615,
+        641,
+        696,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        727,
+        809,
+        839
+      ],
+      "picture": {
+        "minLumaPsnrDb": 52.0,
+        "minTextGapPx": 186,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99829
+      },
+      "audio": {
+        "spokenSeconds": [
+          20.7455,
+          26.9814
+        ],
+        "peak4xDbTP": -5.44,
+        "peakDbFS": -5.45,
+        "voiceOverMusicDb": 14.41,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.984212
+      },
+      "captions": [
+        {
+          "number": 8,
+          "text": "ドローンの形から、",
+          "frames": [
+            622,
+            661
+          ],
+          "speechSeconds": [
+            20.74552,
+            22.02585
+          ],
+          "lagSamples": 0,
+          "correlation": 0.993606,
+          "sampleFrame": 641,
+          "pictureText": "機体下の箱の AED",
+          "gapPx": 262
+        },
+        {
+          "number": 9,
+          "text": "箱の渡し方まで。",
+          "frames": [
+            674,
+            718
+          ],
+          "speechSeconds": [
+            22.48971,
+            23.9265
+          ],
+          "lagSamples": 0,
+          "correlation": 0.986924,
+          "sampleFrame": 696,
+          "pictureText": "機体下の箱の AED",
+          "gapPx": 254
+        },
+        {
+          "number": 10,
+          "text": "ひとつのプロジェクトで設計しました。",
+          "frames": [
+            736,
+            810
+          ],
+          "speechSeconds": [
+            24.54019,
+            26.98135
+          ],
+          "lagSamples": 0,
+          "correlation": 0.989432,
+          "sampleFrame": 809,
+          "pictureText": "右の箱の AED",
+          "gapPx": 186
+        }
+      ]
+    },
+    {
+      "id": "CK-06",
+      "name": "町への提案書",
+      "at": "00:32.267",
+      "result": "提案書の図から「ここで、条件が変わる」に視線が移る。「ところが」の後に音楽が弱まり、声と字幕を追える。図中の重さも読める。32.267秒の「変更前 1.1 kg」と図の「箱込み 1,100 g」は同じ重さ。提案書の作成までで、提出や採用には触れていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-06",
+        "LN-06",
+        "MS-04",
+        "MS-05"
+      ],
+      "cutSeconds": [
+        28.0,
+        34.5
+      ],
+      "representativeFrame": 968,
+      "reviewedFrames": [
+        840,
+        875,
+        937,
+        941,
+        956,
+        968,
+        1020,
+        1034
+      ],
+      "picture": {
+        "minLumaPsnrDb": 54.62,
+        "minTextGapPx": 188,
+        "minBottomMarginPx": 61,
+        "minCaptionIoU": 0.9984
+      },
+      "audio": {
+        "spokenSeconds": [
+          28.2412,
+          33.6625
+        ],
+        "peak4xDbTP": -5.15,
+        "peakDbFS": -5.2,
+        "voiceOverMusicDb": 20.09,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.995742
+      },
+      "captions": [
+        {
+          "number": 11,
+          "text": "町への提案書もできました。",
+          "frames": [
+            847,
+            904
+          ],
+          "speechSeconds": [
+            28.24119,
+            30.10125
+          ],
+          "lagSamples": 0,
+          "correlation": 0.994485,
+          "sampleFrame": 875,
+          "pictureText": "図の箱の AED",
+          "gapPx": 188
+        },
+        {
+          "number": 12,
+          "text": "ところが、ここで条件が変わります。",
+          "frames": [
+            926,
+            1010
+          ],
+          "speechSeconds": [
+            30.89346,
+            33.66254
+          ],
+          "lagSamples": 0,
+          "correlation": 0.999762,
+          "sampleFrame": 968,
+          "pictureText": "図の箱の AED",
+          "gapPx": 188
+        }
+      ]
+    },
+    {
+      "id": "CK-07",
+      "name": "町にあるAEDを使う",
+      "at": "00:38.800",
+      "result": "理由欄が入力途中から全文に変わる。38.800秒には「そのまま使う」が黄色になり、発声中の下段字幕と理由の末尾が両方読める。数値の提示なし。町の保有機種を使うという設定で、実在の自治体が発注したとは言っていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-07",
+        "LN-07",
+        "MS-05"
+      ],
+      "cutSeconds": [
+        34.5,
+        40.0
+      ],
+      "representativeFrame": 1164,
+      "reviewedFrames": [
+        1035,
+        1066,
+        1088,
+        1117,
+        1138,
+        1148,
+        1164,
+        1199
+      ],
+      "picture": {
+        "minLumaPsnrDb": 53.69,
+        "minTextGapPx": 210,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99855
+      },
+      "audio": {
+        "spokenSeconds": [
+          34.8214,
+          39.0197
+        ],
+        "peak4xDbTP": -5.82,
+        "peakDbFS": -5.83,
+        "voiceOverMusicDb": 19.16,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.99463
+      },
+      "captions": [
+        {
+          "number": 13,
+          "text": "町にあるAEDを、",
+          "frames": [
+            1044,
+            1089
+          ],
+          "speechSeconds": [
+            34.8214,
+            36.26937
+          ],
+          "lagSamples": 0,
+          "correlation": 0.995249,
+          "sampleFrame": 1066,
+          "pictureText": "承認・差し戻しの理由",
+          "gapPx": 211
+        },
+        {
+          "number": 14,
+          "text": "そのまま使うことになったんです。",
+          "frames": [
+            1105,
+            1171
+          ],
+          "speechSeconds": [
+            36.85098,
+            39.01967
+          ],
+          "lagSamples": 0,
+          "correlation": 0.997047,
+          "sampleFrame": 1138,
+          "pictureText": "町が今持っているAEDを、そのまま飛ばすため",
+          "gapPx": 210
+        }
+      ]
+    },
+    {
+      "id": "CK-08",
+      "name": "箱込みの重さが変わる",
+      "at": "00:45.667",
+      "result": "「箱を含めた重さは」に続き、声も字幕も「1.1 kgから」「1.8 kgへ」の順。小数点と単位が読め、変更行は字幕の上に収まる。45.667秒の棒は白11目盛りと黄18目盛り。1目盛り0.1 kgで、変更行の1,100 gと1,800 gに一致。箱・取っ手・吊り受けを含む荷物の条件。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-08",
+        "LN-08",
+        "MS-06"
+      ],
+      "cutSeconds": [
+        40.0,
+        47.0
+      ],
+      "representativeFrame": 1370,
+      "reviewedFrames": [
+        1200,
+        1230,
+        1248,
+        1287,
+        1290,
+        1305,
+        1327,
+        1335,
+        1370,
+        1409
+      ],
+      "picture": {
+        "minLumaPsnrDb": 53.95,
+        "minTextGapPx": 123,
+        "minBottomMarginPx": 60,
+        "minCaptionIoU": 0.99861
+      },
+      "audio": {
+        "spokenSeconds": [
+          40.2305,
+          45.9325
+        ],
+        "peak4xDbTP": -3.31,
+        "peakDbFS": -3.6,
+        "voiceOverMusicDb": 15.8,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.988486
+      },
+      "captions": [
+        {
+          "number": 15,
+          "text": "箱を含めた重さは、",
+          "frames": [
+            1206,
+            1252
+          ],
+          "speechSeconds": [
+            40.23048,
+            41.72656
+          ],
+          "lagSamples": 0,
+          "correlation": 0.993659,
+          "sampleFrame": 1248,
+          "pictureText": "1.1 kg",
+          "gapPx": 432
+        },
+        {
+          "number": 16,
+          "text": "1.1 kgから",
+          "frames": [
+            1260,
+            1315
+          ],
+          "speechSeconds": [
+            42.0315,
+            43.81779
+          ],
+          "lagSamples": 0,
+          "correlation": 0.987739,
+          "sampleFrame": 1287,
+          "pictureText": "1.1 kg",
+          "gapPx": 429
+        },
+        {
+          "number": 17,
+          "text": "1.8 kgへ。",
+          "frames": [
+            1328,
+            1378
+          ],
+          "speechSeconds": [
+            44.26958,
+            45.93254
+          ],
+          "lagSamples": 0,
+          "correlation": 0.9922,
+          "sampleFrame": 1370,
+          "pictureText": "RQ-09 の target：1100 → 1800",
+          "gapPx": 123
+        }
+      ]
+    },
+    {
+      "id": "CK-09",
+      "name": "帰りの電池はもつ？",
+      "at": "00:51.233",
+      "result": "機体と明るい家並みの左側に問いを配置。声の間を挟んで二つ目の問いが出る。2行字幕の「あなたなら、」と末尾の疑問符まで読める。電池には疑問符だけがあり、残量の数値はない。帰還できるかは問いのままで、往復を保証していない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-09",
+        "LN-09",
+        "MS-06",
+        "MS-07"
+      ],
+      "cutSeconds": [
+        47.0,
+        53.5
+      ],
+      "representativeFrame": 1537,
+      "reviewedFrames": [
+        1410,
+        1445,
+        1507,
+        1537,
+        1604
+      ],
+      "picture": {
+        "minLumaPsnrDb": 46.36,
+        "minTextGapPx": 131,
+        "minBottomMarginPx": 29,
+        "minCaptionIoU": 0.99628
+      },
+      "audio": {
+        "spokenSeconds": [
+          47.1528,
+          52.4857
+        ],
+        "peak4xDbTP": -5.08,
+        "peakDbFS": -5.08,
+        "voiceOverMusicDb": 15.2,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.986052
+      },
+      "captions": [
+        {
+          "number": 18,
+          "text": "帰りまで、電池はもつ？",
+          "frames": [
+            1414,
+            1476
+          ],
+          "speechSeconds": [
+            47.15283,
+            49.1755
+          ],
+          "lagSamples": 0,
+          "correlation": 0.997585,
+          "sampleFrame": 1445,
+          "pictureText": "箱の AED",
+          "gapPx": 392
+        },
+        {
+          "number": 19,
+          "text": "あなたなら、\nどこまで見直しますか？",
+          "frames": [
+            1499,
+            1575
+          ],
+          "speechSeconds": [
+            49.98446,
+            52.48569
+          ],
+          "lagSamples": 0,
+          "correlation": 0.991649,
+          "sampleFrame": 1537,
+          "pictureText": "どこまで見直す？",
+          "gapPx": 131
+        }
+      ]
+    },
+    {
+      "id": "CK-10",
+      "name": "要確認は48項目",
+      "at": "00:58.667",
+      "result": "左に「要確認 48 件」、右に「48項目」。冒頭の2行字幕は点の下に収まり、「よんじゅうはちこうもく」の声で数字の字幕に替わる。58.667秒に赤い点は12列×4段。録画の内訳8＋19＋15＋6も48。今回の確認対象の数で、ミスや修正の件数にはしていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-10",
+        "LN-10",
+        "MS-08"
+      ],
+      "cutSeconds": [
+        53.5,
+        60.0
+      ],
+      "representativeFrame": 1760,
+      "reviewedFrames": [
+        1605,
+        1680,
+        1683,
+        1702,
+        1724,
+        1725,
+        1760,
+        1799
+      ],
+      "picture": {
+        "minLumaPsnrDb": 55.82,
+        "minTextGapPx": 320,
+        "minBottomMarginPx": 29,
+        "minCaptionIoU": 0.99778
+      },
+      "audio": {
+        "spokenSeconds": [
+          53.7554,
+          58.8429
+        ],
+        "peak4xDbTP": -4.99,
+        "peakDbFS": -4.99,
+        "voiceOverMusicDb": 13.92,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.983113
+      },
+      "captions": [
+        {
+          "number": 20,
+          "text": "PaoBubが「要確認」の\n印をつけたのは、",
+          "frames": [
+            1612,
+            1708
+          ],
+          "speechSeconds": [
+            53.7554,
+            56.92223
+          ],
+          "lagSamples": 0,
+          "correlation": 0.988212,
+          "sampleFrame": 1683,
+          "pictureText": "要確認 48 件",
+          "gapPx": 552
+        },
+        {
+          "number": 21,
+          "text": "48項目。",
+          "frames": [
+            1726,
+            1766
+          ],
+          "speechSeconds": [
+            57.53365,
+            58.84285
+          ],
+          "lagSamples": 0,
+          "correlation": 0.986337,
+          "sampleFrame": 1760,
+          "pictureText": "48項目",
+          "gapPx": 320
+        }
+      ]
+    },
+    {
+      "id": "CK-11",
+      "name": "計算から町への提案へ",
+      "at": "01:03.600",
+      "result": "「電池の計算にも」から「町への提案にも」へ、発声と字幕の順に左右の欄がそろう。矢印と両方の「要確認」が読める。63.600秒の飛行性能19項目と主張と根拠6項目は録画と一致。48項目のうちの二例で、電池性能の実測値は示していない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-11",
+        "LN-11",
+        "MS-07",
+        "MS-08"
+      ],
+      "cutSeconds": [
+        60.0,
+        66.0
+      ],
+      "representativeFrame": 1908,
+      "reviewedFrames": [
+        1800,
+        1829,
+        1889,
+        1890,
+        1908,
+        1979
+      ],
+      "picture": {
+        "minLumaPsnrDb": 52.57,
+        "minTextGapPx": 203,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.99812
+      },
+      "audio": {
+        "spokenSeconds": [
+          60.29,
+          64.8946
+        ],
+        "peak4xDbTP": -4.89,
+        "peakDbFS": -4.9,
+        "voiceOverMusicDb": 14.3,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.983573
+      },
+      "captions": [
+        {
+          "number": 22,
+          "text": "電池の計算にも、",
+          "frames": [
+            1808,
+            1851
+          ],
+          "speechSeconds": [
+            60.29002,
+            61.68219
+          ],
+          "lagSamples": 0,
+          "correlation": 0.991803,
+          "sampleFrame": 1829,
+          "pictureText": "表・19 項目",
+          "gapPx": 203
+        },
+        {
+          "number": 23,
+          "text": "それをもとにした町への提案にも。",
+          "frames": [
+            1870,
+            1947
+          ],
+          "speechSeconds": [
+            62.33485,
+            64.89458
+          ],
+          "lagSamples": 0,
+          "correlation": 0.99105,
+          "sampleFrame": 1908,
+          "pictureText": "表・6 項目",
+          "gapPx": 203
+        }
+      ]
+    },
+    {
+      "id": "CK-12",
+      "name": "人が電力を抑える案を選ぶ",
+      "at": "01:10.000",
+      "result": "人の返信と「飛行中の電力を抑える」が現れる。70.000秒に「試作で確かめる目標」と字幕が分離。読み上げも「案です」で終わる。電力の達成値は表示していない。人が選んだ設計目標であり、試作の成功や実測による改善をうたっていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-12",
+        "LN-12",
+        "MS-09"
+      ],
+      "cutSeconds": [
+        66.0,
+        71.0
+      ],
+      "representativeFrame": 2100,
+      "reviewedFrames": [
+        1980,
+        2020,
+        2055,
+        2060,
+        2100,
+        2129
+      ],
+      "picture": {
+        "minLumaPsnrDb": 53.71,
+        "minTextGapPx": 94,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.9977
+      },
+      "audio": {
+        "spokenSeconds": [
+          66.251,
+          70.0844
+        ],
+        "peak4xDbTP": -5.47,
+        "peakDbFS": -5.49,
+        "voiceOverMusicDb": 13.67,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.980902
+      },
+      "captions": [
+        {
+          "number": 24,
+          "text": "人が選んだのは、",
+          "frames": [
+            1987,
+            2021
+          ],
+          "speechSeconds": [
+            66.25104,
+            67.36173
+          ],
+          "lagSamples": 0,
+          "correlation": 0.994986,
+          "sampleFrame": 2020,
+          "pictureText": "推奨案を採用します。",
+          "gapPx": 496
+        },
+        {
+          "number": 25,
+          "text": "飛ぶときの電力を抑える案です。",
+          "frames": [
+            2037,
+            2103
+          ],
+          "speechSeconds": [
+            67.92473,
+            70.08444
+          ],
+          "lagSamples": 0,
+          "correlation": 0.992967,
+          "sampleFrame": 2100,
+          "pictureText": "試作で確かめる目標",
+          "gapPx": 94
+        }
+      ]
+    },
+    {
+      "id": "CK-13",
+      "name": "要確認が0件に戻る",
+      "at": "01:17.167",
+      "result": "作り直し、人の承認、印の消去の順。声も「人が承認」の後に「ゼロけん」。77.167秒には「受け入れ済み」と字幕が重ならずに読める。赤い点は75.000秒で48、75.467秒で22、76.000秒で0。残った「要確認」の数で、自動修正の実績や安全性を示す数字にはしていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-13",
+        "LN-13",
+        "MS-10"
+      ],
+      "cutSeconds": [
+        71.0,
+        79.0
+      ],
+      "representativeFrame": 2315,
+      "reviewedFrames": [
+        2130,
+        2159,
+        2167,
+        2190,
+        2227,
+        2230,
+        2249,
+        2250,
+        2264,
+        2279,
+        2280,
+        2290,
+        2315,
+        2369
+      ],
+      "picture": {
+        "minLumaPsnrDb": 54.0,
+        "minTextGapPx": 156,
+        "minBottomMarginPx": 61,
+        "minCaptionIoU": 0.9977
+      },
+      "audio": {
+        "spokenSeconds": [
+          71.2732,
+          77.7948
+        ],
+        "peak4xDbTP": -6.04,
+        "peakDbFS": -6.04,
+        "voiceOverMusicDb": 10.71,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.966647
+      },
+      "captions": [
+        {
+          "number": 26,
+          "text": "計算や提案を作り直し、",
+          "frames": [
+            2138,
+            2197
+          ],
+          "speechSeconds": [
+            71.27319,
+            73.20394
+          ],
+          "lagSamples": 0,
+          "correlation": 0.990388,
+          "sampleFrame": 2167,
+          "pictureText": "48 件",
+          "gapPx": 356
+        },
+        {
+          "number": 27,
+          "text": "人が承認。",
+          "frames": [
+            2218,
+            2243
+          ],
+          "speechSeconds": [
+            73.94008,
+            74.76198
+          ],
+          "lagSamples": 0,
+          "correlation": 0.994279,
+          "sampleFrame": 2230,
+          "pictureText": "48 件",
+          "gapPx": 356
+        },
+        {
+          "number": 28,
+          "text": "「要確認」は0件に戻りました。",
+          "frames": [
+            2262,
+            2334
+          ],
+          "speechSeconds": [
+            75.42567,
+            77.79481
+          ],
+          "lagSamples": 0,
+          "correlation": 0.968027,
+          "sampleFrame": 2315,
+          "pictureText": "受け入れ済み",
+          "gapPx": 156
+        }
+      ]
+    },
+    {
+      "id": "CK-14",
+      "name": "人とAIをつなぐ",
+      "at": "01:23.233",
+      "result": "「人が決め、」「AIが作り、」「PaoBubがつなぐ。」の声と字幕が上から現れる3行に対応。83.300秒で字幕が消え、最後のコマまで機体と3行が残る。音楽は余韻を残して消える。3行はこの設計での役割分担。短縮時間や見落とし防止率などの効果は掲げていない。",
+      "fixed": "修正なし。",
+      "cites": [
+        "SH-14",
+        "LN-14",
+        "MS-11"
+      ],
+      "cutSeconds": [
+        79.0,
+        85.0
+      ],
+      "representativeFrame": 2497,
+      "reviewedFrames": [
+        2370,
+        2391,
+        2432,
+        2460,
+        2475,
+        2497,
+        2500,
+        2549
+      ],
+      "picture": {
+        "minLumaPsnrDb": 49.39,
+        "minTextGapPx": 300,
+        "minBottomMarginPx": 62,
+        "minCaptionIoU": 0.996
+      },
+      "audio": {
+        "spokenSeconds": [
+          79.3046,
+          83.2795
+        ],
+        "peak4xDbTP": -5.04,
+        "peakDbFS": -5.04,
+        "voiceOverMusicDb": 8.88,
+        "lagSamples": 0,
+        "voiceCorrelation": 0.955787
+      },
+      "captions": [
+        {
+          "number": 29,
+          "text": "人が決め、",
+          "frames": [
+            2379,
+            2403
+          ],
+          "speechSeconds": [
+            79.3046,
+            80.09254
+          ],
+          "lagSamples": 0,
+          "correlation": 0.989792,
+          "sampleFrame": 2391,
+          "pictureText": "正面の箱の AED",
+          "gapPx": 347
+        },
+        {
+          "number": 30,
+          "text": "AIが作り、",
+          "frames": [
+            2417,
+            2447
+          ],
+          "speechSeconds": [
+            80.57331,
+            81.56433
+          ],
+          "lagSamples": 0,
+          "correlation": 0.979646,
+          "sampleFrame": 2432,
+          "pictureText": "正面の箱の AED",
+          "gapPx": 372
+        },
+        {
+          "number": 31,
+          "text": "PaoBubがつなぐ。",
+          "frames": [
+            2464,
+            2499
+          ],
+          "speechSeconds": [
+            82.14763,
+            83.27946
+          ],
+          "lagSamples": 0,
+          "correlation": 0.967939,
+          "sampleFrame": 2497,
+          "pictureText": "PaoBubがつなぐ。",
+          "gapPx": 300
+        }
+      ]
+    }
+  ]
+}

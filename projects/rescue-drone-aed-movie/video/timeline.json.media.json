@@ -1,0 +1,155 @@
+[
+  {
+    "assetId": "asset-shot-01",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-01.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-02",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-02.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-03",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-03.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-04",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-04.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-05",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-05.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-06",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-06.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-07",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-07.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-08",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-08.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-09",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-09.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-10",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-10.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-11",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-11.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-12",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-12.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-13",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-13.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-shot-14",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/shot-14.webm",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-narration",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/narration.wav",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-music",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/music.wav",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  },
+  {
+    "assetId": "asset-font",
+    "source": {
+      "project": "rprj_5e617a27791647e7",
+      "phase": "materials",
+      "path": "media/caption-font.otf",
+      "commit": "fa11985b605b567f0077654cd695fb977debe5e7"
+    }
+  }
+]

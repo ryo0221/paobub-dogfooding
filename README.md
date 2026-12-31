@@ -17,6 +17,7 @@
 | [projects/shinonome-ev-circular](projects/shinonome-ev-circular/) | 新規事業の企画（new-business-planning 1.0.0 を元にした Project 内の定義 3.6.1） | 架空の総合商社「東雲物産」が、タイで EV の e-Axle と電池を集めて生かす循環事業を企画（実在の会社とは関係なし）。全 14 工程を受け入れ。最初の判断は見送り（NPV −12.8 億円）→ 再製造の拠点を工場のデジタルツインで組んで収支の道具で入れ直し（NPV +0.37 億円）→ 再審査で保留の継続。マインドマップ・収支の道具・生きた引用も PaoBub で作って使用 |
 | [projects/accident-analysis-kr7](projects/accident-analysis-kr7/) | 故障の原因解析と対策（failure-analysis 1.1.0） | 架空の協働ロボット KR-7 の肘関節の停止遅れ（ヒヤリハット）。特性要因図・FMEA・FTA を明示した引用でつなぐ。FMEA と FTA は 2 社の担当者が共同編集で同時に開き、「候補から選ぶ」で根拠を選んだ（選んだ人と版が残る） |
 | [projects/rescue-drone-aed](projects/rescue-drone-aed/) | 救命ドローンの開発（Project 内の定義） | 架空の町へ AED を運ぶドローンを、要求・54 部品の 3D モデル・回路図・飛行計算・地図・提案スライドまで GPT-6.3 Astra で開発。途中で AED を重い機種に変え、要確認 48 項目 → 0。デモ動画つき（4 分 31 秒） |
+| [projects/rescue-drone-aed-movie](projects/rescue-drone-aed-movie/) | 紹介動画の制作（Project 内の定義） | 上の救命ドローンの 85 秒の紹介動画を、台本・絵コンテ・素材と音声・編集・書き出しまで PaoBub の中で制作 |
 
 ## Project を PaoBub で開く
 

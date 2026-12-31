@@ -1,0 +1,107 @@
+{
+  "title": "空飛ぶAED",
+  "timeline": "video/timeline.json",
+  "timelineSha256": "f2f792214bca2ce1a04d9f6e87b95266118d231aab99eb02f382163018362bc5",
+  "editCommit": "cd58c02e6a47171d0f9cbb8c4c9912a70cb4d217",
+  "mediaMap": "video/timeline.json.media.json",
+  "mediaMapSha256": "53fd203229027427afc51f3a514d773fb2a2a7d5ce45e33f098a43b4d2e5a016",
+  "sources": {
+    "verifiedAssets": 17,
+    "videoClips": 14,
+    "narrationClips": 14,
+    "musicClips": 55,
+    "captionClips": 31
+  },
+  "video": "release/video.mp4",
+  "videoSha256": "a1b84dabcbff93f432593bb7711aa247128896894881a62ea168d48b828d6c9c",
+  "byteLength": 25737156,
+  "durationSeconds": 85.0,
+  "frameCount": 2550,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "videoCodec": "h264",
+  "profile": "High",
+  "pixelFormat": "yuv420p",
+  "colorSpace": "bt709",
+  "timeBase": "1/15360",
+  "firstPts": 0,
+  "ticksPerFrame": 512,
+  "cutStartFrames": [
+    0,
+    90,
+    240,
+    435,
+    615,
+    840,
+    1035,
+    1200,
+    1410,
+    1605,
+    1800,
+    1980,
+    2130,
+    2370
+  ],
+  "captions": {
+    "path": "release/captions.ja.srt",
+    "sha256": "76cd18319849674075999bd100a97e937550a2f5e58fc515ec030b08a474536a",
+    "language": "ja",
+    "burnedIn": true,
+    "count": 31,
+    "font": "media/caption-font.otf",
+    "timing": "表示開始コマを含み、終了コマを含まない。SRTは各境界の時刻を最寄りのミリ秒に丸めた。",
+    "layout": "編集の文字サイズを画面高から換算し、配置枠を行数で等分。各行の中央が枠の中央に合うよう左上の座標を整数に四捨五入。"
+  },
+  "audio": {
+    "codec": "aac",
+    "profile": "LC",
+    "channels": 2,
+    "sampleRateHz": 48000,
+    "samplesPerChannel": 4080000,
+    "durationSeconds": 85.0,
+    "mix": "読み上げを左右に等量で配置。各音声クリップの素材区間と開始時刻をサンプル単位で合わせ、指定の音量と直線フェードを適用して加算。出力全体の音量を一律に調整。",
+    "beforeGainLUFS": -15.02,
+    "masterGainDb": -0.98,
+    "integratedLUFS": -16.01,
+    "truePeakDbTP": -3.31,
+    "loudnessRangeLU": 2.2,
+    "clippedSamples": 0,
+    "measurement": "書き出したMP4のAACを復号し、全編をFFmpeg loudnormの入力値で測定。トゥルーピークは192 kHzで評価。"
+  },
+  "encoder": {
+    "tool": "FFmpeg 6.1.1-3ubuntu5",
+    "video": "libx264",
+    "preset": "medium",
+    "crf": 15,
+    "keyframes": "各カット先頭",
+    "fastStart": true,
+    "audioKbps": 256
+  },
+  "chapters": [
+    {
+      "time": "00:00",
+      "cutStartSeconds": 0.0
+    },
+    {
+      "time": "00:14",
+      "cutStartSeconds": 14.5
+    },
+    {
+      "time": "00:28",
+      "cutStartSeconds": 28.0
+    },
+    {
+      "time": "00:40",
+      "cutStartSeconds": 40.0
+    },
+    {
+      "time": "00:53",
+      "cutStartSeconds": 53.5
+    },
+    {
+      "time": "01:06",
+      "cutStartSeconds": 66.0
+    }
+  ]
+}
