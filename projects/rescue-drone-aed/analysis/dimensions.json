@@ -1,0 +1,132 @@
+{
+  "units": "mm、長さ（前後）×幅（左右）×高さ",
+  "method": "全形態で共通の部品を組立の関節値で剛体移動。直方体・押出の全頂点、ロフト各断面の通過点とスプライン制御点の外接寸法。格納では停止翼を含む各面にさらに5 mmを見込む。断面間の曲面極値と製造公差は実測で再評価。",
+  "origin": "引き渡し時に箱の底が地面。機体の脚底を全形態で高さ644 mmに固定し、格納寸法は最低点から測る。",
+  "swept": "飛行と引き渡しは半径230 mmの剛体円板で翼同士と電池への平面間隔を評価。腕・胴体との上下間隔はボスを含む。モーターの座面はハブに接する。翼のたわみは除外。",
+  "grip": {
+    "widthInsideEndsMm": 110,
+    "diameterMm": 22,
+    "ribToShellMm": 43.68,
+    "labelBelowGripMm": 32.7
+  },
+  "forms": [
+    {
+      "name": "飛行",
+      "sizeMm": [
+        751.33,
+        1029.47,
+        392
+      ],
+      "caseBottomMm": 672,
+      "rotorCentersMm": [
+        [
+          -305.9,
+          -266.923
+        ],
+        [
+          -305.9,
+          266.923
+        ],
+        [
+          305.9,
+          -266.923
+        ],
+        [
+          305.9,
+          266.923
+        ]
+      ],
+      "skidBottomMm": 644,
+      "woundRopeToPlateMm": 2.05,
+      "woundRopeToRailMm": 1.85,
+      "discGapMm": 73.85,
+      "discToBatteryMm": 31.58,
+      "rotorToArmVerticalMm": 42
+    },
+    {
+      "name": "格納",
+      "sizeMm": [
+        945.88,
+        654.24,
+        392
+      ],
+      "caseBottomMm": 672,
+      "rotorCentersMm": [
+        [
+          -152.0,
+          -326.0
+        ],
+        [
+          -152.0,
+          326.0
+        ],
+        [
+          152.0,
+          -326.0
+        ],
+        [
+          152.0,
+          326.0
+        ]
+      ],
+      "skidBottomMm": 644,
+      "woundRopeToPlateMm": 2.05,
+      "woundRopeToRailMm": 1.85,
+      "limitMm": [
+        1000,
+        700,
+        600
+      ],
+      "allowancePerSideMm": 5,
+      "designEnvelopeMm": [
+        956,
+        665,
+        402
+      ],
+      "remainingMm": [
+        44,
+        35,
+        198
+      ]
+    },
+    {
+      "name": "引き渡し",
+      "sizeMm": [
+        751.33,
+        1029.47,
+        1036.0
+      ],
+      "caseBottomMm": 0.0,
+      "rotorCentersMm": [
+        [
+          -305.9,
+          -266.923
+        ],
+        [
+          -305.9,
+          266.923
+        ],
+        [
+          305.9,
+          -266.923
+        ],
+        [
+          305.9,
+          266.923
+        ]
+      ],
+      "skidBottomMm": 644,
+      "ropeLengthVerticalMm": 672.0,
+      "ropeHalvesMm": [
+        336.0,
+        336.0
+      ],
+      "maxNeutralAxisOffsetMm": 1e-06,
+      "maxJointGapMm": 1e-06,
+      "carriageTravelMm": 18.95,
+      "discGapMm": 73.85,
+      "discToBatteryMm": 31.58,
+      "rotorToArmVerticalMm": 42
+    }
+  ]
+}

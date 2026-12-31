@@ -1,0 +1,77 @@
+{
+  "solver": "CalculiX 2.21",
+  "loadN": 50,
+  "torqueNm": 1.0,
+  "loadBasis": "MN501-S KV360・P18×6.1、24.01 V 全開の台上値 4644 gf × 9.80665 / 1000 = 45.54 N、0.90 N m を切り上げ。電源電圧や翼の変更時は最大値を再確認。",
+  "motorSource": "https://store.tmotor.com/product/mn501-s-kv360-motor-navigator-type.html",
+  "material": "6061-T6 押出管、等方線形弾性",
+  "youngMPa": 69000,
+  "poisson": 0.33,
+  "yieldMPa": 240,
+  "allowableMPa": 120,
+  "allowableBasis": "板厚6.30 mm以下の0.2%耐力下限240 MPaの半分を設計許容の仮値とする。",
+  "materialSource": "https://www.hydro.com/globalassets/01-products--services/extruded-profiles/americas/ena-resources/alloy-data-sheets/hydro_2019_data_sheet_6061.pdf#page=2",
+  "geometryMm": {
+    "length": 230,
+    "width": 24,
+    "height": 28,
+    "wall": 1.5
+  },
+  "boundary": "ヒンジ軸断面 x=0 を全並進固定。モーター軸 x=230 の端面に +Z 推力を均等分配し、+Z 回りの反トルクを軸方向の力偶で付加。",
+  "elements": 13984,
+  "elementType": "C3D20R",
+  "nodes": 77520,
+  "stressMeasure": "von Mises 相当応力。全積分点と節点外挿値の大きい方。安全率は設計許容を最大応力で割った値。",
+  "maxStressMPa": 20.22703,
+  "safetyFactor": 5.933,
+  "tipDeflectionMm": 0.1842305,
+  "tipMeasure": "先端断面の面積加重平均 +Z",
+  "bendingCheck": {
+    "secondMomentMm4": 16560.25,
+    "normalStressMPa": 9.7221,
+    "tipMm": 0.1774665,
+    "model": "曲げのみの片持ちはり"
+  },
+  "meshComparison": [
+    {
+      "elements": 1748,
+      "nodes": 12426,
+      "wallLayers": 1,
+      "lengthDivisions": 46,
+      "maxIntegrationMPa": 12.66412,
+      "element": 38,
+      "integrationPoint": 7,
+      "maxNodalMPa": 15.72226,
+      "node": 451,
+      "tipDeflectionMm": 0.1841284,
+      "tipPeakMm": 0.1880228,
+      "reactionN": [
+        -3.849188e-11,
+        -1.802039e-10,
+        -50.0
+      ]
+    },
+    {
+      "elements": 13984,
+      "nodes": 77520,
+      "wallLayers": 2,
+      "lengthDivisions": 92,
+      "maxIntegrationMPa": 15.82013,
+      "element": 152,
+      "integrationPoint": 7,
+      "maxNodalMPa": 20.22703,
+      "node": 1439,
+      "tipDeflectionMm": 0.1842305,
+      "tipPeakMm": 0.1882229,
+      "reactionN": [
+        -1.573466e-10,
+        1.61121e-09,
+        -50.0
+      ]
+    }
+  ],
+  "simplifications": [
+    "外板・配線カバー・両端の補強を除き、軸間を一定断面に置換。管隅の丸みと穴は省略。固定端の局所応力は分割に依存する。",
+    "静荷重のみ。自重、突風、衝撃、振動、座屈、疲労とヒンジ・ロック・接合部の局部強度は別途検証。"
+  ]
+}

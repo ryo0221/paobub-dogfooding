@@ -1,0 +1,152 @@
+{
+ "format": 1,
+ "name": "空飛ぶAED",
+ "definition": {
+  "id": "rescue-drone-design",
+  "version": "1.0.0"
+ },
+ "citations": "trace/citations.json",
+ "deliverables": {
+  "requirement-list": [
+   {
+    "path": "docs/requirement-list.json",
+    "as": "json",
+    "kind": "requirement",
+    "at": "requirement"
+   }
+  ],
+  "airframe-model": [
+   {
+    "path": "cad/airframe-model.cad.json",
+    "as": "cad",
+    "parameterKind": "",
+    "bodyKind": ""
+   },
+   {
+    "path": "cad/airframe-model/",
+    "as": "plain"
+   }
+  ],
+  "mass-budget": [
+   {
+    "path": "docs/mass-budget.json",
+    "as": "json",
+    "kind": "mass",
+    "at": "mass"
+   },
+   {
+    "path": "analysis/",
+    "as": "plain"
+   }
+  ],
+  "power-circuit": [
+   {
+    "path": "schematic/power-circuit.json",
+    "as": "plain"
+   }
+  ],
+  "flight-calc": [
+   {
+    "path": "docs/flight-calc.json",
+    "as": "json",
+    "kind": "performance",
+    "at": "performance"
+   }
+  ],
+  "coverage-map": [
+   {
+    "path": "geo/coverage-map.geo.json",
+    "as": "plain"
+   }
+  ],
+  "operation-plan": [
+   {
+    "path": "docs/operation-plan.json",
+    "as": "json",
+    "kind": "step",
+    "at": "step"
+   }
+  ],
+  "pitch-deck": [
+   {
+    "path": "slides/pitch-deck.slide.json",
+    "as": "plain"
+   }
+  ],
+  "claim-list": [
+   {
+    "path": "docs/claim-list.json",
+    "as": "json",
+    "kind": "claim",
+    "at": "claim"
+   }
+  ]
+ },
+ "phases": {
+  "mission": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T08:34:55.038Z",
+   "acceptedBy": "相沢 真琴（救急医）（P-8d833ca3d10e7516）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "airframe": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T08:56:06.863Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "flight": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T09:17:08.049Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "operation": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T09:23:17.426Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "proposal": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T09:31:24.430Z",
+   "acceptedBy": "大谷 圭（消防）（P-840cc1732e4b4395）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  }
+ },
+ "editorBindings": {
+  "airframe-model": {
+   "editor": "cad"
+  },
+  "power-circuit": {
+   "editor": "schematic"
+  },
+  "coverage-map": {
+   "editor": "geo"
+  },
+  "pitch-deck": {
+   "editor": "slide"
+  }
+ },
+ "gates": [
+  {
+   "name": "機体の形と干渉",
+   "phases": [
+    "airframe"
+   ],
+   "run": "node scripts/cad-check.mjs"
+  },
+  {
+   "name": "飛行計算の再計算",
+   "phases": [
+    "flight"
+   ],
+   "run": "node scripts/flight-check.mjs"
+  }
+ ],
+ "limits": {
+  "maxAttempts": 3,
+  "costUsd": 5,
+  "reviewRounds": 1
+ }
+}

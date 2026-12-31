@@ -1,0 +1,28 @@
+{
+  "tool": "cad_build",
+  "kernel": "occt",
+  "assemblySha256": "623ccc0023adbcd3a10af004fe0e057cb375aff3caf5084d4f8a004a0a49c45b",
+  "modelSha256": "64a63597e0d10abd9d0cf08561e95d75a9bed535c271027db07d6397160499ea",
+  "components": 54,
+  "joints": 53,
+  "allowedOverlaps": [],
+  "result": "組立：cad/airframe-model.cad.json（部品 54、関節 53、形態 3）\n全 3 形態で干渉なし・地面より下なし",
+  "forms": [
+    {
+      "name": "飛行",
+      "interferences": 0,
+      "belowGround": 0
+    },
+    {
+      "name": "格納",
+      "interferences": 0,
+      "belowGround": 0
+    },
+    {
+      "name": "引き渡し",
+      "interferences": 0,
+      "belowGround": 0
+    }
+  ],
+  "scope": "全形態で共通の部品と関節を使用。各形態で部品間のソリッド干渉と地面下への突出を検査。許容する重なりの指定なし。部品内の意匠・補強の重ね合わせ、形態間の連続動作、索のしなり、突風による荷振れ、弾性変形、部品公差は対象外。"
+}

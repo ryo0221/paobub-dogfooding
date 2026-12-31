@@ -1,0 +1,10 @@
+// shoot.mjs <page> <frames> <out> [k0 k1] ／ frames=1 なら k の静止画
+import http from 'node:http';import {readFileSync,mkdirSync,rmSync} from 'node:fs';import {createRequire} from 'node:module';import {spawn} from 'node:child_process';import {extname} from 'node:path';
+const {chromium}=createRequire('/home/user/paobub/package.json')('playwright');const [page,NN,out,k0='0',k1='1']=process.argv.slice(2);const N=+NN,mt={'.js':'text/javascript','.json':'application/json','.html':'text/html'};
+const s=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);const f=u.startsWith('/three/')?'/home/user/paobub/node_modules'+u:u.endsWith('.json')?'/root/v'+u:'/root/v/film'+u;try{const b=readFileSync(f);r.setHeader('content-type',mt[extname(f)]??'application/octet-stream');r.end(b)}catch{r.statusCode=404;r.end()}}).listen(0);await new Promise(r=>s.on('listening',r));
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>{console.log('ERR',e.stack.slice(0,500));process.exit(1)});p.on('console',m=>{if(m.type()==='error'||/^houses/.test(m.text()))console.log(m.text())});
+await p.goto(`http://127.0.0.1:${s.address().port}/${page}`);await p.waitForFunction('window.ready',null,{timeout:240000});const t=Date.now();
+if(N===1){await p.evaluate(k=>frame(k,0),+k0);await p.screenshot({path:out,type:'jpeg',quality:92})}
+else{const ff=spawn('ffmpeg',['-loglevel','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-crf','15','-preset','fast','-pix_fmt','yuv420p',out],{stdio:['pipe','inherit','inherit']});
+ for(let i=0;i<N;i++){await p.evaluate(([k,i])=>frame(k,i),[+k0+(+k1-+k0)*i/(N-1),i]);const j=await p.screenshot({type:'jpeg',quality:94});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))}
+console.log(out,((Date.now()-t)/N).toFixed(0),'ms/frame');await b.close();s.close();

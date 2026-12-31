@@ -1,0 +1,16 @@
+<body style="margin:0;background:#000;overflow:hidden"><script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script><script type="module">
+import * as T from 'three';import {RoomEnvironment} from '/three/examples/jsm/environments/RoomEnvironment.js';import {loadDrone} from './drone.js';
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1920,1080);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;document.body.append(R.domElement);
+const S=new T.Scene();S.fog=new T.Fog(0x16203a,3.2,8.5);const C=new T.PerspectiveCamera(30,16/9,.05,100);C.up.set(0,0,1);
+const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.55;
+const cv=document.createElement('canvas');cv.width=16;cv.height=512;const x=cv.getContext('2d'),gr=x.createLinearGradient(0,0,0,512);gr.addColorStop(0,'#0b1020');gr.addColorStop(.42,'#16203a');gr.addColorStop(1,'#16203a');x.fillStyle=gr;x.fillRect(0,0,16,512);S.background=new T.CanvasTexture(cv);S.background.colorSpace=T.SRGBColorSpace;
+const key=new T.DirectionalLight(0xffffff,2.6);key.position.set(2,-2.4,4);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-1.5,right:1.5,top:1.5,bottom:-1.5});key.shadow.radius=6;S.add(key);
+const rim=new T.DirectionalLight(0x7fb4ff,2.4);rim.position.set(-3,3,1.6);S.add(rim);const warm=new T.DirectionalLight(0xffa36b,.9);warm.position.set(3,2,.6);S.add(warm);
+const floor=new T.Mesh(new T.CircleGeometry(14,64),new T.MeshStandardMaterial({color:0x18223c,roughness:.95,metalness:0,envMapIntensity:.35}));floor.receiveShadow=true;S.add(floor);
+const D=await loadDrone('/v1.json');S.add(D.root);const E=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};let ang=0;
+// k: 0..1 の時刻。0–.3 腕が開く、.3–.5 回転翼、.5–.62 浮上、.66–.95 箱を降ろす
+window.frame=(k,f)=>{const z0=-.644,up=E((k-.42)/.16),fold=E((k-.04)/.24),low=E((k-.66)/.27),sp=E((k-.28)/.16);
+ D.pose(low>0?'lower':'fold',low>0?low:fold);ang+=sp*.9;D.spin(ang,sp);
+ D.root.position.set(0,0,z0+.005+up*.644+Math.sin(f*.07)*.006*up);
+ const a=-.95+k*1.15,r=2.35-.3*E(k/.3)+.35*up+.35*low,h=.75+.35*up;const cz=.28+up*.42;C.position.set(r*Math.sin(a),-r*Math.cos(a),h+.25*(1-up));C.lookAt(0,0,cz);R.render(S,C)};
+frame(+(new URLSearchParams(location.search).get('k')??.5),0);window.ready=1;</script></body>

@@ -1,0 +1,4451 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "sheet": {
+    "size": "A4",
+    "orientation": "landscape",
+    "title": "みさき町   |   AED 搬送機     主電源・推進・飛行制御・引き渡し     ／     保護定格は仮選定"
+  },
+  "symbols": [
+    {
+      "id": "pack",
+      "name": "リチウムポリマー主電池",
+      "prefix": "BT",
+      "pins": [
+        {
+          "number": "+",
+          "name": "正極",
+          "at": [
+            24.13,
+            -2.54
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "GND",
+          "name": "負極",
+          "at": [
+            -13.97,
+            13.97
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-out"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -20.32,
+            -11.43
+          ],
+          "to": [
+            20.32,
+            11.43
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              11.43
+            ],
+            [
+              -13.97,
+              6.35
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -16.51,
+              6.35
+            ],
+            [
+              -11.43,
+              6.35
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -19.05,
+              3.81
+            ],
+            [
+              -8.89,
+              3.81
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              3.81
+            ],
+            [
+              -13.97,
+              1.27
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -16.51,
+              1.27
+            ],
+            [
+              -11.43,
+              1.27
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -19.05,
+              -1.27
+            ],
+            [
+              -8.89,
+              -1.27
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              -1.27
+            ],
+            [
+              -13.97,
+              -6.35
+            ],
+            [
+              16.51,
+              -6.35
+            ],
+            [
+              16.51,
+              -2.54
+            ],
+            [
+              20.32,
+              -2.54
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -10.795,
+            -2.413
+          ],
+          "text": "＋",
+          "sizeMm": 2.667
+        },
+        {
+          "kind": "text",
+          "at": [
+            -10.795,
+            8.89
+          ],
+          "text": "−",
+          "sizeMm": 2.794
+        },
+        {
+          "kind": "text",
+          "at": [
+            -5.08,
+            -0.254
+          ],
+          "text": "主電池 6S",
+          "sizeMm": 3.937
+        },
+        {
+          "kind": "text",
+          "at": [
+            -5.08,
+            5.08
+          ],
+          "text": "22.2 V   12 Ah",
+          "sizeMm": 3.1115
+        },
+        {
+          "kind": "text",
+          "at": [
+            -5.08,
+            9.271
+          ],
+          "text": "266.4 Wh",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "main-fuse",
+      "name": "主ヒューズ",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -15.24,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            15.24,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -12.7,
+            -1.8415
+          ],
+          "to": [
+            12.7,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              0.0
+            ],
+            [
+              12.7,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -8.001,
+            -3.81
+          ],
+          "text": "主ヒューズ",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -11.2395,
+            6.604
+          ],
+          "text": "100 A   DC 32 V",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "drive-fuse-1",
+      "name": "左前推進",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "左前推進",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.9972,
+            6.604
+          ],
+          "text": "40 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "drive-fuse-2",
+      "name": "右前推進",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "右前推進",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.9972,
+            6.604
+          ],
+          "text": "40 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "drive-fuse-3",
+      "name": "左後推進",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "左後推進",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.9972,
+            6.604
+          ],
+          "text": "40 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "drive-fuse-4",
+      "name": "右後推進",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "右後推進",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.9972,
+            6.604
+          ],
+          "text": "40 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "logic-fuse",
+      "name": "制御保護",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "制御保護",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.2479,
+            6.604
+          ],
+          "text": "3 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "hoist-fuse",
+      "name": "巻上保護",
+      "prefix": "F",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電源側",
+          "at": [
+            -10.16,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 2.54,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "負荷側",
+          "at": [
+            10.16,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 2.54,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -7.62,
+            -1.8415
+          ],
+          "to": [
+            7.62,
+            1.8415
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -7.62,
+              0.0
+            ],
+            [
+              7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.4008,
+            -3.81
+          ],
+          "text": "巻上保護",
+          "sizeMm": 3.2004
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.2479,
+            6.604
+          ],
+          "text": "5 A",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "isolator",
+      "name": "主遮断器",
+      "prefix": "SW",
+      "pins": [
+        {
+          "number": "1",
+          "name": "電池側",
+          "at": [
+            -16.51,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "配電側",
+          "at": [
+            16.51,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              0.0
+            ],
+            [
+              -7.62,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "circle",
+          "center": [
+            -6.858,
+            0.0
+          ],
+          "radiusMm": 0.762,
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -6.35,
+              -0.508
+            ],
+            [
+              6.858,
+              -5.08
+            ]
+          ]
+        },
+        {
+          "kind": "circle",
+          "center": [
+            6.858,
+            0.0
+          ],
+          "radiusMm": 0.762,
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              7.62,
+              0.0
+            ],
+            [
+              12.7,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.874,
+            -6.9215
+          ],
+          "text": "主遮断器",
+          "sizeMm": 3.937
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.9375,
+            5.588
+          ],
+          "text": "地上で開放",
+          "sizeMm": 3.175
+        }
+      ]
+    },
+    {
+      "id": "monitor",
+      "name": "電流計・電圧計",
+      "prefix": "A",
+      "pins": [
+        {
+          "number": "IN",
+          "name": "遮断器側",
+          "at": [
+            -22.86,
+            -2.54
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "passive"
+        },
+        {
+          "number": "OUT",
+          "name": "配電側",
+          "at": [
+            22.86,
+            -2.54
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "passive"
+        },
+        {
+          "number": "VI",
+          "name": "電圧・電流計測",
+          "at": [
+            -22.86,
+            6.35
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            0.0,
+            12.7
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -10.16
+          ],
+          "to": [
+            19.05,
+            10.16
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -19.05,
+              -2.54
+            ],
+            [
+              -13.97,
+              -2.54
+            ]
+          ]
+        },
+        {
+          "kind": "circle",
+          "center": [
+            -8.89,
+            -2.54
+          ],
+          "radiusMm": 5.08,
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -10.4775,
+            -0.762
+          ],
+          "text": "A",
+          "sizeMm": 4.953
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -3.81,
+              -2.54
+            ],
+            [
+              19.05,
+              -2.54
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -0.635,
+            -4.572
+          ],
+          "text": "電流計",
+          "sizeMm": 4.0005
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.51,
+            7.62
+          ],
+          "text": "計測",
+          "sizeMm": 2.6035
+        },
+        {
+          "kind": "text",
+          "at": [
+            1.905,
+            7.239
+          ],
+          "text": "150 A",
+          "sizeMm": 3.3655
+        }
+      ]
+    },
+    {
+      "id": "esc",
+      "name": "ブラシレスモーター制御器",
+      "prefix": "ESC",
+      "pins": [
+        {
+          "number": "DC",
+          "name": "主電源",
+          "at": [
+            -19.05,
+            -5.08
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "PWM",
+          "name": "回転指令",
+          "at": [
+            -19.05,
+            6.35
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -7.62,
+            11.43
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        },
+        {
+          "number": "U",
+          "name": "U相",
+          "at": [
+            19.05,
+            -5.08
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "V",
+          "name": "V相",
+          "at": [
+            19.05,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "W",
+          "name": "W相",
+          "at": [
+            19.05,
+            5.08
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -15.24,
+            -8.89
+          ],
+          "to": [
+            15.24,
+            8.89
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -12.7,
+            -3.683
+          ],
+          "text": "モーター制御",
+          "sizeMm": 3.6195
+        },
+        {
+          "kind": "text",
+          "at": [
+            -12.954,
+            0.889
+          ],
+          "text": "6S   60 A",
+          "sizeMm": 3.1115
+        },
+        {
+          "kind": "text",
+          "at": [
+            -12.7,
+            6.985
+          ],
+          "text": "指令",
+          "sizeMm": 2.667
+        },
+        {
+          "kind": "text",
+          "at": [
+            11.43,
+            -4.191
+          ],
+          "text": "U",
+          "sizeMm": 2.4765
+        },
+        {
+          "kind": "text",
+          "at": [
+            11.43,
+            0.889
+          ],
+          "text": "V",
+          "sizeMm": 2.4765
+        },
+        {
+          "kind": "text",
+          "at": [
+            11.43,
+            5.969
+          ],
+          "text": "W",
+          "sizeMm": 2.4765
+        }
+      ]
+    },
+    {
+      "id": "prop-motor",
+      "name": "三相推進モーター",
+      "prefix": "M",
+      "pins": [
+        {
+          "number": "U",
+          "name": "U相",
+          "at": [
+            -12.7,
+            -5.08
+          ],
+          "side": "right",
+          "lengthMm": 5.08,
+          "type": "power-in"
+        },
+        {
+          "number": "V",
+          "name": "V相",
+          "at": [
+            -12.7,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.5306,
+          "type": "power-in"
+        },
+        {
+          "number": "W",
+          "name": "W相",
+          "at": [
+            -12.7,
+            5.08
+          ],
+          "side": "right",
+          "lengthMm": 5.08,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "circle",
+          "center": [
+            0.0,
+            0.0
+          ],
+          "radiusMm": 9.1694,
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.8575,
+            0.254
+          ],
+          "text": "M",
+          "sizeMm": 6.477
+        },
+        {
+          "kind": "text",
+          "at": [
+            -3.2385,
+            5.715
+          ],
+          "text": "三相",
+          "sizeMm": 3.2385
+        }
+      ]
+    },
+    {
+      "id": "logic-buck",
+      "name": "制御降圧",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "IN",
+          "name": "主電源",
+          "at": [
+            -20.32,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "OUT",
+          "name": "安定化出力",
+          "at": [
+            20.32,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -10.16,
+            11.43
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -16.51,
+            -8.89
+          ],
+          "to": [
+            16.51,
+            8.89
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -16.51,
+              8.89
+            ],
+            [
+              -7.62,
+              -8.89
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              -5.08
+            ],
+            [
+              -10.795,
+              -5.08
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              -3.81
+            ],
+            [
+              -11.303,
+              -3.81
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              5.08
+            ],
+            [
+              -9.525,
+              5.08
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              6.35
+            ],
+            [
+              -9.525,
+              6.35
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.112,
+            -1.524
+          ],
+          "text": "制御降圧",
+          "sizeMm": 3.6322
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.112,
+            5.334
+          ],
+          "text": "5 V   6 A",
+          "sizeMm": 3.2385
+        }
+      ]
+    },
+    {
+      "id": "winch-buck",
+      "name": "独立降圧",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "IN",
+          "name": "主電源",
+          "at": [
+            -20.32,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "OUT",
+          "name": "安定化出力",
+          "at": [
+            20.32,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -10.16,
+            11.43
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -16.51,
+            -8.89
+          ],
+          "to": [
+            16.51,
+            8.89
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -16.51,
+              8.89
+            ],
+            [
+              -7.62,
+              -8.89
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              -5.08
+            ],
+            [
+              -10.795,
+              -5.08
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -13.97,
+              -3.81
+            ],
+            [
+              -11.303,
+              -3.81
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              5.08
+            ],
+            [
+              -9.525,
+              5.08
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              6.35
+            ],
+            [
+              -9.525,
+              6.35
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.112,
+            -1.524
+          ],
+          "text": "独立降圧",
+          "sizeMm": 3.6322
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.112,
+            5.334
+          ],
+          "text": "12 V   5 A",
+          "sizeMm": 3.2385
+        }
+      ]
+    },
+    {
+      "id": "fc",
+      "name": "飛行制御器",
+      "prefix": "FC",
+      "pins": [
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            21.59,
+            -43.18
+          ],
+          "side": "down",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -17.78,
+            41.91
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        },
+        {
+          "number": "PWM1",
+          "name": "左前の回転指令",
+          "at": [
+            -29.21,
+            -33.02
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "PWM2",
+          "name": "右前の回転指令",
+          "at": [
+            -29.21,
+            -24.13
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "PWM3",
+          "name": "左後の回転指令",
+          "at": [
+            -29.21,
+            -15.24
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "PWM4",
+          "name": "右後の回転指令",
+          "at": [
+            -29.21,
+            -6.35
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "VI",
+          "name": "電源監視",
+          "at": [
+            -29.21,
+            7.62
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "GPS",
+          "name": "測位",
+          "at": [
+            29.21,
+            -33.02
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "RADIO",
+          "name": "通信",
+          "at": [
+            29.21,
+            -16.51
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "bidirectional"
+        },
+        {
+          "number": "CAMERA",
+          "name": "映像",
+          "at": [
+            29.21,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "RANGE",
+          "name": "測距",
+          "at": [
+            29.21,
+            16.51
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "LIGHTS",
+          "name": "表示",
+          "at": [
+            29.21,
+            33.02
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "CMD",
+          "name": "巻き上げ指令",
+          "at": [
+            -8.89,
+            43.18
+          ],
+          "side": "up",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "STOP",
+          "name": "緊急停止指令",
+          "at": [
+            2.54,
+            43.18
+          ],
+          "side": "up",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "STATE",
+          "name": "停止・接地・収納状態",
+          "at": [
+            11.43,
+            43.18
+          ],
+          "side": "up",
+          "lengthMm": 3.81,
+          "type": "input"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -25.4,
+            -39.37
+          ],
+          "to": [
+            25.4,
+            39.37
+          ],
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -25.4,
+              -3.175
+            ],
+            [
+              25.4,
+              -3.175
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -25.4,
+              22.86
+            ],
+            [
+              25.4,
+              22.86
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.096,
+            -29.21
+          ],
+          "text": "飛行",
+          "sizeMm": 6.096
+        },
+        {
+          "kind": "text",
+          "at": [
+            -6.096,
+            -20.955
+          ],
+          "text": "制御",
+          "sizeMm": 6.096
+        },
+        {
+          "kind": "text",
+          "at": [
+            -3.556,
+            -10.922
+          ],
+          "text": "5 V",
+          "sizeMm": 4.191
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            -31.877
+          ],
+          "text": "1  左前",
+          "sizeMm": 2.9845
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            -22.987
+          ],
+          "text": "2  右前",
+          "sizeMm": 2.9845
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            -14.097
+          ],
+          "text": "3  左後",
+          "sizeMm": 2.9845
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            -5.207
+          ],
+          "text": "4  右後",
+          "sizeMm": 2.9845
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            -31.9405
+          ],
+          "text": "測位",
+          "sizeMm": 3.175
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            -15.4305
+          ],
+          "text": "通信",
+          "sizeMm": 3.175
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            1.0795
+          ],
+          "text": "映像",
+          "sizeMm": 3.175
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            17.5895
+          ],
+          "text": "測距",
+          "sizeMm": 3.175
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            34.0995
+          ],
+          "text": "表示",
+          "sizeMm": 3.175
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            8.6995
+          ],
+          "text": "電圧・電流",
+          "sizeMm": 3.1115
+        },
+        {
+          "kind": "text",
+          "at": [
+            -22.86,
+            16.383
+          ],
+          "text": "総電流を制限  70 A",
+          "sizeMm": 2.921
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.891,
+            28.448
+          ],
+          "text": "巻上指令",
+          "sizeMm": 2.54
+        },
+        {
+          "kind": "text",
+          "at": [
+            -3.556,
+            28.448
+          ],
+          "text": "緊急停止",
+          "sizeMm": 2.54
+        },
+        {
+          "kind": "text",
+          "at": [
+            9.271,
+            28.448
+          ],
+          "text": "状態",
+          "sizeMm": 2.54
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -8.89,
+              31.75
+            ],
+            [
+              -8.89,
+              36.83
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              2.54,
+              31.75
+            ],
+            [
+              2.54,
+              36.83
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              11.43,
+              31.75
+            ],
+            [
+              11.43,
+              36.83
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -10.541,
+              35.179
+            ],
+            [
+              -8.89,
+              36.83
+            ],
+            [
+              -7.239,
+              35.179
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              0.889,
+              35.179
+            ],
+            [
+              2.54,
+              36.83
+            ],
+            [
+              4.191,
+              35.179
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              9.779,
+              33.401
+            ],
+            [
+              11.43,
+              31.75
+            ],
+            [
+              13.081,
+              33.401
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gps",
+      "name": "測位受信機",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "DATA",
+          "name": "測位",
+          "at": [
+            -22.86,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -11.43,
+            5.08
+          ],
+          "side": "up",
+          "lengthMm": 0.9525,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -4.1275
+          ],
+          "to": [
+            19.05,
+            4.1275
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.256,
+            1.27
+          ],
+          "text": "測位受信機",
+          "sizeMm": 3.5941
+        },
+        {
+          "kind": "text",
+          "at": [
+            12.446,
+            1.016
+          ],
+          "text": "5 V",
+          "sizeMm": 2.54
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "無線通信機",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "DATA",
+          "name": "通信",
+          "at": [
+            -22.86,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "bidirectional"
+        },
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -11.43,
+            5.08
+          ],
+          "side": "up",
+          "lengthMm": 0.9525,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -4.1275
+          ],
+          "to": [
+            19.05,
+            4.1275
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.256,
+            1.27
+          ],
+          "text": "無線通信機",
+          "sizeMm": 3.5941
+        },
+        {
+          "kind": "text",
+          "at": [
+            12.446,
+            1.016
+          ],
+          "text": "5 V",
+          "sizeMm": 2.54
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "name": "前方カメラ",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "DATA",
+          "name": "映像",
+          "at": [
+            -22.86,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -11.43,
+            5.08
+          ],
+          "side": "up",
+          "lengthMm": 0.9525,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -4.1275
+          ],
+          "to": [
+            19.05,
+            4.1275
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.256,
+            1.27
+          ],
+          "text": "前方カメラ",
+          "sizeMm": 3.5941
+        },
+        {
+          "kind": "text",
+          "at": [
+            12.446,
+            1.016
+          ],
+          "text": "5 V",
+          "sizeMm": 2.54
+        }
+      ]
+    },
+    {
+      "id": "range",
+      "name": "下方測距器",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "DATA",
+          "name": "測距",
+          "at": [
+            -22.86,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -11.43,
+            5.08
+          ],
+          "side": "up",
+          "lengthMm": 0.9525,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -4.1275
+          ],
+          "to": [
+            19.05,
+            4.1275
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.256,
+            1.27
+          ],
+          "text": "下方測距器",
+          "sizeMm": 3.5941
+        },
+        {
+          "kind": "text",
+          "at": [
+            12.446,
+            1.016
+          ],
+          "text": "5 V",
+          "sizeMm": 2.54
+        }
+      ]
+    },
+    {
+      "id": "lights",
+      "name": "灯火・残量表示",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "DATA",
+          "name": "表示",
+          "at": [
+            -22.86,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "V",
+          "name": "制御電源",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -11.43,
+            5.08
+          ],
+          "side": "up",
+          "lengthMm": 0.9525,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -4.1275
+          ],
+          "to": [
+            19.05,
+            4.1275
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -16.256,
+            1.27
+          ],
+          "text": "灯火・残量表示",
+          "sizeMm": 3.5941
+        },
+        {
+          "kind": "text",
+          "at": [
+            12.446,
+            1.016
+          ],
+          "text": "5 V",
+          "sizeMm": 2.54
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "name": "緊急停止スイッチ・常閉",
+      "prefix": "SW",
+      "pins": [
+        {
+          "number": "1",
+          "name": "接地",
+          "at": [
+            -16.51,
+            0.0
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "passive"
+        },
+        {
+          "number": "2",
+          "name": "運転許可ループ",
+          "at": [
+            16.51,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "passive"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "line",
+          "points": [
+            [
+              -12.7,
+              0.0
+            ],
+            [
+              -6.985,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "circle",
+          "center": [
+            -6.35,
+            0.0
+          ],
+          "radiusMm": 0.635,
+          "filled": false
+        },
+        {
+          "kind": "circle",
+          "center": [
+            6.35,
+            0.0
+          ],
+          "radiusMm": 0.635,
+          "filled": false
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -5.715,
+              0.0
+            ],
+            [
+              5.715,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              6.985,
+              0.0
+            ],
+            [
+              12.7,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              0.0,
+              -5.08
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -3.81,
+              -5.08
+            ],
+            [
+              3.81,
+              -5.08
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -7.62,
+            -8.255
+          ],
+          "text": "緊急停止",
+          "sizeMm": 3.81
+        },
+        {
+          "kind": "text",
+          "at": [
+            -10.033,
+            5.588
+          ],
+          "text": "常閉・開で制動",
+          "sizeMm": 2.8575
+        }
+      ]
+    },
+    {
+      "id": "hoist-drive",
+      "name": "巻き上げ制御器・駆動段",
+      "prefix": "U",
+      "pins": [
+        {
+          "number": "V",
+          "name": "巻き上げ電源",
+          "at": [
+            -29.21,
+            -6.35
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -10.16,
+            17.78
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        },
+        {
+          "number": "EN",
+          "name": "開放で駆動禁止",
+          "at": [
+            -29.21,
+            10.16
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "CMD",
+          "name": "正転・逆転",
+          "at": [
+            -8.89,
+            -19.05
+          ],
+          "side": "down",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "STOP",
+          "name": "緊急停止指令",
+          "at": [
+            2.54,
+            -19.05
+          ],
+          "side": "down",
+          "lengthMm": 3.81,
+          "type": "input"
+        },
+        {
+          "number": "STATE",
+          "name": "状態出力",
+          "at": [
+            11.43,
+            -19.05
+          ],
+          "side": "down",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "A",
+          "name": "モーター端子Ａ",
+          "at": [
+            29.21,
+            -12.7
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "B",
+          "name": "モーター端子Ｂ",
+          "at": [
+            29.21,
+            -7.62
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "BRK",
+          "name": "通電で制動解除",
+          "at": [
+            29.21,
+            -1.27
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "SENS",
+          "name": "検出器電源",
+          "at": [
+            29.21,
+            7.62
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-out"
+        },
+        {
+          "number": "LOAD",
+          "name": "接地・収納検出",
+          "at": [
+            29.21,
+            12.7
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "input"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -25.4,
+            -15.24
+          ],
+          "to": [
+            25.4,
+            15.24
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -21.59,
+            -6.985
+          ],
+          "text": "巻き上げ制御",
+          "sizeMm": 4.5085
+        },
+        {
+          "kind": "text",
+          "at": [
+            -21.59,
+            -0.127
+          ],
+          "text": "12 V   正逆転",
+          "sizeMm": 3.3274
+        },
+        {
+          "kind": "text",
+          "at": [
+            -21.59,
+            5.842
+          ],
+          "text": "停止を保持",
+          "sizeMm": 2.8956
+        },
+        {
+          "kind": "text",
+          "at": [
+            -21.59,
+            11.557
+          ],
+          "text": "運転許可",
+          "sizeMm": 2.8956
+        },
+        {
+          "kind": "text",
+          "at": [
+            18.415,
+            -11.7475
+          ],
+          "text": "Ａ",
+          "sizeMm": 2.667
+        },
+        {
+          "kind": "text",
+          "at": [
+            18.415,
+            -6.6675
+          ],
+          "text": "Ｂ",
+          "sizeMm": 2.667
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            -0.254
+          ],
+          "text": "制動",
+          "sizeMm": 2.8575
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            8.509
+          ],
+          "text": "給電",
+          "sizeMm": 2.7305
+        },
+        {
+          "kind": "text",
+          "at": [
+            16.51,
+            13.3985
+          ],
+          "text": "検出",
+          "sizeMm": 2.7305
+        }
+      ]
+    },
+    {
+      "id": "winch-motor",
+      "name": "巻き上げモーター・無励磁ブレーキ",
+      "prefix": "M",
+      "pins": [
+        {
+          "number": "A",
+          "name": "モーター端子Ａ",
+          "at": [
+            -22.86,
+            -6.35
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "B",
+          "name": "モーター端子Ｂ",
+          "at": [
+            -22.86,
+            -1.27
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "BRK",
+          "name": "ブレーキ解放",
+          "at": [
+            -22.86,
+            5.08
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "GND",
+          "name": "ブレーキ負極",
+          "at": [
+            22.86,
+            0.0
+          ],
+          "side": "left",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -10.16
+          ],
+          "to": [
+            19.05,
+            8.255
+          ],
+          "filled": false
+        },
+        {
+          "kind": "circle",
+          "center": [
+            -10.16,
+            -3.81
+          ],
+          "radiusMm": 4.572,
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -12.192,
+            -2.159
+          ],
+          "text": "M",
+          "sizeMm": 4.6355
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -19.05,
+              -6.35
+            ],
+            [
+              -13.97,
+              -6.35
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              -19.05,
+              -1.27
+            ],
+            [
+              -13.97,
+              -1.27
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "at": [
+            -2.54,
+            -2.54
+          ],
+          "text": "巻上機",
+          "sizeMm": 3.8735
+        },
+        {
+          "kind": "text",
+          "at": [
+            -15.24,
+            6.477
+          ],
+          "text": "無励磁で制動",
+          "sizeMm": 3.048
+        }
+      ]
+    },
+    {
+      "id": "latch",
+      "name": "着地解除カプラー・収納検出器",
+      "prefix": "S",
+      "pins": [
+        {
+          "number": "V",
+          "name": "検出電源",
+          "at": [
+            -22.86,
+            -2.54
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "power-in"
+        },
+        {
+          "number": "LOAD",
+          "name": "荷重・収納状態",
+          "at": [
+            -22.86,
+            2.54
+          ],
+          "side": "right",
+          "lengthMm": 3.81,
+          "type": "output"
+        },
+        {
+          "number": "GND",
+          "name": "共通負極",
+          "at": [
+            -10.16,
+            8.89
+          ],
+          "side": "up",
+          "lengthMm": 2.54,
+          "type": "power-in"
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "rect",
+          "from": [
+            -19.05,
+            -5.715
+          ],
+          "to": [
+            19.05,
+            6.35
+          ],
+          "filled": false
+        },
+        {
+          "kind": "text",
+          "at": [
+            -15.24,
+            -0.635
+          ],
+          "text": "着地解除器",
+          "sizeMm": 3.6195
+        },
+        {
+          "kind": "text",
+          "at": [
+            -15.24,
+            3.937
+          ],
+          "text": "荷重・収納検出",
+          "sizeMm": 2.8575
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "BT1",
+      "ref": "BT1",
+      "value": "主電池 6S 22.2 V 12 Ah 266.4 Wh",
+      "symbol": "pack",
+      "at": [
+        29.21,
+        16.51
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F1",
+      "ref": "F1",
+      "value": "主ヒューズ 100 A DC 32 V（仮）",
+      "symbol": "main-fuse",
+      "at": [
+        99.06,
+        13.97
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "SW1",
+      "ref": "SW1",
+      "value": "主遮断 100 A DC 32 V（仮）",
+      "symbol": "isolator",
+      "at": [
+        153.67,
+        13.97
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "A1",
+      "ref": "A1",
+      "value": "電流・電圧計 150 A",
+      "symbol": "monitor",
+      "at": [
+        227.33,
+        16.51
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F2",
+      "ref": "F2",
+      "value": "左前 40 A",
+      "symbol": "drive-fuse-1",
+      "at": [
+        30.48,
+        57.15
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "ESC1",
+      "ref": "ESC1",
+      "value": "左前 制御器 6S 60 A",
+      "symbol": "esc",
+      "at": [
+        69.85,
+        62.23
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "M1",
+      "ref": "M1",
+      "value": "左前推進モーター KV360",
+      "symbol": "prop-motor",
+      "at": [
+        110.49,
+        62.23
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F3",
+      "ref": "F3",
+      "value": "右前 40 A",
+      "symbol": "drive-fuse-2",
+      "at": [
+        30.48,
+        82.55
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "ESC2",
+      "ref": "ESC2",
+      "value": "右前 制御器 6S 60 A",
+      "symbol": "esc",
+      "at": [
+        69.85,
+        87.63
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "M2",
+      "ref": "M2",
+      "value": "右前推進モーター KV360",
+      "symbol": "prop-motor",
+      "at": [
+        110.49,
+        87.63
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F4",
+      "ref": "F4",
+      "value": "左後 40 A",
+      "symbol": "drive-fuse-3",
+      "at": [
+        30.48,
+        107.95
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "ESC3",
+      "ref": "ESC3",
+      "value": "左後 制御器 6S 60 A",
+      "symbol": "esc",
+      "at": [
+        69.85,
+        113.03
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "M3",
+      "ref": "M3",
+      "value": "左後推進モーター KV360",
+      "symbol": "prop-motor",
+      "at": [
+        110.49,
+        113.03
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F5",
+      "ref": "F5",
+      "value": "右後 40 A",
+      "symbol": "drive-fuse-4",
+      "at": [
+        30.48,
+        133.35
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "ESC4",
+      "ref": "ESC4",
+      "value": "右後 制御器 6S 60 A",
+      "symbol": "esc",
+      "at": [
+        69.85,
+        138.43
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "M4",
+      "ref": "M4",
+      "value": "右後推進モーター KV360",
+      "symbol": "prop-motor",
+      "at": [
+        110.49,
+        138.43
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F6",
+      "ref": "F6",
+      "value": "制御 3 A",
+      "symbol": "logic-fuse",
+      "at": [
+        152.4,
+        52.07
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U1",
+      "ref": "U1",
+      "value": "制御用降圧 5 V 6 A",
+      "symbol": "logic-buck",
+      "at": [
+        191.77,
+        52.07
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "FC1",
+      "ref": "FC1",
+      "value": "飛行制御器 5 V",
+      "symbol": "fc",
+      "at": [
+        181.61,
+        111.76
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U4",
+      "ref": "U4",
+      "value": "測位受信機",
+      "symbol": "gps",
+      "at": [
+        250.19,
+        78.74
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U5",
+      "ref": "U5",
+      "value": "無線通信機",
+      "symbol": "radio",
+      "at": [
+        250.19,
+        95.25
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U6",
+      "ref": "U6",
+      "value": "前方カメラ",
+      "symbol": "camera",
+      "at": [
+        250.19,
+        111.76
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U7",
+      "ref": "U7",
+      "value": "下方測距器",
+      "symbol": "range",
+      "at": [
+        250.19,
+        128.27
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U8",
+      "ref": "U8",
+      "value": "灯火・残量表示",
+      "symbol": "lights",
+      "at": [
+        250.19,
+        144.78
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "F7",
+      "ref": "F7",
+      "value": "巻上 5 A",
+      "symbol": "hoist-fuse",
+      "at": [
+        30.48,
+        172.72
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U2",
+      "ref": "U2",
+      "value": "巻き上げ用降圧 12 V 5 A",
+      "symbol": "winch-buck",
+      "at": [
+        77.47,
+        172.72
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "SW2",
+      "ref": "SW2",
+      "value": "巻上停止 常閉",
+      "symbol": "stop",
+      "at": [
+        125.73,
+        189.23
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "U3",
+      "ref": "U3",
+      "value": "巻き上げ制御 12 V",
+      "symbol": "hoist-drive",
+      "at": [
+        181.61,
+        179.07
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "M5",
+      "ref": "M5",
+      "value": "巻き上げモーター 12 V",
+      "symbol": "winch-motor",
+      "at": [
+        250.19,
+        172.72
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    },
+    {
+      "id": "S1",
+      "ref": "S1",
+      "value": "接地・収納検出 12 V",
+      "symbol": "latch",
+      "at": [
+        250.19,
+        189.23
+      ],
+      "rotationDeg": 0,
+      "mirror": false
+    }
+  ],
+  "wires": [
+    {
+      "id": "w-pack",
+      "points": [
+        [
+          53.34,
+          13.97
+        ],
+        [
+          83.82,
+          13.97
+        ]
+      ]
+    },
+    {
+      "id": "w-isolator",
+      "points": [
+        [
+          114.3,
+          13.97
+        ],
+        [
+          137.16,
+          13.97
+        ]
+      ]
+    },
+    {
+      "id": "w-monitor",
+      "points": [
+        [
+          170.18,
+          13.97
+        ],
+        [
+          204.47,
+          13.97
+        ]
+      ]
+    },
+    {
+      "id": "w-A1.VI",
+      "points": [
+        [
+          199.39,
+          22.86
+        ],
+        [
+          204.47,
+          22.86
+        ]
+      ]
+    },
+    {
+      "id": "w-main",
+      "points": [
+        [
+          250.19,
+          13.97
+        ],
+        [
+          267.97,
+          13.97
+        ],
+        [
+          284.48,
+          13.97
+        ],
+        [
+          284.48,
+          40.64
+        ],
+        [
+          10.16,
+          40.64
+        ],
+        [
+          10.16,
+          172.72
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-F2",
+      "points": [
+        [
+          10.16,
+          57.15
+        ],
+        [
+          20.32,
+          57.15
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-ESC1",
+      "points": [
+        [
+          40.64,
+          57.15
+        ],
+        [
+          50.8,
+          57.15
+        ]
+      ]
+    },
+    {
+      "id": "w-ESC1.PWM",
+      "points": [
+        [
+          48.26,
+          68.58
+        ],
+        [
+          50.8,
+          68.58
+        ]
+      ]
+    },
+    {
+      "id": "w-M1-U",
+      "points": [
+        [
+          88.9,
+          57.15
+        ],
+        [
+          97.79,
+          57.15
+        ]
+      ]
+    },
+    {
+      "id": "w-M1-V",
+      "points": [
+        [
+          88.9,
+          62.23
+        ],
+        [
+          97.79,
+          62.23
+        ]
+      ]
+    },
+    {
+      "id": "w-M1-W",
+      "points": [
+        [
+          88.9,
+          67.31
+        ],
+        [
+          97.79,
+          67.31
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-F3",
+      "points": [
+        [
+          10.16,
+          82.55
+        ],
+        [
+          20.32,
+          82.55
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-ESC2",
+      "points": [
+        [
+          40.64,
+          82.55
+        ],
+        [
+          50.8,
+          82.55
+        ]
+      ]
+    },
+    {
+      "id": "w-ESC2.PWM",
+      "points": [
+        [
+          48.26,
+          93.98
+        ],
+        [
+          50.8,
+          93.98
+        ]
+      ]
+    },
+    {
+      "id": "w-M2-U",
+      "points": [
+        [
+          88.9,
+          82.55
+        ],
+        [
+          97.79,
+          82.55
+        ]
+      ]
+    },
+    {
+      "id": "w-M2-V",
+      "points": [
+        [
+          88.9,
+          87.63
+        ],
+        [
+          97.79,
+          87.63
+        ]
+      ]
+    },
+    {
+      "id": "w-M2-W",
+      "points": [
+        [
+          88.9,
+          92.71
+        ],
+        [
+          97.79,
+          92.71
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-F4",
+      "points": [
+        [
+          10.16,
+          107.95
+        ],
+        [
+          20.32,
+          107.95
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-ESC3",
+      "points": [
+        [
+          40.64,
+          107.95
+        ],
+        [
+          50.8,
+          107.95
+        ]
+      ]
+    },
+    {
+      "id": "w-ESC3.PWM",
+      "points": [
+        [
+          48.26,
+          119.38
+        ],
+        [
+          50.8,
+          119.38
+        ]
+      ]
+    },
+    {
+      "id": "w-M3-U",
+      "points": [
+        [
+          88.9,
+          107.95
+        ],
+        [
+          97.79,
+          107.95
+        ]
+      ]
+    },
+    {
+      "id": "w-M3-V",
+      "points": [
+        [
+          88.9,
+          113.03
+        ],
+        [
+          97.79,
+          113.03
+        ]
+      ]
+    },
+    {
+      "id": "w-M3-W",
+      "points": [
+        [
+          88.9,
+          118.11
+        ],
+        [
+          97.79,
+          118.11
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-F5",
+      "points": [
+        [
+          10.16,
+          133.35
+        ],
+        [
+          20.32,
+          133.35
+        ]
+      ]
+    },
+    {
+      "id": "w-feed-ESC4",
+      "points": [
+        [
+          40.64,
+          133.35
+        ],
+        [
+          50.8,
+          133.35
+        ]
+      ]
+    },
+    {
+      "id": "w-ESC4.PWM",
+      "points": [
+        [
+          48.26,
+          144.78
+        ],
+        [
+          50.8,
+          144.78
+        ]
+      ]
+    },
+    {
+      "id": "w-M4-U",
+      "points": [
+        [
+          88.9,
+          133.35
+        ],
+        [
+          97.79,
+          133.35
+        ]
+      ]
+    },
+    {
+      "id": "w-M4-V",
+      "points": [
+        [
+          88.9,
+          138.43
+        ],
+        [
+          97.79,
+          138.43
+        ]
+      ]
+    },
+    {
+      "id": "w-M4-W",
+      "points": [
+        [
+          88.9,
+          143.51
+        ],
+        [
+          97.79,
+          143.51
+        ]
+      ]
+    },
+    {
+      "id": "w-logic",
+      "points": [
+        [
+          134.62,
+          40.64
+        ],
+        [
+          134.62,
+          52.07
+        ],
+        [
+          142.24,
+          52.07
+        ]
+      ]
+    },
+    {
+      "id": "w-logic-in",
+      "points": [
+        [
+          162.56,
+          52.07
+        ],
+        [
+          171.45,
+          52.07
+        ]
+      ]
+    },
+    {
+      "id": "w-logic-out",
+      "points": [
+        [
+          212.09,
+          52.07
+        ],
+        [
+          233.68,
+          52.07
+        ],
+        [
+          287.02,
+          52.07
+        ],
+        [
+          287.02,
+          144.78
+        ]
+      ]
+    },
+    {
+      "id": "w-fc-power",
+      "points": [
+        [
+          233.68,
+          52.07
+        ],
+        [
+          233.68,
+          63.5
+        ],
+        [
+          203.2,
+          63.5
+        ],
+        [
+          203.2,
+          68.58
+        ]
+      ]
+    },
+    {
+      "id": "w-FC1.PWM1",
+      "points": [
+        [
+          148.59,
+          78.74
+        ],
+        [
+          152.4,
+          78.74
+        ]
+      ]
+    },
+    {
+      "id": "w-FC1.PWM2",
+      "points": [
+        [
+          148.59,
+          87.63
+        ],
+        [
+          152.4,
+          87.63
+        ]
+      ]
+    },
+    {
+      "id": "w-FC1.PWM3",
+      "points": [
+        [
+          148.59,
+          96.52
+        ],
+        [
+          152.4,
+          96.52
+        ]
+      ]
+    },
+    {
+      "id": "w-FC1.PWM4",
+      "points": [
+        [
+          148.59,
+          105.41
+        ],
+        [
+          152.4,
+          105.41
+        ]
+      ]
+    },
+    {
+      "id": "w-FC1.VI",
+      "points": [
+        [
+          148.59,
+          119.38
+        ],
+        [
+          152.4,
+          119.38
+        ]
+      ]
+    },
+    {
+      "id": "w-gps-data",
+      "points": [
+        [
+          210.82,
+          78.74
+        ],
+        [
+          227.33,
+          78.74
+        ]
+      ]
+    },
+    {
+      "id": "w-gps-power",
+      "points": [
+        [
+          287.02,
+          78.74
+        ],
+        [
+          273.05,
+          78.74
+        ]
+      ]
+    },
+    {
+      "id": "w-radio-data",
+      "points": [
+        [
+          210.82,
+          95.25
+        ],
+        [
+          227.33,
+          95.25
+        ]
+      ]
+    },
+    {
+      "id": "w-radio-power",
+      "points": [
+        [
+          287.02,
+          95.25
+        ],
+        [
+          273.05,
+          95.25
+        ]
+      ]
+    },
+    {
+      "id": "w-camera-data",
+      "points": [
+        [
+          210.82,
+          111.76
+        ],
+        [
+          227.33,
+          111.76
+        ]
+      ]
+    },
+    {
+      "id": "w-camera-power",
+      "points": [
+        [
+          287.02,
+          111.76
+        ],
+        [
+          273.05,
+          111.76
+        ]
+      ]
+    },
+    {
+      "id": "w-range-data",
+      "points": [
+        [
+          210.82,
+          128.27
+        ],
+        [
+          227.33,
+          128.27
+        ]
+      ]
+    },
+    {
+      "id": "w-range-power",
+      "points": [
+        [
+          287.02,
+          128.27
+        ],
+        [
+          273.05,
+          128.27
+        ]
+      ]
+    },
+    {
+      "id": "w-lights-data",
+      "points": [
+        [
+          210.82,
+          144.78
+        ],
+        [
+          227.33,
+          144.78
+        ]
+      ]
+    },
+    {
+      "id": "w-lights-power",
+      "points": [
+        [
+          287.02,
+          144.78
+        ],
+        [
+          273.05,
+          144.78
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist",
+      "points": [
+        [
+          10.16,
+          172.72
+        ],
+        [
+          20.32,
+          172.72
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist-in",
+      "points": [
+        [
+          40.64,
+          172.72
+        ],
+        [
+          57.15,
+          172.72
+        ]
+      ]
+    },
+    {
+      "id": "w-interlock",
+      "points": [
+        [
+          102.87,
+          189.23
+        ],
+        [
+          109.22,
+          189.23
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist-12v",
+      "points": [
+        [
+          97.79,
+          172.72
+        ],
+        [
+          152.4,
+          172.72
+        ]
+      ]
+    },
+    {
+      "id": "w-estop-nc",
+      "points": [
+        [
+          142.24,
+          189.23
+        ],
+        [
+          152.4,
+          189.23
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist-CMD",
+      "points": [
+        [
+          172.72,
+          154.94
+        ],
+        [
+          172.72,
+          160.02
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist-STOP",
+      "points": [
+        [
+          184.15,
+          154.94
+        ],
+        [
+          184.15,
+          160.02
+        ]
+      ]
+    },
+    {
+      "id": "w-hoist-STATE",
+      "points": [
+        [
+          193.04,
+          154.94
+        ],
+        [
+          193.04,
+          160.02
+        ]
+      ]
+    },
+    {
+      "id": "w-winch-A",
+      "points": [
+        [
+          210.82,
+          166.37
+        ],
+        [
+          227.33,
+          166.37
+        ]
+      ]
+    },
+    {
+      "id": "w-winch-B",
+      "points": [
+        [
+          210.82,
+          171.45
+        ],
+        [
+          227.33,
+          171.45
+        ]
+      ]
+    },
+    {
+      "id": "w-winch-BRK",
+      "points": [
+        [
+          210.82,
+          177.8
+        ],
+        [
+          227.33,
+          177.8
+        ]
+      ]
+    },
+    {
+      "id": "w-latch-v",
+      "points": [
+        [
+          210.82,
+          186.69
+        ],
+        [
+          227.33,
+          186.69
+        ]
+      ]
+    },
+    {
+      "id": "w-latch-signal",
+      "points": [
+        [
+          210.82,
+          191.77
+        ],
+        [
+          227.33,
+          191.77
+        ]
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "id": "j-211-11",
+      "at": [
+        267.97,
+        13.97
+      ]
+    },
+    {
+      "id": "j-8-45",
+      "at": [
+        10.16,
+        57.15
+      ]
+    },
+    {
+      "id": "j-8-65",
+      "at": [
+        10.16,
+        82.55
+      ]
+    },
+    {
+      "id": "j-8-85",
+      "at": [
+        10.16,
+        107.95
+      ]
+    },
+    {
+      "id": "j-8-105",
+      "at": [
+        10.16,
+        133.35
+      ]
+    },
+    {
+      "id": "j-106-32",
+      "at": [
+        134.62,
+        40.64
+      ]
+    },
+    {
+      "id": "j-184-41",
+      "at": [
+        233.68,
+        52.07
+      ]
+    },
+    {
+      "id": "j-226-62",
+      "at": [
+        287.02,
+        78.74
+      ]
+    },
+    {
+      "id": "j-226-75",
+      "at": [
+        287.02,
+        95.25
+      ]
+    },
+    {
+      "id": "j-226-88",
+      "at": [
+        287.02,
+        111.76
+      ]
+    },
+    {
+      "id": "j-226-101",
+      "at": [
+        287.02,
+        128.27
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "label-A1.VI",
+      "at": [
+        199.39,
+        22.86
+      ],
+      "name": "VI",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-ESC1.PWM",
+      "at": [
+        48.26,
+        68.58
+      ],
+      "name": "PWM1",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-ESC2.PWM",
+      "at": [
+        48.26,
+        93.98
+      ],
+      "name": "PWM2",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-ESC3.PWM",
+      "at": [
+        48.26,
+        119.38
+      ],
+      "name": "PWM3",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-ESC4.PWM",
+      "at": [
+        48.26,
+        144.78
+      ],
+      "name": "PWM4",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-FC1.PWM1",
+      "at": [
+        148.59,
+        78.74
+      ],
+      "name": "PWM1",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-FC1.PWM2",
+      "at": [
+        148.59,
+        87.63
+      ],
+      "name": "PWM2",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-FC1.PWM3",
+      "at": [
+        148.59,
+        96.52
+      ],
+      "name": "PWM3",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-FC1.PWM4",
+      "at": [
+        148.59,
+        105.41
+      ],
+      "name": "PWM4",
+      "rotationDeg": 0
+    },
+    {
+      "id": "label-FC1.VI",
+      "at": [
+        148.59,
+        119.38
+      ],
+      "name": "VI",
+      "rotationDeg": 0
+    }
+  ],
+  "powers": [
+    {
+      "id": "power-GND-1",
+      "at": [
+        15.24,
+        30.48
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-2",
+      "at": [
+        227.33,
+        29.21
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-VBAT-3",
+      "at": [
+        267.97,
+        13.97
+      ],
+      "name": "VBAT",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-4",
+      "at": [
+        62.23,
+        73.66
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-5",
+      "at": [
+        62.23,
+        99.06
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-6",
+      "at": [
+        62.23,
+        124.46
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-7",
+      "at": [
+        62.23,
+        149.86
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-8",
+      "at": [
+        181.61,
+        63.5
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-CTRL_IN-9",
+      "at": [
+        171.45,
+        52.07
+      ],
+      "name": "CTRL_IN",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-5V-10",
+      "at": [
+        233.68,
+        52.07
+      ],
+      "name": "5V",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-DRV1-11",
+      "at": [
+        50.8,
+        57.15
+      ],
+      "name": "DRV1",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-DRV2-12",
+      "at": [
+        50.8,
+        82.55
+      ],
+      "name": "DRV2",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-DRV3-13",
+      "at": [
+        50.8,
+        107.95
+      ],
+      "name": "DRV3",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-DRV4-14",
+      "at": [
+        50.8,
+        133.35
+      ],
+      "name": "DRV4",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-15",
+      "at": [
+        163.83,
+        153.67
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-16",
+      "at": [
+        238.76,
+        83.82
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-17",
+      "at": [
+        238.76,
+        100.33
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-18",
+      "at": [
+        238.76,
+        116.84
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-19",
+      "at": [
+        238.76,
+        133.35
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-20",
+      "at": [
+        238.76,
+        149.86
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-21",
+      "at": [
+        67.31,
+        184.15
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-LIFT_IN-22",
+      "at": [
+        57.15,
+        172.72
+      ],
+      "name": "LIFT_IN",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-12V-23",
+      "at": [
+        97.79,
+        172.72
+      ],
+      "name": "12V",
+      "style": "rail",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-24",
+      "at": [
+        102.87,
+        189.23
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-25",
+      "at": [
+        171.45,
+        196.85
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-26",
+      "at": [
+        273.05,
+        172.72
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    },
+    {
+      "id": "power-GND-27",
+      "at": [
+        240.03,
+        198.12
+      ],
+      "name": "GND",
+      "style": "ground",
+      "rotationDeg": 0
+    }
+  ]
+}

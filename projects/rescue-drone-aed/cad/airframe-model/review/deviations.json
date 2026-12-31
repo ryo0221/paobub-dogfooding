@@ -1,0 +1,2891 @@
+{
+  "method": "設計寸法との差（CAD値−設計値、mm）。断面の通過点、押し出しと切り取りの頂点、関節軸を使用。差は0.0001 mmまで表示。画像の輪郭全体の誤差や製造公差を表すものではない。",
+  "checks": [
+    {
+      "part": "hull",
+      "feature": "左右のヒンジ間隔",
+      "designMm": 304,
+      "modelMm": 304.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "前後のヒンジ間隔",
+      "designMm": 192,
+      "modelMm": 192.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "外皮の前後長",
+      "designMm": 418,
+      "modelMm": 418,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "外皮の幅",
+      "designMm": 236,
+      "modelMm": 236,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "外皮の高さ",
+      "designMm": 76,
+      "modelMm": 76,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "前面の濃紺の板の幅",
+      "designMm": 178,
+      "modelMm": 178,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "前面の濃紺の板の高さ",
+      "designMm": 34,
+      "modelMm": 34,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右下の角の半径の最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右上の角の半径の最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左下の角の半径の最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左上の角の半径の最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "レンズ外径",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "橙の前板の幅",
+      "designMm": 78,
+      "modelMm": 78,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "橙の前板の高さ",
+      "designMm": 62,
+      "modelMm": 62,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "上ぶたの前後長",
+      "designMm": 215,
+      "modelMm": 215.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "上ぶたの幅",
+      "designMm": 70,
+      "modelMm": 70,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "上ぶたの高さ",
+      "designMm": 6,
+      "modelMm": 6,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "上ぶたの角の半径3 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左前照灯の幅",
+      "designMm": 52,
+      "modelMm": 52,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左前照灯の高さ",
+      "designMm": 9,
+      "modelMm": 9.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左側の橙の板の幅",
+      "designMm": 316,
+      "modelMm": 316,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左側の橙の板の高さ",
+      "designMm": 40,
+      "modelMm": 40,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左分割線の前端",
+      "designMm": -167,
+      "modelMm": -167,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左分割線の後端",
+      "designMm": 147,
+      "modelMm": 147,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左分割線の中心高さ",
+      "designMm": 241,
+      "modelMm": 241.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "左分割線の太さ",
+      "designMm": 1.7,
+      "modelMm": 1.7,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "左側板の幅",
+      "designMm": 178,
+      "modelMm": 178,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "左側板の高さ",
+      "designMm": 25,
+      "modelMm": 25.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "左側の留め具の幅",
+      "designMm": 45,
+      "modelMm": 45.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "左側の留め具の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左側表示板の幅",
+      "designMm": 138,
+      "modelMm": 138,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左側表示板の高さ",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左の底足の前後長",
+      "designMm": 118,
+      "modelMm": 118,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左の底足の幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左の底足の高さ",
+      "designMm": 6,
+      "modelMm": 6,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "左の握り端の内円径",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右前照灯の幅",
+      "designMm": 52,
+      "modelMm": 52,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右前照灯の高さ",
+      "designMm": 9,
+      "modelMm": 9.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右側の橙の板の幅",
+      "designMm": 316,
+      "modelMm": 316,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右側の橙の板の高さ",
+      "designMm": 40,
+      "modelMm": 40,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右分割線の前端",
+      "designMm": -167,
+      "modelMm": -167,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右分割線の後端",
+      "designMm": 147,
+      "modelMm": 147,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右分割線の中心高さ",
+      "designMm": 241,
+      "modelMm": 241.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "hull",
+      "feature": "右分割線の太さ",
+      "designMm": 1.7,
+      "modelMm": 1.7,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "右側板の幅",
+      "designMm": 178,
+      "modelMm": 178,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "右側板の高さ",
+      "designMm": 25,
+      "modelMm": 25.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "右側の留め具の幅",
+      "designMm": 45,
+      "modelMm": 45.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "右側の留め具の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右側表示板の幅",
+      "designMm": 138,
+      "modelMm": 138,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右側表示板の高さ",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右の底足の前後長",
+      "designMm": 118,
+      "modelMm": 118,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右の底足の幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右の底足の高さ",
+      "designMm": 6,
+      "modelMm": 6,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "右の握り端の内円径",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "カバー本体の前後長",
+      "designMm": 284,
+      "modelMm": 284,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "カバー本体の幅",
+      "designMm": 140,
+      "modelMm": 140,
+      "deltaMm": 0
+    },
+    {
+      "part": "battery",
+      "feature": "カバー本体の高さ",
+      "designMm": 70,
+      "modelMm": 70,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "スキッド長",
+      "designMm": 412,
+      "modelMm": 412,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "取付面高さ",
+      "designMm": 221,
+      "modelMm": 221,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側スリーブの前後長",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側スリーブの幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側スリーブの高さ",
+      "designMm": 16,
+      "modelMm": 16,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側スリーブの角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側接地ゴムの前後長",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側接地ゴムの幅",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側接地ゴムの高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側接地ゴムの角の半径5 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前支柱の左右方向の最大径",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前支柱の前後方向の最大径",
+      "designMm": 20,
+      "modelMm": 20,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側の橙のカバーの高さ",
+      "designMm": 36,
+      "modelMm": 36,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側の橙のカバーの軸直角幅（正面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "前側の橙のカバーの軸直角幅（側面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側スリーブの前後長",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側スリーブの幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側スリーブの高さ",
+      "designMm": 16,
+      "modelMm": 16,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側スリーブの角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側接地ゴムの前後長",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側接地ゴムの幅",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側接地ゴムの高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側接地ゴムの角の半径5 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後支柱の左右方向の最大径",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後支柱の前後方向の最大径",
+      "designMm": 20,
+      "modelMm": 20,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側の橙のカバーの高さ",
+      "designMm": 36,
+      "modelMm": 36,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側の橙のカバーの軸直角幅（正面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-l",
+      "feature": "後側の橙のカバーの軸直角幅（側面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "スキッド長",
+      "designMm": 412,
+      "modelMm": 412,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "取付面高さ",
+      "designMm": 221,
+      "modelMm": 221,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側スリーブの前後長",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側スリーブの幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側スリーブの高さ",
+      "designMm": 16,
+      "modelMm": 16,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側スリーブの角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側接地ゴムの前後長",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側接地ゴムの幅",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側接地ゴムの高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側接地ゴムの角の半径5 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前支柱の左右方向の最大径",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前支柱の前後方向の最大径",
+      "designMm": 20,
+      "modelMm": 20,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側の橙のカバーの高さ",
+      "designMm": 36,
+      "modelMm": 36,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側の橙のカバーの軸直角幅（正面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "前側の橙のカバーの軸直角幅（側面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側スリーブの前後長",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側スリーブの幅",
+      "designMm": 31,
+      "modelMm": 31.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側スリーブの高さ",
+      "designMm": 16,
+      "modelMm": 16,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側スリーブの角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側接地ゴムの前後長",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側接地ゴムの幅",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側接地ゴムの高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側接地ゴムの角の半径5 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後支柱の左右方向の最大径",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後支柱の前後方向の最大径",
+      "designMm": 20,
+      "modelMm": 20,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側の橙のカバーの高さ",
+      "designMm": 36,
+      "modelMm": 36,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側の橙のカバーの軸直角幅（正面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "leg-r",
+      "feature": "後側の橙のカバーの軸直角幅（側面）",
+      "designMm": 19,
+      "modelMm": 19.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "軸間",
+      "designMm": 230,
+      "modelMm": 230.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "管幅",
+      "designMm": 24,
+      "modelMm": 24.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "管高さ",
+      "designMm": 28,
+      "modelMm": 28,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "管肉厚",
+      "designMm": 1.5,
+      "modelMm": 1.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "銀色の座金径",
+      "designMm": 50,
+      "modelMm": 50,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "座金の厚さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "ヒンジピンの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "ヒンジピンの高さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "関節円板の幅",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "関節円板の高さ",
+      "designMm": 31,
+      "modelMm": 31,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "モーター座の幅",
+      "designMm": 64,
+      "modelMm": 64.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "モーター座の高さ",
+      "designMm": 48,
+      "modelMm": 48,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "識別灯の幅",
+      "designMm": 44,
+      "modelMm": 44.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "識別灯の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fl",
+      "feature": "識別灯の角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "筒部径",
+      "designMm": 55.6,
+      "modelMm": 55.6,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "銅色の帯の高さ",
+      "designMm": 3,
+      "modelMm": 3,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "肩の幅",
+      "designMm": 49,
+      "modelMm": 49.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "肩の高さ",
+      "designMm": 9,
+      "modelMm": 9,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "肩の角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "軸の幅",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fl",
+      "feature": "軸の高さ",
+      "designMm": 7,
+      "modelMm": 7,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "ハブの幅",
+      "designMm": 34,
+      "modelMm": 34.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "ハブの高さ",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "上端キャップの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "上端キャップの高さ",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "上端キャップの角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "feature": "翼端通過点の回転径",
+      "designMm": 457.2,
+      "modelMm": 457.2,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "軸間",
+      "designMm": 230,
+      "modelMm": 230.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "管幅",
+      "designMm": 24,
+      "modelMm": 24.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "管高さ",
+      "designMm": 28,
+      "modelMm": 28,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "管肉厚",
+      "designMm": 1.5,
+      "modelMm": 1.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "銀色の座金径",
+      "designMm": 50,
+      "modelMm": 50,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "座金の厚さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "ヒンジピンの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "ヒンジピンの高さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "関節円板の幅",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "関節円板の高さ",
+      "designMm": 31,
+      "modelMm": 31,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "モーター座の幅",
+      "designMm": 64,
+      "modelMm": 64.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "モーター座の高さ",
+      "designMm": 48,
+      "modelMm": 48,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "識別灯の幅",
+      "designMm": 44,
+      "modelMm": 44.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "識別灯の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-fr",
+      "feature": "識別灯の角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "筒部径",
+      "designMm": 55.6,
+      "modelMm": 55.6,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "銅色の帯の高さ",
+      "designMm": 3,
+      "modelMm": 3,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "肩の幅",
+      "designMm": 49,
+      "modelMm": 49.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "肩の高さ",
+      "designMm": 9,
+      "modelMm": 9,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "肩の角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "軸の幅",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-fr",
+      "feature": "軸の高さ",
+      "designMm": 7,
+      "modelMm": 7,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "ハブの幅",
+      "designMm": 34,
+      "modelMm": 34.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "ハブの高さ",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "上端キャップの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "上端キャップの高さ",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "上端キャップの角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "feature": "翼端通過点の回転径",
+      "designMm": 457.2,
+      "modelMm": 457.2,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "軸間",
+      "designMm": 230,
+      "modelMm": 230.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "管幅",
+      "designMm": 24,
+      "modelMm": 24.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "管高さ",
+      "designMm": 28,
+      "modelMm": 28,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "管肉厚",
+      "designMm": 1.5,
+      "modelMm": 1.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "銀色の座金径",
+      "designMm": 50,
+      "modelMm": 50,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "座金の厚さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "ヒンジピンの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "ヒンジピンの高さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "関節円板の幅",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "関節円板の高さ",
+      "designMm": 31,
+      "modelMm": 31,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "モーター座の幅",
+      "designMm": 64,
+      "modelMm": 64.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "モーター座の高さ",
+      "designMm": 48,
+      "modelMm": 48,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "識別灯の幅",
+      "designMm": 44,
+      "modelMm": 44.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "識別灯の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-bl",
+      "feature": "識別灯の角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "筒部径",
+      "designMm": 55.6,
+      "modelMm": 55.6,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "銅色の帯の高さ",
+      "designMm": 3,
+      "modelMm": 3,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "肩の幅",
+      "designMm": 49,
+      "modelMm": 49.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "肩の高さ",
+      "designMm": 9,
+      "modelMm": 9,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "肩の角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "軸の幅",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-bl",
+      "feature": "軸の高さ",
+      "designMm": 7,
+      "modelMm": 7,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "ハブの幅",
+      "designMm": 34,
+      "modelMm": 34.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "ハブの高さ",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "上端キャップの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "上端キャップの高さ",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "上端キャップの角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "feature": "翼端通過点の回転径",
+      "designMm": 457.2,
+      "modelMm": 457.2,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "軸間",
+      "designMm": 230,
+      "modelMm": 230.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "管幅",
+      "designMm": 24,
+      "modelMm": 24.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "管高さ",
+      "designMm": 28,
+      "modelMm": 28,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "管肉厚",
+      "designMm": 1.5,
+      "modelMm": 1.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "銀色の座金径",
+      "designMm": 50,
+      "modelMm": 50,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "座金の厚さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "ヒンジピンの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "ヒンジピンの高さ",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "関節円板の幅",
+      "designMm": 46,
+      "modelMm": 46,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "関節円板の高さ",
+      "designMm": 31,
+      "modelMm": 31,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "モーター座の幅",
+      "designMm": 64,
+      "modelMm": 64.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "モーター座の高さ",
+      "designMm": 48,
+      "modelMm": 48,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "識別灯の幅",
+      "designMm": 44,
+      "modelMm": 44.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "識別灯の高さ",
+      "designMm": 12,
+      "modelMm": 12,
+      "deltaMm": 0
+    },
+    {
+      "part": "arm-br",
+      "feature": "識別灯の角の半径6 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "筒部径",
+      "designMm": 55.6,
+      "modelMm": 55.6,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "銅色の帯の高さ",
+      "designMm": 3,
+      "modelMm": 3,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "肩の幅",
+      "designMm": 49,
+      "modelMm": 49.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "肩の高さ",
+      "designMm": 9,
+      "modelMm": 9,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "肩の角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "軸の幅",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "motor-br",
+      "feature": "軸の高さ",
+      "designMm": 7,
+      "modelMm": 7,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "ハブの幅",
+      "designMm": 34,
+      "modelMm": 34.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "ハブの高さ",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "上端キャップの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "上端キャップの高さ",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "上端キャップの角の半径4 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "feature": "翼端通過点の回転径",
+      "designMm": 457.2,
+      "modelMm": 457.2,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "取付板幅",
+      "designMm": 144,
+      "modelMm": 144,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "取付板の前後長",
+      "designMm": 130,
+      "modelMm": 130,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "測距器カバーの前後長",
+      "designMm": 56,
+      "modelMm": 56,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "測距器カバーの幅",
+      "designMm": 34,
+      "modelMm": 34,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "測距器カバーの高さ",
+      "designMm": 74,
+      "modelMm": 74,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1--1 ゴム受けの前後長",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1--1 ゴム受けの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1--1 ゴム受けの高さ",
+      "designMm": 10,
+      "modelMm": 10,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1-1 ゴム受けの前後長",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1-1 ゴム受けの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest-1-1 ゴム受けの高さ",
+      "designMm": 10,
+      "modelMm": 10,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1--1 ゴム受けの前後長",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1--1 ゴム受けの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1--1 ゴム受けの高さ",
+      "designMm": 10,
+      "modelMm": 10,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1-1 ゴム受けの前後長",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1-1 ゴム受けの幅",
+      "designMm": 18,
+      "modelMm": 18,
+      "deltaMm": 0
+    },
+    {
+      "part": "winch",
+      "feature": "rest1-1 ゴム受けの高さ",
+      "designMm": 10,
+      "modelMm": 10,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "駆動部の前後長",
+      "designMm": 26,
+      "modelMm": 26,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "駆動部の幅",
+      "designMm": 42,
+      "modelMm": 42.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "駆動部の高さ",
+      "designMm": 42,
+      "modelMm": 42,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-a 支えの前後長",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-a 支えの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-a 支えの高さ",
+      "designMm": 41,
+      "modelMm": 41.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-b 支えの前後長",
+      "designMm": 8,
+      "modelMm": 8,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-b 支えの幅",
+      "designMm": 23,
+      "modelMm": 23.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "bracket-b 支えの高さ",
+      "designMm": 41,
+      "modelMm": 41.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "carriage",
+      "feature": "送り量",
+      "designMm": 18.95,
+      "modelMm": 18.95,
+      "deltaMm": 0
+    },
+    {
+      "part": "drum",
+      "feature": "脚底からの軸高さ",
+      "designMm": 191,
+      "modelMm": 191.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "drum",
+      "feature": "巻き胴の径",
+      "designMm": 47.1,
+      "modelMm": 47.1,
+      "deltaMm": 0
+    },
+    {
+      "part": "drum",
+      "feature": "つばの径",
+      "designMm": 56,
+      "modelMm": 56.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "drum",
+      "feature": "つばを含む軸方向の長さ",
+      "designMm": 31,
+      "modelMm": 31,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "受け座の径",
+      "designMm": 42,
+      "modelMm": 42,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "高さ",
+      "designMm": 29,
+      "modelMm": 29,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "解除帯の幅",
+      "designMm": 36,
+      "modelMm": 36,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "解除帯の高さ",
+      "designMm": 6,
+      "modelMm": 6,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "肩の幅",
+      "designMm": 30,
+      "modelMm": 30,
+      "deltaMm": 0
+    },
+    {
+      "part": "coupler",
+      "feature": "肩の高さ",
+      "designMm": 9,
+      "modelMm": 9,
+      "deltaMm": 0
+    },
+    {
+      "part": "swivel",
+      "feature": "横ピン径",
+      "designMm": 4,
+      "modelMm": 4,
+      "deltaMm": 0
+    },
+    {
+      "part": "swivel",
+      "feature": "横ピンの長さ",
+      "designMm": 6,
+      "modelMm": 6,
+      "deltaMm": 0
+    },
+    {
+      "part": "swivel",
+      "feature": "横ピンから索始点まで",
+      "designMm": 20,
+      "modelMm": 20.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-1",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-1",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-1",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 184,
+      "modelMm": 184.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-2",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-2",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-2",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 205,
+      "modelMm": 205.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-3",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-3",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-3",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 226,
+      "modelMm": 226.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-4",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-4",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-4",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 247,
+      "modelMm": 247.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-5",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-5",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-5",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 268,
+      "modelMm": 268.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-6",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-6",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-6",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 289,
+      "modelMm": 289.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-7",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-7",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-7",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 310,
+      "modelMm": 310.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-8",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-8",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-8",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 331,
+      "modelMm": 331.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-9",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-9",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-9",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 352,
+      "modelMm": 352.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-10",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-10",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-10",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 373,
+      "modelMm": 373.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-11",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-11",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-11",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 394,
+      "modelMm": 394.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-12",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-12",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-12",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 415,
+      "modelMm": 415.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-13",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-13",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-13",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 436,
+      "modelMm": 436.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-14",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-14",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-14",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 457,
+      "modelMm": 457.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-15",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-15",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-15",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 478,
+      "modelMm": 478.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-16",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-16",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-16",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 499,
+      "modelMm": 499.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-17",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-17",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-17",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 520,
+      "modelMm": 520.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-18",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-18",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-18",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 541,
+      "modelMm": 541.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-19",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-19",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-19",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 562,
+      "modelMm": 562.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-20",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-20",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-20",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 583,
+      "modelMm": 583.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-21",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-21",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-21",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 604,
+      "modelMm": 604.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-22",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-22",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-22",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 625,
+      "modelMm": 625.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-23",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-23",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-23",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 646,
+      "modelMm": 646.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-24",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-24",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-24",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 667,
+      "modelMm": 667.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-25",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-25",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-25",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 688,
+      "modelMm": 688.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-26",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-26",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-26",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 709,
+      "modelMm": 709.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-27",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-27",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-27",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 730,
+      "modelMm": 730.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-28",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-28",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-28",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 751,
+      "modelMm": 751.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-29",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-29",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-29",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 772,
+      "modelMm": 772.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-30",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-30",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-30",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 793,
+      "modelMm": 793.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-31",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-31",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-31",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 814,
+      "modelMm": 814.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-32",
+      "feature": "節の軸長",
+      "designMm": 21,
+      "modelMm": 21.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-32",
+      "feature": "巻取り時の前の軸端との距離",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-32",
+      "feature": "引き渡し時の上端の地上高",
+      "designMm": 835,
+      "modelMm": 835.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "drum",
+      "feature": "巻いた索の末端と送り先の前後ずれ",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-1～16",
+      "feature": "索の鉛直長",
+      "designMm": 336,
+      "modelMm": 336.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "line-17～32",
+      "feature": "索の鉛直長",
+      "designMm": 336,
+      "modelMm": 336.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "吊点と索の最大水平ずれ",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "本体とふたの前後長",
+      "designMm": 162,
+      "modelMm": 162,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "本体とふたの幅",
+      "designMm": 216,
+      "modelMm": 216,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "本体とふたの高さ",
+      "designMm": 104,
+      "modelMm": 104,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "底とふたの角の半径17 mmからの最大偏差",
+      "designMm": 0,
+      "modelMm": 0.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "表示を含む左右幅",
+      "designMm": 216,
+      "modelMm": 216,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "表示板と文字を含む前後長（握りと留め具を除く）",
+      "designMm": 162,
+      "modelMm": 162,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "face 表示板の座からの厚さ",
+      "designMm": 0.5,
+      "modelMm": 0.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "rear 表示板の座からの厚さ",
+      "designMm": 0.5,
+      "modelMm": 0.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "wall-1 表示板の座からの厚さ",
+      "designMm": 0.5,
+      "modelMm": 0.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "wall1 表示板の座からの厚さ",
+      "designMm": 0.5,
+      "modelMm": 0.5,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "正面表示板の幅",
+      "designMm": 178,
+      "modelMm": 178,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "正面表示板の高さ",
+      "designMm": 58,
+      "modelMm": 58,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "ふたの合わせ目の高さ",
+      "designMm": 5,
+      "modelMm": 5.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "底から合わせ目の中心まで",
+      "designMm": 90,
+      "modelMm": 90.0,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "握り内幅",
+      "designMm": 110,
+      "modelMm": 110,
+      "deltaMm": 0
+    },
+    {
+      "part": "box",
+      "feature": "機体接地時の箱の底の高さ",
+      "designMm": 28,
+      "modelMm": 28,
+      "deltaMm": 0
+    }
+  ],
+  "projectionMethod": "停止翼の正投影長の差（mm）。線図は回転径457.2 mmの中心線を横軸から前33°・後24°、格納時40°に置く。各姿勢で断面通過点と翼端の頂点の左右幅・前後長を測り、スプライン制御点を含めた寸法も照合する。差は丸め前に計算し、0.001 mmまで表示する。",
+  "rotorProjections": [
+    {
+      "part": "rotor-fl",
+      "form": "飛行",
+      "view": "正面",
+      "lineMm": 383.44,
+      "modelMm": 383.44,
+      "withPolesMm": 383.44,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "form": "飛行",
+      "view": "側面",
+      "lineMm": 249.009,
+      "modelMm": 249.009,
+      "withPolesMm": 249.009,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "form": "格納",
+      "view": "正面",
+      "lineMm": 350.236,
+      "modelMm": 350.236,
+      "withPolesMm": 350.236,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "form": "格納",
+      "view": "側面",
+      "lineMm": 293.882,
+      "modelMm": 293.882,
+      "withPolesMm": 293.882,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "form": "引き渡し",
+      "view": "正面",
+      "lineMm": 383.44,
+      "modelMm": 383.44,
+      "withPolesMm": 383.44,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fl",
+      "form": "引き渡し",
+      "view": "側面",
+      "lineMm": 249.009,
+      "modelMm": 249.009,
+      "withPolesMm": 249.009,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "飛行",
+      "view": "正面",
+      "lineMm": 383.44,
+      "modelMm": 383.44,
+      "withPolesMm": 383.44,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "飛行",
+      "view": "側面",
+      "lineMm": 249.009,
+      "modelMm": 249.009,
+      "withPolesMm": 249.009,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "格納",
+      "view": "正面",
+      "lineMm": 350.236,
+      "modelMm": 350.236,
+      "withPolesMm": 350.236,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "格納",
+      "view": "側面",
+      "lineMm": 293.882,
+      "modelMm": 293.882,
+      "withPolesMm": 293.882,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "引き渡し",
+      "view": "正面",
+      "lineMm": 383.44,
+      "modelMm": 383.44,
+      "withPolesMm": 383.44,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-fr",
+      "form": "引き渡し",
+      "view": "側面",
+      "lineMm": 249.009,
+      "modelMm": 249.009,
+      "withPolesMm": 249.009,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "飛行",
+      "view": "正面",
+      "lineMm": 417.673,
+      "modelMm": 417.673,
+      "withPolesMm": 417.673,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "飛行",
+      "view": "側面",
+      "lineMm": 185.96,
+      "modelMm": 185.96,
+      "withPolesMm": 185.96,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "格納",
+      "view": "正面",
+      "lineMm": 350.236,
+      "modelMm": 350.236,
+      "withPolesMm": 350.236,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "格納",
+      "view": "側面",
+      "lineMm": 293.882,
+      "modelMm": 293.882,
+      "withPolesMm": 293.882,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "引き渡し",
+      "view": "正面",
+      "lineMm": 417.673,
+      "modelMm": 417.673,
+      "withPolesMm": 417.673,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-bl",
+      "form": "引き渡し",
+      "view": "側面",
+      "lineMm": 185.96,
+      "modelMm": 185.96,
+      "withPolesMm": 185.96,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "飛行",
+      "view": "正面",
+      "lineMm": 417.673,
+      "modelMm": 417.673,
+      "withPolesMm": 417.673,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "飛行",
+      "view": "側面",
+      "lineMm": 185.96,
+      "modelMm": 185.96,
+      "withPolesMm": 185.96,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "格納",
+      "view": "正面",
+      "lineMm": 350.236,
+      "modelMm": 350.236,
+      "withPolesMm": 350.236,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "格納",
+      "view": "側面",
+      "lineMm": 293.882,
+      "modelMm": 293.882,
+      "withPolesMm": 293.882,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "引き渡し",
+      "view": "正面",
+      "lineMm": 417.673,
+      "modelMm": 417.673,
+      "withPolesMm": 417.673,
+      "deltaMm": 0
+    },
+    {
+      "part": "rotor-br",
+      "form": "引き渡し",
+      "view": "側面",
+      "lineMm": 185.96,
+      "modelMm": 185.96,
+      "withPolesMm": 185.96,
+      "deltaMm": 0
+    }
+  ]
+}

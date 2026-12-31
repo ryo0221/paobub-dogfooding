@@ -1,0 +1,4 @@
+import {open,rec,tap,browser} from './rec.mjs';const {ctx,p}=await open('mizuno','/t/mission');await p.getByText('要確認 48 件').first().waitFor({timeout:60000}).catch(()=>console.log('no48'));await p.waitForTimeout(3000);
+await rec('ripple',p,async(p,m)=>{await p.mouse.move(700,400);await p.waitForTimeout(1500);for(const t of ['機体','電装と飛行性能','運用','導入の提案']){await tap(p,p.locator('aside,nav').getByText(t,{exact:true}).last());m(t);await p.waitForTimeout(3200)}
+ const b=p.getByRole('button',{name:/要確認 48/}).first();await tap(p,b);m('list');await p.waitForTimeout(4500);await p.screenshot({path:'/root/v/shots/ripple-list.png'});for(let i=0;i<6;i++){await p.mouse.wheel(0,200);await p.waitForTimeout(450)}await p.waitForTimeout(1500);await p.screenshot({path:'/root/v/shots/ripple-list2.png'})});
+await ctx.close();await (await browser()).close();
