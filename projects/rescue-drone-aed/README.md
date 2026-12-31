@@ -28,6 +28,7 @@ AED を運ぶ救命ドローンを、要求から町への提案まで、PaoBub 
 ## 置いたもの
 
 - `workflow.json`・`definition.json`・`docs/`・`cad/`・`schematic/`・`geo/`・`slides/`・`trace/`・`scripts/`・`analysis/`：Project の main の中身です。
+- 機体のゲート（`scripts/cad-check.mjs`）を別の PC で流すときは、環境変数 `PAOBUB_SRC` に PaoBub のリポジトリ（`npm ci` と形の核の取得まで済んだもの）の場所を渡します。
 - `assets/`：静止画と、提案スライドの PDF です。
 - `promo/`：[デモ動画](promo/demo.mp4)（4 分 31 秒。容量を抑えた 1080p）と、説明文・日本語の字幕です。
 - `tools/`：画面の録画、町を飛ぶ 3D 映像、動画の組み立てのスクリプトです。中のパスは撮影に使った作業場所のままです。
