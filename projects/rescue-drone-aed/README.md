@@ -29,7 +29,7 @@ AED を運ぶ救命ドローンを、要求から町への提案まで、PaoBub 
 
 - `workflow.json`・`definition.json`・`docs/`・`cad/`・`schematic/`・`geo/`・`slides/`・`trace/`・`scripts/`・`analysis/`：Project の main の中身です。
 - `assets/`：静止画と、提案スライドの PDF です。
-- `promo/`：デモ動画（4 分 31 秒）の説明文と日本語の字幕です。動画は[リリース aed-drone-demo](https://github.com/ryo0221/paobub-dogfooding/releases/tag/aed-drone-demo) にあります。
+- `promo/`：[デモ動画](promo/demo.mp4)（4 分 31 秒。容量を抑えた 1080p）と、説明文・日本語の字幕です。
 - `tools/`：画面の録画、町を飛ぶ 3D 映像、動画の組み立てのスクリプトです。中のパスは撮影に使った作業場所のままです。
 - [findings.md](findings.md)：見つかった不具合と使いにくさ 13 件です。
 
