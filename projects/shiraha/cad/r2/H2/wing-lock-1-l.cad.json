@@ -1,0 +1,322 @@
+{
+ "schemaVersion": 2,
+ "units": "mm",
+ "axes": "right-handed-z-up",
+ "kernelProfile": {
+  "id": "occt",
+  "buildHash": "sha256:443e3d7b6a1c68c44735833fd96c10380d5a63072f0bb36e30d366bc8c7c29c9",
+  "semanticsVersion": 2,
+  "linearToleranceMm": 0.000001,
+  "angularToleranceRad": 1e-9,
+  "maxResultLinearToleranceMm": 0.0001
+ },
+ "parameters": [],
+ "profiles": [
+  {
+   "id": "lock-pin-t3-profile",
+   "name": "lock-pin-t3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 2451.8
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "lock-pin-t3-v0",
+      "u": {
+       "literalMm": 945.3
+      },
+      "v": {
+       "literalMm": 24052.2
+      }
+     },
+     {
+      "id": "lock-pin-t3-v1",
+      "u": {
+       "literalMm": 1001.3
+      },
+      "v": {
+       "literalMm": 24052.2
+      }
+     },
+     {
+      "id": "lock-pin-t3-v2",
+      "u": {
+       "literalMm": 1001.3
+      },
+      "v": {
+       "literalMm": 24108.2
+      }
+     },
+     {
+      "id": "lock-pin-t3-v3",
+      "u": {
+       "literalMm": 945.3
+      },
+      "v": {
+       "literalMm": 24108.2
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "sketches": [
+  {
+   "id": "lock-pin-t0-s0",
+   "name": "lock-pin-t0 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 2263.917
+     },
+     {
+      "literalMm": 940.342
+     },
+     {
+      "literalMm": 24134.083
+     }
+    ],
+    "orientation": [
+     -0.04526944822222998,
+     0.7860029344334257,
+     0.05796685489251462,
+     0.6138321495763875
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     75,
+     0
+    ]
+   }
+  },
+  {
+   "id": "lock-pin-t0-s1",
+   "name": "lock-pin-t0 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 2494.245
+     },
+     {
+      "literalMm": 975.55
+     },
+     {
+      "literalMm": 24076.555
+     }
+    ],
+    "orientation": [
+     -0.04526944822222998,
+     0.7860029344334257,
+     0.05796685489251462,
+     0.6138321495763875
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "o"
+    },
+    {
+     "type": "circle",
+     "id": "c",
+     "center": "o"
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "o": [
+     0,
+     0
+    ],
+    "c": [
+     75,
+     0
+    ]
+   }
+  }
+ ],
+ "features": [
+  {
+   "id": "lock-pin-t3-extrude",
+   "name": "lock-pin-t3",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "lock-pin-t3-profile",
+    "distance": {
+     "literalMm": 56
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "lock-pin-t0",
+   "inputFeatureIds": [],
+   "type": "loft",
+   "args": {
+    "sections": [
+     {
+      "sketchId": "lock-pin-t0-s0",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "lock-pin-t0-s1",
+      "region": {
+       "outer": [
+        "c"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": true
+   },
+   "name": "lock-pin-t0"
+  },
+  {
+   "id": "lock-pin-t1",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 30
+    },
+    "height": {
+     "literalMm": 200
+    },
+    "origin": [
+     {
+      "literalMm": 2383.88
+     },
+     {
+      "literalMm": 958.68
+     },
+     {
+      "literalMm": 24104.12
+     }
+    ],
+    "orientation": [
+     -0.11896586091772643,
+     0.778265417332936,
+     0,
+     0.6165631063562715
+    ]
+   },
+   "name": "lock-pin-t1"
+  },
+  {
+   "id": "lock-pin-b2",
+   "name": "lock-pin-b2",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "lock-pin-t0",
+    "lock-pin-t1"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "lock-pin-b4",
+   "name": "lock-pin-b4",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "lock-pin-b2",
+    "lock-pin-t3-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "lock-pin-placement",
+   "name": "lock-pin placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "lock-pin-b4"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "bodies": [
+  {
+   "id": "lock-pin",
+   "name": "lock-pin",
+   "kind": "solid",
+   "resultFeatureId": "lock-pin-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  }
+ ],
+ "namedViews": [],
+ "assets": [],
+ "partProperties": {
+  "partNumber": "",
+  "description": ""
+ },
+ "parts": [],
+ "components": [],
+ "componentPatterns": [],
+ "joints": [],
+ "solvedPoses": {}
+}

@@ -1,0 +1,6399 @@
+{
+ "schema": "shiraha-r2-joint-map/0.2",
+ "assembly": [
+  "cad/r2/shiraha-r2-H2.cad.json",
+  "cad/r2/shiraha-r2-H2-humanoid.cad.json"
+ ],
+ "base": "cad/shiraha.cad.json",
+ "status": "外観は採用（Ryo 2026-12-27）。機械設計の正式受け入れは保留。元の組立には統合しない",
+ "units": {
+  "length": "mm",
+  "angle": "deg（CAD の値と fixedAxesByForm.rad は rad）"
+ },
+ "notes": [
+  "人の形の座標：z が上、正面が −y、+x が左。",
+  "収納 j-knee は負（−150〜0°）、人の膝の屈曲 j-knee-flex は正（0〜130°）。人の形の動きでは j-knee を 0° に固定する。",
+  "股 j-hip の angle3 は負で ももが前へ上がる。angle2 が開き、angle がひねり。",
+  "尾 j-tail は人の形では 0° の近くに保つ。+5° で尾の櫛が胴に、−48° で尾羽がももに当たる。",
+  "可動域は関節単体の範囲。組み合わせた姿勢での干渉は別に検査する。",
+  "腕 j-arm：angle がひねり、angle2 が横へ上げる（左は負）、angle3 は負で前へ上げる。横に 30° より大きく上げたまま前へ 60° より大きく上げると胸に当たる（README の表）。",
+  "ひじ j-elbow は負が前、正が後ろ。"
+ ],
+ "forms": {
+  "assembliesTotal": 37,
+  "distinct": 34,
+  "note": "37 は 2 つの組立の形態の数。FM-01・FM-01（扇）・FM-02 は両方に入っているので、別々の形態は 34"
+ },
+ "joints": [
+  {
+   "id": "j-body",
+   "name": "体の向きと高さ（飛ぶ ⇄ 立つ）",
+   "old": "j-body",
+   "change": "可動域 {'u': [-60001, 1], 'v': [-20001, 20001], 'angle': [-1.5, 91.5]} → {'u': [-60001, 9000], 'v': [-20001, 20001], 'angle': [-1.5, 91.5]}",
+   "type": "planar",
+   "parent": "c-ground",
+   "child": "c-torso",
+   "originMm": [
+    0,
+    0,
+    18500
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "u": [
+     -60001,
+     9000
+    ],
+    "v": [
+     -20001,
+     20001
+    ],
+    "angle": [
+     -1.5,
+     91.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-arm-r",
+   "name": "右の翼を支える腕（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-wing-arm-r",
+   "originMm": [
+    -1180,
+    220,
+    24194
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
+   "id": "j-wing-arm-l",
+   "name": "左の翼を支える腕（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-wing-arm-l",
+   "originMm": [
+    1180,
+    220,
+    24194
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
+   "id": "j-torso-fit",
+   "name": "胴の口の輪と滑り受け（固定）",
+   "old": null,
+   "change": "新しい関節",
+   "type": "fastened",
+   "parent": "c-torso",
+   "child": "c-torso-fit",
+   "originMm": [
+    0,
+    200,
+    24330
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {}
+  },
+  {
+   "id": "j-neck1",
+   "name": "JT-01 首の外の筒が伸びる",
+   "old": "j-neck1",
+   "change": null,
+   "type": "slider",
+   "parent": "c-torso",
+   "child": "c-neck1",
+   "originMm": [
+    0,
+    200,
+    24450
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "distance": [
+     -1,
+     3301
+    ]
+   }
+  },
+  {
+   "id": "j-neck2",
+   "name": "JT-02 首の内の筒が伸びる",
+   "old": "j-neck2",
+   "change": null,
+   "type": "slider",
+   "parent": "c-neck1",
+   "child": "c-neck2",
+   "originMm": [
+    0,
+    200,
+    24450
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "distance": [
+     -1,
+     3001
+    ]
+   }
+  },
+  {
+   "id": "j-neck3",
+   "name": "JT-03 首の先（頭の向き）",
+   "old": "j-neck3",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-neck2",
+   "child": "c-neck3",
+   "originMm": [
+    0,
+    200,
+    24500
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -100.5,
+     100.5
+    ]
+   }
+  },
+  {
+   "id": "j-helmet-arm",
+   "name": "耳の金軸・兜の持上げアーム",
+   "old": "j-helmet-arm",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-neck3",
+   "child": "c-helmet-arm",
+   "originMm": [
+    0,
+    300,
+    26000
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -117.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-helmet",
+   "name": "兜の付け根・嘴の向き",
+   "old": "j-helmet",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-helmet-arm",
+   "child": "c-helmet",
+   "originMm": [
+    0,
+    -940,
+    26960
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -241.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-tail",
+   "name": "JT-05 尾羽",
+   "old": "j-tail",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-torso",
+   "child": "c-tail",
+   "originMm": [
+    0,
+    600,
+    14000.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -60.5,
+     60.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-l",
+   "name": "JT-06 左の翼の付け根（外套 ⇄ 翼）",
+   "old": "j-wing-l",
+   "change": null,
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-wing-l",
+   "originMm": [
+    2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -181.5,
+     181.5
+    ],
+    "angle2": [
+     -181.5,
+     181.5
+    ],
+    "angle3": [
+     -181.5,
+     181.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-2-l",
+   "name": "左の翼のロック 3",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-l",
+   "child": "c-wing-lock-2-l",
+   "originMm": [
+    2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    -0.143659,
+    -0.333468,
+    0,
+    0.931752
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-1-l",
+   "name": "左の翼のロック 2",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-l",
+   "child": "c-wing-lock-1-l",
+   "originMm": [
+    2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0.093166,
+    -0.609484,
+    0,
+    0.787305
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-0-l",
+   "name": "左の翼のロック 1",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-l",
+   "child": "c-wing-lock-0-l",
+   "originMm": [
+    2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0.219538,
+    -0.191835,
+    0,
+    0.956558
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-arm-l",
+   "name": "左の肩",
+   "old": "j-arm-l",
+   "change": "中心 [2350, -200, 23700] → [2020, -320, 23870] mm、可動域 {'angle': [-90.5, 90.5], 'angle2': [-100.5, 100.5], 'angle3': [-180.5, 60.5]} → {'angle': [-25.0, 25.0], 'angle2': [-90.0, 0.0], 'angle3': [-180.0, 15.0]}",
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-upper-l",
+   "originMm": [
+    2020,
+    -320,
+    23870
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -25.0,
+     25.0
+    ],
+    "angle2": [
+     -90.0,
+     0.0
+    ],
+    "angle3": [
+     -180.0,
+     15.0
+    ]
+   }
+  },
+  {
+   "id": "j-elbow-l",
+   "name": "左の肘",
+   "old": "j-elbow-l",
+   "change": "中心 [2350, -200, 19400] → [2280, -200, 19570] mm、可動域 {'angle': [-0.5, 140.5]} → {'angle': [-80.0, 131.0]}",
+   "type": "revolute",
+   "parent": "c-upper-l",
+   "child": "c-fore-l",
+   "originMm": [
+    2280,
+    -200,
+    19570
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -80.0,
+     131.0
+    ]
+   }
+  },
+  {
+   "id": "j-hip-l",
+   "name": "左の股",
+   "old": "j-hip-l",
+   "change": "中心 [1050, -300, 13200.0] → [1050, -400, 16600] mm、可動域 {'angle': [-30.5, 30.5], 'angle2': [-45.5, 45.5], 'angle3': [-100.5, 60.5]} → {'angle': [-15.0, 15.0], 'angle2': [-15.0, 15.0], 'angle3': [-100.0, 60.0]}",
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-thigh-l",
+   "originMm": [
+    1050,
+    -400,
+    16600
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -15.0,
+     15.0
+    ],
+    "angle2": [
+     -15.0,
+     15.0
+    ],
+    "angle3": [
+     -100.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "j-knee-l",
+   "name": "左のひざ・収納の軸",
+   "old": "j-knee-l",
+   "change": "子 c-shin-l → c-knee-link-l、中心 [1150, -200, 9400] → [1160, -580, 9550] mm、可動域 {'angle': [-140.5, 0.5]} → {'angle': [-150.0, 0.0]}",
+   "type": "revolute",
+   "parent": "c-thigh-l",
+   "child": "c-knee-link-l",
+   "originMm": [
+    1160,
+    -580,
+    9550
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -150.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-knee-flex-l",
+   "name": "左のひざ・屈曲の軸",
+   "old": null,
+   "change": "新しい関節",
+   "type": "revolute",
+   "parent": "c-knee-link-l",
+   "child": "c-shin-l",
+   "originMm": [
+    1160,
+    50,
+    8750
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     130.0
+    ]
+   }
+  },
+  {
+   "id": "j-wing-r",
+   "name": "JT-06 右の翼の付け根（外套 ⇄ 翼）",
+   "old": "j-wing-r",
+   "change": null,
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-wing-r",
+   "originMm": [
+    -2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -181.5,
+     181.5
+    ],
+    "angle2": [
+     -181.5,
+     181.5
+    ],
+    "angle3": [
+     -181.5,
+     181.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-2-r",
+   "name": "右の翼のロック 3",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-r",
+   "child": "c-wing-lock-2-r",
+   "originMm": [
+    -2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    -0.143659,
+    0.333468,
+    0,
+    0.931752
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-1-r",
+   "name": "右の翼のロック 2",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-r",
+   "child": "c-wing-lock-1-r",
+   "originMm": [
+    -2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0.093166,
+    0.609484,
+    0,
+    0.787305
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-wing-lock-0-r",
+   "name": "右の翼のロック 1",
+   "old": null,
+   "change": "新しい関節",
+   "type": "slider",
+   "parent": "c-wing-r",
+   "child": "c-wing-lock-0-r",
+   "originMm": [
+    -2000,
+    900,
+    24200
+   ],
+   "frameRotationXyzw": [
+    0.219538,
+    0.191835,
+    0,
+    0.956558
+   ],
+   "range": {
+    "distance": [
+     -0.5,
+     80.5
+    ]
+   }
+  },
+  {
+   "id": "j-arm-r",
+   "name": "右の肩",
+   "old": "j-arm-r",
+   "change": "中心 [-2350, -200, 23700] → [-2020, -320, 23870] mm、可動域 {'angle': [-90.5, 90.5], 'angle2': [-100.5, 100.5], 'angle3': [-180.5, 60.5]} → {'angle': [-25.0, 25.0], 'angle2': [0.0, 90.0], 'angle3': [-180.0, 15.0]}",
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-upper-r",
+   "originMm": [
+    -2020,
+    -320,
+    23870
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -25.0,
+     25.0
+    ],
+    "angle2": [
+     0.0,
+     90.0
+    ],
+    "angle3": [
+     -180.0,
+     15.0
+    ]
+   }
+  },
+  {
+   "id": "j-elbow-r",
+   "name": "右の肘",
+   "old": "j-elbow-r",
+   "change": "中心 [-2350, -200, 19400] → [-2280, -200, 19570] mm、可動域 {'angle': [-0.5, 140.5]} → {'angle': [-80.0, 131.0]}",
+   "type": "revolute",
+   "parent": "c-upper-r",
+   "child": "c-fore-r",
+   "originMm": [
+    -2280,
+    -200,
+    19570
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -80.0,
+     131.0
+    ]
+   }
+  },
+  {
+   "id": "j-hip-r",
+   "name": "右の股",
+   "old": "j-hip-r",
+   "change": "中心 [-1050, -300, 13200.0] → [-1050, -400, 16600] mm、可動域 {'angle': [-30.5, 30.5], 'angle2': [-45.5, 45.5], 'angle3': [-100.5, 60.5]} → {'angle': [-15.0, 15.0], 'angle2': [-15.0, 15.0], 'angle3': [-100.0, 60.0]}",
+   "type": "spherical",
+   "parent": "c-torso",
+   "child": "c-thigh-r",
+   "originMm": [
+    -1050,
+    -400,
+    16600
+   ],
+   "frameRotationXyzw": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "range": {
+    "angle": [
+     -15.0,
+     15.0
+    ],
+    "angle2": [
+     -15.0,
+     15.0
+    ],
+    "angle3": [
+     -100.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "j-knee-r",
+   "name": "右のひざ・収納の軸",
+   "old": "j-knee-r",
+   "change": "子 c-shin-r → c-knee-link-r、中心 [-1150, -200, 9400] → [-1160, -580, 9550] mm、可動域 {'angle': [-140.5, 0.5]} → {'angle': [-150.0, 0.0]}",
+   "type": "revolute",
+   "parent": "c-thigh-r",
+   "child": "c-knee-link-r",
+   "originMm": [
+    -1160,
+    -580,
+    9550
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -150.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-knee-flex-r",
+   "name": "右のひざ・屈曲の軸",
+   "old": null,
+   "change": "新しい関節",
+   "type": "revolute",
+   "parent": "c-knee-link-r",
+   "child": "c-shin-r",
+   "originMm": [
+    -1160,
+    50,
+    8750
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     130.0
+    ]
+   }
+  },
+  {
+   "id": "j-tail-comb",
+   "name": "尾羽の取付",
+   "old": "j-tail-comb",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail",
+   "child": "c-tail-comb",
+   "originMm": [
+    0,
+    990,
+    14040
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "j-hand-l",
+   "name": "左手首取付",
+   "old": "j-hand-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-fore-l",
+   "child": "c-hand-l",
+   "originMm": [
+    2480,
+    -400,
+    17000
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-foot-l",
+   "name": "左の足首",
+   "old": "j-foot-l",
+   "change": "種類 revolute → universal、可動域 {'angle': [0.0, 0.0]} → {'angle': [-55.0, 50.0], 'angle2': [-20.0, 20.0]}",
+   "type": "universal",
+   "parent": "c-shin-l",
+   "child": "c-foot-l",
+   "originMm": [
+    1240,
+    -300,
+    1650
+   ],
+   "frameRotationXyzw": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "range": {
+    "angle": [
+     -55.0,
+     50.0
+    ],
+    "angle2": [
+     -20.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "id": "bend-0-l",
+   "name": "toe-0",
+   "old": "bend-0-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-l",
+   "child": "c-toe-0-l",
+   "originMm": [
+    1100,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-1-l",
+   "name": "toe-1",
+   "old": "bend-1-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-l",
+   "child": "c-toe-1-l",
+   "originMm": [
+    1240,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-2-l",
+   "name": "toe-2",
+   "old": "bend-2-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-l",
+   "child": "c-toe-2-l",
+   "originMm": [
+    1380,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-rear-l",
+   "name": "rear",
+   "old": "bend-rear-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-l",
+   "child": "c-rear-toe-l",
+   "originMm": [
+    1240,
+    150,
+    340
+   ],
+   "frameRotationXyzw": [
+    0,
+    -0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "j-hand-r",
+   "name": "右手首取付",
+   "old": "j-hand-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-fore-r",
+   "child": "c-hand-r",
+   "originMm": [
+    -2480,
+    -400,
+    17000
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-foot-r",
+   "name": "右の足首",
+   "old": "j-foot-r",
+   "change": "種類 revolute → universal、可動域 {'angle': [0.0, 0.0]} → {'angle': [-55.0, 50.0], 'angle2': [-20.0, 20.0]}",
+   "type": "universal",
+   "parent": "c-shin-r",
+   "child": "c-foot-r",
+   "originMm": [
+    -1240,
+    -300,
+    1650
+   ],
+   "frameRotationXyzw": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "range": {
+    "angle": [
+     -55.0,
+     50.0
+    ],
+    "angle2": [
+     -20.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "id": "bend-0-r",
+   "name": "toe-0",
+   "old": "bend-0-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-r",
+   "child": "c-toe-0-r",
+   "originMm": [
+    -1100,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-1-r",
+   "name": "toe-1",
+   "old": "bend-1-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-r",
+   "child": "c-toe-1-r",
+   "originMm": [
+    -1240,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-2-r",
+   "name": "toe-2",
+   "old": "bend-2-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-r",
+   "child": "c-toe-2-r",
+   "originMm": [
+    -1380,
+    -700,
+    390
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "bend-rear-r",
+   "name": "rear",
+   "old": "bend-rear-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-foot-r",
+   "child": "c-rear-toe-r",
+   "originMm": [
+    -1240,
+    150,
+    340
+   ],
+   "frameRotationXyzw": [
+    0,
+    -0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -0.5,
+     35.5
+    ]
+   }
+  },
+  {
+   "id": "j-shoulder-covert-l",
+   "name": "左の胸脇の雨覆の引出し",
+   "old": "j-shoulder-covert-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-torso",
+   "child": "c-shoulder-covert-l",
+   "originMm": [
+    720,
+    -1070,
+    23080
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "distance": [
+     -1,
+     1291
+    ]
+   }
+  },
+  {
+   "id": "j-shoulder-covert-r",
+   "name": "右の胸脇の雨覆の引出し",
+   "old": "j-shoulder-covert-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-torso",
+   "child": "c-shoulder-covert-r",
+   "originMm": [
+    -720,
+    -1070,
+    23080
+   ],
+   "frameRotationXyzw": [
+    0,
+    -0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "distance": [
+     -1,
+     1291
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-1-l",
+   "name": "左尾羽 1",
+   "old": "j-rectrix-1-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-1-l",
+   "originMm": [
+    60.0,
+    1194,
+    19372
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -4.4,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-2-l",
+   "name": "左尾羽 2",
+   "old": "j-rectrix-2-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-2-l",
+   "originMm": [
+    85,
+    1248,
+    19344.0
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -8.8,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-3-l",
+   "name": "左尾羽 3",
+   "old": "j-rectrix-3-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-3-l",
+   "originMm": [
+    110.0,
+    1302.0,
+    19316
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -13.2,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-4-l",
+   "name": "左尾羽 4",
+   "old": "j-rectrix-4-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-4-l",
+   "originMm": [
+    135,
+    1356.0,
+    19288
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -17.6,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-5-l",
+   "name": "左尾羽 5",
+   "old": "j-rectrix-5-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-5-l",
+   "originMm": [
+    160,
+    1410,
+    19260.0
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -22.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-6-l",
+   "name": "左尾羽 6",
+   "old": "j-rectrix-6-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-6-l",
+   "originMm": [
+    185.0,
+    1464,
+    19232
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     -26.4,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-1-r",
+   "name": "右尾羽 1",
+   "old": "j-rectrix-1-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-1-r",
+   "originMm": [
+    -60.0,
+    1220,
+    19372
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     4.4
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-2-r",
+   "name": "右尾羽 2",
+   "old": "j-rectrix-2-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-2-r",
+   "originMm": [
+    -85,
+    1274,
+    19344.0
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     8.8
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-3-r",
+   "name": "右尾羽 3",
+   "old": "j-rectrix-3-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-3-r",
+   "originMm": [
+    -110.0,
+    1328.0,
+    19316
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     13.2
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-4-r",
+   "name": "右尾羽 4",
+   "old": "j-rectrix-4-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-4-r",
+   "originMm": [
+    -135,
+    1382,
+    19288
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     17.6
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-5-r",
+   "name": "右尾羽 5",
+   "old": "j-rectrix-5-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-5-r",
+   "originMm": [
+    -160,
+    1436,
+    19260.0
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "id": "j-rectrix-6-r",
+   "name": "右尾羽 6",
+   "old": "j-rectrix-6-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-tail-comb",
+   "child": "c-rectrix-6-r",
+   "originMm": [
+    -185.0,
+    1490,
+    19232
+   ],
+   "frameRotationXyzw": [
+    -0.707107,
+    0,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     26.4
+    ]
+   }
+  },
+  {
+   "id": "j-carpus-l",
+   "name": "左翼の手根の引出し",
+   "old": "j-carpus-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-wing-l",
+   "child": "c-carpus-l",
+   "originMm": [
+    2680,
+    1510,
+    20000
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     6450
+    ]
+   }
+  },
+  {
+   "id": "j-carpus-r",
+   "name": "右翼の手根の引出し",
+   "old": "j-carpus-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-wing-r",
+   "child": "c-carpus-r",
+   "originMm": [
+    -2680,
+    1510,
+    20000
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     6450
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-1-l",
+   "name": "左の次列風切 1",
+   "old": "j-flight-feather-1-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-1-l",
+   "originMm": [
+    3180,
+    1620,
+    22830.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     103.5
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-2-l",
+   "name": "左の次列風切 2",
+   "old": "j-flight-feather-2-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-2-l",
+   "originMm": [
+    3092,
+    1616,
+    22020
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     99.22
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-3-l",
+   "name": "左の次列風切 3",
+   "old": "j-flight-feather-3-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-3-l",
+   "originMm": [
+    3004,
+    1612,
+    21210
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     94.74
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-4-l",
+   "name": "左の次列風切 4",
+   "old": "j-flight-feather-4-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-4-l",
+   "originMm": [
+    2916.0,
+    1608,
+    20400
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     90.46
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-5-l",
+   "name": "左の次列風切 5",
+   "old": "j-flight-feather-5-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-5-l",
+   "originMm": [
+    2828.0,
+    1604,
+    19590
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     86.48
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-6-l",
+   "name": "左の次列風切 6",
+   "old": "j-flight-feather-6-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-6-l",
+   "originMm": [
+    2740,
+    1600,
+    18780
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     83.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-7-l",
+   "name": "左の次列風切 7",
+   "old": "j-flight-feather-7-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-7-l",
+   "originMm": [
+    2652,
+    1596,
+    17970
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     80.72
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-8-l",
+   "name": "左の次列風切 8",
+   "old": "j-flight-feather-8-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-8-l",
+   "originMm": [
+    2564,
+    1592,
+    17160
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     79.14
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-9-l",
+   "name": "左の次列風切 9",
+   "old": "j-flight-feather-9-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-9-l",
+   "originMm": [
+    2476,
+    1588,
+    16350.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     78.16
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-10-l",
+   "name": "左の次列風切 10",
+   "old": "j-flight-feather-10-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-10-l",
+   "originMm": [
+    2388.0,
+    1584,
+    15540
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     77.18
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-11-l",
+   "name": "左の次列風切 11",
+   "old": "j-flight-feather-11-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-11-l",
+   "originMm": [
+    2300.0,
+    1580,
+    14730.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     76.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-12-l",
+   "name": "左の次列風切 12",
+   "old": "j-flight-feather-12-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-l",
+   "child": "c-flight-feather-12-l",
+   "originMm": [
+    2212,
+    1576,
+    13920
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     75.22
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-13-l",
+   "name": "左の初列風切 1",
+   "old": "j-flight-feather-13-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-13-l",
+   "originMm": [
+    2124,
+    1572,
+    19930
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     75.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-14-l",
+   "name": "左の初列風切 2",
+   "old": "j-flight-feather-14-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-14-l",
+   "originMm": [
+    2036.0,
+    1568,
+    19570
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     70.4
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-15-l",
+   "name": "左の初列風切 3",
+   "old": "j-flight-feather-15-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-15-l",
+   "originMm": [
+    1948.0,
+    1564,
+    19210
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     65.8
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-16-l",
+   "name": "左の初列風切 4",
+   "old": "j-flight-feather-16-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-16-l",
+   "originMm": [
+    1860.0,
+    1560,
+    18850
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     61.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-17-l",
+   "name": "左の初列風切 5",
+   "old": "j-flight-feather-17-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-17-l",
+   "originMm": [
+    1772.0,
+    1556,
+    18490.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     56.6
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-18-l",
+   "name": "左の初列風切 6",
+   "old": "j-flight-feather-18-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-18-l",
+   "originMm": [
+    1684.0,
+    1552,
+    18130.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-19-l",
+   "name": "左の初列風切 7",
+   "old": "j-flight-feather-19-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-19-l",
+   "originMm": [
+    1596.0,
+    1548,
+    17770
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     47.4
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-20-l",
+   "name": "左の初列風切 8",
+   "old": "j-flight-feather-20-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-20-l",
+   "originMm": [
+    1508.0,
+    1544,
+    17410
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     42.8
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-21-l",
+   "name": "左の初列風切 9",
+   "old": "j-flight-feather-21-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-21-l",
+   "originMm": [
+    1420.0,
+    1540,
+    17050
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     38.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-22-l",
+   "name": "左の初列風切 10",
+   "old": "j-flight-feather-22-l",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-l",
+   "child": "c-flight-feather-22-l",
+   "originMm": [
+    1332.0,
+    1536,
+    16690
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     33.6
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-1-r",
+   "name": "右の次列風切 1",
+   "old": "j-flight-feather-1-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-1-r",
+   "originMm": [
+    -3180,
+    1620,
+    22830.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     103.5
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-2-r",
+   "name": "右の次列風切 2",
+   "old": "j-flight-feather-2-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-2-r",
+   "originMm": [
+    -3092,
+    1616,
+    22020
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     99.22
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-3-r",
+   "name": "右の次列風切 3",
+   "old": "j-flight-feather-3-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-3-r",
+   "originMm": [
+    -3004,
+    1612,
+    21210
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     94.74
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-4-r",
+   "name": "右の次列風切 4",
+   "old": "j-flight-feather-4-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-4-r",
+   "originMm": [
+    -2916.0,
+    1608,
+    20400
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     90.46
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-5-r",
+   "name": "右の次列風切 5",
+   "old": "j-flight-feather-5-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-5-r",
+   "originMm": [
+    -2828.0,
+    1604,
+    19590
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     86.48
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-6-r",
+   "name": "右の次列風切 6",
+   "old": "j-flight-feather-6-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-6-r",
+   "originMm": [
+    -2740,
+    1600,
+    18780
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     83.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-7-r",
+   "name": "右の次列風切 7",
+   "old": "j-flight-feather-7-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-7-r",
+   "originMm": [
+    -2652,
+    1596,
+    17970
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     80.72
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-8-r",
+   "name": "右の次列風切 8",
+   "old": "j-flight-feather-8-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-8-r",
+   "originMm": [
+    -2564,
+    1592,
+    17160
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     79.14
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-9-r",
+   "name": "右の次列風切 9",
+   "old": "j-flight-feather-9-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-9-r",
+   "originMm": [
+    -2476,
+    1588,
+    16350.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     78.16
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-10-r",
+   "name": "右の次列風切 10",
+   "old": "j-flight-feather-10-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-10-r",
+   "originMm": [
+    -2388.0,
+    1584,
+    15540
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     77.18
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-11-r",
+   "name": "右の次列風切 11",
+   "old": "j-flight-feather-11-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-11-r",
+   "originMm": [
+    -2300.0,
+    1580,
+    14730.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     76.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-12-r",
+   "name": "右の次列風切 12",
+   "old": "j-flight-feather-12-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-wing-r",
+   "child": "c-flight-feather-12-r",
+   "originMm": [
+    -2212,
+    1576,
+    13920
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     75.22
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-13-r",
+   "name": "右の初列風切 1",
+   "old": "j-flight-feather-13-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-13-r",
+   "originMm": [
+    -2124,
+    1572,
+    19930
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     75.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-14-r",
+   "name": "右の初列風切 2",
+   "old": "j-flight-feather-14-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-14-r",
+   "originMm": [
+    -2036.0,
+    1568,
+    19570
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     70.4
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-15-r",
+   "name": "右の初列風切 3",
+   "old": "j-flight-feather-15-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-15-r",
+   "originMm": [
+    -1948.0,
+    1564,
+    19210
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     65.8
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-16-r",
+   "name": "右の初列風切 4",
+   "old": "j-flight-feather-16-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-16-r",
+   "originMm": [
+    -1860.0,
+    1560,
+    18850
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     61.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-17-r",
+   "name": "右の初列風切 5",
+   "old": "j-flight-feather-17-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-17-r",
+   "originMm": [
+    -1772.0,
+    1556,
+    18490.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     56.6
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-18-r",
+   "name": "右の初列風切 6",
+   "old": "j-flight-feather-18-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-18-r",
+   "originMm": [
+    -1684.0,
+    1552,
+    18130.0
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-19-r",
+   "name": "右の初列風切 7",
+   "old": "j-flight-feather-19-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-19-r",
+   "originMm": [
+    -1596.0,
+    1548,
+    17770
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     47.4
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-20-r",
+   "name": "右の初列風切 8",
+   "old": "j-flight-feather-20-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-20-r",
+   "originMm": [
+    -1508.0,
+    1544,
+    17410
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     42.8
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-21-r",
+   "name": "右の初列風切 9",
+   "old": "j-flight-feather-21-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-21-r",
+   "originMm": [
+    -1420.0,
+    1540,
+    17050
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     38.2
+    ]
+   }
+  },
+  {
+   "id": "j-flight-feather-22-r",
+   "name": "右の初列風切 10",
+   "old": "j-flight-feather-22-r",
+   "change": null,
+   "type": "revolute",
+   "parent": "c-carpus-r",
+   "child": "c-flight-feather-22-r",
+   "originMm": [
+    -1332.0,
+    1536,
+    16690
+   ],
+   "frameRotationXyzw": [
+    0,
+    0.707107,
+    0,
+    0.707107
+   ],
+   "range": {
+    "angle": [
+     0.0,
+     33.6
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-1-l",
+   "name": "左の次列風切 1の伸縮",
+   "old": "j-feather-vane-1-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-1-l",
+   "child": "c-feather-vane-1-l",
+   "originMm": [
+    3136,
+    2260.0,
+    22580.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     555.7438822133416
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-2-l",
+   "name": "左の次列風切 2の伸縮",
+   "old": "j-feather-vane-2-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-2-l",
+   "child": "c-feather-vane-2-l",
+   "originMm": [
+    3048,
+    2256,
+    21770
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     533.1165713364603
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-3-l",
+   "name": "左の次列風切 3の伸縮",
+   "old": "j-feather-vane-3-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-3-l",
+   "child": "c-feather-vane-3-l",
+   "originMm": [
+    2960,
+    2252,
+    20960
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     617.4831212341229
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-4-l",
+   "name": "左の次列風切 4の伸縮",
+   "old": "j-feather-vane-4-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-4-l",
+   "child": "c-feather-vane-4-l",
+   "originMm": [
+    2872.0,
+    2248,
+    20150
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     1242.3303463117713
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-5-l",
+   "name": "左の次列風切 5の伸縮",
+   "old": "j-feather-vane-5-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-5-l",
+   "child": "c-feather-vane-5-l",
+   "originMm": [
+    2784.0,
+    2244,
+    19340
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2214.7765715959126
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-6-l",
+   "name": "左の次列風切 6の伸縮",
+   "old": "j-feather-vane-6-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-6-l",
+   "child": "c-feather-vane-6-l",
+   "originMm": [
+    2696,
+    2240,
+    18530
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2600.45123561155
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-7-l",
+   "name": "左の次列風切 7の伸縮",
+   "old": "j-feather-vane-7-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-7-l",
+   "child": "c-feather-vane-7-l",
+   "originMm": [
+    2608,
+    2236,
+    17720
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2117.847066031737
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-8-l",
+   "name": "左の次列風切 8の伸縮",
+   "old": "j-feather-vane-8-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-8-l",
+   "child": "c-feather-vane-8-l",
+   "originMm": [
+    2520,
+    2232,
+    16910
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3440.2648318634397
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-9-l",
+   "name": "左の次列風切 9の伸縮",
+   "old": "j-feather-vane-9-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-9-l",
+   "child": "c-feather-vane-9-l",
+   "originMm": [
+    2432,
+    2228,
+    16100.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4568.852804635694
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-10-l",
+   "name": "左の次列風切 10の中段伸縮",
+   "old": "j-feather-guide-10-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-10-l",
+   "child": "c-feather-guide-10-l",
+   "originMm": [
+    2388.0,
+    1584,
+    15540
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2513.603055785169
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-10-l",
+   "name": "左の次列風切 10の伸縮",
+   "old": "j-feather-vane-10-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-10-l",
+   "child": "c-feather-vane-10-l",
+   "originMm": [
+    2344.0,
+    2224,
+    15290
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2513.603055785169
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-11-l",
+   "name": "左の次列風切 11の中段伸縮",
+   "old": "j-feather-guide-11-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-11-l",
+   "child": "c-feather-guide-11-l",
+   "originMm": [
+    2300.0,
+    1580,
+    14730.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2620.792657451483
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-11-l",
+   "name": "左の次列風切 11の伸縮",
+   "old": "j-feather-vane-11-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-11-l",
+   "child": "c-feather-vane-11-l",
+   "originMm": [
+    2256,
+    2220,
+    14480.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2620.792657451483
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-12-l",
+   "name": "左の次列風切 12の中段伸縮",
+   "old": "j-feather-guide-12-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-12-l",
+   "child": "c-feather-guide-12-l",
+   "originMm": [
+    2212,
+    1576,
+    13920
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3340.171959265436
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-12-l",
+   "name": "左の次列風切 12の伸縮",
+   "old": "j-feather-vane-12-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-12-l",
+   "child": "c-feather-vane-12-l",
+   "originMm": [
+    2168,
+    2216,
+    13670
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3340.171959265436
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-13-l",
+   "name": "左の初列風切 1の伸縮",
+   "old": "j-feather-vane-13-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-13-l",
+   "child": "c-feather-vane-13-l",
+   "originMm": [
+    2080,
+    2212,
+    19680
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2073.7616311491793
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-14-l",
+   "name": "左の初列風切 2の伸縮",
+   "old": "j-feather-vane-14-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-14-l",
+   "child": "c-feather-vane-14-l",
+   "originMm": [
+    1992.0,
+    2208,
+    19320
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3045.161014106905
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-15-l",
+   "name": "左の初列風切 3の伸縮",
+   "old": "j-feather-vane-15-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-15-l",
+   "child": "c-feather-vane-15-l",
+   "originMm": [
+    1904.0,
+    2204,
+    18960
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4006.451313328973
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-16-l",
+   "name": "左の初列風切 4の伸縮",
+   "old": "j-feather-vane-16-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-16-l",
+   "child": "c-feather-vane-16-l",
+   "originMm": [
+    1816.0,
+    2200,
+    18600
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4957.229218012441
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-17-l",
+   "name": "左の初列風切 5の中段伸縮",
+   "old": "j-feather-guide-17-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-17-l",
+   "child": "c-feather-guide-17-l",
+   "originMm": [
+    1772.0,
+    1556,
+    18490.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2948.5519201811403
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-17-l",
+   "name": "左の初列風切 5の伸縮",
+   "old": "j-feather-vane-17-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-17-l",
+   "child": "c-feather-vane-17-l",
+   "originMm": [
+    1728.0,
+    2196,
+    18240.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2948.5519201811403
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-18-l",
+   "name": "左の初列風切 6の中段伸縮",
+   "old": "j-feather-guide-18-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-18-l",
+   "child": "c-feather-guide-18-l",
+   "originMm": [
+    1684.0,
+    1552,
+    18130.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3412.847858594408
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-18-l",
+   "name": "左の初列風切 6の伸縮",
+   "old": "j-feather-vane-18-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-18-l",
+   "child": "c-feather-vane-18-l",
+   "originMm": [
+    1640.0,
+    2192,
+    17880.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3412.847858594408
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-19-l",
+   "name": "左の初列風切 7の中段伸縮",
+   "old": "j-feather-guide-19-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-19-l",
+   "child": "c-feather-guide-19-l",
+   "originMm": [
+    1596.0,
+    1548,
+    17770
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3871.3179664825498
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-19-l",
+   "name": "左の初列風切 7の伸縮",
+   "old": "j-feather-vane-19-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-19-l",
+   "child": "c-feather-vane-19-l",
+   "originMm": [
+    1552.0,
+    2188,
+    17520
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3871.3179664825498
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-20-l",
+   "name": "左の初列風切 8の中段伸縮",
+   "old": "j-feather-guide-20-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-20-l",
+   "child": "c-feather-guide-20-l",
+   "originMm": [
+    1508.0,
+    1544,
+    17410
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4323.782672576344
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-20-l",
+   "name": "左の初列風切 8の伸縮",
+   "old": "j-feather-vane-20-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-20-l",
+   "child": "c-feather-vane-20-l",
+   "originMm": [
+    1464.0,
+    2184,
+    17160
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4323.782672576344
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-21-l",
+   "name": "左の初列風切 9の中段伸縮",
+   "old": "j-feather-guide-21-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-21-l",
+   "child": "c-feather-guide-21-l",
+   "originMm": [
+    1420.0,
+    1540,
+    17050
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4770.066948133082
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-21-l",
+   "name": "左の初列風切 9の伸縮",
+   "old": "j-feather-vane-21-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-21-l",
+   "child": "c-feather-vane-21-l",
+   "originMm": [
+    1376.0,
+    2180,
+    16800
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4770.066948133082
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-22-l",
+   "name": "左の初列風切 10の中段伸縮",
+   "old": "j-feather-guide-22-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-22-l",
+   "child": "c-feather-guide-22-l",
+   "originMm": [
+    1332.0,
+    1536,
+    16690
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     5210
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-22-l",
+   "name": "左の初列風切 10の伸縮",
+   "old": "j-feather-vane-22-l",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-22-l",
+   "child": "c-feather-vane-22-l",
+   "originMm": [
+    1288.0,
+    2176,
+    16440
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     5210
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-1-r",
+   "name": "右の次列風切 1の伸縮",
+   "old": "j-feather-vane-1-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-1-r",
+   "child": "c-feather-vane-1-r",
+   "originMm": [
+    -3136,
+    2260.0,
+    22580.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     555.7438822133416
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-2-r",
+   "name": "右の次列風切 2の伸縮",
+   "old": "j-feather-vane-2-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-2-r",
+   "child": "c-feather-vane-2-r",
+   "originMm": [
+    -3048,
+    2256,
+    21770
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     533.1165713364603
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-3-r",
+   "name": "右の次列風切 3の伸縮",
+   "old": "j-feather-vane-3-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-3-r",
+   "child": "c-feather-vane-3-r",
+   "originMm": [
+    -2960,
+    2252,
+    20960
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     617.4831212341229
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-4-r",
+   "name": "右の次列風切 4の伸縮",
+   "old": "j-feather-vane-4-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-4-r",
+   "child": "c-feather-vane-4-r",
+   "originMm": [
+    -2872.0,
+    2248,
+    20150
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     1242.3303463117713
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-5-r",
+   "name": "右の次列風切 5の伸縮",
+   "old": "j-feather-vane-5-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-5-r",
+   "child": "c-feather-vane-5-r",
+   "originMm": [
+    -2784.0,
+    2244,
+    19340
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2214.7765715959126
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-6-r",
+   "name": "右の次列風切 6の伸縮",
+   "old": "j-feather-vane-6-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-6-r",
+   "child": "c-feather-vane-6-r",
+   "originMm": [
+    -2696,
+    2240,
+    18530
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2600.45123561155
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-7-r",
+   "name": "右の次列風切 7の伸縮",
+   "old": "j-feather-vane-7-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-7-r",
+   "child": "c-feather-vane-7-r",
+   "originMm": [
+    -2608,
+    2236,
+    17720
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2117.847066031737
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-8-r",
+   "name": "右の次列風切 8の伸縮",
+   "old": "j-feather-vane-8-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-8-r",
+   "child": "c-feather-vane-8-r",
+   "originMm": [
+    -2520,
+    2232,
+    16910
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3440.2648318634397
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-9-r",
+   "name": "右の次列風切 9の伸縮",
+   "old": "j-feather-vane-9-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-9-r",
+   "child": "c-feather-vane-9-r",
+   "originMm": [
+    -2432,
+    2228,
+    16100.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4568.852804635694
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-10-r",
+   "name": "右の次列風切 10の中段伸縮",
+   "old": "j-feather-guide-10-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-10-r",
+   "child": "c-feather-guide-10-r",
+   "originMm": [
+    -2388.0,
+    1584,
+    15540
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2513.603055785169
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-10-r",
+   "name": "右の次列風切 10の伸縮",
+   "old": "j-feather-vane-10-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-10-r",
+   "child": "c-feather-vane-10-r",
+   "originMm": [
+    -2344.0,
+    2224,
+    15290
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2513.603055785169
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-11-r",
+   "name": "右の次列風切 11の中段伸縮",
+   "old": "j-feather-guide-11-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-11-r",
+   "child": "c-feather-guide-11-r",
+   "originMm": [
+    -2300.0,
+    1580,
+    14730.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2620.792657451483
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-11-r",
+   "name": "右の次列風切 11の伸縮",
+   "old": "j-feather-vane-11-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-11-r",
+   "child": "c-feather-vane-11-r",
+   "originMm": [
+    -2256,
+    2220,
+    14480.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2620.792657451483
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-12-r",
+   "name": "右の次列風切 12の中段伸縮",
+   "old": "j-feather-guide-12-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-12-r",
+   "child": "c-feather-guide-12-r",
+   "originMm": [
+    -2212,
+    1576,
+    13920
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3340.171959265436
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-12-r",
+   "name": "右の次列風切 12の伸縮",
+   "old": "j-feather-vane-12-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-12-r",
+   "child": "c-feather-vane-12-r",
+   "originMm": [
+    -2168,
+    2216,
+    13670
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3340.171959265436
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-13-r",
+   "name": "右の初列風切 1の伸縮",
+   "old": "j-feather-vane-13-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-13-r",
+   "child": "c-feather-vane-13-r",
+   "originMm": [
+    -2080,
+    2212,
+    19680
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2073.7616311491793
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-14-r",
+   "name": "右の初列風切 2の伸縮",
+   "old": "j-feather-vane-14-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-14-r",
+   "child": "c-feather-vane-14-r",
+   "originMm": [
+    -1992.0,
+    2208,
+    19320
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3045.161014106905
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-15-r",
+   "name": "右の初列風切 3の伸縮",
+   "old": "j-feather-vane-15-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-15-r",
+   "child": "c-feather-vane-15-r",
+   "originMm": [
+    -1904.0,
+    2204,
+    18960
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4006.451313328973
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-16-r",
+   "name": "右の初列風切 4の伸縮",
+   "old": "j-feather-vane-16-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-16-r",
+   "child": "c-feather-vane-16-r",
+   "originMm": [
+    -1816.0,
+    2200,
+    18600
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4957.229218012441
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-17-r",
+   "name": "右の初列風切 5の中段伸縮",
+   "old": "j-feather-guide-17-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-17-r",
+   "child": "c-feather-guide-17-r",
+   "originMm": [
+    -1772.0,
+    1556,
+    18490.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2948.5519201811403
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-17-r",
+   "name": "右の初列風切 5の伸縮",
+   "old": "j-feather-vane-17-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-17-r",
+   "child": "c-feather-vane-17-r",
+   "originMm": [
+    -1728.0,
+    2196,
+    18240.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     2948.5519201811403
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-18-r",
+   "name": "右の初列風切 6の中段伸縮",
+   "old": "j-feather-guide-18-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-18-r",
+   "child": "c-feather-guide-18-r",
+   "originMm": [
+    -1684.0,
+    1552,
+    18130.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3412.847858594408
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-18-r",
+   "name": "右の初列風切 6の伸縮",
+   "old": "j-feather-vane-18-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-18-r",
+   "child": "c-feather-vane-18-r",
+   "originMm": [
+    -1640.0,
+    2192,
+    17880.0
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3412.847858594408
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-19-r",
+   "name": "右の初列風切 7の中段伸縮",
+   "old": "j-feather-guide-19-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-19-r",
+   "child": "c-feather-guide-19-r",
+   "originMm": [
+    -1596.0,
+    1548,
+    17770
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3871.3179664825498
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-19-r",
+   "name": "右の初列風切 7の伸縮",
+   "old": "j-feather-vane-19-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-19-r",
+   "child": "c-feather-vane-19-r",
+   "originMm": [
+    -1552.0,
+    2188,
+    17520
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     3871.3179664825498
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-20-r",
+   "name": "右の初列風切 8の中段伸縮",
+   "old": "j-feather-guide-20-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-20-r",
+   "child": "c-feather-guide-20-r",
+   "originMm": [
+    -1508.0,
+    1544,
+    17410
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4323.782672576344
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-20-r",
+   "name": "右の初列風切 8の伸縮",
+   "old": "j-feather-vane-20-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-20-r",
+   "child": "c-feather-vane-20-r",
+   "originMm": [
+    -1464.0,
+    2184,
+    17160
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4323.782672576344
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-21-r",
+   "name": "右の初列風切 9の中段伸縮",
+   "old": "j-feather-guide-21-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-21-r",
+   "child": "c-feather-guide-21-r",
+   "originMm": [
+    -1420.0,
+    1540,
+    17050
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4770.066948133082
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-21-r",
+   "name": "右の初列風切 9の伸縮",
+   "old": "j-feather-vane-21-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-21-r",
+   "child": "c-feather-vane-21-r",
+   "originMm": [
+    -1376.0,
+    2180,
+    16800
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     4770.066948133082
+    ]
+   }
+  },
+  {
+   "id": "j-feather-guide-22-r",
+   "name": "右の初列風切 10の中段伸縮",
+   "old": "j-feather-guide-22-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-flight-feather-22-r",
+   "child": "c-feather-guide-22-r",
+   "originMm": [
+    -1332.0,
+    1536,
+    16690
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     5210
+    ]
+   }
+  },
+  {
+   "id": "j-feather-vane-22-r",
+   "name": "右の初列風切 10の伸縮",
+   "old": "j-feather-vane-22-r",
+   "change": null,
+   "type": "slider",
+   "parent": "c-feather-guide-22-r",
+   "child": "c-feather-vane-22-r",
+   "originMm": [
+    -1288.0,
+    2176,
+    16440
+   ],
+   "frameRotationXyzw": [
+    1,
+    0,
+    0,
+    0.0
+   ],
+   "range": {
+    "distance": [
+     0,
+     5210
+    ]
+   }
+  }
+ ],
+ "parts": [
+  {
+   "id": "c-ground",
+   "name": "地面",
+   "new": "cad/shiraha/ground.cad.json",
+   "old": "cad/shiraha/ground.cad.json",
+   "contentHash": "91a8e48aac1a08b10e0230547db8d38b7b67130e86193ff8d26427c8007cc06c",
+   "change": null
+  },
+  {
+   "id": "c-torso",
+   "name": "胴（胸と腰）",
+   "new": "cad/r2/H2/torso.cad.json",
+   "old": "cad/shiraha/torso.cad.json",
+   "contentHash": "b1cda110cf9012e50f8873db46c57919c31ac5a8f40c6e419163819cda39709c",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-neck1",
+   "name": "首の外筒",
+   "new": "cad/r2/H2/neck1.cad.json",
+   "old": "cad/shiraha/neck1.cad.json",
+   "contentHash": "c69fe6b49b76e31693314247f1f1a81f72637e307928e4c2e753e402b2f9ed4a",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-neck2",
+   "name": "首の内筒",
+   "new": "cad/r2/H2/neck2.cad.json",
+   "old": "cad/shiraha/neck2.cad.json",
+   "contentHash": "e9a74568365aa10d050726ad9e8ac85cda7945eaa795969153ad9d14ab1b2726",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-neck3",
+   "name": "首の先と素顔",
+   "new": "cad/r2/H2/neck3.cad.json",
+   "old": "cad/shiraha/neck3.cad.json",
+   "contentHash": "8ed9da961c8f9c3486ef9361dad58b44a0fb2bab58c245ced19d5bcd3ae939fc",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-helmet-arm",
+   "name": "耳の持上げアームと後頭の覆い",
+   "new": "cad/shiraha/helmet-arm.cad.json",
+   "old": "cad/shiraha/helmet-arm.cad.json",
+   "contentHash": "82e4ffe9c3a7457c3506e9fee8c6b810cf1bc267206839d0ea368380d70b53b7",
+   "change": null
+  },
+  {
+   "id": "c-helmet",
+   "name": "兜（白鳥の頭）",
+   "new": "cad/shiraha/helmet.cad.json",
+   "old": "cad/shiraha/helmet.cad.json",
+   "contentHash": "b01ba3ba3105e8d25ade9ed2fae85658f7cae1ed038cbe8e99b25ce0aeb62129",
+   "change": null
+  },
+  {
+   "id": "c-tail",
+   "name": "尾羽",
+   "new": "cad/extremities/tail.cad.json",
+   "old": "cad/extremities/tail.cad.json",
+   "contentHash": "8a57181ee13656db6bbb6975137760193cd24b19f49512bd25b0fa64b105b840",
+   "change": null
+  },
+  {
+   "id": "c-tail-comb",
+   "name": "尾羽の受け金",
+   "new": "cad/r2/H2/tail-comb.cad.json",
+   "old": "cad/shiraha/tail-comb.cad.json",
+   "contentHash": "73cbde2008ea870a067e18660f9f9eff3fd95d8baffd81ed32fd396320124ee0",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-wing-l",
+   "name": "左の翼／外套",
+   "new": "cad/r2/H2/wing-l.cad.json",
+   "old": "cad/shiraha/wing-l.cad.json",
+   "contentHash": "9e6eb76d191b505be4b85184161046da906f5ec0641aaf113526e5a4225fe4e5",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-carpus-l",
+   "name": "左の翼の手根と指骨",
+   "new": "cad/r2/H2/carpus-l.cad.json",
+   "old": "cad/shiraha/carpus-l.cad.json",
+   "contentHash": "e8b89c62f9a02436d23bfacfe57fdb76df4751175e8aa6b418f79476728f3f3b",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-flight-feather-1-l",
+   "name": "左の次列風切 1",
+   "new": "cad/r2/H2/flight-feather-1-l.cad.json",
+   "old": "cad/shiraha/flight-feather-1-l.cad.json",
+   "contentHash": "b6389ca5335fd2969dbaf0c2e234980b49a3ee225e9db777955f90dd9a5f1d3f",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-1-l",
+   "name": "左の次列風切 1の先羽",
+   "new": "cad/shiraha/feather-vane-1-l.cad.json",
+   "old": "cad/shiraha/feather-vane-1-l.cad.json",
+   "contentHash": "cf05e7f7fab7a9f7eefb6a6960228da4d967094c95ac526a09dd23f4d97d6c7f",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-2-l",
+   "name": "左の次列風切 2",
+   "new": "cad/r2/H2/flight-feather-2-l.cad.json",
+   "old": "cad/shiraha/flight-feather-2-l.cad.json",
+   "contentHash": "ed929098ff10d3276ff9b452dc9fe2de88bb0e1c4353534ef85268651a5da0c1",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-2-l",
+   "name": "左の次列風切 2の先羽",
+   "new": "cad/shiraha/feather-vane-2-l.cad.json",
+   "old": "cad/shiraha/feather-vane-2-l.cad.json",
+   "contentHash": "0996814e08625179aecf8fe89ce60dd1febf2c20d07fa6cdb1505e1c30774d3f",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-3-l",
+   "name": "左の次列風切 3",
+   "new": "cad/r2/H2/flight-feather-3-l.cad.json",
+   "old": "cad/shiraha/flight-feather-3-l.cad.json",
+   "contentHash": "d7b94d069ed39af6096929f7ff764bcb4b4d4ea266666003e227474bd73b1b3c",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-3-l",
+   "name": "左の次列風切 3の先羽",
+   "new": "cad/shiraha/feather-vane-3-l.cad.json",
+   "old": "cad/shiraha/feather-vane-3-l.cad.json",
+   "contentHash": "5049278a96c9b33b0d46909075e1455b43112f50cc6a352dd54a2a8ea7be5203",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-4-l",
+   "name": "左の次列風切 4",
+   "new": "cad/r2/H2/flight-feather-4-l.cad.json",
+   "old": "cad/shiraha/flight-feather-4-l.cad.json",
+   "contentHash": "d804ce94a00e9d31597caaf258f7c1bc61e8db6fb7abd567ff42439a908ada93",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-4-l",
+   "name": "左の次列風切 4の先羽",
+   "new": "cad/shiraha/feather-vane-4-l.cad.json",
+   "old": "cad/shiraha/feather-vane-4-l.cad.json",
+   "contentHash": "4ea9ec0595f4d96303bd3c91bf27112c76fb754a49226007aa2f11876ee0844b",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-5-l",
+   "name": "左の次列風切 5",
+   "new": "cad/r2/H2/flight-feather-5-l.cad.json",
+   "old": "cad/shiraha/flight-feather-5-l.cad.json",
+   "contentHash": "49db8d584281c49630d709460dac91c6680bfff0b7bba9770bc41407234d109a",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-5-l",
+   "name": "左の次列風切 5の先羽",
+   "new": "cad/shiraha/feather-vane-5-l.cad.json",
+   "old": "cad/shiraha/feather-vane-5-l.cad.json",
+   "contentHash": "b8d6f6d591319d8ec531200361ed5b6e379ac9a5996f38a0bf685db66140b8ab",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-6-l",
+   "name": "左の次列風切 6",
+   "new": "cad/r2/H2/flight-feather-6-l.cad.json",
+   "old": "cad/shiraha/flight-feather-6-l.cad.json",
+   "contentHash": "5f1879c8342d87abddcc14b3c10eb5b74393acf739a9e32aa73b29aba560ee66",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-6-l",
+   "name": "左の次列風切 6の先羽",
+   "new": "cad/shiraha/feather-vane-6-l.cad.json",
+   "old": "cad/shiraha/feather-vane-6-l.cad.json",
+   "contentHash": "0ce19939d8f75397a3d498a27770373d5ca59b3831d9bc4341ac43dec920f64d",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-7-l",
+   "name": "左の次列風切 7",
+   "new": "cad/r2/H2/flight-feather-7-l.cad.json",
+   "old": "cad/shiraha/flight-feather-7-l.cad.json",
+   "contentHash": "d378450f736b37f66cb8d6449c8a00bc105e99153cedd0a57611e28055a72cef",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-7-l",
+   "name": "左の次列風切 7の先羽",
+   "new": "cad/shiraha/feather-vane-7-l.cad.json",
+   "old": "cad/shiraha/feather-vane-7-l.cad.json",
+   "contentHash": "27d84c09b123ea70a0f996147c7ddace159f58742a437e65f5332173b727f3ac",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-8-l",
+   "name": "左の次列風切 8",
+   "new": "cad/r2/H2/flight-feather-8-l.cad.json",
+   "old": "cad/shiraha/flight-feather-8-l.cad.json",
+   "contentHash": "9d5dcdb1362284609a7920e06cef95f6566a6522d3c09e1d00a30b6cf62a9018",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-8-l",
+   "name": "左の次列風切 8の先羽",
+   "new": "cad/shiraha/feather-vane-8-l.cad.json",
+   "old": "cad/shiraha/feather-vane-8-l.cad.json",
+   "contentHash": "3c0e5e41e6e0c849fc1844ebd66f605074639bfae5d4ee94b615d4c60e370dfc",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-9-l",
+   "name": "左の次列風切 9",
+   "new": "cad/r2/H2/flight-feather-9-l.cad.json",
+   "old": "cad/shiraha/flight-feather-9-l.cad.json",
+   "contentHash": "2e0b348e89ceee640f0dfa1624825399bfb8360212a5c8f772874338dc7f8fb2",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-9-l",
+   "name": "左の次列風切 9の先羽",
+   "new": "cad/shiraha/feather-vane-9-l.cad.json",
+   "old": "cad/shiraha/feather-vane-9-l.cad.json",
+   "contentHash": "42d6a9b852ecb81873e6faae70b8bfba3fad3abca69390e08e8aa5a5f3a451ae",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-10-l",
+   "name": "左の次列風切 10の中羽",
+   "new": "cad/shiraha/feather-guide-10-l.cad.json",
+   "old": "cad/shiraha/feather-guide-10-l.cad.json",
+   "contentHash": "0d98d966dc069ebc9e7ec98d464a8691d2b05f94af8a39a0cc362b915ec4d822",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-10-l",
+   "name": "左の次列風切 10",
+   "new": "cad/r2/H2/flight-feather-10-l.cad.json",
+   "old": "cad/shiraha/flight-feather-10-l.cad.json",
+   "contentHash": "3faf15d4fe21573940494fba4c5ea8c9f93d4ede99efd8cd5e79fbb510beb2dc",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-10-l",
+   "name": "左の次列風切 10の先羽",
+   "new": "cad/shiraha/feather-vane-10-l.cad.json",
+   "old": "cad/shiraha/feather-vane-10-l.cad.json",
+   "contentHash": "4f5d45cc9f44244a45f99b3859e17a6eff41f0e0986c7aba9ac4f4e0dc7caaf9",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-11-l",
+   "name": "左の次列風切 11の中羽",
+   "new": "cad/shiraha/feather-guide-11-l.cad.json",
+   "old": "cad/shiraha/feather-guide-11-l.cad.json",
+   "contentHash": "c79522d1cd146f0e72004be16e50a5c6e3ccf2065ee4e075bf4985baddbb7e41",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-11-l",
+   "name": "左の次列風切 11",
+   "new": "cad/r2/H2/flight-feather-11-l.cad.json",
+   "old": "cad/shiraha/flight-feather-11-l.cad.json",
+   "contentHash": "30daf6479cc799b66f7cc8de26b9a67824ff0207ab8d286c9ea9b957294a56a1",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-11-l",
+   "name": "左の次列風切 11の先羽",
+   "new": "cad/shiraha/feather-vane-11-l.cad.json",
+   "old": "cad/shiraha/feather-vane-11-l.cad.json",
+   "contentHash": "1a0ffc5d834f317139a22a8f8680d40d08e52bb175012f1a407a05303d406040",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-12-l",
+   "name": "左の次列風切 12の中羽",
+   "new": "cad/shiraha/feather-guide-12-l.cad.json",
+   "old": "cad/shiraha/feather-guide-12-l.cad.json",
+   "contentHash": "86257b961eebdc4acc0c49b4cf1d7f5fa968738d02895479c211e5c7a070cdcc",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-12-l",
+   "name": "左の次列風切 12",
+   "new": "cad/r2/H2/flight-feather-12-l.cad.json",
+   "old": "cad/shiraha/flight-feather-12-l.cad.json",
+   "contentHash": "480e5855a505333b312c9fac95b763757e8e21ee1c95711ab17a2d72c7c96783",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-12-l",
+   "name": "左の次列風切 12の先羽",
+   "new": "cad/shiraha/feather-vane-12-l.cad.json",
+   "old": "cad/shiraha/feather-vane-12-l.cad.json",
+   "contentHash": "b825d78d548c19239cb6b56008061532bb4bf0388e7e26c112d63bc394a4a933",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-13-l",
+   "name": "左の初列風切 1",
+   "new": "cad/r2/H2/flight-feather-13-l.cad.json",
+   "old": "cad/shiraha/flight-feather-13-l.cad.json",
+   "contentHash": "861c7c355b59fa7f245fe797c0a6d923f2f31d62a3fb851095ff95dd00748dee",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-13-l",
+   "name": "左の初列風切 1の先羽",
+   "new": "cad/shiraha/feather-vane-13-l.cad.json",
+   "old": "cad/shiraha/feather-vane-13-l.cad.json",
+   "contentHash": "1a5cfc9b7fafbf210588ef01cbd6b63db9f2e41270e634237c9149bd78f8faa3",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-14-l",
+   "name": "左の初列風切 2",
+   "new": "cad/r2/H2/flight-feather-14-l.cad.json",
+   "old": "cad/shiraha/flight-feather-14-l.cad.json",
+   "contentHash": "0d03fc36a327806a1b36f1a155fbf66c7af2ff8c28e12a983d8ac50ca63795c7",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-14-l",
+   "name": "左の初列風切 2の先羽",
+   "new": "cad/shiraha/feather-vane-14-l.cad.json",
+   "old": "cad/shiraha/feather-vane-14-l.cad.json",
+   "contentHash": "f3516a26197fc9136085103dac7af96b285f98568155df633d27988635e1e104",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-15-l",
+   "name": "左の初列風切 3",
+   "new": "cad/r2/H2/flight-feather-15-l.cad.json",
+   "old": "cad/shiraha/flight-feather-15-l.cad.json",
+   "contentHash": "e97ec703821d333d959f0687c3027d8848be45d34cc3f74958aefb320d808097",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-15-l",
+   "name": "左の初列風切 3の先羽",
+   "new": "cad/shiraha/feather-vane-15-l.cad.json",
+   "old": "cad/shiraha/feather-vane-15-l.cad.json",
+   "contentHash": "26f1cf0be124d9ae5d16e574a0376317f19d31e17eda293ba48b20dc30746cab",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-16-l",
+   "name": "左の初列風切 4",
+   "new": "cad/r2/H2/flight-feather-16-l.cad.json",
+   "old": "cad/shiraha/flight-feather-16-l.cad.json",
+   "contentHash": "d070b768918db78a4c3d84b1f4d9e0148c0b57e270fbc92342a6e5bade74c246",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-16-l",
+   "name": "左の初列風切 4の先羽",
+   "new": "cad/shiraha/feather-vane-16-l.cad.json",
+   "old": "cad/shiraha/feather-vane-16-l.cad.json",
+   "contentHash": "e3488a931e42102527dde4208566d8fcc9ad37eb3fb92730b25485af4d596f45",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-17-l",
+   "name": "左の初列風切 5の中羽",
+   "new": "cad/shiraha/feather-guide-17-l.cad.json",
+   "old": "cad/shiraha/feather-guide-17-l.cad.json",
+   "contentHash": "703c991fa2039f25261e934c2d924cf8b91f798dea5a05c80fb893a4b6d99e51",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-17-l",
+   "name": "左の初列風切 5",
+   "new": "cad/r2/H2/flight-feather-17-l.cad.json",
+   "old": "cad/shiraha/flight-feather-17-l.cad.json",
+   "contentHash": "6e16e891751c9327a16b837e86bff8ac09e2f6e25e132767acacc36f7ca22a9b",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-17-l",
+   "name": "左の初列風切 5の先羽",
+   "new": "cad/shiraha/feather-vane-17-l.cad.json",
+   "old": "cad/shiraha/feather-vane-17-l.cad.json",
+   "contentHash": "230323f3d2947f72606e8b6ed8549ac884a9011b93406a458d68dc04d31f7663",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-18-l",
+   "name": "左の初列風切 6の中羽",
+   "new": "cad/shiraha/feather-guide-18-l.cad.json",
+   "old": "cad/shiraha/feather-guide-18-l.cad.json",
+   "contentHash": "f6a399a5bc3b635b29a75e6b7388c7dfba7ef9d8eccbaac58ba54af70bac49e3",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-18-l",
+   "name": "左の初列風切 6",
+   "new": "cad/r2/H2/flight-feather-18-l.cad.json",
+   "old": "cad/shiraha/flight-feather-18-l.cad.json",
+   "contentHash": "29b8a625ade45936aa499f4a9abb4dd946f91f8eb2d30213b3616974a6bbce49",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-18-l",
+   "name": "左の初列風切 6の先羽",
+   "new": "cad/shiraha/feather-vane-18-l.cad.json",
+   "old": "cad/shiraha/feather-vane-18-l.cad.json",
+   "contentHash": "a4c819cdc60225df5393f1c32511243dfcc6f9f89f491ba765e7cb87437c4b05",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-19-l",
+   "name": "左の初列風切 7の中羽",
+   "new": "cad/shiraha/feather-guide-19-l.cad.json",
+   "old": "cad/shiraha/feather-guide-19-l.cad.json",
+   "contentHash": "9b4c69338c0f64cdbd0d739431d3c8f29c8f97a5c1383bda404571ac72dc459a",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-19-l",
+   "name": "左の初列風切 7",
+   "new": "cad/r2/H2/flight-feather-19-l.cad.json",
+   "old": "cad/shiraha/flight-feather-19-l.cad.json",
+   "contentHash": "38334e6bafba713bd47e15a2a40c465f38d72706d603681234f384324e28c885",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-19-l",
+   "name": "左の初列風切 7の先羽",
+   "new": "cad/shiraha/feather-vane-19-l.cad.json",
+   "old": "cad/shiraha/feather-vane-19-l.cad.json",
+   "contentHash": "e9311ec19bf948e2240b72a81811f7f63badcd9c8155fe20e06c5f3bbc59a010",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-20-l",
+   "name": "左の初列風切 8の中羽",
+   "new": "cad/shiraha/feather-guide-20-l.cad.json",
+   "old": "cad/shiraha/feather-guide-20-l.cad.json",
+   "contentHash": "8a2f477c79d1289e5d746d9157b5e830536e66ef89eb439a1ba8fecd800da990",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-20-l",
+   "name": "左の初列風切 8",
+   "new": "cad/r2/H2/flight-feather-20-l.cad.json",
+   "old": "cad/shiraha/flight-feather-20-l.cad.json",
+   "contentHash": "3c40a28996aa4b1a01be37bab242af038fa3b137d4e27cdcdc05cee318cfe8c4",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-20-l",
+   "name": "左の初列風切 8の先羽",
+   "new": "cad/shiraha/feather-vane-20-l.cad.json",
+   "old": "cad/shiraha/feather-vane-20-l.cad.json",
+   "contentHash": "c742978ad27077e98de3f87691b8975cd9f54b5f825607bcf9baf79b67ffb708",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-21-l",
+   "name": "左の初列風切 9の中羽",
+   "new": "cad/shiraha/feather-guide-21-l.cad.json",
+   "old": "cad/shiraha/feather-guide-21-l.cad.json",
+   "contentHash": "a6927e0d9860eac95e5de41fa734ad07eaa9bc89620371c7219766d9fd93e3b9",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-21-l",
+   "name": "左の初列風切 9",
+   "new": "cad/r2/H2/flight-feather-21-l.cad.json",
+   "old": "cad/shiraha/flight-feather-21-l.cad.json",
+   "contentHash": "6c36c83a34a951488ede0f4b1e54eefcae3836782cd0495f2a61aafb7fa0d704",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-21-l",
+   "name": "左の初列風切 9の先羽",
+   "new": "cad/shiraha/feather-vane-21-l.cad.json",
+   "old": "cad/shiraha/feather-vane-21-l.cad.json",
+   "contentHash": "3410763c08c87ebaf65fe06cb7639e0595205322412bcbd9280396e51baf30e0",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-22-l",
+   "name": "左の初列風切 10の中羽",
+   "new": "cad/shiraha/feather-guide-22-l.cad.json",
+   "old": "cad/shiraha/feather-guide-22-l.cad.json",
+   "contentHash": "9e374d32470d96bd63ca6ca68d5e5cdf20c731880b33cc98ad9ef58153dfe164",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-22-l",
+   "name": "左の初列風切 10",
+   "new": "cad/r2/H2/flight-feather-22-l.cad.json",
+   "old": "cad/shiraha/flight-feather-22-l.cad.json",
+   "contentHash": "3cfb202ec639ffaad4b2601855a76cc131189e8ac1e23f3049104f4d6b76f6d4",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-22-l",
+   "name": "左の初列風切 10の先羽",
+   "new": "cad/shiraha/feather-vane-22-l.cad.json",
+   "old": "cad/shiraha/feather-vane-22-l.cad.json",
+   "contentHash": "827a2c24dffe3209634bb16eb20c9ba2f58289b1b8199ae720cba610d83debf7",
+   "change": null
+  },
+  {
+   "id": "c-rectrix-1-l",
+   "name": "左の舵羽 1",
+   "new": "cad/r2/H2/rectrix-1-l.cad.json",
+   "old": "cad/shiraha/rectrix-1-l.cad.json",
+   "contentHash": "6651ba4871ec7b5c6bf8ac656a3290ac41ea1f69496cf07ec3e9f4c28680650e",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-2-l",
+   "name": "左の舵羽 2",
+   "new": "cad/r2/H2/rectrix-2-l.cad.json",
+   "old": "cad/shiraha/rectrix-2-l.cad.json",
+   "contentHash": "fb5fbd61e379a8fc1bec8a4eb8e3d08ed5d7ffce10c71a06b65d8f75de43bc37",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-3-l",
+   "name": "左の舵羽 3",
+   "new": "cad/r2/H2/rectrix-3-l.cad.json",
+   "old": "cad/shiraha/rectrix-3-l.cad.json",
+   "contentHash": "dfbf5e2fc3875de74ce9c9220ae4ef90b3f36f7d93896489774089e2f987cbbb",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-4-l",
+   "name": "左の舵羽 4",
+   "new": "cad/r2/H2/rectrix-4-l.cad.json",
+   "old": "cad/shiraha/rectrix-4-l.cad.json",
+   "contentHash": "c421cc0f058a52d8a463a1e9d784232b089da07d8404a626cfbe541ea40b5195",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-5-l",
+   "name": "左の舵羽 5",
+   "new": "cad/r2/H2/rectrix-5-l.cad.json",
+   "old": "cad/shiraha/rectrix-5-l.cad.json",
+   "contentHash": "08afc48a62fcbd2afb6dbba1f186f7508397053ba7ab1dda53e71e10c48332a2",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-6-l",
+   "name": "左の舵羽 6",
+   "new": "cad/r2/H2/rectrix-6-l.cad.json",
+   "old": "cad/shiraha/rectrix-6-l.cad.json",
+   "contentHash": "fd0cb2b9abe29716acff8abaae72a8abe777ebcf1423b699e8ff647d910a0dc8",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-upper-l",
+   "name": "左の上腕",
+   "new": "cad/r2/H2/upper-l.cad.json",
+   "old": "cad/shiraha/upper-l.cad.json",
+   "contentHash": "6adfc2f1215d45c8f6cc3bc0abba792899156d92fc2499cfc7d1de4338170a47",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-fore-l",
+   "name": "左の前腕",
+   "new": "cad/r2/H2/fore-l.cad.json",
+   "old": "cad/shiraha/fore-l.cad.json",
+   "contentHash": "604a894ee6e59f7808da3eaa2a93a56ff1f1717886ff262f9048627f5daa7721",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-thigh-l",
+   "name": "左のもも",
+   "new": "cad/r2/H2/thigh-l.cad.json",
+   "old": "cad/shiraha/thigh-l.cad.json",
+   "contentHash": "18b5da034acb4811724354e87d33d6d3c7657be492dffd5fae7c0d69b649261b",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-shin-l",
+   "name": "左のすね",
+   "new": "cad/r2/H2/shin-l.cad.json",
+   "old": "cad/shiraha/shin-l.cad.json",
+   "contentHash": "7ff79411561992bf376482d3e22f99be05ead83a90a2bdf689c53f8db186cf23",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-shoulder-covert-l",
+   "name": "左の胸脇の雨覆",
+   "new": "cad/r2/H2/shoulder-covert-l.cad.json",
+   "old": "cad/shiraha/shoulder-covert-l.cad.json",
+   "contentHash": "7b26dc211531d530856350eff390dcfd3641676749f414ec1e1102340ab58704",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-hand-l",
+   "name": "左の手",
+   "new": "cad/r2/H2/hand-l.cad.json",
+   "old": "cad/extremities/hand.cad.json",
+   "contentHash": "96ecc14f09682a6c21967bbf5edd932e4041f7d8ffc4e1ad1e8673c648091b7e",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-foot-l",
+   "name": "左の足",
+   "new": "cad/r2/H2/foot-l.cad.json",
+   "old": "cad/extremities/foot.cad.json",
+   "contentHash": "755f56c68c6da5183d57d2e0f5555b5ff2731fa4381061d4cbf3f662317125c5",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-0-l",
+   "name": "左の爪",
+   "new": "cad/r2/H2/toe-0-l.cad.json",
+   "old": "cad/extremities/toe-0.cad.json",
+   "contentHash": "4142ef7553314529de4bcad58a3facf95aa632df2cb7fae22dad7d390fbf43e3",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-1-l",
+   "name": "左の爪",
+   "new": "cad/r2/H2/toe-1-l.cad.json",
+   "old": "cad/extremities/toe-1.cad.json",
+   "contentHash": "e82ab293463967be5577f6031a067b2267978e8a1e7f8e514164a553c7876f3a",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-2-l",
+   "name": "左の爪",
+   "new": "cad/r2/H2/toe-2-l.cad.json",
+   "old": "cad/extremities/toe-2.cad.json",
+   "contentHash": "f714a4e85c6c7c62f39441fad18be6e015601ef4c62cc8bcf04961f02ee47f6a",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rear-toe-l",
+   "name": "左の爪",
+   "new": "cad/r2/H2/rear-toe-l.cad.json",
+   "old": "cad/extremities/rear-toe.cad.json",
+   "contentHash": "cc7bb68140bf6ad28372cb004014c1f8ed3f21b67e793df90e5fe99b663eedc7",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-wing-r",
+   "name": "右の翼／外套",
+   "new": "cad/r2/H2/wing-r.cad.json",
+   "old": "cad/shiraha/wing-r.cad.json",
+   "contentHash": "020bf77a632e0dd27b380fdadc7e3ca51cc38135629518aa1e8d004036c0f113",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-carpus-r",
+   "name": "右の翼の手根と指骨",
+   "new": "cad/r2/H2/carpus-r.cad.json",
+   "old": "cad/shiraha/carpus-r.cad.json",
+   "contentHash": "dc27a02be005310b93eb0a816545ad8177a9ddc552a3388eae9431fc3c297899",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-flight-feather-1-r",
+   "name": "右の次列風切 1",
+   "new": "cad/r2/H2/flight-feather-1-r.cad.json",
+   "old": "cad/shiraha/flight-feather-1-r.cad.json",
+   "contentHash": "bc2eae5d961f61eb0e92c17643a0df2ee9da99f0952cc27ae67aaf4815139cec",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-1-r",
+   "name": "右の次列風切 1の先羽",
+   "new": "cad/shiraha/feather-vane-1-r.cad.json",
+   "old": "cad/shiraha/feather-vane-1-r.cad.json",
+   "contentHash": "6c2431c077351445ab77248c3f806c9230940e81e2f1aed392263c2690413849",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-2-r",
+   "name": "右の次列風切 2",
+   "new": "cad/r2/H2/flight-feather-2-r.cad.json",
+   "old": "cad/shiraha/flight-feather-2-r.cad.json",
+   "contentHash": "a266c0156dfba4f43b3b71c773934caaeac24a24cd33f921c6fd0d9f3f65c0be",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-2-r",
+   "name": "右の次列風切 2の先羽",
+   "new": "cad/shiraha/feather-vane-2-r.cad.json",
+   "old": "cad/shiraha/feather-vane-2-r.cad.json",
+   "contentHash": "c48668d3c2e46069f7aa7c9748048b04ec9dfb0884f9e4a9a8ee19dd2d376720",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-3-r",
+   "name": "右の次列風切 3",
+   "new": "cad/r2/H2/flight-feather-3-r.cad.json",
+   "old": "cad/shiraha/flight-feather-3-r.cad.json",
+   "contentHash": "aa48eeb8cde5d42dbc2acd5c4b0b7668349d90eb4bba34e2e7321d6ebf2c0b51",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-3-r",
+   "name": "右の次列風切 3の先羽",
+   "new": "cad/shiraha/feather-vane-3-r.cad.json",
+   "old": "cad/shiraha/feather-vane-3-r.cad.json",
+   "contentHash": "56095a51e120fcea4e9b0eab4ae5543aba8e185d49b11d9911f29e6c1597dc0f",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-4-r",
+   "name": "右の次列風切 4",
+   "new": "cad/r2/H2/flight-feather-4-r.cad.json",
+   "old": "cad/shiraha/flight-feather-4-r.cad.json",
+   "contentHash": "a875b8e92d0254e23d0dc2fc691bd39303c7fca40ac50238a30ad92363fc42e2",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-4-r",
+   "name": "右の次列風切 4の先羽",
+   "new": "cad/shiraha/feather-vane-4-r.cad.json",
+   "old": "cad/shiraha/feather-vane-4-r.cad.json",
+   "contentHash": "5decefd55e81391317eb3eb47bece67217f33caca011e978cfb1adc70de943a5",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-5-r",
+   "name": "右の次列風切 5",
+   "new": "cad/r2/H2/flight-feather-5-r.cad.json",
+   "old": "cad/shiraha/flight-feather-5-r.cad.json",
+   "contentHash": "b8210da02df6a992c3ed0fa11af73c7b8c1a1b8677fd6d0e4b1adffb141c1dea",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-5-r",
+   "name": "右の次列風切 5の先羽",
+   "new": "cad/shiraha/feather-vane-5-r.cad.json",
+   "old": "cad/shiraha/feather-vane-5-r.cad.json",
+   "contentHash": "95b62e01770af89eb3b605b41f5c8fbf7af9fb96b63414cf05bd0120371473c9",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-6-r",
+   "name": "右の次列風切 6",
+   "new": "cad/r2/H2/flight-feather-6-r.cad.json",
+   "old": "cad/shiraha/flight-feather-6-r.cad.json",
+   "contentHash": "54870f2a8efefc7741ce08a1a9868e2c176a16a06a04627d83bb6ba9d2cb00a3",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-6-r",
+   "name": "右の次列風切 6の先羽",
+   "new": "cad/shiraha/feather-vane-6-r.cad.json",
+   "old": "cad/shiraha/feather-vane-6-r.cad.json",
+   "contentHash": "3eae87053f4d4a27c99a7d0a3009deb0b1ead9667ec1ae8ac04c134f7f188023",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-7-r",
+   "name": "右の次列風切 7",
+   "new": "cad/r2/H2/flight-feather-7-r.cad.json",
+   "old": "cad/shiraha/flight-feather-7-r.cad.json",
+   "contentHash": "f316d58eb432e24269d6d1ac1de2c810116e2e7136db4a89ff1586cc349105a2",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-7-r",
+   "name": "右の次列風切 7の先羽",
+   "new": "cad/shiraha/feather-vane-7-r.cad.json",
+   "old": "cad/shiraha/feather-vane-7-r.cad.json",
+   "contentHash": "e6958b05f30887aba056d3d6ce6973cf3e01d2a75956ab73c57f812b951ff558",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-8-r",
+   "name": "右の次列風切 8",
+   "new": "cad/r2/H2/flight-feather-8-r.cad.json",
+   "old": "cad/shiraha/flight-feather-8-r.cad.json",
+   "contentHash": "089dd47990d5475ef127f3c15749e02ca80583250030b3ec7cb10189a91052c6",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-8-r",
+   "name": "右の次列風切 8の先羽",
+   "new": "cad/shiraha/feather-vane-8-r.cad.json",
+   "old": "cad/shiraha/feather-vane-8-r.cad.json",
+   "contentHash": "ad2dacb567b0fab043f225804eae7c3de8055de4dd01b144800c67fdb22e4c0a",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-9-r",
+   "name": "右の次列風切 9",
+   "new": "cad/r2/H2/flight-feather-9-r.cad.json",
+   "old": "cad/shiraha/flight-feather-9-r.cad.json",
+   "contentHash": "f691b06011c2534b740f726eb7f6da6c96d771289ef40e6911486211a1b85729",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-9-r",
+   "name": "右の次列風切 9の先羽",
+   "new": "cad/shiraha/feather-vane-9-r.cad.json",
+   "old": "cad/shiraha/feather-vane-9-r.cad.json",
+   "contentHash": "b97341dae61a548511fca5d5801f0ac5b5282987b530adbd5ef4a59eec7625cb",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-10-r",
+   "name": "右の次列風切 10の中羽",
+   "new": "cad/shiraha/feather-guide-10-r.cad.json",
+   "old": "cad/shiraha/feather-guide-10-r.cad.json",
+   "contentHash": "56cdc8bf3bbababa81fc031c1867435cd19f0eb8ba46a184399f6f2ca52ea2b6",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-10-r",
+   "name": "右の次列風切 10",
+   "new": "cad/r2/H2/flight-feather-10-r.cad.json",
+   "old": "cad/shiraha/flight-feather-10-r.cad.json",
+   "contentHash": "7615c4661685dfe50c793dd98f729d58a657c223de7deba645030cbfe0c6b7b0",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-10-r",
+   "name": "右の次列風切 10の先羽",
+   "new": "cad/shiraha/feather-vane-10-r.cad.json",
+   "old": "cad/shiraha/feather-vane-10-r.cad.json",
+   "contentHash": "883df2334c6706e8fb9174f649b522ccad3eda6a5890a7370e68492775bb7ebf",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-11-r",
+   "name": "右の次列風切 11の中羽",
+   "new": "cad/shiraha/feather-guide-11-r.cad.json",
+   "old": "cad/shiraha/feather-guide-11-r.cad.json",
+   "contentHash": "6d86259d03242e68c527a9a411dbc8d980497c9cffb39edb99cc4c507cb29be4",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-11-r",
+   "name": "右の次列風切 11",
+   "new": "cad/r2/H2/flight-feather-11-r.cad.json",
+   "old": "cad/shiraha/flight-feather-11-r.cad.json",
+   "contentHash": "6b27bf4b8a907d23085f6bf14fb8fd9155c298184f82892a9f50a87847ac7715",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-11-r",
+   "name": "右の次列風切 11の先羽",
+   "new": "cad/shiraha/feather-vane-11-r.cad.json",
+   "old": "cad/shiraha/feather-vane-11-r.cad.json",
+   "contentHash": "72d49b1fe209ff7558a24ad3d17e8b19ab7545a752f296ca9cb61e1bec167869",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-12-r",
+   "name": "右の次列風切 12の中羽",
+   "new": "cad/shiraha/feather-guide-12-r.cad.json",
+   "old": "cad/shiraha/feather-guide-12-r.cad.json",
+   "contentHash": "df0ba9ee6748b0e3e805a5a1f69d661531d28c5090415c1d6063849f5e317676",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-12-r",
+   "name": "右の次列風切 12",
+   "new": "cad/r2/H2/flight-feather-12-r.cad.json",
+   "old": "cad/shiraha/flight-feather-12-r.cad.json",
+   "contentHash": "64371e2da97429345c2e1030f53f5dcc7e2640762a6f0fbc8e95383eba323b35",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-12-r",
+   "name": "右の次列風切 12の先羽",
+   "new": "cad/shiraha/feather-vane-12-r.cad.json",
+   "old": "cad/shiraha/feather-vane-12-r.cad.json",
+   "contentHash": "a91d88260cdc7d2b889722eee0ccc0af5b5369542196bc60011f4c13f0527826",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-13-r",
+   "name": "右の初列風切 1",
+   "new": "cad/r2/H2/flight-feather-13-r.cad.json",
+   "old": "cad/shiraha/flight-feather-13-r.cad.json",
+   "contentHash": "9f1b1a763cb54794014c6bfb0be076029f2773d76735f52ade4b62747c894464",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-13-r",
+   "name": "右の初列風切 1の先羽",
+   "new": "cad/shiraha/feather-vane-13-r.cad.json",
+   "old": "cad/shiraha/feather-vane-13-r.cad.json",
+   "contentHash": "c821af435fc025d7819a290cb41ee09e5fcf796b01a209c43c2cc25ec07ef10e",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-14-r",
+   "name": "右の初列風切 2",
+   "new": "cad/r2/H2/flight-feather-14-r.cad.json",
+   "old": "cad/shiraha/flight-feather-14-r.cad.json",
+   "contentHash": "18315c1b1d5929d14835425201c50be3f8b11fcff535632db58ee4e85584e824",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-14-r",
+   "name": "右の初列風切 2の先羽",
+   "new": "cad/shiraha/feather-vane-14-r.cad.json",
+   "old": "cad/shiraha/feather-vane-14-r.cad.json",
+   "contentHash": "3b949340789e9c29e517fd85c5a47437fa5a0edf77812350ba3630e101910402",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-15-r",
+   "name": "右の初列風切 3",
+   "new": "cad/r2/H2/flight-feather-15-r.cad.json",
+   "old": "cad/shiraha/flight-feather-15-r.cad.json",
+   "contentHash": "fe4fc0e478f82bcd9d40aa0acc8607f3ee8f6cb20850146a8149bb3fe6e80d6a",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-15-r",
+   "name": "右の初列風切 3の先羽",
+   "new": "cad/shiraha/feather-vane-15-r.cad.json",
+   "old": "cad/shiraha/feather-vane-15-r.cad.json",
+   "contentHash": "4698a1755d608063838416b22389661d3dea227d33935a33d4685524cd2d414b",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-16-r",
+   "name": "右の初列風切 4",
+   "new": "cad/r2/H2/flight-feather-16-r.cad.json",
+   "old": "cad/shiraha/flight-feather-16-r.cad.json",
+   "contentHash": "91d524b9e7f5a7ccaf51d871810dbf2649e603b52022f42548589905cfd060aa",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-16-r",
+   "name": "右の初列風切 4の先羽",
+   "new": "cad/shiraha/feather-vane-16-r.cad.json",
+   "old": "cad/shiraha/feather-vane-16-r.cad.json",
+   "contentHash": "6fe5c0645e896b3eacad257df0a980d286b5ea8af2c1353df2b3cbd8c2174ab9",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-17-r",
+   "name": "右の初列風切 5の中羽",
+   "new": "cad/shiraha/feather-guide-17-r.cad.json",
+   "old": "cad/shiraha/feather-guide-17-r.cad.json",
+   "contentHash": "3769ef7f8483f566ae2a5723f3957f7d5c87d7466dd8a088b162cc2f09847c9e",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-17-r",
+   "name": "右の初列風切 5",
+   "new": "cad/r2/H2/flight-feather-17-r.cad.json",
+   "old": "cad/shiraha/flight-feather-17-r.cad.json",
+   "contentHash": "0099310ba054642a951b5cc5cfe76257e6caf27bcdc9a57d20f9c6d51e5daca2",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-17-r",
+   "name": "右の初列風切 5の先羽",
+   "new": "cad/shiraha/feather-vane-17-r.cad.json",
+   "old": "cad/shiraha/feather-vane-17-r.cad.json",
+   "contentHash": "1adb83f00927e65812657470e90309449c0b1f7c178b017f082123f9ebe243f8",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-18-r",
+   "name": "右の初列風切 6の中羽",
+   "new": "cad/shiraha/feather-guide-18-r.cad.json",
+   "old": "cad/shiraha/feather-guide-18-r.cad.json",
+   "contentHash": "9660b5b3665ec20dca046bcfa63f82eadac801df4bcf8f1099f583b93c56bd44",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-18-r",
+   "name": "右の初列風切 6",
+   "new": "cad/r2/H2/flight-feather-18-r.cad.json",
+   "old": "cad/shiraha/flight-feather-18-r.cad.json",
+   "contentHash": "7508759d160c000b6adf63ed843386cafb18c8237df68234ed62df4147dc2d52",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-18-r",
+   "name": "右の初列風切 6の先羽",
+   "new": "cad/shiraha/feather-vane-18-r.cad.json",
+   "old": "cad/shiraha/feather-vane-18-r.cad.json",
+   "contentHash": "477253ccf7a8c24bf300e412a02a7fb1cbf150966824d4169e7b494964647465",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-19-r",
+   "name": "右の初列風切 7の中羽",
+   "new": "cad/shiraha/feather-guide-19-r.cad.json",
+   "old": "cad/shiraha/feather-guide-19-r.cad.json",
+   "contentHash": "c72252745318a928f4f526db90fcc48e8714b5e482a955dba10676637bf784b3",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-19-r",
+   "name": "右の初列風切 7",
+   "new": "cad/r2/H2/flight-feather-19-r.cad.json",
+   "old": "cad/shiraha/flight-feather-19-r.cad.json",
+   "contentHash": "4df94e6eb912699a8b3166fc2758ec4f5fd0ca7cb062cfd24ad8d12e3980f703",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-19-r",
+   "name": "右の初列風切 7の先羽",
+   "new": "cad/shiraha/feather-vane-19-r.cad.json",
+   "old": "cad/shiraha/feather-vane-19-r.cad.json",
+   "contentHash": "42147dafa859ba1c074269a5bf8aff6acc5241fe62341a1c46f4c19892c25aa2",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-20-r",
+   "name": "右の初列風切 8の中羽",
+   "new": "cad/shiraha/feather-guide-20-r.cad.json",
+   "old": "cad/shiraha/feather-guide-20-r.cad.json",
+   "contentHash": "380cbe480deab133d5345359a0752c83b4f68e9c7afd9bfb06032409080dcb5f",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-20-r",
+   "name": "右の初列風切 8",
+   "new": "cad/r2/H2/flight-feather-20-r.cad.json",
+   "old": "cad/shiraha/flight-feather-20-r.cad.json",
+   "contentHash": "e37078a62f1d45c592ab213981cd9cf9119ce8ac33b66cd9839e00607d763dcb",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-20-r",
+   "name": "右の初列風切 8の先羽",
+   "new": "cad/shiraha/feather-vane-20-r.cad.json",
+   "old": "cad/shiraha/feather-vane-20-r.cad.json",
+   "contentHash": "8213835373c771fbd8c076a6cef30216fefbcf5489346aff2316a3254f517b27",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-21-r",
+   "name": "右の初列風切 9の中羽",
+   "new": "cad/shiraha/feather-guide-21-r.cad.json",
+   "old": "cad/shiraha/feather-guide-21-r.cad.json",
+   "contentHash": "db68236e607f47cd07dc2c361f826d6e2254369f5793e904a9eb1c75741fb98e",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-21-r",
+   "name": "右の初列風切 9",
+   "new": "cad/r2/H2/flight-feather-21-r.cad.json",
+   "old": "cad/shiraha/flight-feather-21-r.cad.json",
+   "contentHash": "f73350b57a9f0eefc4b71ed8413e158e56562d2f691eef5dd532d352f06d5698",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-21-r",
+   "name": "右の初列風切 9の先羽",
+   "new": "cad/shiraha/feather-vane-21-r.cad.json",
+   "old": "cad/shiraha/feather-vane-21-r.cad.json",
+   "contentHash": "6e4acb3c903751ce383ca7a314fa5198dbd940ded219ac82ad009d82e5cdd6bd",
+   "change": null
+  },
+  {
+   "id": "c-feather-guide-22-r",
+   "name": "右の初列風切 10の中羽",
+   "new": "cad/shiraha/feather-guide-22-r.cad.json",
+   "old": "cad/shiraha/feather-guide-22-r.cad.json",
+   "contentHash": "924820fa110844d1c0e78cfd42c222f75bee2e00c1f8a4a592c454bee18f8edd",
+   "change": null
+  },
+  {
+   "id": "c-flight-feather-22-r",
+   "name": "右の初列風切 10",
+   "new": "cad/r2/H2/flight-feather-22-r.cad.json",
+   "old": "cad/shiraha/flight-feather-22-r.cad.json",
+   "contentHash": "7af22adefc894507e49c795e944cf657ed4bbc7c847abe7e23180b9d20cdd29f",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-feather-vane-22-r",
+   "name": "右の初列風切 10の先羽",
+   "new": "cad/shiraha/feather-vane-22-r.cad.json",
+   "old": "cad/shiraha/feather-vane-22-r.cad.json",
+   "contentHash": "3dfd55d2d99bcfe54c77c04f247b9d148af2abecc1d15f8fa7dd47742ca11c14",
+   "change": null
+  },
+  {
+   "id": "c-rectrix-1-r",
+   "name": "右の舵羽 1",
+   "new": "cad/r2/H2/rectrix-1-r.cad.json",
+   "old": "cad/shiraha/rectrix-1-r.cad.json",
+   "contentHash": "a0d48617835a58e1c6428a5f9f790ac5f419fe087039a4740ba20eeec04a265b",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-2-r",
+   "name": "右の舵羽 2",
+   "new": "cad/r2/H2/rectrix-2-r.cad.json",
+   "old": "cad/shiraha/rectrix-2-r.cad.json",
+   "contentHash": "3de4f9806346fe90d9ba3e46b689e908e3dda21801dac69fea98ae188e1fdf90",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-3-r",
+   "name": "右の舵羽 3",
+   "new": "cad/r2/H2/rectrix-3-r.cad.json",
+   "old": "cad/shiraha/rectrix-3-r.cad.json",
+   "contentHash": "23c03b48625eb79eda3856e06dc4744eb8d08f84df941d5b2541949917b0136d",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-4-r",
+   "name": "右の舵羽 4",
+   "new": "cad/r2/H2/rectrix-4-r.cad.json",
+   "old": "cad/shiraha/rectrix-4-r.cad.json",
+   "contentHash": "c85a73de00187409684ab5f7e2e8003f38755f921d3d77f9846be22666990f0b",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-5-r",
+   "name": "右の舵羽 5",
+   "new": "cad/r2/H2/rectrix-5-r.cad.json",
+   "old": "cad/shiraha/rectrix-5-r.cad.json",
+   "contentHash": "76432591355d34d9e019ad79e45a21bbf73460722651b204424587620393ae63",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rectrix-6-r",
+   "name": "右の舵羽 6",
+   "new": "cad/r2/H2/rectrix-6-r.cad.json",
+   "old": "cad/shiraha/rectrix-6-r.cad.json",
+   "contentHash": "9a08d31d73fd5b5729d0c2fdea7d7b890625969f1d6161e8f33e05b809d35a46",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-upper-r",
+   "name": "右の上腕",
+   "new": "cad/r2/H2/upper-r.cad.json",
+   "old": "cad/shiraha/upper-r.cad.json",
+   "contentHash": "a635ff105da4d1ee55f3ba2c174ffc76e1776edf495be5f45c625add4112563f",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-fore-r",
+   "name": "右の前腕",
+   "new": "cad/r2/H2/fore-r.cad.json",
+   "old": "cad/shiraha/fore-r.cad.json",
+   "contentHash": "014434422ed1ec278406a2b9ae84b4443f8d83fb8afa854055121122ea162348",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-thigh-r",
+   "name": "右のもも",
+   "new": "cad/r2/H2/thigh-r.cad.json",
+   "old": "cad/shiraha/thigh-r.cad.json",
+   "contentHash": "c181081db19e4179ece0238562c1e9306c90114db7696a48a76839d4a0177c42",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-shin-r",
+   "name": "右のすね",
+   "new": "cad/r2/H2/shin-r.cad.json",
+   "old": "cad/shiraha/shin-r.cad.json",
+   "contentHash": "3327bdb54877a42e9534780c4e7e3951d122c662d0c56c1a269f37176862a3c3",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-shoulder-covert-r",
+   "name": "右の胸脇の雨覆",
+   "new": "cad/r2/H2/shoulder-covert-r.cad.json",
+   "old": "cad/shiraha/shoulder-covert-r.cad.json",
+   "contentHash": "1880d161aaab6a3405ea97bfbf9dd60e9a751d1c7048ad76f0f30b9da5e794b6",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-hand-r",
+   "name": "右の手",
+   "new": "cad/r2/H2/hand-r.cad.json",
+   "old": "cad/shiraha/hand-r.cad.json",
+   "contentHash": "1553ea1da8bb687cc8f84e7e5ed65d0b95b11d44e9b3e5d2b70e7723e54270c3",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-foot-r",
+   "name": "右の足",
+   "new": "cad/r2/H2/foot-r.cad.json",
+   "old": "cad/shiraha/foot-r.cad.json",
+   "contentHash": "7b5ecfc1a2f5858ff6819174e31e0b64855babf68807c5bb59b0a1022d59bb5d",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-0-r",
+   "name": "右の爪",
+   "new": "cad/r2/H2/toe-0-r.cad.json",
+   "old": "cad/shiraha/toe-0-r.cad.json",
+   "contentHash": "996dfad849154f0144d154b54a8cf0c81581e29e41ccaace937aa388884c7323",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-1-r",
+   "name": "右の爪",
+   "new": "cad/r2/H2/toe-1-r.cad.json",
+   "old": "cad/shiraha/toe-1-r.cad.json",
+   "contentHash": "d6ae9538f6705bed49c701f715c869e46b4f1aa67ca4d8e5789feecfe1d7725c",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-toe-2-r",
+   "name": "右の爪",
+   "new": "cad/r2/H2/toe-2-r.cad.json",
+   "old": "cad/shiraha/toe-2-r.cad.json",
+   "contentHash": "a82dfe5e0a9376c7d2573bdb11b186cc581b846f27392bbd0877c26881a17e53",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-rear-toe-r",
+   "name": "右の爪",
+   "new": "cad/r2/H2/rear-toe-r.cad.json",
+   "old": "cad/shiraha/rear-toe-r.cad.json",
+   "contentHash": "18d552de5ea9845f2e0ef32406abf8cf9368554eb3a400cd7320b7b3bf186060",
+   "change": "形を変更"
+  },
+  {
+   "id": "c-knee-link-l",
+   "name": "左の膝リンク",
+   "new": "cad/r2/H2/knee-link-l.cad.json",
+   "old": null,
+   "contentHash": "1fb2335e13c305c66250a8728fbc78f47d5b8a22ab60797d753e9b1846641b14",
+   "change": "新規"
+  },
+  {
+   "id": "c-knee-link-r",
+   "name": "右の膝リンク",
+   "new": "cad/r2/H2/knee-link-r.cad.json",
+   "old": null,
+   "contentHash": "214a32b8f5dba0dccab675b8e1819235dea02657d092b0a05f9ed32e564727be",
+   "change": "新規"
+  },
+  {
+   "id": "c-torso-fit",
+   "name": "胴の口の輪と、胸の覆いの滑り受け",
+   "new": "cad/r2/H2/torso-fit.cad.json",
+   "old": null,
+   "contentHash": "d6d5c44110dfc54e90b5bece7bb4f10cebd7299f50b756c28d18ed01774efb20",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-arm-l",
+   "name": "左の翼を支える腕",
+   "new": "cad/r2/H2/wing-arm-l.cad.json",
+   "old": null,
+   "contentHash": "145aee033ec2c8720eb00ff1724c3d945aafb275d59390906d1771a445814579",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-0-l",
+   "name": "左の翼のロックのピン 1",
+   "new": "cad/r2/H2/wing-lock-0-l.cad.json",
+   "old": null,
+   "contentHash": "5404de1268439226a22ba62a224f978d99ea79695e9ebcaed667b8a09d4341b6",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-1-l",
+   "name": "左の翼のロックのピン 2",
+   "new": "cad/r2/H2/wing-lock-1-l.cad.json",
+   "old": null,
+   "contentHash": "a4bfe703600e757ddea7f1603c5bd5030ba7838334cdb13e3d87151bbf2b286d",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-2-l",
+   "name": "左の翼のロックのピン 3",
+   "new": "cad/r2/H2/wing-lock-2-l.cad.json",
+   "old": null,
+   "contentHash": "52fc6332f8bd12d725af6fbf380893d0d067010dd51d445cd2276f1b36f426d0",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-arm-r",
+   "name": "右の翼を支える腕",
+   "new": "cad/r2/H2/wing-arm-r.cad.json",
+   "old": null,
+   "contentHash": "a318fe4fc0710dd342ea30b9fab0c24d3e9879816ced5f8b8d7b375321aea0ab",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-0-r",
+   "name": "右の翼のロックのピン 1",
+   "new": "cad/r2/H2/wing-lock-0-r.cad.json",
+   "old": null,
+   "contentHash": "66ff9b6534598b9bbd65cafc21fea31ce70db5f3ffccf93a951abb2e1d94d99e",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-1-r",
+   "name": "右の翼のロックのピン 2",
+   "new": "cad/r2/H2/wing-lock-1-r.cad.json",
+   "old": null,
+   "contentHash": "ffdadf21e531dc508c39aaa299bdab286fc143f8085da7c4d52ed7f7c6be969f",
+   "change": "新規"
+  },
+  {
+   "id": "c-wing-lock-2-r",
+   "name": "右の翼のロックのピン 3",
+   "new": "cad/r2/H2/wing-lock-2-r.cad.json",
+   "old": null,
+   "contentHash": "b54635c96ce9ffaac9f0eba357cbde66943edca8d13e5400c63ee3c6b85ceea2",
+   "change": "新規"
+  }
+ ],
+ "fixedAxesByForm": {
+  "Flight": [
+   {
+    "joint": "j-foot-l",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-l",
+    "axis": "angle2",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-r",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-r",
+    "axis": "angle2",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-hip-l",
+    "axis": "angle",
+    "rad": -0.041887902,
+    "deg": -2.4
+   },
+   {
+    "joint": "j-hip-l",
+    "axis": "angle2",
+    "rad": -0.052359878,
+    "deg": -3.0
+   },
+   {
+    "joint": "j-hip-l",
+    "axis": "angle3",
+    "rad": 0.090361018,
+    "deg": 5.177
+   },
+   {
+    "joint": "j-hip-r",
+    "axis": "angle",
+    "rad": 0.041887902,
+    "deg": 2.4
+   },
+   {
+    "joint": "j-hip-r",
+    "axis": "angle2",
+    "rad": 0.052359878,
+    "deg": 3.0
+   },
+   {
+    "joint": "j-hip-r",
+    "axis": "angle3",
+    "rad": 0.090361018,
+    "deg": 5.177
+   },
+   {
+    "joint": "j-knee-flex-l",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-flex-r",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-l",
+    "axis": "angle",
+    "rad": -2.359289046,
+    "deg": -135.177
+   },
+   {
+    "joint": "j-knee-r",
+    "axis": "angle",
+    "rad": -2.359289046,
+    "deg": -135.177
+   }
+  ],
+  "Transformation": [
+   {
+    "joint": "j-foot-l",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-l",
+    "axis": "angle2",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-r",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-foot-r",
+    "axis": "angle2",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-flex-l",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-flex-r",
+    "axis": "angle",
+    "rad": 0,
+    "deg": 0.0
+   }
+  ],
+  "Humanoid": [
+   {
+    "joint": "j-knee-l",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-r",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   }
+  ],
+  "Landing": [
+   {
+    "joint": "j-knee-l",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-r",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   }
+  ],
+  "Standing/Walking": [
+   {
+    "joint": "j-knee-l",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   },
+   {
+    "joint": "j-knee-r",
+    "axis": "angle",
+    "rad": 0.0,
+    "deg": 0.0
+   }
+  ]
+ },
+ "transformationPath": {
+  "f-0": {
+   "j-hip-l": {
+    "angle": -2.4,
+    "angle2": -3.0,
+    "angle3": 5.177
+   },
+   "j-knee-l": {
+    "angle": -135.177
+   },
+   "j-hip-r": {
+    "angle": 2.4,
+    "angle2": 3.0,
+    "angle3": 5.177
+   },
+   "j-knee-r": {
+    "angle": -135.177
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-1": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-2": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-3": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-4": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-5": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-6": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-7": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-8": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-9": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-10": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-11": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-12": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-19": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-13": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-20": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-14": {
+   "j-hip-l": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-l": {
+    "angle": 0.0
+   },
+   "j-hip-r": {
+    "angle": 0.0,
+    "angle2": 0.0,
+    "angle3": 0.0
+   },
+   "j-knee-r": {
+    "angle": 0.0
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  },
+  "f-17": {
+   "j-hip-l": {
+    "angle": -2.4,
+    "angle2": -3.0,
+    "angle3": 5.177
+   },
+   "j-knee-l": {
+    "angle": -135.177
+   },
+   "j-hip-r": {
+    "angle": 2.4,
+    "angle2": 3.0,
+    "angle3": 5.177
+   },
+   "j-knee-r": {
+    "angle": -135.177
+   },
+   "j-foot-l": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-foot-r": {
+    "angle": 0.0,
+    "angle2": 0.0
+   },
+   "j-knee-flex-l": {
+    "angle": 0.0
+   },
+   "j-knee-flex-r": {
+    "angle": 0.0
+   }
+  }
+ },
+ "freeRanges": {
+  "Landing": {
+   "j-knee-flex-l/r": [
+    30,
+    126
+   ],
+   "j-hip-l/r.angle3": [
+    -92,
+    13
+   ],
+   "j-foot-l/r.angle": [
+    -55,
+    50
+   ]
+  },
+  "Standing/Walking": {
+   "j-knee-flex-l/r": [
+    0,
+    90
+   ]
+  },
+  "note": "静止の形態で確かめた値の範囲。範囲の中のすべての組み合わせを検査したものではない"
+ }
+}

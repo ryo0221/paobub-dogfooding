@@ -1,0 +1,164 @@
+関節,種類,親,子,可動域 5b9dfbb,可動域 5320a1a,判定
+j-body,planar,c-ground,c-torso,u -60001〜9000 mm v -20001〜20001 mm angle -1.5〜91.5°,u -60001〜9000 mm v -20001〜20001 mm angle -1.5〜91.5°,同じ
+j-wing-arm-r,fastened,c-torso,c-wing-arm-r,,,同じ
+j-wing-arm-l,fastened,c-torso,c-wing-arm-l,,,同じ
+j-torso-fit,fastened,c-torso,c-torso-fit,,,同じ
+j-neck1,slider,c-torso,c-neck1,distance -1〜3301 mm,distance -1〜3301 mm,同じ
+j-neck2,slider,c-neck1,c-neck2,distance -1〜3001 mm,distance -1〜3001 mm,同じ
+j-neck3,revolute,c-neck2,c-neck3,angle -100.5〜100.5°,angle -100.5〜100.5°,同じ
+j-helmet-arm,revolute,c-neck3,c-helmet-arm,angle -117.0〜0.0°,angle -117.0〜0.0°,同じ
+j-helmet,revolute,c-helmet-arm,c-helmet,angle -241.0〜0.0°,angle -241.0〜0.0°,同じ
+j-tail,revolute,c-torso,c-tail,angle -60.5〜60.5°,angle -60.5〜60.5°,同じ
+j-wing-l,spherical,c-torso,c-wing-l,angle -181.5〜181.5° angle2 -181.5〜181.5° angle3 -181.5〜181.5°,angle -181.5〜181.5° angle2 -181.5〜181.5° angle3 -181.5〜181.5°,同じ
+j-wing-lock-2-l,slider,c-wing-l,c-wing-lock-2-l,,distance -0.5〜80.5 mm,追加
+j-wing-lock-1-l,slider,c-wing-l,c-wing-lock-1-l,,distance -0.5〜80.5 mm,追加
+j-wing-lock-0-l,slider,c-wing-l,c-wing-lock-0-l,,distance -0.5〜80.5 mm,追加
+j-arm-l,spherical,c-torso,c-upper-l,angle -25.0〜25.0° angle2 -90.0〜0.0° angle3 -180.0〜15.0°,angle -25.0〜25.0° angle2 -90.0〜0.0° angle3 -180.0〜15.0°,同じ
+j-elbow-l,revolute,c-upper-l,c-fore-l,angle -80.0〜131.0°,angle -80.0〜131.0°,同じ
+j-hip-l,spherical,c-torso,c-thigh-l,angle -15.0〜15.0° angle2 -15.0〜15.0° angle3 -100.0〜60.0°,angle -15.0〜15.0° angle2 -15.0〜15.0° angle3 -100.0〜60.0°,同じ
+j-knee-l,revolute,c-thigh-l,c-knee-link-l,angle -150.0〜0.0°,angle -150.0〜0.0°,同じ
+j-knee-flex-l,revolute,c-knee-link-l,c-shin-l,angle 0.0〜130.0°,angle 0.0〜130.0°,同じ
+j-wing-r,spherical,c-torso,c-wing-r,angle -181.5〜181.5° angle2 -181.5〜181.5° angle3 -181.5〜181.5°,angle -181.5〜181.5° angle2 -181.5〜181.5° angle3 -181.5〜181.5°,同じ
+j-wing-lock-2-r,slider,c-wing-r,c-wing-lock-2-r,,distance -0.5〜80.5 mm,追加
+j-wing-lock-1-r,slider,c-wing-r,c-wing-lock-1-r,,distance -0.5〜80.5 mm,追加
+j-wing-lock-0-r,slider,c-wing-r,c-wing-lock-0-r,,distance -0.5〜80.5 mm,追加
+j-arm-r,spherical,c-torso,c-upper-r,angle -25.0〜25.0° angle2 0.0〜90.0° angle3 -180.0〜15.0°,angle -25.0〜25.0° angle2 0.0〜90.0° angle3 -180.0〜15.0°,同じ
+j-elbow-r,revolute,c-upper-r,c-fore-r,angle -80.0〜131.0°,angle -80.0〜131.0°,同じ
+j-hip-r,spherical,c-torso,c-thigh-r,angle -15.0〜15.0° angle2 -15.0〜15.0° angle3 -100.0〜60.0°,angle -15.0〜15.0° angle2 -15.0〜15.0° angle3 -100.0〜60.0°,同じ
+j-knee-r,revolute,c-thigh-r,c-knee-link-r,angle -150.0〜0.0°,angle -150.0〜0.0°,同じ
+j-knee-flex-r,revolute,c-knee-link-r,c-shin-r,angle 0.0〜130.0°,angle 0.0〜130.0°,同じ
+j-tail-comb,revolute,c-tail,c-tail-comb,angle -0.5〜0.5°,angle -0.5〜0.5°,同じ
+j-hand-l,revolute,c-fore-l,c-hand-l,angle 0.0〜0.0°,angle 0.0〜0.0°,同じ
+j-foot-l,universal,c-shin-l,c-foot-l,angle -55.0〜50.0° angle2 -20.0〜20.0°,angle -55.0〜50.0° angle2 -20.0〜20.0°,同じ
+bend-0-l,revolute,c-foot-l,c-toe-0-l,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-1-l,revolute,c-foot-l,c-toe-1-l,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-2-l,revolute,c-foot-l,c-toe-2-l,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-rear-l,revolute,c-foot-l,c-rear-toe-l,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+j-hand-r,revolute,c-fore-r,c-hand-r,angle 0.0〜0.0°,angle 0.0〜0.0°,同じ
+j-foot-r,universal,c-shin-r,c-foot-r,angle -55.0〜50.0° angle2 -20.0〜20.0°,angle -55.0〜50.0° angle2 -20.0〜20.0°,同じ
+bend-0-r,revolute,c-foot-r,c-toe-0-r,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-1-r,revolute,c-foot-r,c-toe-1-r,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-2-r,revolute,c-foot-r,c-toe-2-r,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+bend-rear-r,revolute,c-foot-r,c-rear-toe-r,angle -0.5〜35.5°,angle -0.5〜35.5°,同じ
+j-shoulder-covert-l,slider,c-torso,c-shoulder-covert-l,distance -1〜1291 mm,distance -1〜1291 mm,同じ
+j-shoulder-covert-r,slider,c-torso,c-shoulder-covert-r,distance -1〜1291 mm,distance -1〜1291 mm,同じ
+j-rectrix-1-l,revolute,c-tail-comb,c-rectrix-1-l,angle -4.4〜0.0°,angle -4.4〜0.0°,同じ
+j-rectrix-2-l,revolute,c-tail-comb,c-rectrix-2-l,angle -8.8〜0.0°,angle -8.8〜0.0°,同じ
+j-rectrix-3-l,revolute,c-tail-comb,c-rectrix-3-l,angle -13.2〜0.0°,angle -13.2〜0.0°,同じ
+j-rectrix-4-l,revolute,c-tail-comb,c-rectrix-4-l,angle -17.6〜0.0°,angle -17.6〜0.0°,同じ
+j-rectrix-5-l,revolute,c-tail-comb,c-rectrix-5-l,angle -22.0〜0.0°,angle -22.0〜0.0°,同じ
+j-rectrix-6-l,revolute,c-tail-comb,c-rectrix-6-l,angle -26.4〜0.0°,angle -26.4〜0.0°,同じ
+j-rectrix-1-r,revolute,c-tail-comb,c-rectrix-1-r,angle 0.0〜4.4°,angle 0.0〜4.4°,同じ
+j-rectrix-2-r,revolute,c-tail-comb,c-rectrix-2-r,angle 0.0〜8.8°,angle 0.0〜8.8°,同じ
+j-rectrix-3-r,revolute,c-tail-comb,c-rectrix-3-r,angle 0.0〜13.2°,angle 0.0〜13.2°,同じ
+j-rectrix-4-r,revolute,c-tail-comb,c-rectrix-4-r,angle 0.0〜17.6°,angle 0.0〜17.6°,同じ
+j-rectrix-5-r,revolute,c-tail-comb,c-rectrix-5-r,angle 0.0〜22.0°,angle 0.0〜22.0°,同じ
+j-rectrix-6-r,revolute,c-tail-comb,c-rectrix-6-r,angle 0.0〜26.4°,angle 0.0〜26.4°,同じ
+j-carpus-l,slider,c-wing-l,c-carpus-l,distance 0〜6450 mm,distance 0〜6450 mm,同じ
+j-carpus-r,slider,c-wing-r,c-carpus-r,distance 0〜6450 mm,distance 0〜6450 mm,同じ
+j-flight-feather-1-l,revolute,c-wing-l,c-flight-feather-1-l,angle 0.0〜103.5°,angle 0.0〜103.5°,同じ
+j-flight-feather-2-l,revolute,c-wing-l,c-flight-feather-2-l,angle 0.0〜99.2°,angle 0.0〜99.2°,同じ
+j-flight-feather-3-l,revolute,c-wing-l,c-flight-feather-3-l,angle 0.0〜94.7°,angle 0.0〜94.7°,同じ
+j-flight-feather-4-l,revolute,c-wing-l,c-flight-feather-4-l,angle 0.0〜90.5°,angle 0.0〜90.5°,同じ
+j-flight-feather-5-l,revolute,c-wing-l,c-flight-feather-5-l,angle 0.0〜86.5°,angle 0.0〜86.5°,同じ
+j-flight-feather-6-l,revolute,c-wing-l,c-flight-feather-6-l,angle 0.0〜83.0°,angle 0.0〜83.0°,同じ
+j-flight-feather-7-l,revolute,c-wing-l,c-flight-feather-7-l,angle 0.0〜80.7°,angle 0.0〜80.7°,同じ
+j-flight-feather-8-l,revolute,c-wing-l,c-flight-feather-8-l,angle 0.0〜79.1°,angle 0.0〜79.1°,同じ
+j-flight-feather-9-l,revolute,c-wing-l,c-flight-feather-9-l,angle 0.0〜78.2°,angle 0.0〜78.2°,同じ
+j-flight-feather-10-l,revolute,c-wing-l,c-flight-feather-10-l,angle 0.0〜77.2°,angle 0.0〜77.2°,同じ
+j-flight-feather-11-l,revolute,c-wing-l,c-flight-feather-11-l,angle 0.0〜76.2°,angle 0.0〜76.2°,同じ
+j-flight-feather-12-l,revolute,c-wing-l,c-flight-feather-12-l,angle 0.0〜75.2°,angle 0.0〜75.2°,同じ
+j-flight-feather-13-l,revolute,c-carpus-l,c-flight-feather-13-l,angle 0.0〜75.0°,angle 0.0〜75.0°,同じ
+j-flight-feather-14-l,revolute,c-carpus-l,c-flight-feather-14-l,angle 0.0〜70.4°,angle 0.0〜70.4°,同じ
+j-flight-feather-15-l,revolute,c-carpus-l,c-flight-feather-15-l,angle 0.0〜65.8°,angle 0.0〜65.8°,同じ
+j-flight-feather-16-l,revolute,c-carpus-l,c-flight-feather-16-l,angle 0.0〜61.2°,angle 0.0〜61.2°,同じ
+j-flight-feather-17-l,revolute,c-carpus-l,c-flight-feather-17-l,angle 0.0〜56.6°,angle 0.0〜56.6°,同じ
+j-flight-feather-18-l,revolute,c-carpus-l,c-flight-feather-18-l,angle 0.0〜52.0°,angle 0.0〜52.0°,同じ
+j-flight-feather-19-l,revolute,c-carpus-l,c-flight-feather-19-l,angle 0.0〜47.4°,angle 0.0〜47.4°,同じ
+j-flight-feather-20-l,revolute,c-carpus-l,c-flight-feather-20-l,angle 0.0〜42.8°,angle 0.0〜42.8°,同じ
+j-flight-feather-21-l,revolute,c-carpus-l,c-flight-feather-21-l,angle 0.0〜38.2°,angle 0.0〜38.2°,同じ
+j-flight-feather-22-l,revolute,c-carpus-l,c-flight-feather-22-l,angle 0.0〜33.6°,angle 0.0〜33.6°,同じ
+j-flight-feather-1-r,revolute,c-wing-r,c-flight-feather-1-r,angle 0.0〜103.5°,angle 0.0〜103.5°,同じ
+j-flight-feather-2-r,revolute,c-wing-r,c-flight-feather-2-r,angle 0.0〜99.2°,angle 0.0〜99.2°,同じ
+j-flight-feather-3-r,revolute,c-wing-r,c-flight-feather-3-r,angle 0.0〜94.7°,angle 0.0〜94.7°,同じ
+j-flight-feather-4-r,revolute,c-wing-r,c-flight-feather-4-r,angle 0.0〜90.5°,angle 0.0〜90.5°,同じ
+j-flight-feather-5-r,revolute,c-wing-r,c-flight-feather-5-r,angle 0.0〜86.5°,angle 0.0〜86.5°,同じ
+j-flight-feather-6-r,revolute,c-wing-r,c-flight-feather-6-r,angle 0.0〜83.0°,angle 0.0〜83.0°,同じ
+j-flight-feather-7-r,revolute,c-wing-r,c-flight-feather-7-r,angle 0.0〜80.7°,angle 0.0〜80.7°,同じ
+j-flight-feather-8-r,revolute,c-wing-r,c-flight-feather-8-r,angle 0.0〜79.1°,angle 0.0〜79.1°,同じ
+j-flight-feather-9-r,revolute,c-wing-r,c-flight-feather-9-r,angle 0.0〜78.2°,angle 0.0〜78.2°,同じ
+j-flight-feather-10-r,revolute,c-wing-r,c-flight-feather-10-r,angle 0.0〜77.2°,angle 0.0〜77.2°,同じ
+j-flight-feather-11-r,revolute,c-wing-r,c-flight-feather-11-r,angle 0.0〜76.2°,angle 0.0〜76.2°,同じ
+j-flight-feather-12-r,revolute,c-wing-r,c-flight-feather-12-r,angle 0.0〜75.2°,angle 0.0〜75.2°,同じ
+j-flight-feather-13-r,revolute,c-carpus-r,c-flight-feather-13-r,angle 0.0〜75.0°,angle 0.0〜75.0°,同じ
+j-flight-feather-14-r,revolute,c-carpus-r,c-flight-feather-14-r,angle 0.0〜70.4°,angle 0.0〜70.4°,同じ
+j-flight-feather-15-r,revolute,c-carpus-r,c-flight-feather-15-r,angle 0.0〜65.8°,angle 0.0〜65.8°,同じ
+j-flight-feather-16-r,revolute,c-carpus-r,c-flight-feather-16-r,angle 0.0〜61.2°,angle 0.0〜61.2°,同じ
+j-flight-feather-17-r,revolute,c-carpus-r,c-flight-feather-17-r,angle 0.0〜56.6°,angle 0.0〜56.6°,同じ
+j-flight-feather-18-r,revolute,c-carpus-r,c-flight-feather-18-r,angle 0.0〜52.0°,angle 0.0〜52.0°,同じ
+j-flight-feather-19-r,revolute,c-carpus-r,c-flight-feather-19-r,angle 0.0〜47.4°,angle 0.0〜47.4°,同じ
+j-flight-feather-20-r,revolute,c-carpus-r,c-flight-feather-20-r,angle 0.0〜42.8°,angle 0.0〜42.8°,同じ
+j-flight-feather-21-r,revolute,c-carpus-r,c-flight-feather-21-r,angle 0.0〜38.2°,angle 0.0〜38.2°,同じ
+j-flight-feather-22-r,revolute,c-carpus-r,c-flight-feather-22-r,angle 0.0〜33.6°,angle 0.0〜33.6°,同じ
+j-feather-vane-1-l,slider,c-flight-feather-1-l,c-feather-vane-1-l,distance 0〜555.744 mm,distance 0〜555.744 mm,同じ
+j-feather-vane-2-l,slider,c-flight-feather-2-l,c-feather-vane-2-l,distance 0〜533.117 mm,distance 0〜533.117 mm,同じ
+j-feather-vane-3-l,slider,c-flight-feather-3-l,c-feather-vane-3-l,distance 0〜617.483 mm,distance 0〜617.483 mm,同じ
+j-feather-vane-4-l,slider,c-flight-feather-4-l,c-feather-vane-4-l,distance 0〜1242.33 mm,distance 0〜1242.33 mm,同じ
+j-feather-vane-5-l,slider,c-flight-feather-5-l,c-feather-vane-5-l,distance 0〜2214.78 mm,distance 0〜2214.78 mm,同じ
+j-feather-vane-6-l,slider,c-flight-feather-6-l,c-feather-vane-6-l,distance 0〜2600.45 mm,distance 0〜2600.45 mm,同じ
+j-feather-vane-7-l,slider,c-flight-feather-7-l,c-feather-vane-7-l,distance 0〜2117.85 mm,distance 0〜2117.85 mm,同じ
+j-feather-vane-8-l,slider,c-flight-feather-8-l,c-feather-vane-8-l,distance 0〜3440.26 mm,distance 0〜3440.26 mm,同じ
+j-feather-vane-9-l,slider,c-flight-feather-9-l,c-feather-vane-9-l,distance 0〜4568.85 mm,distance 0〜4568.85 mm,同じ
+j-feather-guide-10-l,slider,c-flight-feather-10-l,c-feather-guide-10-l,distance 0〜2513.6 mm,distance 0〜2513.6 mm,同じ
+j-feather-vane-10-l,slider,c-feather-guide-10-l,c-feather-vane-10-l,distance 0〜2513.6 mm,distance 0〜2513.6 mm,同じ
+j-feather-guide-11-l,slider,c-flight-feather-11-l,c-feather-guide-11-l,distance 0〜2620.79 mm,distance 0〜2620.79 mm,同じ
+j-feather-vane-11-l,slider,c-feather-guide-11-l,c-feather-vane-11-l,distance 0〜2620.79 mm,distance 0〜2620.79 mm,同じ
+j-feather-guide-12-l,slider,c-flight-feather-12-l,c-feather-guide-12-l,distance 0〜3340.17 mm,distance 0〜3340.17 mm,同じ
+j-feather-vane-12-l,slider,c-feather-guide-12-l,c-feather-vane-12-l,distance 0〜3340.17 mm,distance 0〜3340.17 mm,同じ
+j-feather-vane-13-l,slider,c-flight-feather-13-l,c-feather-vane-13-l,distance 0〜2073.76 mm,distance 0〜2073.76 mm,同じ
+j-feather-vane-14-l,slider,c-flight-feather-14-l,c-feather-vane-14-l,distance 0〜3045.16 mm,distance 0〜3045.16 mm,同じ
+j-feather-vane-15-l,slider,c-flight-feather-15-l,c-feather-vane-15-l,distance 0〜4006.45 mm,distance 0〜4006.45 mm,同じ
+j-feather-vane-16-l,slider,c-flight-feather-16-l,c-feather-vane-16-l,distance 0〜4957.23 mm,distance 0〜4957.23 mm,同じ
+j-feather-guide-17-l,slider,c-flight-feather-17-l,c-feather-guide-17-l,distance 0〜2948.55 mm,distance 0〜2948.55 mm,同じ
+j-feather-vane-17-l,slider,c-feather-guide-17-l,c-feather-vane-17-l,distance 0〜2948.55 mm,distance 0〜2948.55 mm,同じ
+j-feather-guide-18-l,slider,c-flight-feather-18-l,c-feather-guide-18-l,distance 0〜3412.85 mm,distance 0〜3412.85 mm,同じ
+j-feather-vane-18-l,slider,c-feather-guide-18-l,c-feather-vane-18-l,distance 0〜3412.85 mm,distance 0〜3412.85 mm,同じ
+j-feather-guide-19-l,slider,c-flight-feather-19-l,c-feather-guide-19-l,distance 0〜3871.32 mm,distance 0〜3871.32 mm,同じ
+j-feather-vane-19-l,slider,c-feather-guide-19-l,c-feather-vane-19-l,distance 0〜3871.32 mm,distance 0〜3871.32 mm,同じ
+j-feather-guide-20-l,slider,c-flight-feather-20-l,c-feather-guide-20-l,distance 0〜4323.78 mm,distance 0〜4323.78 mm,同じ
+j-feather-vane-20-l,slider,c-feather-guide-20-l,c-feather-vane-20-l,distance 0〜4323.78 mm,distance 0〜4323.78 mm,同じ
+j-feather-guide-21-l,slider,c-flight-feather-21-l,c-feather-guide-21-l,distance 0〜4770.07 mm,distance 0〜4770.07 mm,同じ
+j-feather-vane-21-l,slider,c-feather-guide-21-l,c-feather-vane-21-l,distance 0〜4770.07 mm,distance 0〜4770.07 mm,同じ
+j-feather-guide-22-l,slider,c-flight-feather-22-l,c-feather-guide-22-l,distance 0〜5210 mm,distance 0〜5210 mm,同じ
+j-feather-vane-22-l,slider,c-feather-guide-22-l,c-feather-vane-22-l,distance 0〜5210 mm,distance 0〜5210 mm,同じ
+j-feather-vane-1-r,slider,c-flight-feather-1-r,c-feather-vane-1-r,distance 0〜555.744 mm,distance 0〜555.744 mm,同じ
+j-feather-vane-2-r,slider,c-flight-feather-2-r,c-feather-vane-2-r,distance 0〜533.117 mm,distance 0〜533.117 mm,同じ
+j-feather-vane-3-r,slider,c-flight-feather-3-r,c-feather-vane-3-r,distance 0〜617.483 mm,distance 0〜617.483 mm,同じ
+j-feather-vane-4-r,slider,c-flight-feather-4-r,c-feather-vane-4-r,distance 0〜1242.33 mm,distance 0〜1242.33 mm,同じ
+j-feather-vane-5-r,slider,c-flight-feather-5-r,c-feather-vane-5-r,distance 0〜2214.78 mm,distance 0〜2214.78 mm,同じ
+j-feather-vane-6-r,slider,c-flight-feather-6-r,c-feather-vane-6-r,distance 0〜2600.45 mm,distance 0〜2600.45 mm,同じ
+j-feather-vane-7-r,slider,c-flight-feather-7-r,c-feather-vane-7-r,distance 0〜2117.85 mm,distance 0〜2117.85 mm,同じ
+j-feather-vane-8-r,slider,c-flight-feather-8-r,c-feather-vane-8-r,distance 0〜3440.26 mm,distance 0〜3440.26 mm,同じ
+j-feather-vane-9-r,slider,c-flight-feather-9-r,c-feather-vane-9-r,distance 0〜4568.85 mm,distance 0〜4568.85 mm,同じ
+j-feather-guide-10-r,slider,c-flight-feather-10-r,c-feather-guide-10-r,distance 0〜2513.6 mm,distance 0〜2513.6 mm,同じ
+j-feather-vane-10-r,slider,c-feather-guide-10-r,c-feather-vane-10-r,distance 0〜2513.6 mm,distance 0〜2513.6 mm,同じ
+j-feather-guide-11-r,slider,c-flight-feather-11-r,c-feather-guide-11-r,distance 0〜2620.79 mm,distance 0〜2620.79 mm,同じ
+j-feather-vane-11-r,slider,c-feather-guide-11-r,c-feather-vane-11-r,distance 0〜2620.79 mm,distance 0〜2620.79 mm,同じ
+j-feather-guide-12-r,slider,c-flight-feather-12-r,c-feather-guide-12-r,distance 0〜3340.17 mm,distance 0〜3340.17 mm,同じ
+j-feather-vane-12-r,slider,c-feather-guide-12-r,c-feather-vane-12-r,distance 0〜3340.17 mm,distance 0〜3340.17 mm,同じ
+j-feather-vane-13-r,slider,c-flight-feather-13-r,c-feather-vane-13-r,distance 0〜2073.76 mm,distance 0〜2073.76 mm,同じ
+j-feather-vane-14-r,slider,c-flight-feather-14-r,c-feather-vane-14-r,distance 0〜3045.16 mm,distance 0〜3045.16 mm,同じ
+j-feather-vane-15-r,slider,c-flight-feather-15-r,c-feather-vane-15-r,distance 0〜4006.45 mm,distance 0〜4006.45 mm,同じ
+j-feather-vane-16-r,slider,c-flight-feather-16-r,c-feather-vane-16-r,distance 0〜4957.23 mm,distance 0〜4957.23 mm,同じ
+j-feather-guide-17-r,slider,c-flight-feather-17-r,c-feather-guide-17-r,distance 0〜2948.55 mm,distance 0〜2948.55 mm,同じ
+j-feather-vane-17-r,slider,c-feather-guide-17-r,c-feather-vane-17-r,distance 0〜2948.55 mm,distance 0〜2948.55 mm,同じ
+j-feather-guide-18-r,slider,c-flight-feather-18-r,c-feather-guide-18-r,distance 0〜3412.85 mm,distance 0〜3412.85 mm,同じ
+j-feather-vane-18-r,slider,c-feather-guide-18-r,c-feather-vane-18-r,distance 0〜3412.85 mm,distance 0〜3412.85 mm,同じ
+j-feather-guide-19-r,slider,c-flight-feather-19-r,c-feather-guide-19-r,distance 0〜3871.32 mm,distance 0〜3871.32 mm,同じ
+j-feather-vane-19-r,slider,c-feather-guide-19-r,c-feather-vane-19-r,distance 0〜3871.32 mm,distance 0〜3871.32 mm,同じ
+j-feather-guide-20-r,slider,c-flight-feather-20-r,c-feather-guide-20-r,distance 0〜4323.78 mm,distance 0〜4323.78 mm,同じ
+j-feather-vane-20-r,slider,c-feather-guide-20-r,c-feather-vane-20-r,distance 0〜4323.78 mm,distance 0〜4323.78 mm,同じ
+j-feather-guide-21-r,slider,c-flight-feather-21-r,c-feather-guide-21-r,distance 0〜4770.07 mm,distance 0〜4770.07 mm,同じ
+j-feather-vane-21-r,slider,c-feather-guide-21-r,c-feather-vane-21-r,distance 0〜4770.07 mm,distance 0〜4770.07 mm,同じ
+j-feather-guide-22-r,slider,c-flight-feather-22-r,c-feather-guide-22-r,distance 0〜5210 mm,distance 0〜5210 mm,同じ
+j-feather-vane-22-r,slider,c-feather-guide-22-r,c-feather-vane-22-r,distance 0〜5210 mm,distance 0〜5210 mm,同じ

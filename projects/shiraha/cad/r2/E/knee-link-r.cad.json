@@ -1,0 +1,1957 @@
+{
+ "schemaVersion": 2,
+ "units": "mm",
+ "axes": "right-handed-z-up",
+ "kernelProfile": {
+  "id": "occt",
+  "buildHash": "sha256:443e3d7b6a1c68c44735833fd96c10380d5a63072f0bb36e30d366bc8c7c29c9",
+  "semanticsVersion": 2,
+  "linearToleranceMm": 0.000001,
+  "angularToleranceRad": 1e-9,
+  "maxResultLinearToleranceMm": 0.0001
+ },
+ "parameters": [],
+ "profiles": [
+  {
+   "id": "link-core-profile",
+   "name": "link-core",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1380
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "link-core-v0",
+      "u": {
+       "literalMm": -460.3
+      },
+      "v": {
+       "literalMm": 9010
+      }
+     },
+     {
+      "id": "link-core-v1",
+      "u": {
+       "literalMm": -427.7
+      },
+      "v": {
+       "literalMm": 8976.1
+      }
+     },
+     {
+      "id": "link-core-v2",
+      "u": {
+       "literalMm": -389.1
+      },
+      "v": {
+       "literalMm": 8949.2
+      }
+     },
+     {
+      "id": "link-core-v3",
+      "u": {
+       "literalMm": -346
+      },
+      "v": {
+       "literalMm": 8930.3
+      }
+     },
+     {
+      "id": "link-core-v4",
+      "u": {
+       "literalMm": -300.1
+      },
+      "v": {
+       "literalMm": 8920.2
+      }
+     },
+     {
+      "id": "link-core-v5",
+      "u": {
+       "literalMm": -253
+      },
+      "v": {
+       "literalMm": 8919.3
+      }
+     },
+     {
+      "id": "link-core-v6",
+      "u": {
+       "literalMm": -206.7
+      },
+      "v": {
+       "literalMm": 8927.5
+      }
+     },
+     {
+      "id": "link-core-v7",
+      "u": {
+       "literalMm": -162.9
+      },
+      "v": {
+       "literalMm": 8944.6
+      }
+     },
+     {
+      "id": "link-core-v8",
+      "u": {
+       "literalMm": -123.2
+      },
+      "v": {
+       "literalMm": 8970
+      }
+     },
+     {
+      "id": "link-core-v9",
+      "u": {
+       "literalMm": -89.3
+      },
+      "v": {
+       "literalMm": 9002.6
+      }
+     },
+     {
+      "id": "link-core-v10",
+      "u": {
+       "literalMm": -62.4
+      },
+      "v": {
+       "literalMm": 9041.2
+      }
+     },
+     {
+      "id": "link-core-v11",
+      "u": {
+       "literalMm": -43.5
+      },
+      "v": {
+       "literalMm": 9084.2
+      }
+     },
+     {
+      "id": "link-core-v12",
+      "u": {
+       "literalMm": -33.4
+      },
+      "v": {
+       "literalMm": 9130.2
+      }
+     },
+     {
+      "id": "link-core-v13",
+      "u": {
+       "literalMm": -32.4
+      },
+      "v": {
+       "literalMm": 9177.2
+      }
+     },
+     {
+      "id": "link-core-v14",
+      "u": {
+       "literalMm": -40.7
+      },
+      "v": {
+       "literalMm": 9223.6
+      }
+     },
+     {
+      "id": "link-core-v15",
+      "u": {
+       "literalMm": -57.8
+      },
+      "v": {
+       "literalMm": 9267.4
+      }
+     },
+     {
+      "id": "link-core-v16",
+      "u": {
+       "literalMm": -83.2
+      },
+      "v": {
+       "literalMm": 9307
+      }
+     },
+     {
+      "id": "link-core-v17",
+      "u": {
+       "literalMm": -391.4
+      },
+      "v": {
+       "literalMm": 9698.5
+      }
+     },
+     {
+      "id": "link-core-v18",
+      "u": {
+       "literalMm": -424
+      },
+      "v": {
+       "literalMm": 9732.4
+      }
+     },
+     {
+      "id": "link-core-v19",
+      "u": {
+       "literalMm": -462.6
+      },
+      "v": {
+       "literalMm": 9759.3
+      }
+     },
+     {
+      "id": "link-core-v20",
+      "u": {
+       "literalMm": -505.7
+      },
+      "v": {
+       "literalMm": 9778.2
+      }
+     },
+     {
+      "id": "link-core-v21",
+      "u": {
+       "literalMm": -551.7
+      },
+      "v": {
+       "literalMm": 9788.3
+      }
+     },
+     {
+      "id": "link-core-v22",
+      "u": {
+       "literalMm": -598.7
+      },
+      "v": {
+       "literalMm": 9789.3
+      }
+     },
+     {
+      "id": "link-core-v23",
+      "u": {
+       "literalMm": -645
+      },
+      "v": {
+       "literalMm": 9781
+      }
+     },
+     {
+      "id": "link-core-v24",
+      "u": {
+       "literalMm": -688.8
+      },
+      "v": {
+       "literalMm": 9763.9
+      }
+     },
+     {
+      "id": "link-core-v25",
+      "u": {
+       "literalMm": -728.5
+      },
+      "v": {
+       "literalMm": 9738.6
+      }
+     },
+     {
+      "id": "link-core-v26",
+      "u": {
+       "literalMm": -762.4
+      },
+      "v": {
+       "literalMm": 9706
+      }
+     },
+     {
+      "id": "link-core-v27",
+      "u": {
+       "literalMm": -789.3
+      },
+      "v": {
+       "literalMm": 9667.4
+      }
+     },
+     {
+      "id": "link-core-v28",
+      "u": {
+       "literalMm": -808.2
+      },
+      "v": {
+       "literalMm": 9624.3
+      }
+     },
+     {
+      "id": "link-core-v29",
+      "u": {
+       "literalMm": -818.3
+      },
+      "v": {
+       "literalMm": 9578.3
+      }
+     },
+     {
+      "id": "link-core-v30",
+      "u": {
+       "literalMm": -819.3
+      },
+      "v": {
+       "literalMm": 9531.3
+      }
+     },
+     {
+      "id": "link-core-v31",
+      "u": {
+       "literalMm": -811
+      },
+      "v": {
+       "literalMm": 9485
+      }
+     },
+     {
+      "id": "link-core-v32",
+      "u": {
+       "literalMm": -793.9
+      },
+      "v": {
+       "literalMm": 9441.2
+      }
+     },
+     {
+      "id": "link-core-v33",
+      "u": {
+       "literalMm": -768.6
+      },
+      "v": {
+       "literalMm": 9401.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "kneecap-profile",
+   "name": "kneecap",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1319.9999999999998
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "kneecap-v0",
+      "u": {
+       "literalMm": -558.6
+      },
+      "v": {
+       "literalMm": 9021.7
+      }
+     },
+     {
+      "id": "kneecap-v1",
+      "u": {
+       "literalMm": -516.5
+      },
+      "v": {
+       "literalMm": 8977.9
+      }
+     },
+     {
+      "id": "kneecap-v2",
+      "u": {
+       "literalMm": -466.6
+      },
+      "v": {
+       "literalMm": 8943.1
+      }
+     },
+     {
+      "id": "kneecap-v3",
+      "u": {
+       "literalMm": -411
+      },
+      "v": {
+       "literalMm": 8918.7
+      }
+     },
+     {
+      "id": "kneecap-v4",
+      "u": {
+       "literalMm": -351.6
+      },
+      "v": {
+       "literalMm": 8905.7
+      }
+     },
+     {
+      "id": "kneecap-v5",
+      "u": {
+       "literalMm": -290.9
+      },
+      "v": {
+       "literalMm": 8904.5
+      }
+     },
+     {
+      "id": "kneecap-v6",
+      "u": {
+       "literalMm": -231
+      },
+      "v": {
+       "literalMm": 8915.1
+      }
+     },
+     {
+      "id": "kneecap-v7",
+      "u": {
+       "literalMm": -174.4
+      },
+      "v": {
+       "literalMm": 8937.2
+      }
+     },
+     {
+      "id": "kneecap-v8",
+      "u": {
+       "literalMm": -123.2
+      },
+      "v": {
+       "literalMm": 8970
+      }
+     },
+     {
+      "id": "kneecap-v9",
+      "u": {
+       "literalMm": -79.4
+      },
+      "v": {
+       "literalMm": 9012.1
+      }
+     },
+     {
+      "id": "kneecap-v10",
+      "u": {
+       "literalMm": -44.6
+      },
+      "v": {
+       "literalMm": 9061.9
+      }
+     },
+     {
+      "id": "kneecap-v11",
+      "u": {
+       "literalMm": -20.2
+      },
+      "v": {
+       "literalMm": 9117.6
+      }
+     },
+     {
+      "id": "kneecap-v12",
+      "u": {
+       "literalMm": -7.2
+      },
+      "v": {
+       "literalMm": 9176.9
+      }
+     },
+     {
+      "id": "kneecap-v13",
+      "u": {
+       "literalMm": -6
+      },
+      "v": {
+       "literalMm": 9237.7
+      }
+     },
+     {
+      "id": "kneecap-v14",
+      "u": {
+       "literalMm": -16.6
+      },
+      "v": {
+       "literalMm": 9297.5
+      }
+     },
+     {
+      "id": "kneecap-v15",
+      "u": {
+       "literalMm": -38.7
+      },
+      "v": {
+       "literalMm": 9354.1
+      }
+     },
+     {
+      "id": "kneecap-v16",
+      "u": {
+       "literalMm": -71.5
+      },
+      "v": {
+       "literalMm": 9405.3
+      }
+     },
+     {
+      "id": "kneecap-v17",
+      "u": {
+       "literalMm": -336.5
+      },
+      "v": {
+       "literalMm": 9741.8
+      }
+     },
+     {
+      "id": "kneecap-v18",
+      "u": {
+       "literalMm": -378.5
+      },
+      "v": {
+       "literalMm": 9785.6
+      }
+     },
+     {
+      "id": "kneecap-v19",
+      "u": {
+       "literalMm": -428.4
+      },
+      "v": {
+       "literalMm": 9820.4
+      }
+     },
+     {
+      "id": "kneecap-v20",
+      "u": {
+       "literalMm": -484.1
+      },
+      "v": {
+       "literalMm": 9844.8
+      }
+     },
+     {
+      "id": "kneecap-v21",
+      "u": {
+       "literalMm": -543.4
+      },
+      "v": {
+       "literalMm": 9857.8
+      }
+     },
+     {
+      "id": "kneecap-v22",
+      "u": {
+       "literalMm": -604.2
+      },
+      "v": {
+       "literalMm": 9859.1
+      }
+     },
+     {
+      "id": "kneecap-v23",
+      "u": {
+       "literalMm": -664
+      },
+      "v": {
+       "literalMm": 9848.4
+      }
+     },
+     {
+      "id": "kneecap-v24",
+      "u": {
+       "literalMm": -720.6
+      },
+      "v": {
+       "literalMm": 9826.3
+      }
+     },
+     {
+      "id": "kneecap-v25",
+      "u": {
+       "literalMm": -771.8
+      },
+      "v": {
+       "literalMm": 9793.5
+      }
+     },
+     {
+      "id": "kneecap-v26",
+      "u": {
+       "literalMm": -815.6
+      },
+      "v": {
+       "literalMm": 9751.5
+      }
+     },
+     {
+      "id": "kneecap-v27",
+      "u": {
+       "literalMm": -850.4
+      },
+      "v": {
+       "literalMm": 9701.6
+      }
+     },
+     {
+      "id": "kneecap-v28",
+      "u": {
+       "literalMm": -874.8
+      },
+      "v": {
+       "literalMm": 9645.9
+      }
+     },
+     {
+      "id": "kneecap-v29",
+      "u": {
+       "literalMm": -887.8
+      },
+      "v": {
+       "literalMm": 9586.6
+      }
+     },
+     {
+      "id": "kneecap-v30",
+      "u": {
+       "literalMm": -889.1
+      },
+      "v": {
+       "literalMm": 9525.8
+      }
+     },
+     {
+      "id": "kneecap-v31",
+      "u": {
+       "literalMm": -878.4
+      },
+      "v": {
+       "literalMm": 9466
+      }
+     },
+     {
+      "id": "kneecap-v32",
+      "u": {
+       "literalMm": -856.3
+      },
+      "v": {
+       "literalMm": 9409.4
+      }
+     },
+     {
+      "id": "kneecap-v33",
+      "u": {
+       "literalMm": -823.5
+      },
+      "v": {
+       "literalMm": 9358.2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "kneecap-rim-profile",
+   "name": "kneecap-rim",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1210
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "kneecap-rim-v0",
+      "u": {
+       "literalMm": -576.5
+      },
+      "v": {
+       "literalMm": 9020.3
+      }
+     },
+     {
+      "id": "kneecap-rim-v1",
+      "u": {
+       "literalMm": -532.4
+      },
+      "v": {
+       "literalMm": 8974.4
+      }
+     },
+     {
+      "id": "kneecap-rim-v2",
+      "u": {
+       "literalMm": -480.2
+      },
+      "v": {
+       "literalMm": 8937.9
+      }
+     },
+     {
+      "id": "kneecap-rim-v3",
+      "u": {
+       "literalMm": -421.8
+      },
+      "v": {
+       "literalMm": 8912.3
+      }
+     },
+     {
+      "id": "kneecap-rim-v4",
+      "u": {
+       "literalMm": -359.6
+      },
+      "v": {
+       "literalMm": 8898.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v5",
+      "u": {
+       "literalMm": -295.9
+      },
+      "v": {
+       "literalMm": 8897.4
+      }
+     },
+     {
+      "id": "kneecap-rim-v6",
+      "u": {
+       "literalMm": -233.2
+      },
+      "v": {
+       "literalMm": 8908.5
+      }
+     },
+     {
+      "id": "kneecap-rim-v7",
+      "u": {
+       "literalMm": -173.8
+      },
+      "v": {
+       "literalMm": 8931.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v8",
+      "u": {
+       "literalMm": -120.1
+      },
+      "v": {
+       "literalMm": 8966
+      }
+     },
+     {
+      "id": "kneecap-rim-v9",
+      "u": {
+       "literalMm": -74.2
+      },
+      "v": {
+       "literalMm": 9010.2
+      }
+     },
+     {
+      "id": "kneecap-rim-v10",
+      "u": {
+       "literalMm": -37.7
+      },
+      "v": {
+       "literalMm": 9062.4
+      }
+     },
+     {
+      "id": "kneecap-rim-v11",
+      "u": {
+       "literalMm": -12.2
+      },
+      "v": {
+       "literalMm": 9120.8
+      }
+     },
+     {
+      "id": "kneecap-rim-v12",
+      "u": {
+       "literalMm": 1.5
+      },
+      "v": {
+       "literalMm": 9183
+      }
+     },
+     {
+      "id": "kneecap-rim-v13",
+      "u": {
+       "literalMm": 2.8
+      },
+      "v": {
+       "literalMm": 9246.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v14",
+      "u": {
+       "literalMm": -8.4
+      },
+      "v": {
+       "literalMm": 9309.4
+      }
+     },
+     {
+      "id": "kneecap-rim-v15",
+      "u": {
+       "literalMm": -31.6
+      },
+      "v": {
+       "literalMm": 9368.8
+      }
+     },
+     {
+      "id": "kneecap-rim-v16",
+      "u": {
+       "literalMm": -65.9
+      },
+      "v": {
+       "literalMm": 9422.5
+      }
+     },
+     {
+      "id": "kneecap-rim-v17",
+      "u": {
+       "literalMm": -324.7
+      },
+      "v": {
+       "literalMm": 9751.1
+      }
+     },
+     {
+      "id": "kneecap-rim-v18",
+      "u": {
+       "literalMm": -368.8
+      },
+      "v": {
+       "literalMm": 9797
+      }
+     },
+     {
+      "id": "kneecap-rim-v19",
+      "u": {
+       "literalMm": -421.1
+      },
+      "v": {
+       "literalMm": 9833.5
+      }
+     },
+     {
+      "id": "kneecap-rim-v20",
+      "u": {
+       "literalMm": -479.4
+      },
+      "v": {
+       "literalMm": 9859
+      }
+     },
+     {
+      "id": "kneecap-rim-v21",
+      "u": {
+       "literalMm": -541.6
+      },
+      "v": {
+       "literalMm": 9872.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v22",
+      "u": {
+       "literalMm": -605.3
+      },
+      "v": {
+       "literalMm": 9874
+      }
+     },
+     {
+      "id": "kneecap-rim-v23",
+      "u": {
+       "literalMm": -668.1
+      },
+      "v": {
+       "literalMm": 9862.8
+      }
+     },
+     {
+      "id": "kneecap-rim-v24",
+      "u": {
+       "literalMm": -727.4
+      },
+      "v": {
+       "literalMm": 9839.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v25",
+      "u": {
+       "literalMm": -781.1
+      },
+      "v": {
+       "literalMm": 9805.3
+      }
+     },
+     {
+      "id": "kneecap-rim-v26",
+      "u": {
+       "literalMm": -827
+      },
+      "v": {
+       "literalMm": 9761.2
+      }
+     },
+     {
+      "id": "kneecap-rim-v27",
+      "u": {
+       "literalMm": -863.5
+      },
+      "v": {
+       "literalMm": 9708.9
+      }
+     },
+     {
+      "id": "kneecap-rim-v28",
+      "u": {
+       "literalMm": -889
+      },
+      "v": {
+       "literalMm": 9650.6
+      }
+     },
+     {
+      "id": "kneecap-rim-v29",
+      "u": {
+       "literalMm": -902.7
+      },
+      "v": {
+       "literalMm": 9588.4
+      }
+     },
+     {
+      "id": "kneecap-rim-v30",
+      "u": {
+       "literalMm": -904
+      },
+      "v": {
+       "literalMm": 9524.7
+      }
+     },
+     {
+      "id": "kneecap-rim-v31",
+      "u": {
+       "literalMm": -892.8
+      },
+      "v": {
+       "literalMm": 9461.9
+      }
+     },
+     {
+      "id": "kneecap-rim-v32",
+      "u": {
+       "literalMm": -869.7
+      },
+      "v": {
+       "literalMm": 9402.6
+      }
+     },
+     {
+      "id": "kneecap-rim-v33",
+      "u": {
+       "literalMm": -835.3
+      },
+      "v": {
+       "literalMm": 9348.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-cheek-out-profile",
+   "name": "link-cheek-out",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -1490
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "link-cheek-out-v0",
+      "u": {
+       "literalMm": -8.9
+      },
+      "v": {
+       "literalMm": 9212.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v1",
+      "u": {
+       "literalMm": -41.5
+      },
+      "v": {
+       "literalMm": 9246.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v2",
+      "u": {
+       "literalMm": -80.1
+      },
+      "v": {
+       "literalMm": 9273.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v3",
+      "u": {
+       "literalMm": -123.2
+      },
+      "v": {
+       "literalMm": 9292.5
+      }
+     },
+     {
+      "id": "link-cheek-out-v4",
+      "u": {
+       "literalMm": -169.1
+      },
+      "v": {
+       "literalMm": 9302.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v5",
+      "u": {
+       "literalMm": -216.2
+      },
+      "v": {
+       "literalMm": 9303.5
+      }
+     },
+     {
+      "id": "link-cheek-out-v6",
+      "u": {
+       "literalMm": -262.5
+      },
+      "v": {
+       "literalMm": 9295.3
+      }
+     },
+     {
+      "id": "link-cheek-out-v7",
+      "u": {
+       "literalMm": -306.3
+      },
+      "v": {
+       "literalMm": 9278.2
+      }
+     },
+     {
+      "id": "link-cheek-out-v8",
+      "u": {
+       "literalMm": -346
+      },
+      "v": {
+       "literalMm": 9252.8
+      }
+     },
+     {
+      "id": "link-cheek-out-v9",
+      "u": {
+       "literalMm": -379.9
+      },
+      "v": {
+       "literalMm": 9220.2
+      }
+     },
+     {
+      "id": "link-cheek-out-v10",
+      "u": {
+       "literalMm": -406.8
+      },
+      "v": {
+       "literalMm": 9181.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v11",
+      "u": {
+       "literalMm": -425.7
+      },
+      "v": {
+       "literalMm": 9138.5
+      }
+     },
+     {
+      "id": "link-cheek-out-v12",
+      "u": {
+       "literalMm": -435.8
+      },
+      "v": {
+       "literalMm": 9092.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v13",
+      "u": {
+       "literalMm": -436.7
+      },
+      "v": {
+       "literalMm": 9045.5
+      }
+     },
+     {
+      "id": "link-cheek-out-v14",
+      "u": {
+       "literalMm": -428.5
+      },
+      "v": {
+       "literalMm": 8999.2
+      }
+     },
+     {
+      "id": "link-cheek-out-v15",
+      "u": {
+       "literalMm": -411.4
+      },
+      "v": {
+       "literalMm": 8955.4
+      }
+     },
+     {
+      "id": "link-cheek-out-v16",
+      "u": {
+       "literalMm": -386
+      },
+      "v": {
+       "literalMm": 8915.8
+      }
+     },
+     {
+      "id": "link-cheek-out-v17",
+      "u": {
+       "literalMm": -138.6
+      },
+      "v": {
+       "literalMm": 8601.5
+      }
+     },
+     {
+      "id": "link-cheek-out-v18",
+      "u": {
+       "literalMm": -106
+      },
+      "v": {
+       "literalMm": 8567.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v19",
+      "u": {
+       "literalMm": -67.4
+      },
+      "v": {
+       "literalMm": 8540.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v20",
+      "u": {
+       "literalMm": -24.3
+      },
+      "v": {
+       "literalMm": 8521.8
+      }
+     },
+     {
+      "id": "link-cheek-out-v21",
+      "u": {
+       "literalMm": 21.7
+      },
+      "v": {
+       "literalMm": 8511.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v22",
+      "u": {
+       "literalMm": 68.7
+      },
+      "v": {
+       "literalMm": 8510.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v23",
+      "u": {
+       "literalMm": 115
+      },
+      "v": {
+       "literalMm": 8519
+      }
+     },
+     {
+      "id": "link-cheek-out-v24",
+      "u": {
+       "literalMm": 158.8
+      },
+      "v": {
+       "literalMm": 8536.1
+      }
+     },
+     {
+      "id": "link-cheek-out-v25",
+      "u": {
+       "literalMm": 198.5
+      },
+      "v": {
+       "literalMm": 8561.4
+      }
+     },
+     {
+      "id": "link-cheek-out-v26",
+      "u": {
+       "literalMm": 232.4
+      },
+      "v": {
+       "literalMm": 8594
+      }
+     },
+     {
+      "id": "link-cheek-out-v27",
+      "u": {
+       "literalMm": 259.3
+      },
+      "v": {
+       "literalMm": 8632.6
+      }
+     },
+     {
+      "id": "link-cheek-out-v28",
+      "u": {
+       "literalMm": 278.2
+      },
+      "v": {
+       "literalMm": 8675.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v29",
+      "u": {
+       "literalMm": 288.3
+      },
+      "v": {
+       "literalMm": 8721.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v30",
+      "u": {
+       "literalMm": 289.3
+      },
+      "v": {
+       "literalMm": 8768.7
+      }
+     },
+     {
+      "id": "link-cheek-out-v31",
+      "u": {
+       "literalMm": 281
+      },
+      "v": {
+       "literalMm": 8815
+      }
+     },
+     {
+      "id": "link-cheek-out-v32",
+      "u": {
+       "literalMm": 263.9
+      },
+      "v": {
+       "literalMm": 8858.8
+      }
+     },
+     {
+      "id": "link-cheek-out-v33",
+      "u": {
+       "literalMm": 238.6
+      },
+      "v": {
+       "literalMm": 8898.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-cheek-in-profile",
+   "name": "link-cheek-in",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": -927.9999999999999
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "link-cheek-in-v0",
+      "u": {
+       "literalMm": -8.9
+      },
+      "v": {
+       "literalMm": 9212.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v1",
+      "u": {
+       "literalMm": -41.5
+      },
+      "v": {
+       "literalMm": 9246.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v2",
+      "u": {
+       "literalMm": -80.1
+      },
+      "v": {
+       "literalMm": 9273.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v3",
+      "u": {
+       "literalMm": -123.2
+      },
+      "v": {
+       "literalMm": 9292.5
+      }
+     },
+     {
+      "id": "link-cheek-in-v4",
+      "u": {
+       "literalMm": -169.1
+      },
+      "v": {
+       "literalMm": 9302.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v5",
+      "u": {
+       "literalMm": -216.2
+      },
+      "v": {
+       "literalMm": 9303.5
+      }
+     },
+     {
+      "id": "link-cheek-in-v6",
+      "u": {
+       "literalMm": -262.5
+      },
+      "v": {
+       "literalMm": 9295.3
+      }
+     },
+     {
+      "id": "link-cheek-in-v7",
+      "u": {
+       "literalMm": -306.3
+      },
+      "v": {
+       "literalMm": 9278.2
+      }
+     },
+     {
+      "id": "link-cheek-in-v8",
+      "u": {
+       "literalMm": -346
+      },
+      "v": {
+       "literalMm": 9252.8
+      }
+     },
+     {
+      "id": "link-cheek-in-v9",
+      "u": {
+       "literalMm": -379.9
+      },
+      "v": {
+       "literalMm": 9220.2
+      }
+     },
+     {
+      "id": "link-cheek-in-v10",
+      "u": {
+       "literalMm": -406.8
+      },
+      "v": {
+       "literalMm": 9181.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v11",
+      "u": {
+       "literalMm": -425.7
+      },
+      "v": {
+       "literalMm": 9138.5
+      }
+     },
+     {
+      "id": "link-cheek-in-v12",
+      "u": {
+       "literalMm": -435.8
+      },
+      "v": {
+       "literalMm": 9092.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v13",
+      "u": {
+       "literalMm": -436.7
+      },
+      "v": {
+       "literalMm": 9045.5
+      }
+     },
+     {
+      "id": "link-cheek-in-v14",
+      "u": {
+       "literalMm": -428.5
+      },
+      "v": {
+       "literalMm": 8999.2
+      }
+     },
+     {
+      "id": "link-cheek-in-v15",
+      "u": {
+       "literalMm": -411.4
+      },
+      "v": {
+       "literalMm": 8955.4
+      }
+     },
+     {
+      "id": "link-cheek-in-v16",
+      "u": {
+       "literalMm": -386
+      },
+      "v": {
+       "literalMm": 8915.8
+      }
+     },
+     {
+      "id": "link-cheek-in-v17",
+      "u": {
+       "literalMm": -138.6
+      },
+      "v": {
+       "literalMm": 8601.5
+      }
+     },
+     {
+      "id": "link-cheek-in-v18",
+      "u": {
+       "literalMm": -106
+      },
+      "v": {
+       "literalMm": 8567.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v19",
+      "u": {
+       "literalMm": -67.4
+      },
+      "v": {
+       "literalMm": 8540.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v20",
+      "u": {
+       "literalMm": -24.3
+      },
+      "v": {
+       "literalMm": 8521.8
+      }
+     },
+     {
+      "id": "link-cheek-in-v21",
+      "u": {
+       "literalMm": 21.7
+      },
+      "v": {
+       "literalMm": 8511.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v22",
+      "u": {
+       "literalMm": 68.7
+      },
+      "v": {
+       "literalMm": 8510.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v23",
+      "u": {
+       "literalMm": 115
+      },
+      "v": {
+       "literalMm": 8519
+      }
+     },
+     {
+      "id": "link-cheek-in-v24",
+      "u": {
+       "literalMm": 158.8
+      },
+      "v": {
+       "literalMm": 8536.1
+      }
+     },
+     {
+      "id": "link-cheek-in-v25",
+      "u": {
+       "literalMm": 198.5
+      },
+      "v": {
+       "literalMm": 8561.4
+      }
+     },
+     {
+      "id": "link-cheek-in-v26",
+      "u": {
+       "literalMm": 232.4
+      },
+      "v": {
+       "literalMm": 8594
+      }
+     },
+     {
+      "id": "link-cheek-in-v27",
+      "u": {
+       "literalMm": 259.3
+      },
+      "v": {
+       "literalMm": 8632.6
+      }
+     },
+     {
+      "id": "link-cheek-in-v28",
+      "u": {
+       "literalMm": 278.2
+      },
+      "v": {
+       "literalMm": 8675.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v29",
+      "u": {
+       "literalMm": 288.3
+      },
+      "v": {
+       "literalMm": 8721.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v30",
+      "u": {
+       "literalMm": 289.3
+      },
+      "v": {
+       "literalMm": 8768.7
+      }
+     },
+     {
+      "id": "link-cheek-in-v31",
+      "u": {
+       "literalMm": 281
+      },
+      "v": {
+       "literalMm": 8815
+      }
+     },
+     {
+      "id": "link-cheek-in-v32",
+      "u": {
+       "literalMm": 263.9
+      },
+      "v": {
+       "literalMm": 8858.8
+      }
+     },
+     {
+      "id": "link-cheek-in-v33",
+      "u": {
+       "literalMm": 238.6
+      },
+      "v": {
+       "literalMm": 8898.5
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "sketches": [],
+ "features": [
+  {
+   "id": "link-core-extrude",
+   "name": "link-core",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "link-core-profile",
+    "distance": {
+     "literalMm": 440
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "kneecap-extrude",
+   "name": "kneecap",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "kneecap-profile",
+    "distance": {
+     "literalMm": 319.9999999999999
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "kneecap-rim-extrude",
+   "name": "kneecap-rim",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "kneecap-rim-profile",
+    "distance": {
+     "literalMm": 100.00000000000023
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "link-cheek-out-extrude",
+   "name": "link-cheek-out",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "link-cheek-out-profile",
+    "distance": {
+     "literalMm": 98
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "link-cheek-in-extrude",
+   "name": "link-cheek-in",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "link-cheek-in-profile",
+    "distance": {
+     "literalMm": 98
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "link-core-placement",
+   "name": "link-core placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "link-core-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "kneecap-placement",
+   "name": "kneecap placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "kneecap-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "kneecap-rim-placement",
+   "name": "kneecap-rim placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "kneecap-rim-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "link-cheek-out-placement",
+   "name": "link-cheek-out placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "link-cheek-out-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "link-cheek-in-placement",
+   "name": "link-cheek-in placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "link-cheek-in-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "bodies": [
+  {
+   "id": "link-core",
+   "name": "link-core",
+   "kind": "solid",
+   "resultFeatureId": "link-core-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "kneecap",
+   "name": "kneecap",
+   "kind": "solid",
+   "resultFeatureId": "kneecap-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "kneecap-rim",
+   "name": "kneecap-rim",
+   "kind": "solid",
+   "resultFeatureId": "kneecap-rim-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "link-cheek-out",
+   "name": "link-cheek-out",
+   "kind": "solid",
+   "resultFeatureId": "link-cheek-out-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "link-cheek-in",
+   "name": "link-cheek-in",
+   "kind": "solid",
+   "resultFeatureId": "link-cheek-in-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  }
+ ],
+ "namedViews": [],
+ "assets": [],
+ "partProperties": {
+  "partNumber": "",
+  "description": ""
+ },
+ "parts": [],
+ "components": [],
+ "componentPatterns": [],
+ "joints": [],
+ "solvedPoses": {}
+}

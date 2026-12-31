@@ -1,0 +1,2270 @@
+{
+ "schemaVersion": 2,
+ "units": "mm",
+ "axes": "right-handed-z-up",
+ "kernelProfile": {
+  "id": "occt",
+  "buildHash": "sha256:443e3d7b6a1c68c44735833fd96c10380d5a63072f0bb36e30d366bc8c7c29c9",
+  "semanticsVersion": 2,
+  "linearToleranceMm": 0.000001,
+  "angularToleranceRad": 1e-9,
+  "maxResultLinearToleranceMm": 0.0001
+ },
+ "parameters": [],
+ "profiles": [
+  {
+   "id": "web-root-profile",
+   "name": "web-root",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1283
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "web-root-v0",
+      "u": {
+       "literalMm": -155
+      },
+      "v": {
+       "literalMm": 19346
+      }
+     },
+     {
+      "id": "web-root-v1",
+      "u": {
+       "literalMm": -170
+      },
+      "v": {
+       "literalMm": 19314
+      }
+     },
+     {
+      "id": "web-root-v2",
+      "u": {
+       "literalMm": -200
+      },
+      "v": {
+       "literalMm": 19024
+      }
+     },
+     {
+      "id": "web-root-v3",
+      "u": {
+       "literalMm": 30
+      },
+      "v": {
+       "literalMm": 19024
+      }
+     },
+     {
+      "id": "web-root-v4",
+      "u": {
+       "literalMm": 0
+      },
+      "v": {
+       "literalMm": 19314
+      }
+     },
+     {
+      "id": "web-root-v5",
+      "u": {
+       "literalMm": -15
+      },
+      "v": {
+       "literalMm": 19346
+      }
+     },
+     {
+      "id": "web-root-v6",
+      "u": {
+       "literalMm": -65
+      },
+      "v": {
+       "literalMm": 19362
+      }
+     },
+     {
+      "id": "web-root-v7",
+      "u": {
+       "literalMm": -105
+      },
+      "v": {
+       "literalMm": 19362
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "web-root-t2-profile",
+   "name": "web-root-t2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1304
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "web-root-t2-v0",
+      "u": {
+       "literalMm": -113
+      },
+      "v": {
+       "literalMm": 19302.6
+      }
+     },
+     {
+      "id": "web-root-t2-v1",
+      "u": {
+       "literalMm": -108.6
+      },
+      "v": {
+       "literalMm": 19300.4
+      }
+     },
+     {
+      "id": "web-root-t2-v2",
+      "u": {
+       "literalMm": -103.8
+      },
+      "v": {
+       "literalMm": 19300.1
+      }
+     },
+     {
+      "id": "web-root-t2-v3",
+      "u": {
+       "literalMm": -99.1
+      },
+      "v": {
+       "literalMm": 19301.7
+      }
+     },
+     {
+      "id": "web-root-t2-v4",
+      "u": {
+       "literalMm": -95.5
+      },
+      "v": {
+       "literalMm": 19304.9
+      }
+     },
+     {
+      "id": "web-root-t2-v5",
+      "u": {
+       "literalMm": -93.3
+      },
+      "v": {
+       "literalMm": 19309.3
+      }
+     },
+     {
+      "id": "web-root-t2-v6",
+      "u": {
+       "literalMm": -93
+      },
+      "v": {
+       "literalMm": 19314.2
+      }
+     },
+     {
+      "id": "web-root-t2-v7",
+      "u": {
+       "literalMm": -94.6
+      },
+      "v": {
+       "literalMm": 19318.8
+      }
+     },
+     {
+      "id": "web-root-t2-v8",
+      "u": {
+       "literalMm": -97.8
+      },
+      "v": {
+       "literalMm": 19322.4
+      }
+     },
+     {
+      "id": "web-root-t2-v9",
+      "u": {
+       "literalMm": -102.4
+      },
+      "v": {
+       "literalMm": 19325.9
+      }
+     },
+     {
+      "id": "web-root-t2-v10",
+      "u": {
+       "literalMm": -106.8
+      },
+      "v": {
+       "literalMm": 19328.1
+      }
+     },
+     {
+      "id": "web-root-t2-v11",
+      "u": {
+       "literalMm": -111.7
+      },
+      "v": {
+       "literalMm": 19328.4
+      }
+     },
+     {
+      "id": "web-root-t2-v12",
+      "u": {
+       "literalMm": -116.3
+      },
+      "v": {
+       "literalMm": 19326.8
+      }
+     },
+     {
+      "id": "web-root-t2-v13",
+      "u": {
+       "literalMm": -119.9
+      },
+      "v": {
+       "literalMm": 19323.6
+      }
+     },
+     {
+      "id": "web-root-t2-v14",
+      "u": {
+       "literalMm": -122.1
+      },
+      "v": {
+       "literalMm": 19319.2
+      }
+     },
+     {
+      "id": "web-root-t2-v15",
+      "u": {
+       "literalMm": -122.4
+      },
+      "v": {
+       "literalMm": 19314.3
+      }
+     },
+     {
+      "id": "web-root-t2-v16",
+      "u": {
+       "literalMm": -120.8
+      },
+      "v": {
+       "literalMm": 19309.7
+      }
+     },
+     {
+      "id": "web-root-t2-v17",
+      "u": {
+       "literalMm": -117.6
+      },
+      "v": {
+       "literalMm": 19306.1
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "web-root-t4-profile",
+   "name": "web-root-t4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1304
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "web-root-t4-v0",
+      "u": {
+       "literalMm": -133.4
+      },
+      "v": {
+       "literalMm": 19271.1
+      }
+     },
+     {
+      "id": "web-root-t4-v1",
+      "u": {
+       "literalMm": -129.1
+      },
+      "v": {
+       "literalMm": 19268.9
+      }
+     },
+     {
+      "id": "web-root-t4-v2",
+      "u": {
+       "literalMm": -124.2
+      },
+      "v": {
+       "literalMm": 19268.6
+      }
+     },
+     {
+      "id": "web-root-t4-v3",
+      "u": {
+       "literalMm": -119.6
+      },
+      "v": {
+       "literalMm": 19270.2
+      }
+     },
+     {
+      "id": "web-root-t4-v4",
+      "u": {
+       "literalMm": -115.9
+      },
+      "v": {
+       "literalMm": 19273.4
+      }
+     },
+     {
+      "id": "web-root-t4-v5",
+      "u": {
+       "literalMm": -113.8
+      },
+      "v": {
+       "literalMm": 19277.8
+      }
+     },
+     {
+      "id": "web-root-t4-v6",
+      "u": {
+       "literalMm": -113.5
+      },
+      "v": {
+       "literalMm": 19282.7
+      }
+     },
+     {
+      "id": "web-root-t4-v7",
+      "u": {
+       "literalMm": -115
+      },
+      "v": {
+       "literalMm": 19287.3
+      }
+     },
+     {
+      "id": "web-root-t4-v8",
+      "u": {
+       "literalMm": -118.3
+      },
+      "v": {
+       "literalMm": 19290.9
+      }
+     },
+     {
+      "id": "web-root-t4-v9",
+      "u": {
+       "literalMm": -127.4
+      },
+      "v": {
+       "literalMm": 19297.9
+      }
+     },
+     {
+      "id": "web-root-t4-v10",
+      "u": {
+       "literalMm": -131.8
+      },
+      "v": {
+       "literalMm": 19300.1
+      }
+     },
+     {
+      "id": "web-root-t4-v11",
+      "u": {
+       "literalMm": -136.7
+      },
+      "v": {
+       "literalMm": 19300.4
+      }
+     },
+     {
+      "id": "web-root-t4-v12",
+      "u": {
+       "literalMm": -141.3
+      },
+      "v": {
+       "literalMm": 19298.8
+      }
+     },
+     {
+      "id": "web-root-t4-v13",
+      "u": {
+       "literalMm": -144.9
+      },
+      "v": {
+       "literalMm": 19295.6
+      }
+     },
+     {
+      "id": "web-root-t4-v14",
+      "u": {
+       "literalMm": -147.1
+      },
+      "v": {
+       "literalMm": 19291.2
+      }
+     },
+     {
+      "id": "web-root-t4-v15",
+      "u": {
+       "literalMm": -147.4
+      },
+      "v": {
+       "literalMm": 19286.3
+      }
+     },
+     {
+      "id": "web-root-t4-v16",
+      "u": {
+       "literalMm": -145.8
+      },
+      "v": {
+       "literalMm": 19281.7
+      }
+     },
+     {
+      "id": "web-root-t4-v17",
+      "u": {
+       "literalMm": -142.6
+      },
+      "v": {
+       "literalMm": 19278.1
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "web-root-t6-profile",
+   "name": "web-root-t6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1304
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "web-root-t6-v0",
+      "u": {
+       "literalMm": -153.9
+      },
+      "v": {
+       "literalMm": 19239.6
+      }
+     },
+     {
+      "id": "web-root-t6-v1",
+      "u": {
+       "literalMm": -149.5
+      },
+      "v": {
+       "literalMm": 19237.4
+      }
+     },
+     {
+      "id": "web-root-t6-v2",
+      "u": {
+       "literalMm": -144.6
+      },
+      "v": {
+       "literalMm": 19237.1
+      }
+     },
+     {
+      "id": "web-root-t6-v3",
+      "u": {
+       "literalMm": -140
+      },
+      "v": {
+       "literalMm": 19238.7
+      }
+     },
+     {
+      "id": "web-root-t6-v4",
+      "u": {
+       "literalMm": -136.3
+      },
+      "v": {
+       "literalMm": 19241.9
+      }
+     },
+     {
+      "id": "web-root-t6-v5",
+      "u": {
+       "literalMm": -134.2
+      },
+      "v": {
+       "literalMm": 19246.3
+      }
+     },
+     {
+      "id": "web-root-t6-v6",
+      "u": {
+       "literalMm": -133.9
+      },
+      "v": {
+       "literalMm": 19251.2
+      }
+     },
+     {
+      "id": "web-root-t6-v7",
+      "u": {
+       "literalMm": -135.5
+      },
+      "v": {
+       "literalMm": 19255.8
+      }
+     },
+     {
+      "id": "web-root-t6-v8",
+      "u": {
+       "literalMm": -138.7
+      },
+      "v": {
+       "literalMm": 19259.5
+      }
+     },
+     {
+      "id": "web-root-t6-v9",
+      "u": {
+       "literalMm": -152.4
+      },
+      "v": {
+       "literalMm": 19269.9
+      }
+     },
+     {
+      "id": "web-root-t6-v10",
+      "u": {
+       "literalMm": -156.8
+      },
+      "v": {
+       "literalMm": 19272.1
+      }
+     },
+     {
+      "id": "web-root-t6-v11",
+      "u": {
+       "literalMm": -161.7
+      },
+      "v": {
+       "literalMm": 19272.4
+      }
+     },
+     {
+      "id": "web-root-t6-v12",
+      "u": {
+       "literalMm": -166.3
+      },
+      "v": {
+       "literalMm": 19270.8
+      }
+     },
+     {
+      "id": "web-root-t6-v13",
+      "u": {
+       "literalMm": -169.9
+      },
+      "v": {
+       "literalMm": 19267.6
+      }
+     },
+     {
+      "id": "web-root-t6-v14",
+      "u": {
+       "literalMm": -172.1
+      },
+      "v": {
+       "literalMm": 19263.2
+      }
+     },
+     {
+      "id": "web-root-t6-v15",
+      "u": {
+       "literalMm": -172.4
+      },
+      "v": {
+       "literalMm": 19258.3
+      }
+     },
+     {
+      "id": "web-root-t6-v16",
+      "u": {
+       "literalMm": -170.8
+      },
+      "v": {
+       "literalMm": 19253.7
+      }
+     },
+     {
+      "id": "web-root-t6-v17",
+      "u": {
+       "literalMm": -167.6
+      },
+      "v": {
+       "literalMm": 19250.1
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "web-root-t8-profile",
+   "name": "web-root-t8",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1304
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "web-root-t8-v0",
+      "u": {
+       "literalMm": -174.3
+      },
+      "v": {
+       "literalMm": 19208.1
+      }
+     },
+     {
+      "id": "web-root-t8-v1",
+      "u": {
+       "literalMm": -169.9
+      },
+      "v": {
+       "literalMm": 19205.9
+      }
+     },
+     {
+      "id": "web-root-t8-v2",
+      "u": {
+       "literalMm": -165
+      },
+      "v": {
+       "literalMm": 19205.6
+      }
+     },
+     {
+      "id": "web-root-t8-v3",
+      "u": {
+       "literalMm": -160.4
+      },
+      "v": {
+       "literalMm": 19207.2
+      }
+     },
+     {
+      "id": "web-root-t8-v4",
+      "u": {
+       "literalMm": -156.8
+      },
+      "v": {
+       "literalMm": 19210.4
+      }
+     },
+     {
+      "id": "web-root-t8-v5",
+      "u": {
+       "literalMm": -154.6
+      },
+      "v": {
+       "literalMm": 19214.8
+      }
+     },
+     {
+      "id": "web-root-t8-v6",
+      "u": {
+       "literalMm": -154.3
+      },
+      "v": {
+       "literalMm": 19219.7
+      }
+     },
+     {
+      "id": "web-root-t8-v7",
+      "u": {
+       "literalMm": -155.9
+      },
+      "v": {
+       "literalMm": 19224.3
+      }
+     },
+     {
+      "id": "web-root-t8-v8",
+      "u": {
+       "literalMm": -159.1
+      },
+      "v": {
+       "literalMm": 19228
+      }
+     },
+     {
+      "id": "web-root-t8-v9",
+      "u": {
+       "literalMm": -177.4
+      },
+      "v": {
+       "literalMm": 19241.9
+      }
+     },
+     {
+      "id": "web-root-t8-v10",
+      "u": {
+       "literalMm": -181.8
+      },
+      "v": {
+       "literalMm": 19244.1
+      }
+     },
+     {
+      "id": "web-root-t8-v11",
+      "u": {
+       "literalMm": -186.7
+      },
+      "v": {
+       "literalMm": 19244.4
+      }
+     },
+     {
+      "id": "web-root-t8-v12",
+      "u": {
+       "literalMm": -191.3
+      },
+      "v": {
+       "literalMm": 19242.8
+      }
+     },
+     {
+      "id": "web-root-t8-v13",
+      "u": {
+       "literalMm": -194.9
+      },
+      "v": {
+       "literalMm": 19239.6
+      }
+     },
+     {
+      "id": "web-root-t8-v14",
+      "u": {
+       "literalMm": -197.1
+      },
+      "v": {
+       "literalMm": 19235.2
+      }
+     },
+     {
+      "id": "web-root-t8-v15",
+      "u": {
+       "literalMm": -197.4
+      },
+      "v": {
+       "literalMm": 19230.3
+      }
+     },
+     {
+      "id": "web-root-t8-v16",
+      "u": {
+       "literalMm": -195.8
+      },
+      "v": {
+       "literalMm": 19225.7
+      }
+     },
+     {
+      "id": "web-root-t8-v17",
+      "u": {
+       "literalMm": -192.6
+      },
+      "v": {
+       "literalMm": 19222.1
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "sketches": [
+  {
+   "id": "web-s0",
+   "name": "web 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 7413.999999999998
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -227.22769801217004,
+     1270.07353762585
+    ],
+    "p1": [
+     -193.85636730536532,
+     1266.7448435546942
+    ],
+    "p2": [
+     -143.91264146174584,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999994,
+     1263.73965935791
+    ],
+    "p4": [
+     -26.087358538254136,
+     1264.520681284179
+    ],
+    "p5": [
+     23.856367305365403,
+     1266.7448435546942
+    ],
+    "p6": [
+     57.227698012170144,
+     1270.0735376258501
+    ],
+    "p7": [
+     68.94615099391494,
+     1273.9999999999998
+    ],
+    "p8": [
+     57.227698012170094,
+     1277.92646237415
+    ],
+    "p9": [
+     23.856367305365406,
+     1281.2551564453056
+    ],
+    "p10": [
+     -26.087358538254264,
+     1283.479318715821
+    ],
+    "p11": [
+     -85.00000000000001,
+     1284.2603406420894
+    ],
+    "p12": [
+     -143.91264146174578,
+     1283.4793187158207
+    ],
+    "p13": [
+     -193.85636730536544,
+     1281.2551564453054
+    ],
+    "p14": [
+     -227.22769801217007,
+     1277.9264623741499
+    ],
+    "p15": [
+     -238.94615099391504,
+     1274
+    ]
+   }
+  },
+  {
+   "id": "web-s1",
+   "name": "web 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 8010.499999999998
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -543.7990258457098,
+     1270.07353762585
+    ],
+    "p1": [
+     -436.1495719527916,
+     1266.7448435546942
+    ],
+    "p2": [
+     -275.0407789088574,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999993,
+     1263.73965935791
+    ],
+    "p4": [
+     105.04077890885767,
+     1264.520681284179
+    ],
+    "p5": [
+     266.1495719527915,
+     1266.7448435546942
+    ],
+    "p6": [
+     373.79902584571016,
+     1270.0735376258501
+    ],
+    "p7": [
+     411.60048707714475,
+     1273.9999999999998
+    ],
+    "p8": [
+     373.79902584571005,
+     1277.92646237415
+    ],
+    "p9": [
+     266.1495719527915,
+     1281.2551564453056
+    ],
+    "p10": [
+     105.04077890885723,
+     1283.479318715821
+    ],
+    "p11": [
+     -84.99999999999999,
+     1284.2603406420894
+    ],
+    "p12": [
+     -275.0407789088574,
+     1283.4793187158207
+    ],
+    "p13": [
+     -436.1495719527917,
+     1281.2551564453054
+    ],
+    "p14": [
+     -543.7990258457099,
+     1277.9264623741499
+    ],
+    "p15": [
+     -581.6004870771451,
+     1274
+    ]
+   }
+  },
+  {
+   "id": "web-s2",
+   "name": "web 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 9561.4
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -635.5588310148519,
+     1270.07353762585
+    ],
+    "p1": [
+     -506.3794863433498,
+     1266.7448435546942
+    ],
+    "p2": [
+     -313.0489346906289,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999987,
+     1263.73965935791
+    ],
+    "p4": [
+     143.04893469062912,
+     1264.520681284179
+    ],
+    "p5": [
+     336.3794863433498,
+     1266.7448435546942
+    ],
+    "p6": [
+     465.5588310148522,
+     1270.0735376258501
+    ],
+    "p7": [
+     510.9205844925739,
+     1273.9999999999998
+    ],
+    "p8": [
+     465.558831014852,
+     1277.92646237415
+    ],
+    "p9": [
+     336.3794863433499,
+     1281.2551564453056
+    ],
+    "p10": [
+     143.0489346906287,
+     1283.479318715821
+    ],
+    "p11": [
+     -85.00000000000006,
+     1284.2603406420894
+    ],
+    "p12": [
+     -313.0489346906287,
+     1283.4793187158207
+    ],
+    "p13": [
+     -506.37948634335004,
+     1281.2551564453054
+    ],
+    "p14": [
+     -635.5588310148519,
+     1277.9264623741499
+    ],
+    "p15": [
+     -680.9205844925738,
+     1274
+    ]
+   }
+  },
+  {
+   "id": "web-s3",
+   "name": "web 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 12782.499999999996
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -566.7389771379952,
+     1270.07353762585
+    ],
+    "p1": [
+     -453.7070505504312,
+     1266.7448435546942
+    ],
+    "p2": [
+     -284.5428178543002,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999993,
+     1263.73965935791
+    ],
+    "p4": [
+     114.5428178543005,
+     1264.520681284179
+    ],
+    "p5": [
+     283.7070505504313,
+     1266.7448435546942
+    ],
+    "p6": [
+     396.73897713799556,
+     1270.0735376258501
+    ],
+    "p7": [
+     436.4305114310022,
+     1273.9999999999998
+    ],
+    "p8": [
+     396.73897713799545,
+     1277.92646237415
+    ],
+    "p9": [
+     283.7070505504312,
+     1281.2551564453056
+    ],
+    "p10": [
+     114.54281785430008,
+     1283.479318715821
+    ],
+    "p11": [
+     -85.00000000000003,
+     1284.2603406420894
+    ],
+    "p12": [
+     -284.54281785430015,
+     1283.4793187158207
+    ],
+    "p13": [
+     -453.70705055043123,
+     1281.2551564453054
+    ],
+    "p14": [
+     -566.7389771379953,
+     1277.9264623741499
+    ],
+    "p15": [
+     -606.4305114310023,
+     1274
+    ]
+   }
+  },
+  {
+   "id": "web-s4",
+   "name": "web 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 16958
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -406.1593180919969,
+     1270.07353762585
+    ],
+    "p1": [
+     -330.804700366954,
+     1266.7448435546942
+    ],
+    "p2": [
+     -218.02854523620024,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999994,
+     1263.73965935791
+    ],
+    "p4": [
+     48.028545236200344,
+     1264.520681284179
+    ],
+    "p5": [
+     160.80470036695417,
+     1266.7448435546942
+    ],
+    "p6": [
+     236.15931809199705,
+     1270.0735376258501
+    ],
+    "p7": [
+     262.6203409540014,
+     1273.9999999999998
+    ],
+    "p8": [
+     236.15931809199705,
+     1277.92646237415
+    ],
+    "p9": [
+     160.80470036695417,
+     1281.2551564453056
+    ],
+    "p10": [
+     48.028545236200074,
+     1283.479318715821
+    ],
+    "p11": [
+     -85,
+     1284.2603406420894
+    ],
+    "p12": [
+     -218.0285452362002,
+     1283.4793187158207
+    ],
+    "p13": [
+     -330.80470036695414,
+     1281.2551564453054
+    ],
+    "p14": [
+     -406.15931809199697,
+     1277.9264623741499
+    ],
+    "p15": [
+     -432.62034095400145,
+     1274
+    ]
+   }
+  },
+  {
+   "id": "web-s5",
+   "name": "web 6",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 19043.999999999996
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     -195.57518013938622,
+     1270.07353762585
+    ],
+    "p1": [
+     -169.63057894025687,
+     1266.7448435546942
+    ],
+    "p2": [
+     -130.80173927558195,
+     1264.5206812841793
+    ],
+    "p3": [
+     -84.99999999999996,
+     1263.73965935791
+    ],
+    "p4": [
+     -39.19826072441801,
+     1264.520681284179
+    ],
+    "p5": [
+     -0.3694210597430937,
+     1266.7448435546942
+    ],
+    "p6": [
+     25.575180139386298,
+     1270.0735376258501
+    ],
+    "p7": [
+     34.68571252879816,
+     1273.9999999999998
+    ],
+    "p8": [
+     25.575180139386255,
+     1277.92646237415
+    ],
+    "p9": [
+     -0.3694210597430996,
+     1281.2551564453056
+    ],
+    "p10": [
+     -39.198260724418134,
+     1283.479318715821
+    ],
+    "p11": [
+     -84.99999999999997,
+     1284.2603406420894
+    ],
+    "p12": [
+     -130.80173927558195,
+     1283.4793187158207
+    ],
+    "p13": [
+     -169.6305789402569,
+     1281.2551564453054
+    ],
+    "p14": [
+     -195.57518013938616,
+     1277.9264623741499
+    ],
+    "p15": [
+     -204.6857125287983,
+     1274
+    ]
+   }
+  }
+ ],
+ "features": [
+  {
+   "id": "web-loft",
+   "name": "web",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "web-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "web-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "web-s2",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "web-s3",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "web-s4",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "web-s5",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": true
+   }
+  },
+  {
+   "id": "web-root-extrude",
+   "name": "web-root",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "web-root-profile",
+    "distance": {
+     "literalMm": 18
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "web-root-t2-extrude",
+   "name": "web-root-t2",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "web-root-t2-profile",
+    "distance": {
+     "literalMm": 60
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "web-root-t4-extrude",
+   "name": "web-root-t4",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "web-root-t4-profile",
+    "distance": {
+     "literalMm": 60
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "web-root-t6-extrude",
+   "name": "web-root-t6",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "web-root-t6-profile",
+    "distance": {
+     "literalMm": 60
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "web-root-t8-extrude",
+   "name": "web-root-t8",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "web-root-t8-profile",
+    "distance": {
+     "literalMm": 60
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "web-root-t0",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 12
+    },
+    "height": {
+     "literalMm": 60
+    },
+    "origin": [
+     {
+      "literalMm": -85
+     },
+     {
+      "literalMm": 1244
+     },
+     {
+      "literalMm": 19344
+     }
+    ],
+    "orientation": [
+     -0.7071067811865475,
+     0,
+     0,
+     0.7071067811865475
+    ]
+   },
+   "name": "web-root-t0"
+  },
+  {
+   "id": "web-root-b1",
+   "name": "web-root-b1",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "web-root-extrude",
+    "web-root-t0"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "web-root-b3",
+   "name": "web-root-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "web-root-b1",
+    "web-root-t2-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "web-root-b5",
+   "name": "web-root-b5",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "web-root-b3",
+    "web-root-t4-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "web-root-b7",
+   "name": "web-root-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "web-root-b5",
+    "web-root-t6-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "web-root-b9",
+   "name": "web-root-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "web-root-b7",
+    "web-root-t8-extrude"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "web-placement",
+   "name": "web placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "web-loft"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "web-root-placement",
+   "name": "web-root placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "web-root-b9"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "bodies": [
+  {
+   "id": "web",
+   "name": "web",
+   "kind": "solid",
+   "resultFeatureId": "web-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "web-root",
+   "name": "web-root",
+   "kind": "solid",
+   "resultFeatureId": "web-root-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#f4f5f7",
+    "opacity": 1
+   }
+  }
+ ],
+ "namedViews": [],
+ "assets": [],
+ "partProperties": {
+  "partNumber": "",
+  "description": ""
+ },
+ "parts": [],
+ "components": [],
+ "componentPatterns": [],
+ "joints": [],
+ "solvedPoses": {}
+}

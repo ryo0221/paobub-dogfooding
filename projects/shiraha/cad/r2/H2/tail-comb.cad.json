@@ -1,0 +1,5533 @@
+{
+ "schemaVersion": 2,
+ "units": "mm",
+ "axes": "right-handed-z-up",
+ "kernelProfile": {
+  "id": "occt",
+  "buildHash": "sha256:443e3d7b6a1c68c44735833fd96c10380d5a63072f0bb36e30d366bc8c7c29c9",
+  "semanticsVersion": 2,
+  "linearToleranceMm": 0.000001,
+  "angularToleranceRad": 1e-9,
+  "maxResultLinearToleranceMm": 0.0001
+ },
+ "parameters": [],
+ "profiles": [
+  {
+   "id": "comb-bridge-profile",
+   "name": "comb-bridge",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 19408
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "comb-bridge-v0",
+      "u": {
+       "literalMm": -200
+      },
+      "v": {
+       "literalMm": 1100
+      }
+     },
+     {
+      "id": "comb-bridge-v1",
+      "u": {
+       "literalMm": 200
+      },
+      "v": {
+       "literalMm": 1100
+      }
+     },
+     {
+      "id": "comb-bridge-v2",
+      "u": {
+       "literalMm": 200
+      },
+      "v": {
+       "literalMm": 1545
+      }
+     },
+     {
+      "id": "comb-bridge-v3",
+      "u": {
+       "literalMm": -200
+      },
+      "v": {
+       "literalMm": 1545
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comb-back-profile",
+   "name": "comb-back",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 19120
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "comb-back-v0",
+      "u": {
+       "literalMm": -220
+      },
+      "v": {
+       "literalMm": 1513
+      }
+     },
+     {
+      "id": "comb-back-v1",
+      "u": {
+       "literalMm": 220
+      },
+      "v": {
+       "literalMm": 1513
+      }
+     },
+     {
+      "id": "comb-back-v2",
+      "u": {
+       "literalMm": 220
+      },
+      "v": {
+       "literalMm": 1545
+      }
+     },
+     {
+      "id": "comb-back-v3",
+      "u": {
+       "literalMm": -220
+      },
+      "v": {
+       "literalMm": 1545
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-1-l-profile",
+   "name": "rectrix-pin-1-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-1-l-v0",
+      "u": {
+       "literalMm": 68
+      },
+      "v": {
+       "literalMm": 19372
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v1",
+      "u": {
+       "literalMm": 67.4
+      },
+      "v": {
+       "literalMm": 19375.1
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v2",
+      "u": {
+       "literalMm": 65.7
+      },
+      "v": {
+       "literalMm": 19377.7
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v3",
+      "u": {
+       "literalMm": 63.1
+      },
+      "v": {
+       "literalMm": 19379.4
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v4",
+      "u": {
+       "literalMm": 60
+      },
+      "v": {
+       "literalMm": 19380
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v5",
+      "u": {
+       "literalMm": 56.9
+      },
+      "v": {
+       "literalMm": 19379.4
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v6",
+      "u": {
+       "literalMm": 54.3
+      },
+      "v": {
+       "literalMm": 19377.7
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v7",
+      "u": {
+       "literalMm": 52.6
+      },
+      "v": {
+       "literalMm": 19375.1
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v8",
+      "u": {
+       "literalMm": 52
+      },
+      "v": {
+       "literalMm": 19372
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v9",
+      "u": {
+       "literalMm": 52.6
+      },
+      "v": {
+       "literalMm": 19368.9
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v10",
+      "u": {
+       "literalMm": 54.3
+      },
+      "v": {
+       "literalMm": 19366.3
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v11",
+      "u": {
+       "literalMm": 56.9
+      },
+      "v": {
+       "literalMm": 19364.6
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v12",
+      "u": {
+       "literalMm": 60
+      },
+      "v": {
+       "literalMm": 19364
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v13",
+      "u": {
+       "literalMm": 63.1
+      },
+      "v": {
+       "literalMm": 19364.6
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v14",
+      "u": {
+       "literalMm": 65.7
+      },
+      "v": {
+       "literalMm": 19366.3
+      }
+     },
+     {
+      "id": "rectrix-pin-1-l-v15",
+      "u": {
+       "literalMm": 67.4
+      },
+      "v": {
+       "literalMm": 19368.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-2-l-profile",
+   "name": "rectrix-pin-2-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-2-l-v0",
+      "u": {
+       "literalMm": 93
+      },
+      "v": {
+       "literalMm": 19344
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v1",
+      "u": {
+       "literalMm": 92.4
+      },
+      "v": {
+       "literalMm": 19347.1
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v2",
+      "u": {
+       "literalMm": 90.7
+      },
+      "v": {
+       "literalMm": 19349.7
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v3",
+      "u": {
+       "literalMm": 88.1
+      },
+      "v": {
+       "literalMm": 19351.4
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v4",
+      "u": {
+       "literalMm": 85
+      },
+      "v": {
+       "literalMm": 19352
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v5",
+      "u": {
+       "literalMm": 81.9
+      },
+      "v": {
+       "literalMm": 19351.4
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v6",
+      "u": {
+       "literalMm": 79.3
+      },
+      "v": {
+       "literalMm": 19349.7
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v7",
+      "u": {
+       "literalMm": 77.6
+      },
+      "v": {
+       "literalMm": 19347.1
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v8",
+      "u": {
+       "literalMm": 77
+      },
+      "v": {
+       "literalMm": 19344
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v9",
+      "u": {
+       "literalMm": 77.6
+      },
+      "v": {
+       "literalMm": 19340.9
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v10",
+      "u": {
+       "literalMm": 79.3
+      },
+      "v": {
+       "literalMm": 19338.3
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v11",
+      "u": {
+       "literalMm": 81.9
+      },
+      "v": {
+       "literalMm": 19336.6
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v12",
+      "u": {
+       "literalMm": 85
+      },
+      "v": {
+       "literalMm": 19336
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v13",
+      "u": {
+       "literalMm": 88.1
+      },
+      "v": {
+       "literalMm": 19336.6
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v14",
+      "u": {
+       "literalMm": 90.7
+      },
+      "v": {
+       "literalMm": 19338.3
+      }
+     },
+     {
+      "id": "rectrix-pin-2-l-v15",
+      "u": {
+       "literalMm": 92.4
+      },
+      "v": {
+       "literalMm": 19340.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-3-l-profile",
+   "name": "rectrix-pin-3-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-3-l-v0",
+      "u": {
+       "literalMm": 118
+      },
+      "v": {
+       "literalMm": 19316
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v1",
+      "u": {
+       "literalMm": 117.4
+      },
+      "v": {
+       "literalMm": 19319.1
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v2",
+      "u": {
+       "literalMm": 115.7
+      },
+      "v": {
+       "literalMm": 19321.7
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v3",
+      "u": {
+       "literalMm": 113.1
+      },
+      "v": {
+       "literalMm": 19323.4
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v4",
+      "u": {
+       "literalMm": 110
+      },
+      "v": {
+       "literalMm": 19324
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v5",
+      "u": {
+       "literalMm": 106.9
+      },
+      "v": {
+       "literalMm": 19323.4
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v6",
+      "u": {
+       "literalMm": 104.3
+      },
+      "v": {
+       "literalMm": 19321.7
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v7",
+      "u": {
+       "literalMm": 102.6
+      },
+      "v": {
+       "literalMm": 19319.1
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v8",
+      "u": {
+       "literalMm": 102
+      },
+      "v": {
+       "literalMm": 19316
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v9",
+      "u": {
+       "literalMm": 102.6
+      },
+      "v": {
+       "literalMm": 19312.9
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v10",
+      "u": {
+       "literalMm": 104.3
+      },
+      "v": {
+       "literalMm": 19310.3
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v11",
+      "u": {
+       "literalMm": 106.9
+      },
+      "v": {
+       "literalMm": 19308.6
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v12",
+      "u": {
+       "literalMm": 110
+      },
+      "v": {
+       "literalMm": 19308
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v13",
+      "u": {
+       "literalMm": 113.1
+      },
+      "v": {
+       "literalMm": 19308.6
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v14",
+      "u": {
+       "literalMm": 115.7
+      },
+      "v": {
+       "literalMm": 19310.3
+      }
+     },
+     {
+      "id": "rectrix-pin-3-l-v15",
+      "u": {
+       "literalMm": 117.4
+      },
+      "v": {
+       "literalMm": 19312.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-4-l-profile",
+   "name": "rectrix-pin-4-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-4-l-v0",
+      "u": {
+       "literalMm": 143
+      },
+      "v": {
+       "literalMm": 19288
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v1",
+      "u": {
+       "literalMm": 142.4
+      },
+      "v": {
+       "literalMm": 19291.1
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v2",
+      "u": {
+       "literalMm": 140.7
+      },
+      "v": {
+       "literalMm": 19293.7
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v3",
+      "u": {
+       "literalMm": 138.1
+      },
+      "v": {
+       "literalMm": 19295.4
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v4",
+      "u": {
+       "literalMm": 135
+      },
+      "v": {
+       "literalMm": 19296
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v5",
+      "u": {
+       "literalMm": 131.9
+      },
+      "v": {
+       "literalMm": 19295.4
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v6",
+      "u": {
+       "literalMm": 129.3
+      },
+      "v": {
+       "literalMm": 19293.7
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v7",
+      "u": {
+       "literalMm": 127.6
+      },
+      "v": {
+       "literalMm": 19291.1
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v8",
+      "u": {
+       "literalMm": 127
+      },
+      "v": {
+       "literalMm": 19288
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v9",
+      "u": {
+       "literalMm": 127.6
+      },
+      "v": {
+       "literalMm": 19284.9
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v10",
+      "u": {
+       "literalMm": 129.3
+      },
+      "v": {
+       "literalMm": 19282.3
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v11",
+      "u": {
+       "literalMm": 131.9
+      },
+      "v": {
+       "literalMm": 19280.6
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v12",
+      "u": {
+       "literalMm": 135
+      },
+      "v": {
+       "literalMm": 19280
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v13",
+      "u": {
+       "literalMm": 138.1
+      },
+      "v": {
+       "literalMm": 19280.6
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v14",
+      "u": {
+       "literalMm": 140.7
+      },
+      "v": {
+       "literalMm": 19282.3
+      }
+     },
+     {
+      "id": "rectrix-pin-4-l-v15",
+      "u": {
+       "literalMm": 142.4
+      },
+      "v": {
+       "literalMm": 19284.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-5-l-profile",
+   "name": "rectrix-pin-5-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-5-l-v0",
+      "u": {
+       "literalMm": 168
+      },
+      "v": {
+       "literalMm": 19260
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v1",
+      "u": {
+       "literalMm": 167.4
+      },
+      "v": {
+       "literalMm": 19263.1
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v2",
+      "u": {
+       "literalMm": 165.7
+      },
+      "v": {
+       "literalMm": 19265.7
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v3",
+      "u": {
+       "literalMm": 163.1
+      },
+      "v": {
+       "literalMm": 19267.4
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v4",
+      "u": {
+       "literalMm": 160
+      },
+      "v": {
+       "literalMm": 19268
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v5",
+      "u": {
+       "literalMm": 156.9
+      },
+      "v": {
+       "literalMm": 19267.4
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v6",
+      "u": {
+       "literalMm": 154.3
+      },
+      "v": {
+       "literalMm": 19265.7
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v7",
+      "u": {
+       "literalMm": 152.6
+      },
+      "v": {
+       "literalMm": 19263.1
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v8",
+      "u": {
+       "literalMm": 152
+      },
+      "v": {
+       "literalMm": 19260
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v9",
+      "u": {
+       "literalMm": 152.6
+      },
+      "v": {
+       "literalMm": 19256.9
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v10",
+      "u": {
+       "literalMm": 154.3
+      },
+      "v": {
+       "literalMm": 19254.3
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v11",
+      "u": {
+       "literalMm": 156.9
+      },
+      "v": {
+       "literalMm": 19252.6
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v12",
+      "u": {
+       "literalMm": 160
+      },
+      "v": {
+       "literalMm": 19252
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v13",
+      "u": {
+       "literalMm": 163.1
+      },
+      "v": {
+       "literalMm": 19252.6
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v14",
+      "u": {
+       "literalMm": 165.7
+      },
+      "v": {
+       "literalMm": 19254.3
+      }
+     },
+     {
+      "id": "rectrix-pin-5-l-v15",
+      "u": {
+       "literalMm": 167.4
+      },
+      "v": {
+       "literalMm": 19256.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-6-l-profile",
+   "name": "rectrix-pin-6-l",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-6-l-v0",
+      "u": {
+       "literalMm": 193
+      },
+      "v": {
+       "literalMm": 19232
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v1",
+      "u": {
+       "literalMm": 192.4
+      },
+      "v": {
+       "literalMm": 19235.1
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v2",
+      "u": {
+       "literalMm": 190.7
+      },
+      "v": {
+       "literalMm": 19237.7
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v3",
+      "u": {
+       "literalMm": 188.1
+      },
+      "v": {
+       "literalMm": 19239.4
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v4",
+      "u": {
+       "literalMm": 185
+      },
+      "v": {
+       "literalMm": 19240
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v5",
+      "u": {
+       "literalMm": 181.9
+      },
+      "v": {
+       "literalMm": 19239.4
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v6",
+      "u": {
+       "literalMm": 179.3
+      },
+      "v": {
+       "literalMm": 19237.7
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v7",
+      "u": {
+       "literalMm": 177.6
+      },
+      "v": {
+       "literalMm": 19235.1
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v8",
+      "u": {
+       "literalMm": 177
+      },
+      "v": {
+       "literalMm": 19232
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v9",
+      "u": {
+       "literalMm": 177.6
+      },
+      "v": {
+       "literalMm": 19228.9
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v10",
+      "u": {
+       "literalMm": 179.3
+      },
+      "v": {
+       "literalMm": 19226.3
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v11",
+      "u": {
+       "literalMm": 181.9
+      },
+      "v": {
+       "literalMm": 19224.6
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v12",
+      "u": {
+       "literalMm": 185
+      },
+      "v": {
+       "literalMm": 19224
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v13",
+      "u": {
+       "literalMm": 188.1
+      },
+      "v": {
+       "literalMm": 19224.6
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v14",
+      "u": {
+       "literalMm": 190.7
+      },
+      "v": {
+       "literalMm": 19226.3
+      }
+     },
+     {
+      "id": "rectrix-pin-6-l-v15",
+      "u": {
+       "literalMm": 192.4
+      },
+      "v": {
+       "literalMm": 19228.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-1-r-profile",
+   "name": "rectrix-pin-1-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-1-r-v0",
+      "u": {
+       "literalMm": -52
+      },
+      "v": {
+       "literalMm": 19372
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v1",
+      "u": {
+       "literalMm": -52.6
+      },
+      "v": {
+       "literalMm": 19375.1
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v2",
+      "u": {
+       "literalMm": -54.3
+      },
+      "v": {
+       "literalMm": 19377.7
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v3",
+      "u": {
+       "literalMm": -56.9
+      },
+      "v": {
+       "literalMm": 19379.4
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v4",
+      "u": {
+       "literalMm": -60
+      },
+      "v": {
+       "literalMm": 19380
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v5",
+      "u": {
+       "literalMm": -63.1
+      },
+      "v": {
+       "literalMm": 19379.4
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v6",
+      "u": {
+       "literalMm": -65.7
+      },
+      "v": {
+       "literalMm": 19377.7
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v7",
+      "u": {
+       "literalMm": -67.4
+      },
+      "v": {
+       "literalMm": 19375.1
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v8",
+      "u": {
+       "literalMm": -68
+      },
+      "v": {
+       "literalMm": 19372
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v9",
+      "u": {
+       "literalMm": -67.4
+      },
+      "v": {
+       "literalMm": 19368.9
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v10",
+      "u": {
+       "literalMm": -65.7
+      },
+      "v": {
+       "literalMm": 19366.3
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v11",
+      "u": {
+       "literalMm": -63.1
+      },
+      "v": {
+       "literalMm": 19364.6
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v12",
+      "u": {
+       "literalMm": -60
+      },
+      "v": {
+       "literalMm": 19364
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v13",
+      "u": {
+       "literalMm": -56.9
+      },
+      "v": {
+       "literalMm": 19364.6
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v14",
+      "u": {
+       "literalMm": -54.3
+      },
+      "v": {
+       "literalMm": 19366.3
+      }
+     },
+     {
+      "id": "rectrix-pin-1-r-v15",
+      "u": {
+       "literalMm": -52.6
+      },
+      "v": {
+       "literalMm": 19368.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-2-r-profile",
+   "name": "rectrix-pin-2-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-2-r-v0",
+      "u": {
+       "literalMm": -77
+      },
+      "v": {
+       "literalMm": 19344
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v1",
+      "u": {
+       "literalMm": -77.6
+      },
+      "v": {
+       "literalMm": 19347.1
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v2",
+      "u": {
+       "literalMm": -79.3
+      },
+      "v": {
+       "literalMm": 19349.7
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v3",
+      "u": {
+       "literalMm": -81.9
+      },
+      "v": {
+       "literalMm": 19351.4
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v4",
+      "u": {
+       "literalMm": -85
+      },
+      "v": {
+       "literalMm": 19352
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v5",
+      "u": {
+       "literalMm": -88.1
+      },
+      "v": {
+       "literalMm": 19351.4
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v6",
+      "u": {
+       "literalMm": -90.7
+      },
+      "v": {
+       "literalMm": 19349.7
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v7",
+      "u": {
+       "literalMm": -92.4
+      },
+      "v": {
+       "literalMm": 19347.1
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v8",
+      "u": {
+       "literalMm": -93
+      },
+      "v": {
+       "literalMm": 19344
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v9",
+      "u": {
+       "literalMm": -92.4
+      },
+      "v": {
+       "literalMm": 19340.9
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v10",
+      "u": {
+       "literalMm": -90.7
+      },
+      "v": {
+       "literalMm": 19338.3
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v11",
+      "u": {
+       "literalMm": -88.1
+      },
+      "v": {
+       "literalMm": 19336.6
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v12",
+      "u": {
+       "literalMm": -85
+      },
+      "v": {
+       "literalMm": 19336
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v13",
+      "u": {
+       "literalMm": -81.9
+      },
+      "v": {
+       "literalMm": 19336.6
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v14",
+      "u": {
+       "literalMm": -79.3
+      },
+      "v": {
+       "literalMm": 19338.3
+      }
+     },
+     {
+      "id": "rectrix-pin-2-r-v15",
+      "u": {
+       "literalMm": -77.6
+      },
+      "v": {
+       "literalMm": 19340.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-3-r-profile",
+   "name": "rectrix-pin-3-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-3-r-v0",
+      "u": {
+       "literalMm": -102
+      },
+      "v": {
+       "literalMm": 19316
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v1",
+      "u": {
+       "literalMm": -102.6
+      },
+      "v": {
+       "literalMm": 19319.1
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v2",
+      "u": {
+       "literalMm": -104.3
+      },
+      "v": {
+       "literalMm": 19321.7
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v3",
+      "u": {
+       "literalMm": -106.9
+      },
+      "v": {
+       "literalMm": 19323.4
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v4",
+      "u": {
+       "literalMm": -110
+      },
+      "v": {
+       "literalMm": 19324
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v5",
+      "u": {
+       "literalMm": -113.1
+      },
+      "v": {
+       "literalMm": 19323.4
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v6",
+      "u": {
+       "literalMm": -115.7
+      },
+      "v": {
+       "literalMm": 19321.7
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v7",
+      "u": {
+       "literalMm": -117.4
+      },
+      "v": {
+       "literalMm": 19319.1
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v8",
+      "u": {
+       "literalMm": -118
+      },
+      "v": {
+       "literalMm": 19316
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v9",
+      "u": {
+       "literalMm": -117.4
+      },
+      "v": {
+       "literalMm": 19312.9
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v10",
+      "u": {
+       "literalMm": -115.7
+      },
+      "v": {
+       "literalMm": 19310.3
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v11",
+      "u": {
+       "literalMm": -113.1
+      },
+      "v": {
+       "literalMm": 19308.6
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v12",
+      "u": {
+       "literalMm": -110
+      },
+      "v": {
+       "literalMm": 19308
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v13",
+      "u": {
+       "literalMm": -106.9
+      },
+      "v": {
+       "literalMm": 19308.6
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v14",
+      "u": {
+       "literalMm": -104.3
+      },
+      "v": {
+       "literalMm": 19310.3
+      }
+     },
+     {
+      "id": "rectrix-pin-3-r-v15",
+      "u": {
+       "literalMm": -102.6
+      },
+      "v": {
+       "literalMm": 19312.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-4-r-profile",
+   "name": "rectrix-pin-4-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-4-r-v0",
+      "u": {
+       "literalMm": -127
+      },
+      "v": {
+       "literalMm": 19288
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v1",
+      "u": {
+       "literalMm": -127.6
+      },
+      "v": {
+       "literalMm": 19291.1
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v2",
+      "u": {
+       "literalMm": -129.3
+      },
+      "v": {
+       "literalMm": 19293.7
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v3",
+      "u": {
+       "literalMm": -131.9
+      },
+      "v": {
+       "literalMm": 19295.4
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v4",
+      "u": {
+       "literalMm": -135
+      },
+      "v": {
+       "literalMm": 19296
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v5",
+      "u": {
+       "literalMm": -138.1
+      },
+      "v": {
+       "literalMm": 19295.4
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v6",
+      "u": {
+       "literalMm": -140.7
+      },
+      "v": {
+       "literalMm": 19293.7
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v7",
+      "u": {
+       "literalMm": -142.4
+      },
+      "v": {
+       "literalMm": 19291.1
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v8",
+      "u": {
+       "literalMm": -143
+      },
+      "v": {
+       "literalMm": 19288
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v9",
+      "u": {
+       "literalMm": -142.4
+      },
+      "v": {
+       "literalMm": 19284.9
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v10",
+      "u": {
+       "literalMm": -140.7
+      },
+      "v": {
+       "literalMm": 19282.3
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v11",
+      "u": {
+       "literalMm": -138.1
+      },
+      "v": {
+       "literalMm": 19280.6
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v12",
+      "u": {
+       "literalMm": -135
+      },
+      "v": {
+       "literalMm": 19280
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v13",
+      "u": {
+       "literalMm": -131.9
+      },
+      "v": {
+       "literalMm": 19280.6
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v14",
+      "u": {
+       "literalMm": -129.3
+      },
+      "v": {
+       "literalMm": 19282.3
+      }
+     },
+     {
+      "id": "rectrix-pin-4-r-v15",
+      "u": {
+       "literalMm": -127.6
+      },
+      "v": {
+       "literalMm": 19284.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-5-r-profile",
+   "name": "rectrix-pin-5-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-5-r-v0",
+      "u": {
+       "literalMm": -152
+      },
+      "v": {
+       "literalMm": 19260
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v1",
+      "u": {
+       "literalMm": -152.6
+      },
+      "v": {
+       "literalMm": 19263.1
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v2",
+      "u": {
+       "literalMm": -154.3
+      },
+      "v": {
+       "literalMm": 19265.7
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v3",
+      "u": {
+       "literalMm": -156.9
+      },
+      "v": {
+       "literalMm": 19267.4
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v4",
+      "u": {
+       "literalMm": -160
+      },
+      "v": {
+       "literalMm": 19268
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v5",
+      "u": {
+       "literalMm": -163.1
+      },
+      "v": {
+       "literalMm": 19267.4
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v6",
+      "u": {
+       "literalMm": -165.7
+      },
+      "v": {
+       "literalMm": 19265.7
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v7",
+      "u": {
+       "literalMm": -167.4
+      },
+      "v": {
+       "literalMm": 19263.1
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v8",
+      "u": {
+       "literalMm": -168
+      },
+      "v": {
+       "literalMm": 19260
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v9",
+      "u": {
+       "literalMm": -167.4
+      },
+      "v": {
+       "literalMm": 19256.9
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v10",
+      "u": {
+       "literalMm": -165.7
+      },
+      "v": {
+       "literalMm": 19254.3
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v11",
+      "u": {
+       "literalMm": -163.1
+      },
+      "v": {
+       "literalMm": 19252.6
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v12",
+      "u": {
+       "literalMm": -160
+      },
+      "v": {
+       "literalMm": 19252
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v13",
+      "u": {
+       "literalMm": -156.9
+      },
+      "v": {
+       "literalMm": 19252.6
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v14",
+      "u": {
+       "literalMm": -154.3
+      },
+      "v": {
+       "literalMm": 19254.3
+      }
+     },
+     {
+      "id": "rectrix-pin-5-r-v15",
+      "u": {
+       "literalMm": -152.6
+      },
+      "v": {
+       "literalMm": 19256.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-6-r-profile",
+   "name": "rectrix-pin-6-r",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1530
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "shape": {
+    "type": "polyline",
+    "vertices": [
+     {
+      "id": "rectrix-pin-6-r-v0",
+      "u": {
+       "literalMm": -177
+      },
+      "v": {
+       "literalMm": 19232
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v1",
+      "u": {
+       "literalMm": -177.6
+      },
+      "v": {
+       "literalMm": 19235.1
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v2",
+      "u": {
+       "literalMm": -179.3
+      },
+      "v": {
+       "literalMm": 19237.7
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v3",
+      "u": {
+       "literalMm": -181.9
+      },
+      "v": {
+       "literalMm": 19239.4
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v4",
+      "u": {
+       "literalMm": -185
+      },
+      "v": {
+       "literalMm": 19240
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v5",
+      "u": {
+       "literalMm": -188.1
+      },
+      "v": {
+       "literalMm": 19239.4
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v6",
+      "u": {
+       "literalMm": -190.7
+      },
+      "v": {
+       "literalMm": 19237.7
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v7",
+      "u": {
+       "literalMm": -192.4
+      },
+      "v": {
+       "literalMm": 19235.1
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v8",
+      "u": {
+       "literalMm": -193
+      },
+      "v": {
+       "literalMm": 19232
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v9",
+      "u": {
+       "literalMm": -192.4
+      },
+      "v": {
+       "literalMm": 19228.9
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v10",
+      "u": {
+       "literalMm": -190.7
+      },
+      "v": {
+       "literalMm": 19226.3
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v11",
+      "u": {
+       "literalMm": -188.1
+      },
+      "v": {
+       "literalMm": 19224.6
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v12",
+      "u": {
+       "literalMm": -185
+      },
+      "v": {
+       "literalMm": 19224
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v13",
+      "u": {
+       "literalMm": -181.9
+      },
+      "v": {
+       "literalMm": 19224.6
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v14",
+      "u": {
+       "literalMm": -179.3
+      },
+      "v": {
+       "literalMm": 19226.3
+      }
+     },
+     {
+      "id": "rectrix-pin-6-r-v15",
+      "u": {
+       "literalMm": -177.6
+      },
+      "v": {
+       "literalMm": 19228.9
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "sketches": [
+  {
+   "id": "tail-rail-s0",
+   "name": "tail-rail 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 13920
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     102.60340642089771,
+     1030
+    ],
+    "p1": [
+     94.79318715820453,
+     1071.227854928574
+    ],
+    "p2": [
+     72.55156445305614,
+     1106.179142675709
+    ],
+    "p3": [
+     39.26462374149944,
+     1129.5328465161147
+    ],
+    "p4": [
+     5.6447368147215756e-15,
+     1137.7335767419424
+    ],
+    "p5": [
+     -39.26462374149943,
+     1129.5328465161147
+    ],
+    "p6": [
+     -72.55156445305613,
+     1106.1791426757088
+    ],
+    "p7": [
+     -94.79318715820453,
+     1071.2278549285745
+    ],
+    "p8": [
+     -102.60340642089773,
+     1030
+    ],
+    "p9": [
+     -94.79318715820457,
+     988.7721450714255
+    ],
+    "p10": [
+     -72.55156445305613,
+     953.820857324291
+    ],
+    "p11": [
+     -39.26462374149952,
+     930.4671534838852
+    ],
+    "p12": [
+     -2.0220257971429546e-14,
+     922.2664232580574
+    ],
+    "p13": [
+     39.26462374149949,
+     930.4671534838851
+    ],
+    "p14": [
+     72.5515644530561,
+     953.8208573242912
+    ],
+    "p15": [
+     94.7931871582045,
+     988.7721450714253
+    ]
+   }
+  },
+  {
+   "id": "tail-rail-s1",
+   "name": "tail-rail 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 14120
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     112.86374706298749,
+     1079.9999999999998
+    ],
+    "p1": [
+     104.27250587402499,
+     1123.1910861156496
+    ],
+    "p2": [
+     79.80672089836173,
+     1159.8067208983616
+    ],
+    "p3": [
+     43.19108611564938,
+     1184.2725058740245
+    ],
+    "p4": [
+     9.5045766129304e-15,
+     1192.863747062988
+    ],
+    "p5": [
+     -43.19108611564937,
+     1184.2725058740243
+    ],
+    "p6": [
+     -79.80672089836173,
+     1159.8067208983623
+    ],
+    "p7": [
+     -104.27250587402497,
+     1123.1910861156491
+    ],
+    "p8": [
+     -112.86374706298747,
+     1080
+    ],
+    "p9": [
+     -104.27250587402503,
+     1036.8089138843507
+    ],
+    "p10": [
+     -79.80672089836175,
+     1000.1932791016385
+    ],
+    "p11": [
+     -43.19108611564946,
+     975.727494125975
+    ],
+    "p12": [
+     -1.9100858571548635e-14,
+     967.1362529370126
+    ],
+    "p13": [
+     43.19108611564942,
+     975.727494125975
+    ],
+    "p14": [
+     79.80672089836172,
+     1000.1932791016378
+    ],
+    "p15": [
+     104.27250587402494,
+     1036.8089138843507
+    ]
+   }
+  },
+  {
+   "id": "tail-rail-s2",
+   "name": "tail-rail 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 15200
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     143.64476898925682,
+     1129.9999999999998
+    ],
+    "p1": [
+     132.7104620214864,
+     1169.264623741499
+    ],
+    "p2": [
+     101.57219023427854,
+     1202.5515644530558
+    ],
+    "p3": [
+     54.970473238099224,
+     1224.7931871582045
+    ],
+    "p4": [
+     5.354691049538254e-15,
+     1232.6034064208975
+    ],
+    "p5": [
+     -54.9704732380992,
+     1224.7931871582043
+    ],
+    "p6": [
+     -101.57219023427855,
+     1202.551564453056
+    ],
+    "p7": [
+     -132.7104620214864,
+     1169.264623741499
+    ],
+    "p8": [
+     -143.6447689892568,
+     1130
+    ],
+    "p9": [
+     -132.71046202148642,
+     1090.7353762585003
+    ],
+    "p10": [
+     -101.57219023427858,
+     1057.4484355469438
+    ],
+    "p11": [
+     -54.9704732380993,
+     1035.2068128417955
+    ],
+    "p12": [
+     -2.7166023548645208e-14,
+     1027.3965935791018
+    ],
+    "p13": [
+     54.970473238099274,
+     1035.2068128417957
+    ],
+    "p14": [
+     101.57219023427854,
+     1057.4484355469433
+    ],
+    "p15": [
+     132.71046202148628,
+     1090.7353762585008
+    ]
+   }
+  },
+  {
+   "id": "tail-rail-s3",
+   "name": "tail-rail 4",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 17250
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     215.4671534838852,
+     1150
+    ],
+    "p1": [
+     199.06569303222952,
+     1193.1910861156491
+    ],
+    "p2": [
+     152.35828535141786,
+     1229.8067208983612
+    ],
+    "p3": [
+     82.4557098571488,
+     1254.2725058740248
+    ],
+    "p4": [
+     9.370709336691944e-15,
+     1262.8637470629874
+    ],
+    "p5": [
+     -82.45570985714878,
+     1254.2725058740245
+    ],
+    "p6": [
+     -152.35828535141786,
+     1229.8067208983618
+    ],
+    "p7": [
+     -199.0656930322295,
+     1193.191086115649
+    ],
+    "p8": [
+     -215.46715348388526,
+     1150.0000000000002
+    ],
+    "p9": [
+     -199.06569303222955,
+     1106.8089138843504
+    ],
+    "p10": [
+     -152.3582853514179,
+     1070.1932791016384
+    ],
+    "p11": [
+     -82.45570985714897,
+     1045.7274941259752
+    ],
+    "p12": [
+     -3.789319844387394e-14,
+     1037.136252937012
+    ],
+    "p13": [
+     82.4557098571489,
+     1045.7274941259752
+    ],
+    "p14": [
+     152.35828535141778,
+     1070.193279101638
+    ],
+    "p15": [
+     199.0656930322295,
+     1106.8089138843504
+    ]
+   }
+  },
+  {
+   "id": "tail-rail-s4",
+   "name": "tail-rail 5",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 19350
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     194.9464721997057,
+     1159.9999999999998
+    ],
+    "p1": [
+     180.1070556005886,
+     1203.1910861156491
+    ],
+    "p2": [
+     137.8479724608067,
+     1239.806720898361
+    ],
+    "p3": [
+     74.6027851088489,
+     1264.272505874025
+    ],
+    "p4": [
+     1.61533179994404e-14,
+     1272.8637470629874
+    ],
+    "p5": [
+     -74.60278510884889,
+     1264.2725058740252
+    ],
+    "p6": [
+     -137.8479724608067,
+     1239.806720898361
+    ],
+    "p7": [
+     -180.10705560058858,
+     1203.1910861156491
+    ],
+    "p8": [
+     -194.94647219970568,
+     1160
+    ],
+    "p9": [
+     -180.1070556005887,
+     1116.8089138843502
+    ],
+    "p10": [
+     -137.8479724608066,
+     1080.1932791016384
+    ],
+    "p11": [
+     -74.60278510884908,
+     1055.7274941259752
+    ],
+    "p12": [
+     -3.1564469584219566e-14,
+     1047.1362529370122
+    ],
+    "p13": [
+     74.602785108849,
+     1055.7274941259752
+    ],
+    "p14": [
+     137.84797246080663,
+     1080.1932791016377
+    ],
+    "p15": [
+     180.10705560058844,
+     1116.8089138843509
+    ]
+   }
+  },
+  {
+   "id": "socket-s0",
+   "name": "socket 1",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1080
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     164.16545027343636,
+     19340
+    ],
+    "p1": [
+     151.66909945312725,
+     19373.37493018027
+    ],
+    "p2": [
+     116.08250312488981,
+     19401.6688297851
+    ],
+    "p3": [
+     62.823397986399094,
+     19420.574209084472
+    ],
+    "p4": [
+     1.5930205872376305e-14,
+     19427.21289545776
+    ],
+    "p5": [
+     -62.82339798639909,
+     19420.574209084472
+    ],
+    "p6": [
+     -116.08250312488977,
+     19401.6688297851
+    ],
+    "p7": [
+     -151.66909945312727,
+     19373.37493018027
+    ],
+    "p8": [
+     -164.16545027343636,
+     19340
+    ],
+    "p9": [
+     -151.66909945312725,
+     19306.62506981973
+    ],
+    "p10": [
+     -116.08250312488981,
+     19278.331170214897
+    ],
+    "p11": [
+     -62.82339798639919,
+     19259.425790915524
+    ],
+    "p12": [
+     -3.6350587244737305e-14,
+     19252.787104542236
+    ],
+    "p13": [
+     62.82339798639917,
+     19259.42579091552
+    ],
+    "p14": [
+     116.08250312488975,
+     19278.331170214897
+    ],
+    "p15": [
+     151.66909945312716,
+     19306.62506981973
+    ]
+   }
+  },
+  {
+   "id": "socket-s1",
+   "name": "socket 2",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1150
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     225.72749412597497,
+     19320
+    ],
+    "p1": [
+     208.54501174804997,
+     19374.185180763267
+    ],
+    "p2": [
+     159.61344179672346,
+     19420.121158945214
+    ],
+    "p3": [
+     86.38217223129875,
+     19450.81459827832
+    ],
+    "p4": [
+     1.90091532258608e-14,
+     19461.59270086084
+    ],
+    "p5": [
+     -86.38217223129874,
+     19450.814598278317
+    ],
+    "p6": [
+     -159.61344179672346,
+     19420.121158945214
+    ],
+    "p7": [
+     -208.54501174804994,
+     19374.185180763263
+    ],
+    "p8": [
+     -225.72749412597494,
+     19319.999999999996
+    ],
+    "p9": [
+     -208.54501174805006,
+     19265.81481923673
+    ],
+    "p10": [
+     -159.6134417967235,
+     19219.878841054786
+    ],
+    "p11": [
+     -86.38217223129892,
+     19189.18540172168
+    ],
+    "p12": [
+     -3.820171714309727e-14,
+     19178.40729913916
+    ],
+    "p13": [
+     86.38217223129884,
+     19189.18540172168
+    ],
+    "p14": [
+     159.61344179672344,
+     19219.878841054786
+    ],
+    "p15": [
+     208.5450117480499,
+     19265.814819236723
+    ]
+   }
+  },
+  {
+   "id": "socket-s2",
+   "name": "socket 3",
+   "plane": {
+    "origin": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 1510
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "orientation": [
+     0.7071067811865476,
+     0,
+     0,
+     0.7071067811865476
+    ]
+   },
+   "entities": [
+    {
+     "type": "point",
+     "id": "p0"
+    },
+    {
+     "type": "point",
+     "id": "p1"
+    },
+    {
+     "type": "point",
+     "id": "p2"
+    },
+    {
+     "type": "point",
+     "id": "p3"
+    },
+    {
+     "type": "point",
+     "id": "p4"
+    },
+    {
+     "type": "point",
+     "id": "p5"
+    },
+    {
+     "type": "point",
+     "id": "p6"
+    },
+    {
+     "type": "point",
+     "id": "p7"
+    },
+    {
+     "type": "point",
+     "id": "p8"
+    },
+    {
+     "type": "point",
+     "id": "p9"
+    },
+    {
+     "type": "point",
+     "id": "p10"
+    },
+    {
+     "type": "point",
+     "id": "p11"
+    },
+    {
+     "type": "point",
+     "id": "p12"
+    },
+    {
+     "type": "point",
+     "id": "p13"
+    },
+    {
+     "type": "point",
+     "id": "p14"
+    },
+    {
+     "type": "point",
+     "id": "p15"
+    },
+    {
+     "type": "spline",
+     "id": "e",
+     "poles": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+     ],
+     "degree": 3,
+     "closed": true
+    }
+   ],
+   "constraints": [],
+   "solved": {
+    "p0": [
+     225.72749412597497,
+     19270.000000000004
+    ],
+    "p1": [
+     208.54501174804997,
+     19328.896935612243
+    ],
+    "p2": [
+     159.61344179672346,
+     19378.827346679576
+    ],
+    "p3": [
+     86.38217223129875,
+     19412.18978073731
+    ],
+    "p4": [
+     1.90091532258608e-14,
+     19423.90510963134
+    ],
+    "p5": [
+     -86.38217223129874,
+     19412.189780737306
+    ],
+    "p6": [
+     -159.61344179672346,
+     19378.827346679584
+    ],
+    "p7": [
+     -208.54501174804994,
+     19328.896935612247
+    ],
+    "p8": [
+     -225.72749412597494,
+     19270
+    ],
+    "p9": [
+     -208.54501174805006,
+     19211.10306438775
+    ],
+    "p10": [
+     -159.6134417967235,
+     19161.172653320413
+    ],
+    "p11": [
+     -86.38217223129892,
+     19127.810219262687
+    ],
+    "p12": [
+     -3.820171714309727e-14,
+     19116.094890368655
+    ],
+    "p13": [
+     86.38217223129884,
+     19127.810219262687
+    ],
+    "p14": [
+     159.61344179672344,
+     19161.172653320413
+    ],
+    "p15": [
+     208.5450117480499,
+     19211.103064387742
+    ]
+   }
+  }
+ ],
+ "features": [
+  {
+   "id": "tail-rail-loft",
+   "name": "tail-rail",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "tail-rail-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "tail-rail-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "tail-rail-s2",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "tail-rail-s3",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "tail-rail-s4",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   }
+  },
+  {
+   "id": "socket-loft",
+   "name": "socket",
+   "type": "loft",
+   "inputFeatureIds": [],
+   "args": {
+    "sections": [
+     {
+      "sketchId": "socket-s0",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "socket-s1",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     },
+     {
+      "sketchId": "socket-s2",
+      "region": {
+       "outer": [
+        "e"
+       ],
+       "holes": []
+      }
+     }
+    ],
+    "ruled": false
+   }
+  },
+  {
+   "id": "comb-bridge-extrude",
+   "name": "comb-bridge",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "comb-bridge-profile",
+    "distance": {
+     "literalMm": 62
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "comb-back-extrude",
+   "name": "comb-back",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "comb-back-profile",
+    "distance": {
+     "literalMm": 320
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-1-l-extrude",
+   "name": "rectrix-pin-1-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-1-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-2-l-extrude",
+   "name": "rectrix-pin-2-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-2-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-3-l-extrude",
+   "name": "rectrix-pin-3-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-3-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-4-l-extrude",
+   "name": "rectrix-pin-4-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-4-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-5-l-extrude",
+   "name": "rectrix-pin-5-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-5-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-6-l-extrude",
+   "name": "rectrix-pin-6-l",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-6-l-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-1-r-extrude",
+   "name": "rectrix-pin-1-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-1-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-2-r-extrude",
+   "name": "rectrix-pin-2-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-2-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-3-r-extrude",
+   "name": "rectrix-pin-3-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-3-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-4-r-extrude",
+   "name": "rectrix-pin-4-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-4-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-5-r-extrude",
+   "name": "rectrix-pin-5-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-5-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-6-r-extrude",
+   "name": "rectrix-pin-6-r",
+   "type": "extrude",
+   "inputFeatureIds": [],
+   "args": {
+    "profileId": "rectrix-pin-6-r-profile",
+    "distance": {
+     "literalMm": 370
+    },
+    "direction": 1
+   }
+  },
+  {
+   "id": "tail-rail-t0",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 800
+     },
+     {
+      "literalMm": 528
+     },
+     {
+      "literalMm": 5600
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -400
+     },
+     {
+      "literalMm": 1172
+     },
+     {
+      "literalMm": 13800
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "tail-rail-t0"
+  },
+  {
+   "id": "tail-rail-b1",
+   "name": "tail-rail-b1",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "tail-rail-loft",
+    "tail-rail-t0"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "tail-rail-t2",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 800
+     },
+     {
+      "literalMm": 568
+     },
+     {
+      "literalMm": 815
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -400
+     },
+     {
+      "literalMm": 500
+     },
+     {
+      "literalMm": 13800
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "tail-rail-t2"
+  },
+  {
+   "id": "tail-rail-b3",
+   "name": "tail-rail-b3",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "tail-rail-b1",
+    "tail-rail-t2"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "socket-t4",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 800
+     },
+     {
+      "literalMm": 528
+     },
+     {
+      "literalMm": 505
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -400
+     },
+     {
+      "literalMm": 1172
+     },
+     {
+      "literalMm": 18900
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "socket-t4"
+  },
+  {
+   "id": "socket-b5",
+   "name": "socket-b5",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "socket-loft",
+    "socket-t4"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "socket-t6",
+   "inputFeatureIds": [],
+   "type": "box",
+   "args": {
+    "size": [
+     {
+      "literalMm": 420
+     },
+     {
+      "literalMm": 610
+     },
+     {
+      "literalMm": 192
+     }
+    ],
+    "origin": [
+     {
+      "literalMm": -210
+     },
+     {
+      "literalMm": 1090
+     },
+     {
+      "literalMm": 19408
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "socket-t6"
+  },
+  {
+   "id": "socket-b7",
+   "name": "socket-b7",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "socket-b5",
+    "socket-t6"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t8",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t8"
+  },
+  {
+   "id": "comb-bridge-b9",
+   "name": "comb-bridge-b9",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-extrude",
+    "comb-bridge-t8"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t10",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t10"
+  },
+  {
+   "id": "comb-bridge-b11",
+   "name": "comb-bridge-b11",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b9",
+    "comb-bridge-t10"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t12",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t12"
+  },
+  {
+   "id": "comb-bridge-b13",
+   "name": "comb-bridge-b13",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b11",
+    "comb-bridge-t12"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t14",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t14"
+  },
+  {
+   "id": "comb-bridge-b15",
+   "name": "comb-bridge-b15",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b13",
+    "comb-bridge-t14"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t16",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t16"
+  },
+  {
+   "id": "comb-bridge-b17",
+   "name": "comb-bridge-b17",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b15",
+    "comb-bridge-t16"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t18",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t18"
+  },
+  {
+   "id": "comb-bridge-b19",
+   "name": "comb-bridge-b19",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b17",
+    "comb-bridge-t18"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t20",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8.5
+    },
+    "height": {
+     "literalMm": 80
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19400
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t20"
+  },
+  {
+   "id": "comb-bridge-b21",
+   "name": "comb-bridge-b21",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b19",
+    "comb-bridge-t20"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bridge-t22",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 14.5
+    },
+    "height": {
+     "literalMm": 50
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bridge-t22"
+  },
+  {
+   "id": "comb-bridge-b23",
+   "name": "comb-bridge-b23",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bridge-b21",
+    "comb-bridge-t22"
+   ],
+   "args": {
+    "mode": "cut"
+   }
+  },
+  {
+   "id": "comb-bolt-0-t24",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-0-t24"
+  },
+  {
+   "id": "comb-bolt-0-t25",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-0-t25"
+  },
+  {
+   "id": "comb-bolt-0-b26",
+   "name": "comb-bolt-0-b26",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-0-t24",
+    "comb-bolt-0-t25"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-1-t27",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-1-t27"
+  },
+  {
+   "id": "comb-bolt-1-t28",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": -50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-1-t28"
+  },
+  {
+   "id": "comb-bolt-1-b29",
+   "name": "comb-bolt-1-b29",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-1-t27",
+    "comb-bolt-1-t28"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-2-t30",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-2-t30"
+  },
+  {
+   "id": "comb-bolt-2-t31",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 50
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-2-t31"
+  },
+  {
+   "id": "comb-bolt-2-b32",
+   "name": "comb-bolt-2-b32",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-2-t30",
+    "comb-bolt-2-t31"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "comb-bolt-3-t33",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 8
+    },
+    "height": {
+     "literalMm": 112
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19340
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-3-t33"
+  },
+  {
+   "id": "comb-bolt-3-t34",
+   "inputFeatureIds": [],
+   "type": "cylinder",
+   "args": {
+    "radius": {
+     "literalMm": 13
+    },
+    "height": {
+     "literalMm": 12
+    },
+    "origin": [
+     {
+      "literalMm": 150
+     },
+     {
+      "literalMm": 1135
+     },
+     {
+      "literalMm": 19450
+     }
+    ],
+    "orientation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "comb-bolt-3-t34"
+  },
+  {
+   "id": "comb-bolt-3-b35",
+   "name": "comb-bolt-3-b35",
+   "type": "boolean",
+   "inputFeatureIds": [
+    "comb-bolt-3-t33",
+    "comb-bolt-3-t34"
+   ],
+   "args": {
+    "mode": "union"
+   }
+  },
+  {
+   "id": "tail-rail-placement",
+   "name": "tail-rail placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "tail-rail-b3"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "socket-placement",
+   "name": "socket placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "socket-b7"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bridge-placement",
+   "name": "comb-bridge placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bridge-b23"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-back-placement",
+   "name": "comb-back placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-back-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-0-placement",
+   "name": "comb-bolt-0 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-0-b26"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-1-placement",
+   "name": "comb-bolt-1 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-1-b29"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-2-placement",
+   "name": "comb-bolt-2 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-2-b32"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "comb-bolt-3-placement",
+   "name": "comb-bolt-3 placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "comb-bolt-3-b35"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-1-l-placement",
+   "name": "rectrix-pin-1-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-1-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-2-l-placement",
+   "name": "rectrix-pin-2-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-2-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-3-l-placement",
+   "name": "rectrix-pin-3-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-3-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-4-l-placement",
+   "name": "rectrix-pin-4-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-4-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-5-l-placement",
+   "name": "rectrix-pin-5-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-5-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-6-l-placement",
+   "name": "rectrix-pin-6-l placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-6-l-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-1-r-placement",
+   "name": "rectrix-pin-1-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-1-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-2-r-placement",
+   "name": "rectrix-pin-2-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-2-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-3-r-placement",
+   "name": "rectrix-pin-3-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-3-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-4-r-placement",
+   "name": "rectrix-pin-4-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-4-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-5-r-placement",
+   "name": "rectrix-pin-5-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-5-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rectrix-pin-6-r-placement",
+   "name": "rectrix-pin-6-r placement",
+   "type": "transform",
+   "inputFeatureIds": [
+    "rectrix-pin-6-r-extrude"
+   ],
+   "args": {
+    "translation": [
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     },
+     {
+      "literalMm": 0
+     }
+    ],
+    "rotation": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "bodies": [
+  {
+   "id": "tail-rail",
+   "name": "tail-rail",
+   "kind": "solid",
+   "resultFeatureId": "tail-rail-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#e6e2da",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "socket",
+   "name": "socket",
+   "kind": "solid",
+   "resultFeatureId": "socket-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bridge",
+   "name": "comb-bridge",
+   "kind": "solid",
+   "resultFeatureId": "comb-bridge-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-back",
+   "name": "comb-back",
+   "kind": "solid",
+   "resultFeatureId": "comb-back-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#c9a96a",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-0",
+   "name": "comb-bolt-0",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-0-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-1",
+   "name": "comb-bolt-1",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-1-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-2",
+   "name": "comb-bolt-2",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-2-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "comb-bolt-3",
+   "name": "comb-bolt-3",
+   "kind": "solid",
+   "resultFeatureId": "comb-bolt-3-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-1-l",
+   "name": "rectrix-pin-1-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-1-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-2-l",
+   "name": "rectrix-pin-2-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-2-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-3-l",
+   "name": "rectrix-pin-3-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-3-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-4-l",
+   "name": "rectrix-pin-4-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-4-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-5-l",
+   "name": "rectrix-pin-5-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-5-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-6-l",
+   "name": "rectrix-pin-6-l",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-6-l-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-1-r",
+   "name": "rectrix-pin-1-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-1-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-2-r",
+   "name": "rectrix-pin-2-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-2-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-3-r",
+   "name": "rectrix-pin-3-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-3-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-4-r",
+   "name": "rectrix-pin-4-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-4-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-5-r",
+   "name": "rectrix-pin-5-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-5-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "rectrix-pin-6-r",
+   "name": "rectrix-pin-6-r",
+   "kind": "solid",
+   "resultFeatureId": "rectrix-pin-6-r-placement",
+   "state": "active",
+   "appearance": {
+    "color": "#4d535c",
+    "opacity": 1
+   }
+  }
+ ],
+ "namedViews": [],
+ "assets": [],
+ "partProperties": {
+  "partNumber": "",
+  "description": ""
+ },
+ "parts": [],
+ "components": [],
+ "componentPatterns": [],
+ "joints": [],
+ "solvedPoses": {}
+}
