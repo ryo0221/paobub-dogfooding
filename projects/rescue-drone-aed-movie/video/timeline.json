@@ -1,0 +1,4857 @@
+{
+  "schema": "video-core-prototype-v3",
+  "sequence": {
+    "id": "main",
+    "duration": {
+      "value": 85,
+      "timescale": 1
+    },
+    "frameRate": {
+      "value": 30,
+      "timescale": 1
+    },
+    "tracks": [
+      {
+        "id": "V1",
+        "kind": "visual",
+        "locked": false,
+        "enabled": true
+      },
+      {
+        "id": "CC",
+        "kind": "visual",
+        "locked": false,
+        "enabled": true
+      },
+      {
+        "id": "A1",
+        "kind": "audio",
+        "locked": false,
+        "enabled": true
+      },
+      {
+        "id": "A2",
+        "kind": "audio",
+        "locked": false,
+        "enabled": true
+      },
+      {
+        "id": "A3",
+        "kind": "audio",
+        "locked": false,
+        "enabled": true
+      }
+    ],
+    "clips": [
+      {
+        "id": "c-01",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-01",
+        "streamId": "v",
+        "start": {
+          "value": 0,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 3,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-02",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-02",
+        "streamId": "v",
+        "start": {
+          "value": 3,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 5,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-03",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-03",
+        "streamId": "v",
+        "start": {
+          "value": 8,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 13,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-04",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-04",
+        "streamId": "v",
+        "start": {
+          "value": 29,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 6,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-05",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-05",
+        "streamId": "v",
+        "start": {
+          "value": 41,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 15,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 15,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-06",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-06",
+        "streamId": "v",
+        "start": {
+          "value": 28,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 13,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-07",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-07",
+        "streamId": "v",
+        "start": {
+          "value": 69,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 11,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-08",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-08",
+        "streamId": "v",
+        "start": {
+          "value": 40,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 7,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-09",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-09",
+        "streamId": "v",
+        "start": {
+          "value": 47,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 13,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-10",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-10",
+        "streamId": "v",
+        "start": {
+          "value": 107,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 13,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-11",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-11",
+        "streamId": "v",
+        "start": {
+          "value": 60,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 6,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-12",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-12",
+        "streamId": "v",
+        "start": {
+          "value": 66,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 5,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-13",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-13",
+        "streamId": "v",
+        "start": {
+          "value": 71,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 8,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 8,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "c-14",
+        "kind": "video",
+        "trackId": "V1",
+        "sourceId": "src-14",
+        "streamId": "v",
+        "start": {
+          "value": 79,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 6,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        }
+      },
+      {
+        "id": "cc-01-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "もし、AEDが飛んできたら？",
+        "start": {
+          "value": 1,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 23,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 23,
+          "timescale": 10
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.36,
+          "height": 0.09,
+          "size": 0.047,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-02-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "救急車より先に、",
+        "start": {
+          "value": 16,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 41,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 41,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-02-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "倒れた人のそばへ届けたい。",
+        "start": {
+          "value": 151,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 59,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 59,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-03-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "町も、会社も、機体も架空です。",
+        "start": {
+          "value": 41,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 91,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 91,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-03-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "実機は飛ばしていません。",
+        "start": {
+          "value": 119,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 3,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-04-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "何を、どこまで運ぶ？",
+        "start": {
+          "value": 44,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 11,
+          "timescale": 6
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-04-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "PaoBubでAIが条件をまとめます。",
+        "start": {
+          "value": 511,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 14,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 14,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-05-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "ドローンの形から、",
+        "start": {
+          "value": 311,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 13,
+          "timescale": 10
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-05-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "箱の渡し方まで。",
+        "start": {
+          "value": 337,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 22,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 22,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-05-3",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "ひとつのプロジェクトで設計しました。",
+        "start": {
+          "value": 368,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 37,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 37,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-06-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "町への提案書もできました。",
+        "start": {
+          "value": 847,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 19,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 19,
+          "timescale": 10
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-06-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "ところが、ここで条件が変わります。",
+        "start": {
+          "value": 463,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 14,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 14,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-07-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "町にあるAEDを、",
+        "start": {
+          "value": 174,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 3,
+          "timescale": 2
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-07-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "そのまま使うことになったんです。",
+        "start": {
+          "value": 221,
+          "timescale": 6
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 11,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-08-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "箱を含めた重さは、",
+        "start": {
+          "value": 201,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 23,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 23,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-08-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "1.1 kgから",
+        "start": {
+          "value": 42,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 11,
+          "timescale": 6
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-08-3",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "1.8 kgへ。",
+        "start": {
+          "value": 664,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 5,
+          "timescale": 3
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-09-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "帰りまで、電池はもつ？",
+        "start": {
+          "value": 707,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 31,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 31,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.4,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-09-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "あなたなら、\nどこまで見直しますか？",
+        "start": {
+          "value": 1499,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 38,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 38,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.858,
+          "width": 0.4,
+          "height": 0.124,
+          "size": 0.046,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-10-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "PaoBubが「要確認」の\n印をつけたのは、",
+        "start": {
+          "value": 806,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 16,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 16,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.858,
+          "width": 0.9,
+          "height": 0.124,
+          "size": 0.046,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-10-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "48項目。",
+        "start": {
+          "value": 863,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 4,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 4,
+          "timescale": 3
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-11-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "電池の計算にも、",
+        "start": {
+          "value": 904,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 43,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 43,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-11-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "それをもとにした町への提案にも。",
+        "start": {
+          "value": 187,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 77,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 77,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-12-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "人が選んだのは、",
+        "start": {
+          "value": 1987,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 17,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 17,
+          "timescale": 15
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-12-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "飛ぶときの電力を抑える案です。",
+        "start": {
+          "value": 679,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 11,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-13-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "計算や提案を作り直し、",
+        "start": {
+          "value": 1069,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 59,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 59,
+          "timescale": 30
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-13-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "人が承認。",
+        "start": {
+          "value": 1109,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 5,
+          "timescale": 6
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-13-3",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "「要確認」は0件に戻りました。",
+        "start": {
+          "value": 377,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 12,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 12,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-14-1",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "人が決め、",
+        "start": {
+          "value": 793,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 4,
+          "timescale": 5
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-14-2",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "AIが作り、",
+        "start": {
+          "value": 2417,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 1,
+          "timescale": 1
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "cc-14-3",
+        "kind": "caption",
+        "trackId": "CC",
+        "sourceId": "font",
+        "text": "PaoBubがつなぐ。",
+        "start": {
+          "value": 1232,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 7,
+          "timescale": 6
+        },
+        "rate": {
+          "value": 1,
+          "timescale": 1
+        },
+        "style": {
+          "x": 0.05,
+          "y": 0.873,
+          "width": 0.9,
+          "height": 0.09,
+          "size": 0.052,
+          "color": "#ffffff",
+          "align": "center"
+        }
+      },
+      {
+        "id": "n-01",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 0,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 3,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 0,
+            "timescale": 1
+          },
+          "end": {
+            "value": 3,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-02",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 3,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 3,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 8,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 3,
+            "timescale": 1
+          },
+          "end": {
+            "value": 8,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-03",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 8,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 8,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 29,
+          "timescale": 2
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 8,
+            "timescale": 1
+          },
+          "end": {
+            "value": 29,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-04",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 29,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 29,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 41,
+          "timescale": 2
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 29,
+            "timescale": 2
+          },
+          "end": {
+            "value": 41,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-05",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 41,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 15,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 41,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 28,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 41,
+            "timescale": 2
+          },
+          "end": {
+            "value": 28,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-06",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 28,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 28,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 69,
+          "timescale": 2
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 28,
+            "timescale": 1
+          },
+          "end": {
+            "value": 69,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-07",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 69,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 69,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 40,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 69,
+            "timescale": 2
+          },
+          "end": {
+            "value": 40,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-08",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 40,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 40,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 47,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 40,
+            "timescale": 1
+          },
+          "end": {
+            "value": 47,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-09",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 47,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 47,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 107,
+          "timescale": 2
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 47,
+            "timescale": 1
+          },
+          "end": {
+            "value": 107,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-10",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 107,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 107,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 60,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 107,
+            "timescale": 2
+          },
+          "end": {
+            "value": 60,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-11",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 60,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 60,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 66,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 60,
+            "timescale": 1
+          },
+          "end": {
+            "value": 66,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-12",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 66,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 66,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 71,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 66,
+            "timescale": 1
+          },
+          "end": {
+            "value": 71,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-13",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 71,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 8,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 71,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 79,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 71,
+            "timescale": 1
+          },
+          "end": {
+            "value": 79,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "n-14",
+        "kind": "audio",
+        "trackId": "A1",
+        "sourceId": "src-nar",
+        "streamId": "a",
+        "start": {
+          "value": 79,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 79,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 85,
+          "timescale": 1
+        },
+        "gain": 1,
+        "fade": {
+          "start": {
+            "value": 79,
+            "timescale": 1
+          },
+          "end": {
+            "value": 85,
+            "timescale": 1
+          },
+          "in": {
+            "value": 1,
+            "timescale": 30
+          },
+          "out": {
+            "value": 1,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-01",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 0,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 27,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 0,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 27,
+          "timescale": 10
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 0,
+            "timescale": 1
+          },
+          "end": {
+            "value": 27,
+            "timescale": 10
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 3,
+            "timescale": 10
+          }
+        }
+      },
+      {
+        "id": "m-02",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 12,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 12,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 16,
+          "timescale": 5
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 12,
+            "timescale": 5
+          },
+          "end": {
+            "value": 16,
+            "timescale": 5
+          },
+          "in": {
+            "value": 3,
+            "timescale": 10
+          },
+          "out": {
+            "value": 3,
+            "timescale": 10
+          }
+        }
+      },
+      {
+        "id": "m-03",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 29,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 29,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 71,
+          "timescale": 15
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 29,
+            "timescale": 10
+          },
+          "end": {
+            "value": 71,
+            "timescale": 15
+          },
+          "in": {
+            "value": 3,
+            "timescale": 10
+          },
+          "out": {
+            "value": 1,
+            "timescale": 6
+          }
+        }
+      },
+      {
+        "id": "m-04",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 137,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 137,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 151,
+          "timescale": 30
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 137,
+            "timescale": 30
+          },
+          "end": {
+            "value": 151,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 6
+          },
+          "out": {
+            "value": 1,
+            "timescale": 6
+          }
+        }
+      },
+      {
+        "id": "m-05",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 73,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 38,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 73,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 37,
+          "timescale": 5
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 73,
+            "timescale": 15
+          },
+          "end": {
+            "value": 37,
+            "timescale": 5
+          },
+          "in": {
+            "value": 1,
+            "timescale": 6
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-06",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 7,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 7,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 41,
+          "timescale": 5
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 7,
+            "timescale": 1
+          },
+          "end": {
+            "value": 41,
+            "timescale": 5
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-07",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 118,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 109,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 118,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 23,
+          "timescale": 2
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 118,
+            "timescale": 15
+          },
+          "end": {
+            "value": 23,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-08",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 337,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 2,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 337,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 119,
+          "timescale": 10
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 337,
+            "timescale": 30
+          },
+          "end": {
+            "value": 119,
+            "timescale": 10
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-09",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 349,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 349,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 69,
+          "timescale": 5
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 349,
+            "timescale": 30
+          },
+          "end": {
+            "value": 69,
+            "timescale": 5
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-10",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 67,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 19,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 67,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 44,
+          "timescale": 3
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 67,
+            "timescale": 5
+          },
+          "end": {
+            "value": 44,
+            "timescale": 3
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-11",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 43,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 71,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 43,
+          "timescale": 3
+        },
+        "sourceOut": {
+          "value": 167,
+          "timescale": 10
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 43,
+            "timescale": 3
+          },
+          "end": {
+            "value": 167,
+            "timescale": 10
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-12",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 33,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 8,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 33,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 511,
+          "timescale": 30
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 33,
+            "timescale": 2
+          },
+          "end": {
+            "value": 511,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-13",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 101,
+          "timescale": 6
+        },
+        "duration": {
+          "value": 10,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 101,
+          "timescale": 6
+        },
+        "sourceOut": {
+          "value": 121,
+          "timescale": 6
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 101,
+            "timescale": 6
+          },
+          "end": {
+            "value": 121,
+            "timescale": 6
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-14",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 119,
+          "timescale": 6
+        },
+        "duration": {
+          "value": 9,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 119,
+          "timescale": 6
+        },
+        "sourceOut": {
+          "value": 311,
+          "timescale": 15
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 119,
+            "timescale": 6
+          },
+          "end": {
+            "value": 311,
+            "timescale": 15
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-15",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 102,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 113,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 102,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 145,
+          "timescale": 6
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 102,
+            "timescale": 5
+          },
+          "end": {
+            "value": 145,
+            "timescale": 6
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-16",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 359,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 359,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 368,
+          "timescale": 15
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 359,
+            "timescale": 15
+          },
+          "end": {
+            "value": 368,
+            "timescale": 15
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-17",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 243,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 31,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 243,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 137,
+          "timescale": 5
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 243,
+            "timescale": 10
+          },
+          "end": {
+            "value": 137,
+            "timescale": 5
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-18",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 27,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 37,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 27,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 847,
+          "timescale": 30
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 27,
+            "timescale": 1
+          },
+          "end": {
+            "value": 847,
+            "timescale": 30
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-19",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 279,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 279,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 152,
+          "timescale": 5
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 279,
+            "timescale": 10
+          },
+          "end": {
+            "value": 152,
+            "timescale": 5
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-20",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 452,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 11,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 452,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 463,
+          "timescale": 15
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 452,
+            "timescale": 15
+          },
+          "end": {
+            "value": 463,
+            "timescale": 15
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-21",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 153,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 52,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 153,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 511,
+          "timescale": 15
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 153,
+            "timescale": 5
+          },
+          "end": {
+            "value": 511,
+            "timescale": 15
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-22",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 101,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 17,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 101,
+          "timescale": 3
+        },
+        "sourceOut": {
+          "value": 174,
+          "timescale": 5
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 101,
+            "timescale": 3
+          },
+          "end": {
+            "value": 174,
+            "timescale": 5
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-23",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 517,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 61,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 517,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 73,
+          "timescale": 2
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 517,
+            "timescale": 15
+          },
+          "end": {
+            "value": 73,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-24",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 363,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 8,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 363,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 221,
+          "timescale": 6
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 363,
+            "timescale": 10
+          },
+          "end": {
+            "value": 221,
+            "timescale": 6
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-25",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 1099,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 14,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 1099,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 1183,
+          "timescale": 30
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 1099,
+            "timescale": 30
+          },
+          "end": {
+            "value": 1183,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-26",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 1171,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 1171,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 201,
+          "timescale": 5
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 1171,
+            "timescale": 30
+          },
+          "end": {
+            "value": 201,
+            "timescale": 5
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-27",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 598,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 97,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 598,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 139,
+          "timescale": 3
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 598,
+            "timescale": 15
+          },
+          "end": {
+            "value": 139,
+            "timescale": 3
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-28",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 689,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 689,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 707,
+          "timescale": 15
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 689,
+            "timescale": 15
+          },
+          "end": {
+            "value": 707,
+            "timescale": 15
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-29",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 234,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 27,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 234,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 99,
+          "timescale": 2
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 234,
+            "timescale": 5
+          },
+          "end": {
+            "value": 99,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 3,
+            "timescale": 10
+          }
+        }
+      },
+      {
+        "id": "m-30",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 246,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 23,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 246,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 1499,
+          "timescale": 30
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 246,
+            "timescale": 5
+          },
+          "end": {
+            "value": 1499,
+            "timescale": 30
+          },
+          "in": {
+            "value": 3,
+            "timescale": 10
+          },
+          "out": {
+            "value": 3,
+            "timescale": 10
+          }
+        }
+      },
+      {
+        "id": "m-31",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 149,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 97,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 149,
+          "timescale": 3
+        },
+        "sourceOut": {
+          "value": 529,
+          "timescale": 10
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 149,
+            "timescale": 3
+          },
+          "end": {
+            "value": 529,
+            "timescale": 10
+          },
+          "in": {
+            "value": 3,
+            "timescale": 10
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-32",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 105,
+          "timescale": 2
+        },
+        "duration": {
+          "value": 37,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 105,
+          "timescale": 2
+        },
+        "sourceOut": {
+          "value": 806,
+          "timescale": 15
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 105,
+            "timescale": 2
+          },
+          "end": {
+            "value": 806,
+            "timescale": 15
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-33",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 267,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 113,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 267,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 343,
+          "timescale": 6
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 267,
+            "timescale": 5
+          },
+          "end": {
+            "value": 343,
+            "timescale": 6
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-34",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 854,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 854,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 863,
+          "timescale": 15
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 854,
+            "timescale": 15
+          },
+          "end": {
+            "value": 863,
+            "timescale": 15
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-35",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 573,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 59,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 573,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 889,
+          "timescale": 15
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 573,
+            "timescale": 10
+          },
+          "end": {
+            "value": 889,
+            "timescale": 15
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-36",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 883,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 883,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 904,
+          "timescale": 15
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 883,
+            "timescale": 15
+          },
+          "end": {
+            "value": 904,
+            "timescale": 15
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-37",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 899,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 2,
+          "timescale": 1
+        },
+        "sourceIn": {
+          "value": 899,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 929,
+          "timescale": 15
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 899,
+            "timescale": 15
+          },
+          "end": {
+            "value": 929,
+            "timescale": 15
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-38",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 617,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 19,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 617,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 187,
+          "timescale": 3
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 617,
+            "timescale": 10
+          },
+          "end": {
+            "value": 187,
+            "timescale": 3
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 7,
+            "timescale": 30
+          }
+        }
+      },
+      {
+        "id": "m-39",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 621,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 16,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 621,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 653,
+          "timescale": 10
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 621,
+            "timescale": 10
+          },
+          "end": {
+            "value": 653,
+            "timescale": 10
+          },
+          "in": {
+            "value": 7,
+            "timescale": 30
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-40",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 649,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 4,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 649,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 1987,
+          "timescale": 30
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 649,
+            "timescale": 10
+          },
+          "end": {
+            "value": 1987,
+            "timescale": 30
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-41",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 659,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 659,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 2027,
+          "timescale": 30
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 659,
+            "timescale": 10
+          },
+          "end": {
+            "value": 2027,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-42",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 2021,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 8,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 2021,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 679,
+          "timescale": 10
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 2021,
+            "timescale": 30
+          },
+          "end": {
+            "value": 679,
+            "timescale": 10
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-43",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 677,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 14,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 677,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 141,
+          "timescale": 2
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 677,
+            "timescale": 10
+          },
+          "end": {
+            "value": 141,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-44",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 701,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 6
+        },
+        "sourceIn": {
+          "value": 701,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 1069,
+          "timescale": 15
+        },
+        "gain": 0.53,
+        "fade": {
+          "start": {
+            "value": 701,
+            "timescale": 10
+          },
+          "end": {
+            "value": 1069,
+            "timescale": 15
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-45",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 1064,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 77,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 1064,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 147,
+          "timescale": 2
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 1064,
+            "timescale": 15
+          },
+          "end": {
+            "value": 147,
+            "timescale": 2
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-46",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 2197,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 2197,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 1109,
+          "timescale": 15
+        },
+        "gain": 0.48,
+        "fade": {
+          "start": {
+            "value": 2197,
+            "timescale": 30
+          },
+          "end": {
+            "value": 1109,
+            "timescale": 15
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 4,
+            "timescale": 15
+          }
+        }
+      },
+      {
+        "id": "m-47",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 221,
+          "timescale": 3
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 221,
+          "timescale": 3
+        },
+        "sourceOut": {
+          "value": 76,
+          "timescale": 1
+        },
+        "gain": 0.38,
+        "fade": {
+          "start": {
+            "value": 221,
+            "timescale": 3
+          },
+          "end": {
+            "value": 76,
+            "timescale": 1
+          },
+          "in": {
+            "value": 4,
+            "timescale": 15
+          },
+          "out": {
+            "value": 1,
+            "timescale": 1
+          }
+        }
+      },
+      {
+        "id": "m-48",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 75,
+          "timescale": 1
+        },
+        "duration": {
+          "value": 16,
+          "timescale": 5
+        },
+        "sourceIn": {
+          "value": 75,
+          "timescale": 1
+        },
+        "sourceOut": {
+          "value": 391,
+          "timescale": 5
+        },
+        "gain": 0.46,
+        "fade": {
+          "start": {
+            "value": 75,
+            "timescale": 1
+          },
+          "end": {
+            "value": 391,
+            "timescale": 5
+          },
+          "in": {
+            "value": 1,
+            "timescale": 1
+          },
+          "out": {
+            "value": 2,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-49",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 389,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 3,
+          "timescale": 2
+        },
+        "sourceIn": {
+          "value": 389,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 793,
+          "timescale": 10
+        },
+        "gain": 0.62,
+        "fade": {
+          "start": {
+            "value": 389,
+            "timescale": 5
+          },
+          "end": {
+            "value": 793,
+            "timescale": 10
+          },
+          "in": {
+            "value": 2,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 3
+          }
+        }
+      },
+      {
+        "id": "m-50",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 2369,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 13,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 2369,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 1204,
+          "timescale": 15
+        },
+        "gain": 0.46,
+        "fade": {
+          "start": {
+            "value": 2369,
+            "timescale": 30
+          },
+          "end": {
+            "value": 1204,
+            "timescale": 15
+          },
+          "in": {
+            "value": 1,
+            "timescale": 3
+          },
+          "out": {
+            "value": 1,
+            "timescale": 6
+          }
+        }
+      },
+      {
+        "id": "m-51",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 801,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 7,
+          "timescale": 15
+        },
+        "sourceIn": {
+          "value": 801,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 2417,
+          "timescale": 30
+        },
+        "gain": 0.56,
+        "fade": {
+          "start": {
+            "value": 801,
+            "timescale": 10
+          },
+          "end": {
+            "value": 2417,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 6
+          },
+          "out": {
+            "value": 1,
+            "timescale": 6
+          }
+        }
+      },
+      {
+        "id": "m-52",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 402,
+          "timescale": 5
+        },
+        "duration": {
+          "value": 41,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 402,
+          "timescale": 5
+        },
+        "sourceOut": {
+          "value": 2453,
+          "timescale": 30
+        },
+        "gain": 0.46,
+        "fade": {
+          "start": {
+            "value": 402,
+            "timescale": 5
+          },
+          "end": {
+            "value": 2453,
+            "timescale": 30
+          },
+          "in": {
+            "value": 1,
+            "timescale": 6
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-53",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 2447,
+          "timescale": 30
+        },
+        "duration": {
+          "value": 17,
+          "timescale": 30
+        },
+        "sourceIn": {
+          "value": 2447,
+          "timescale": 30
+        },
+        "sourceOut": {
+          "value": 1232,
+          "timescale": 15
+        },
+        "gain": 0.56,
+        "fade": {
+          "start": {
+            "value": 2447,
+            "timescale": 30
+          },
+          "end": {
+            "value": 1232,
+            "timescale": 15
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 1,
+            "timescale": 5
+          }
+        }
+      },
+      {
+        "id": "m-54",
+        "kind": "audio",
+        "trackId": "A3",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 1229,
+          "timescale": 15
+        },
+        "duration": {
+          "value": 5,
+          "timescale": 3
+        },
+        "sourceIn": {
+          "value": 1229,
+          "timescale": 15
+        },
+        "sourceOut": {
+          "value": 418,
+          "timescale": 5
+        },
+        "gain": 0.46,
+        "fade": {
+          "start": {
+            "value": 1229,
+            "timescale": 15
+          },
+          "end": {
+            "value": 418,
+            "timescale": 5
+          },
+          "in": {
+            "value": 1,
+            "timescale": 5
+          },
+          "out": {
+            "value": 3,
+            "timescale": 10
+          }
+        }
+      },
+      {
+        "id": "m-55",
+        "kind": "audio",
+        "trackId": "A2",
+        "sourceId": "src-music",
+        "streamId": "a",
+        "start": {
+          "value": 833,
+          "timescale": 10
+        },
+        "duration": {
+          "value": 17,
+          "timescale": 10
+        },
+        "sourceIn": {
+          "value": 833,
+          "timescale": 10
+        },
+        "sourceOut": {
+          "value": 85,
+          "timescale": 1
+        },
+        "gain": 0.64,
+        "fade": {
+          "start": {
+            "value": 833,
+            "timescale": 10
+          },
+          "end": {
+            "value": 85,
+            "timescale": 1
+          },
+          "in": {
+            "value": 3,
+            "timescale": 10
+          },
+          "out": {
+            "value": 6,
+            "timescale": 5
+          }
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "src-01",
+      "asset": {
+        "assetId": "asset-shot-01",
+        "sha256": "3d31a14a8bbcf8c87456a754841a2551d0284cb431232c721992dae49b2f7c4e",
+        "byteLength": 5097492
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 3000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-02",
+      "asset": {
+        "assetId": "asset-shot-02",
+        "sha256": "f0de2bd64fec05b1919131bc8f27f530bfddfae5a245ac96be7261b96341c14d",
+        "byteLength": 1539293
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 5000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-03",
+      "asset": {
+        "assetId": "asset-shot-03",
+        "sha256": "ba47b80e243d318e12850989005f3e83ddc602d473a015b2215c4f9e1fd1c6ce",
+        "byteLength": 3803169
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-04",
+      "asset": {
+        "assetId": "asset-shot-04",
+        "sha256": "2df4a09649525268cdf6c4bfc3232b7ada592256d1ccf841e8e46a2d54545275",
+        "byteLength": 432897
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-05",
+      "asset": {
+        "assetId": "asset-shot-05",
+        "sha256": "909c46658b37cb193e4bcdcfc1055edc4108137cb95f98fb212e7e07c9d20ac7",
+        "byteLength": 1405292
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 7500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-06",
+      "asset": {
+        "assetId": "asset-shot-06",
+        "sha256": "ad932f70c07d43798c845e755796f058d4274af6de0d8e311e9da6aed0688981",
+        "byteLength": 290401
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-07",
+      "asset": {
+        "assetId": "asset-shot-07",
+        "sha256": "503562d6d7c46af7b4d7e2b1bbab2f46dba21c86faa6a0d842700bba8620b66c",
+        "byteLength": 299526
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 5500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-08",
+      "asset": {
+        "assetId": "asset-shot-08",
+        "sha256": "d50b43394586a6787cdbd2aaefaf86bc929465c2706ba2732d52e7eb8db817fa",
+        "byteLength": 263374
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 7000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-09",
+      "asset": {
+        "assetId": "asset-shot-09",
+        "sha256": "5e784a672facfbf9abeee11266236fcb3c7f52f35e4ebd19f55b61c0b466fc63",
+        "byteLength": 7949924
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-10",
+      "asset": {
+        "assetId": "asset-shot-10",
+        "sha256": "5c8a5c8269b07112dbf690d62bb4f77f94d33e51dd58a5b643bb1e57cf745a42",
+        "byteLength": 179081
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6500,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-11",
+      "asset": {
+        "assetId": "asset-shot-11",
+        "sha256": "4802c847ea7a2933c5a34d7f2a4ebaa0bfbdf32a7ef2d2748328d9f2cc4a19eb",
+        "byteLength": 306590
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-12",
+      "asset": {
+        "assetId": "asset-shot-12",
+        "sha256": "159f540fa4e6add8693df30d5f5744e3fb57d5d17c6d779359d68b41241693db",
+        "byteLength": 239631
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 5000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-13",
+      "asset": {
+        "assetId": "asset-shot-13",
+        "sha256": "9e6f9a022e4daf8d52220bdc992dd5db3ec1019d403fdeb528c2092467f1a638",
+        "byteLength": 278158
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 8000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-14",
+      "asset": {
+        "assetId": "asset-shot-14",
+        "sha256": "afc9620d43629e1983f882236d66fe97b37cf0ad67972ea3cbed8f485861ad4f",
+        "byteLength": 2013523
+      },
+      "streams": [
+        {
+          "id": "v",
+          "kind": "video",
+          "timebase": {
+            "value": 1,
+            "timescale": 1000
+          },
+          "startPts": 0,
+          "endPts": 6000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-nar",
+      "asset": {
+        "assetId": "asset-narration",
+        "sha256": "ea7f8864f5f3ade5aae43b48cab70fc1c3ce1745f29cb74151a4c4d0c5cab566",
+        "byteLength": 8160044
+      },
+      "streams": [
+        {
+          "id": "a",
+          "kind": "audio",
+          "sampleRate": 48000,
+          "sampleCount": 4080000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          },
+          "sampleOrigin": {
+            "value": 0,
+            "timescale": 1
+          },
+          "validity": {
+            "start": {
+              "value": 0,
+              "timescale": 1
+            },
+            "end": {
+              "value": 85,
+              "timescale": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "src-music",
+      "asset": {
+        "assetId": "asset-music",
+        "sha256": "3a4d0d4a016137a4c2ef6510d778fbcc938d68c5f685c63769b383bda17fae98",
+        "byteLength": 16320044
+      },
+      "streams": [
+        {
+          "id": "a",
+          "kind": "audio",
+          "sampleRate": 48000,
+          "sampleCount": 4080000,
+          "presentationOrigin": {
+            "value": 0,
+            "timescale": 1
+          },
+          "sampleOrigin": {
+            "value": 0,
+            "timescale": 1
+          },
+          "validity": {
+            "start": {
+              "value": 0,
+              "timescale": 1
+            },
+            "end": {
+              "value": 85,
+              "timescale": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "font",
+      "kind": "font",
+      "asset": {
+        "assetId": "asset-font",
+        "sha256": "6ab8c303bece62a4fb65074171448ee636034c1251621a702f38007e8a8c7135",
+        "byteLength": 17040076
+      },
+      "fontProfile": "noto-cjk-jp-2.004",
+      "weight": "regular"
+    }
+  ]
+}

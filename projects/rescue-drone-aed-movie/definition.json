@@ -1,0 +1,489 @@
+{
+  "format": 1,
+  "id": "promo-video-production",
+  "version": "1.0.0",
+  "title": "紹介動画の制作",
+  "purpose": "伝えることを決め、台本・絵コンテ・素材・編集・書き出しまでを、一つのProjectで根拠をつないで動画にする。",
+  "phases": [
+    {
+      "id": "plan",
+      "name": "企画と台本",
+      "icon": "scroll-text",
+      "purpose": "誰に何を持ち帰ってもらうかを決め、読み上げる台本にする。",
+      "after": [],
+      "deliverables": [
+        "message-list",
+        "script-lines"
+      ],
+      "acceptance": [
+        "plan.messages",
+        "plan.script",
+        "plan.approved"
+      ]
+    },
+    {
+      "id": "boards",
+      "name": "絵コンテ",
+      "icon": "layout-grid",
+      "purpose": "台本の一行ずつに、見せる絵と動きと長さを決める。",
+      "after": [
+        "plan"
+      ],
+      "deliverables": [
+        "shot-list",
+        "storyboard"
+      ],
+      "acceptance": [
+        "storyboard.shots",
+        "storyboard.approved"
+      ]
+    },
+    {
+      "id": "materials",
+      "name": "素材と音声",
+      "icon": "clapperboard",
+      "purpose": "カットごとの映像・読み上げ・音楽を作る。",
+      "after": [
+        "boards"
+      ],
+      "deliverables": [
+        "material-list",
+        "media"
+      ],
+      "acceptance": [
+        "materials.made",
+        "materials.approved"
+      ]
+    },
+    {
+      "id": "edit",
+      "name": "編集",
+      "icon": "scissors",
+      "purpose": "素材をタイムラインに並べ、字幕と音を合わせる。",
+      "after": [
+        "materials"
+      ],
+      "deliverables": [
+        "timeline"
+      ],
+      "acceptance": [
+        "edit.timeline",
+        "edit.approved"
+      ]
+    },
+    {
+      "id": "release",
+      "name": "書き出しと公開の準備",
+      "icon": "rocket",
+      "purpose": "編集から動画を書き出し、見て確かめ、公開の文をそろえる。",
+      "after": [
+        "edit"
+      ],
+      "deliverables": [
+        "final-video",
+        "quality-check"
+      ],
+      "acceptance": [
+        "release.rendered",
+        "release.quality",
+        "release.approved"
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "message-list",
+      "name": "伝えること",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "伝えること",
+          "describe": "見る人に持ち帰ってもらうことを一件ずつ。言ってよい根拠と、言いすぎない境目",
+          "item": "message"
+        }
+      ],
+      "uses": [],
+      "view": {
+        "as": "table",
+        "items": "message",
+        "columns": [
+          "name",
+          "evidence",
+          "limit",
+          "priority"
+        ]
+      }
+    },
+    {
+      "id": "script-lines",
+      "name": "台本",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "台本",
+          "describe": "読み上げる文を一行ずつ。字幕と同じ文、読み、見込みの秒",
+          "item": "line"
+        }
+      ],
+      "uses": [
+        "message-list"
+      ],
+      "view": {
+        "as": "table",
+        "items": "line",
+        "columns": [
+          "name",
+          "text",
+          "reading",
+          "seconds",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "shot-list",
+      "name": "カットの一覧",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "カット",
+          "describe": "カットを一件ずつ。見せる絵、もとの素材、動き、画面の文字、秒",
+          "item": "shot"
+        }
+      ],
+      "uses": [
+        "script-lines"
+      ],
+      "view": {
+        "as": "table",
+        "items": "shot",
+        "columns": [
+          "name",
+          "picture",
+          "source",
+          "motion",
+          "onScreen",
+          "seconds",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "storyboard",
+      "name": "絵コンテ",
+      "form": "スライド",
+      "outline": [
+        {
+          "heading": "絵コンテ",
+          "describe": "カットごとの構図と流れが分かる絵"
+        }
+      ],
+      "uses": [
+        "shot-list",
+        "script-lines"
+      ]
+    },
+    {
+      "id": "material-list",
+      "name": "素材の一覧",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "素材",
+          "describe": "作ったファイルを一件ずつ。種類・秒・作り方・出どころ",
+          "item": "material"
+        }
+      ],
+      "uses": [
+        "shot-list",
+        "script-lines"
+      ],
+      "view": {
+        "as": "table",
+        "items": "material",
+        "columns": [
+          "name",
+          "file",
+          "kind",
+          "seconds",
+          "madeBy",
+          "origin",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "media",
+      "name": "映像と音声",
+      "form": "動画と音声のファイル",
+      "outline": [
+        {
+          "heading": "ファイル",
+          "describe": "カットの映像、読み上げ、音楽、字幕の書体"
+        }
+      ],
+      "uses": [
+        "material-list"
+      ]
+    },
+    {
+      "id": "timeline",
+      "name": "動画の編集",
+      "form": "動画",
+      "outline": [
+        {
+          "heading": "タイムライン",
+          "describe": "映像・読み上げ・音楽・字幕の並び。書き出しはこの編集だけから行う"
+        }
+      ],
+      "uses": [
+        "shot-list",
+        "script-lines",
+        "material-list",
+        "media"
+      ]
+    },
+    {
+      "id": "final-video",
+      "name": "完成した動画",
+      "form": "動画のファイル",
+      "outline": [
+        {
+          "heading": "動画",
+          "describe": "編集から書き出した MP4 と字幕と説明文"
+        }
+      ],
+      "uses": [
+        "timeline"
+      ]
+    },
+    {
+      "id": "quality-check",
+      "name": "見直しの記録",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "見直し",
+          "describe": "書き出した動画を実際に見て確かめたことを一件ずつ。見た時刻、結果、直したこと",
+          "item": "check"
+        }
+      ],
+      "uses": [
+        "timeline",
+        "script-lines",
+        "message-list"
+      ],
+      "view": {
+        "as": "table",
+        "items": "check",
+        "columns": [
+          "name",
+          "at",
+          "result",
+          "fixed",
+          "cites"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "message",
+      "name": "伝えること",
+      "idForm": "MS-{nn}"
+    },
+    {
+      "id": "line",
+      "name": "台本の行",
+      "idForm": "LN-{nn}"
+    },
+    {
+      "id": "shot",
+      "name": "カット",
+      "idForm": "SH-{nn}"
+    },
+    {
+      "id": "material",
+      "name": "素材",
+      "idForm": "MT-{nn}"
+    },
+    {
+      "id": "check",
+      "name": "見直し",
+      "idForm": "CK-{nn}"
+    }
+  ],
+  "rules": [
+    {
+      "id": "line-cites-message",
+      "type": "cites",
+      "from": "line",
+      "to": [
+        "message"
+      ],
+      "min": 1
+    },
+    {
+      "id": "message-covered",
+      "type": "covered",
+      "of": "message",
+      "by": [
+        "line"
+      ],
+      "exempt": true
+    },
+    {
+      "id": "shot-cites-line",
+      "type": "cites",
+      "from": "shot",
+      "to": [
+        "line"
+      ],
+      "min": 1
+    },
+    {
+      "id": "line-covered",
+      "type": "covered",
+      "of": "line",
+      "by": [
+        "shot"
+      ],
+      "exempt": true
+    },
+    {
+      "id": "material-cites",
+      "type": "cites",
+      "from": "material",
+      "to": [
+        "shot",
+        "line"
+      ],
+      "min": 1
+    },
+    {
+      "id": "shot-covered",
+      "type": "covered",
+      "of": "shot",
+      "by": [
+        "material"
+      ],
+      "exempt": true
+    },
+    {
+      "id": "check-cites",
+      "type": "cites",
+      "from": "check",
+      "to": [
+        "message",
+        "line",
+        "shot"
+      ],
+      "min": 1
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "plan.messages",
+      "text": "伝えることが一件ずつあり、言ってよい根拠と、言いすぎない境目が書かれている。",
+      "checkedBy": "AI",
+      "target": "message-list"
+    },
+    {
+      "id": "plan.script",
+      "text": "台本の行がどれも伝えることを引き、数字が根拠と同じで、声に出して読みやすい短い文になっている。",
+      "checkedBy": "AI",
+      "target": "script-lines",
+      "rules": [
+        "line-cites-message",
+        "message-covered"
+      ]
+    },
+    {
+      "id": "plan.approved",
+      "text": "企画の責任者が、伝えることの順と台本の言い方を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "script-lines"
+    },
+    {
+      "id": "storyboard.shots",
+      "text": "カットがどれも台本の行を引き、どの行にも絵がある。素材に写っていないことを、写っていると書いていない。",
+      "checkedBy": "AI",
+      "target": "shot-list",
+      "rules": [
+        "shot-cites-line",
+        "line-covered"
+      ]
+    },
+    {
+      "id": "storyboard.approved",
+      "text": "企画の責任者が、最初の数秒と見せ場と終わり方を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "storyboard"
+    },
+    {
+      "id": "materials.made",
+      "text": "カットの映像と読み上げと音楽がファイルとしてあり、長さと規格が一覧と合い、一コマずつ見て、読み上げの読み間違いも確かめた記録がある。",
+      "checkedBy": "AI",
+      "target": "material-list",
+      "rules": [
+        "material-cites",
+        "shot-covered"
+      ]
+    },
+    {
+      "id": "materials.approved",
+      "text": "企画の責任者が、映像と声を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "material-list"
+    },
+    {
+      "id": "edit.timeline",
+      "text": "映像にすき間がなく、字幕が台本どおりで、読み上げと字幕と絵の時刻が合っている。",
+      "checkedBy": "AI",
+      "target": "timeline"
+    },
+    {
+      "id": "edit.approved",
+      "text": "企画の責任者が、流れと字幕を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "timeline"
+    },
+    {
+      "id": "release.rendered",
+      "text": "完成した動画が、受け入れた編集だけから書き出され、規格と長さが合っている。",
+      "checkedBy": "AI",
+      "target": "final-video"
+    },
+    {
+      "id": "release.quality",
+      "text": "書き出した動画を実際に見て、字の欠け・重なり・読めない字・音の割れ・絵と声のずれを確かめ、直した記録がある。",
+      "checkedBy": "AI",
+      "target": "quality-check",
+      "rules": [
+        "check-cites"
+      ]
+    },
+    {
+      "id": "release.approved",
+      "text": "企画の責任者が、完成した動画を最後まで見て、公開してよいことを確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "final-video"
+    }
+  ],
+  "gates": [
+    {
+      "name": "編集の検査",
+      "phases": [
+        "edit"
+      ],
+      "run": "node scripts/timeline-check.mjs"
+    },
+    {
+      "name": "書き出しの検査",
+      "phases": [
+        "release"
+      ],
+      "run": "node scripts/release-check.mjs"
+    }
+  ]
+}

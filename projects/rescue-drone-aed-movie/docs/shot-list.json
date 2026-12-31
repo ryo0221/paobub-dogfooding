@@ -1,0 +1,549 @@
+{
+  "title": "空飛ぶAED",
+  "cutCount": 14,
+  "durationSeconds": 85.0,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "safe": [
+      96,
+      64,
+      1728,
+      856
+    ],
+    "caption": [
+      0,
+      920,
+      1920,
+      160
+    ]
+  },
+  "layout": "座標はすべて左上からの［左、上、幅、高さ］px。cropは素材上の範囲、placeは映像上の配置。frameSecondsは絵コンテに使う素材の秒位置。playSecondsがある場合は指定区間を等速で再生し、ない場合は静止。動きの秒は各カットの先頭から数える。",
+  "graphics": "紺 #0D2135 に白 #FFFFFF。黄色 #FFDA41 は箱・問い・変化後を、赤 #FF6767 は要確認を示す。追加文字はNoto Sans CJK JPの太字。見出し96〜112 px、補足64 px、比較の数字240 px。字幕には各行の読み上げと同じ文を使う。",
+  "motion": "カットは直接つなぐ。図と文字は原則として左から右へ0.3秒で出し、指示のある棒・点・下線は示した順に動かす。上下の動きは箱の下降と結びの行送りに使う。",
+  "shot": [
+    {
+      "id": "SH-01",
+      "name": "黄色い箱を追う",
+      "picture": "家並みの上を飛ぶ機体と黄色いAEDの箱を右に大写し。左を紺に落とし、最初の一コマから問いと「3D映像」を見せる。",
+      "source": "footage/film-chase-1.mp4（1〜4秒）",
+      "motion": "等速で機体を追う。箱が右へ進む間も文字は左に固定し、問いの後は最後の0.6秒を無言の間にする。",
+      "onScreen": "3D映像｜もし、AEDが飛んできたら？",
+      "seconds": 3,
+      "cites": [
+        "LN-01"
+      ],
+      "startSeconds": 0,
+      "framing": [
+        {
+          "file": "footage/film-chase-1.mp4",
+          "frameSeconds": 2.5,
+          "crop": [
+            0,
+            184,
+            1056,
+            594
+          ],
+          "place": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "playSeconds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-02",
+      "name": "そばへ届けたい",
+      "picture": "右の広場で機体の下からロープが伸び、黄色い箱が円の中へ下りる。左に願いを置く。倒れた人や受け取りの場面は描かない。",
+      "source": "footage/film-drop.mp4（4.4〜9.4秒）",
+      "motion": "切り取り位置は固定し、箱の下降を等速で見せる。3.5秒ごろから箱の位置が落ち着くまで画を保つ。",
+      "onScreen": "3D映像｜救急車より先に｜そばへ届けたい",
+      "seconds": 5,
+      "cites": [
+        "LN-02"
+      ],
+      "startSeconds": 3,
+      "framing": [
+        {
+          "file": "footage/film-drop.mp4",
+          "frameSeconds": 7.2,
+          "crop": [
+            464,
+            198,
+            1120,
+            880
+          ],
+          "place": [
+            816,
+            88,
+            1008,
+            792
+          ],
+          "playSeconds": [
+            4.4,
+            9.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-03",
+      "name": "架空の町と機体",
+      "picture": "町の風景からスタジオの機体モデルへ。左に架空の範囲と実機の飛行がないことを明記し、右に箱を付けた機体を置く。",
+      "source": "footage/film-studio.mp4（0〜6.5秒）",
+      "motion": "素材の視点が機体の周囲を回る。冒頭から架空の表示を残し、3秒で「実機は飛ばしていません」を左から出す。",
+      "onScreen": "3D映像｜町・会社・機体は｜すべて架空｜実機は飛ばしていません",
+      "seconds": 6.5,
+      "cites": [
+        "LN-03"
+      ],
+      "startSeconds": 8,
+      "framing": [
+        {
+          "file": "footage/film-studio.mp4",
+          "frameSeconds": 4,
+          "crop": [
+            0,
+            148,
+            1616,
+            909
+          ],
+          "place": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "playSeconds": [
+            0,
+            6.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-04",
+      "name": "AIが条件を整理",
+      "picture": "「任務と要求」の見出しと「AI が作業しています。」を一緒に拡大。上にPaoBubと問いを置き、作業中の一文に黄色い下線を追加する。",
+      "source": "footage/screen-ai-working.mp4（9〜15秒）",
+      "motion": "何をどこまで運ぶかを問い、2.5秒で左から右へ下線を引く。作業中の表示を最後まで保つ。",
+      "onScreen": "PaoBub｜何を、どこまで運ぶ？｜AIが条件を整理",
+      "seconds": 6,
+      "cites": [
+        "LN-04"
+      ],
+      "startSeconds": 14.5,
+      "framing": [
+        {
+          "file": "footage/screen-ai-working.mp4",
+          "frameSeconds": 12.4,
+          "crop": [
+            301,
+            57,
+            480,
+            155
+          ],
+          "place": [
+            96,
+            316,
+            1728,
+            558
+          ],
+          "playSeconds": [
+            9,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-05",
+      "name": "機体の形と箱の渡し方",
+      "picture": "左はCADの機体。右は箱をつり下ろす3D映像。二つの切り抜きを一本の黄色い矢印で結び、同じプロジェクトの設計として見せる。",
+      "source": "footage/screen-cad-editor.mp4（0〜3.5秒）／footage/film-drop.mp4（4.5〜8秒）",
+      "motion": "左で機体の向きが変わる。3.5秒で左を固定し、矢印を右へ伸ばして下降を見せる。7秒で右も止めて0.5秒並べる。",
+      "onScreen": "ひとつのプロジェクトで設計｜機体の形｜箱の渡し方",
+      "seconds": 7.5,
+      "cites": [
+        "LN-05"
+      ],
+      "startSeconds": 20.5,
+      "framing": [
+        {
+          "file": "footage/screen-cad-editor.mp4",
+          "frameSeconds": 3.5,
+          "crop": [
+            800,
+            234,
+            770,
+            660
+          ],
+          "place": [
+            96,
+            240,
+            756,
+            648
+          ],
+          "playSeconds": [
+            0,
+            3.5
+          ]
+        },
+        {
+          "file": "footage/film-drop.mp4",
+          "frameSeconds": 7.2,
+          "crop": [
+            650,
+            344,
+            770,
+            660
+          ],
+          "place": [
+            1068,
+            240,
+            756,
+            648
+          ],
+          "playSeconds": [
+            4.5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-06",
+      "name": "町への提案書",
+      "picture": "町への提案書の3枚目から、つり下げ図と宛先・表題を抜き出す。図中の「箱込み 1,100 g」を「変更前 1.1 kg」と大きく書き添える。",
+      "source": "footage/screen-slides.mp4（6.5秒で静止）",
+      "motion": "図と表題を止めて見せ、3.5秒で右の「ここで、条件が変わる」を出す。黄色い線で図中の変更前の重さに戻る。",
+      "onScreen": "町への提案書｜変更前 1.1 kg｜ここで、条件が変わる",
+      "seconds": 6.5,
+      "cites": [
+        "LN-06"
+      ],
+      "startSeconds": 28.0,
+      "framing": [
+        {
+          "file": "footage/screen-slides.mp4",
+          "frameSeconds": 6.5,
+          "crop": [
+            621,
+            498,
+            630,
+            462
+          ],
+          "place": [
+            96,
+            208,
+            900,
+            660
+          ]
+        },
+        {
+          "file": "footage/screen-slides.mp4",
+          "frameSeconds": 6.5,
+          "crop": [
+            1413,
+            325,
+            330,
+            66
+          ],
+          "place": [
+            1064,
+            208,
+            760,
+            152
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-07",
+      "name": "町にあるAEDを使う",
+      "picture": "承認理由の入力欄だけを拡大。上には黄色いAEDの箱を新たに描き、町が持つ機種をそのまま使う理由を短く重ねる。",
+      "source": "footage/screen-approve-change.mp4（14〜19.5秒）",
+      "motion": "入力が左から右へ進む。文がそろう4秒付近で「そのまま使う」を黄色で強調し、読み終わるまで待つ。",
+      "onScreen": "町にあるAEDを｜そのまま使う",
+      "seconds": 5.5,
+      "cites": [
+        "LN-07"
+      ],
+      "startSeconds": 34.5,
+      "framing": [
+        {
+          "file": "footage/screen-approve-change.mp4",
+          "frameSeconds": 18,
+          "crop": [
+            300,
+            846,
+            408,
+            88
+          ],
+          "place": [
+            96,
+            490,
+            1728,
+            373
+          ],
+          "playSeconds": [
+            14,
+            19.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-08",
+      "name": "箱込みの重さが変わる",
+      "picture": "運ぶ重さを左右の大きな数字と、同じ目盛りの横棒で比較する。左は白で11目盛り、右は黄で18目盛り。箱・取っ手・吊り受けを含む。下に録画の変更行を抜き出す。",
+      "source": "footage/screen-approve-change.mp4（19.9秒で静止）",
+      "motion": "0秒で見出し、1秒で左の1.1 kg、3秒で右への矢印。3.5秒から1.8 kgと棒を出し、4.5秒から両方を2.5秒静止。数字は途中の値を刻まない。",
+      "onScreen": "AEDの重さ（箱込み）｜取っ手・吊り受けも含む｜1.1 kg → 1.8 kg",
+      "seconds": 7,
+      "cites": [
+        "LN-08"
+      ],
+      "startSeconds": 40.0,
+      "framing": [
+        {
+          "file": "footage/screen-approve-change.mp4",
+          "frameSeconds": 19.9,
+          "crop": [
+            327,
+            537,
+            254,
+            27
+          ],
+          "place": [
+            452,
+            752,
+            1016,
+            108
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-09",
+      "name": "帰りの電池はもつ？",
+      "picture": "右半分に飛行中の機体を収め、左には残量を描き込まない電池の輪郭と疑問符を追加する。飛行可能という結論は出さない。",
+      "source": "footage/film-chase-2.mp4（0.5〜7秒）",
+      "motion": "機体が画面の右から中央に寄る。左の電池に疑問符を出し、3秒で問いを「どこまで見直す？」に広げる。最後の1秒は問いを動かさず、飛行を見せる。",
+      "onScreen": "帰りまで、電池はもつ？｜どこまで見直す？",
+      "seconds": 6.5,
+      "cites": [
+        "LN-09"
+      ],
+      "startSeconds": 47.0,
+      "framing": [
+        {
+          "file": "footage/film-chase-2.mp4",
+          "frameSeconds": 4,
+          "crop": [
+            120,
+            140,
+            1408,
+            792
+          ],
+          "place": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "playSeconds": [
+            0.5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-10",
+      "name": "要確認は48項目",
+      "picture": "左にPaoBubの「要確認 48件」の表示。下に新しく描く赤い点を12列×4段に並べ、右に「48項目」を大きく出す。点一つが見直す1項目。",
+      "source": "footage/screen-ripple-48.mp4（8秒で静止）",
+      "motion": "左の印を先に出す。1.5秒から赤い点を左から右へ一段ずつ並べ、4秒で大きな48を出して残り2.5秒を保つ。",
+      "onScreen": "PaoBub｜要確認｜48項目",
+      "seconds": 6.5,
+      "cites": [
+        "LN-10"
+      ],
+      "startSeconds": 53.5,
+      "framing": [
+        {
+          "file": "footage/screen-ripple-48.mp4",
+          "frameSeconds": 8,
+          "crop": [
+            1299,
+            58,
+            176,
+            56
+          ],
+          "place": [
+            96,
+            244,
+            704,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-11",
+      "name": "計算から町への提案へ",
+      "picture": "「飛行性能」と「主張と根拠」に付いた要確認を別々に拡大し、電池と書類の図を添える。町への提案が電池の計算を根拠にしていることを、黄色い矢印で示す。",
+      "source": "footage/screen-ripple-48.mp4（8秒で静止）／footage/screen-ripple-48.mp4（16秒で静止）",
+      "motion": "左の計算に付いた印から始め、2.5秒で右に矢印を伸ばす。3秒で町への提案も出し、二つの印を一緒に残す。",
+      "onScreen": "要確認｜電池の計算 → 町への提案",
+      "seconds": 6,
+      "cites": [
+        "LN-11"
+      ],
+      "startSeconds": 60.0,
+      "framing": [
+        {
+          "file": "footage/screen-ripple-48.mp4",
+          "frameSeconds": 8,
+          "crop": [
+            1559,
+            342,
+            192,
+            68
+          ],
+          "place": [
+            96,
+            529,
+            768,
+            272
+          ]
+        },
+        {
+          "file": "footage/screen-ripple-48.mp4",
+          "frameSeconds": 16,
+          "crop": [
+            1559,
+            320,
+            192,
+            68
+          ],
+          "place": [
+            1056,
+            529,
+            768,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-12",
+      "name": "人が電力を抑える案を選ぶ",
+      "picture": "青い返信の冒頭「推奨案を採用します。」を抜き出す。選んだ案を大書し、試作で確かめる目標だと明記する。",
+      "source": "footage/screen-human-chooses.mp4（16〜21秒）",
+      "motion": "返信を表示して下線を右へ引く。2秒で選んだ案を出し、試作で確かめる目標という注記を添えて3秒保つ。",
+      "onScreen": "人が選んだ案｜飛行中の電力を抑える｜試作で確かめる目標",
+      "seconds": 5,
+      "cites": [
+        "LN-12"
+      ],
+      "startSeconds": 66.0,
+      "framing": [
+        {
+          "file": "footage/screen-human-chooses.mp4",
+          "frameSeconds": 17,
+          "crop": [
+            741,
+            506,
+            184,
+            33
+          ],
+          "place": [
+            408,
+            318,
+            1104,
+            198
+          ],
+          "playSeconds": [
+            16,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-13",
+      "name": "要確認が0件に戻る",
+      "picture": "赤い点48個と大きな48を再び見せる。右に赤い印のない「導入の提案」の受け入れ済みの行を拡大。大きな0は残る要確認の件数を示す追加の図。",
+      "source": "footage/screen-ripple-zero.mp4（12.6秒で静止）",
+      "motion": "0秒で48件、1秒で作り直し、3秒で人の承認を示す。4秒から赤い点を左から順に消して輪郭だけ残し、右に矢印と受け入れ済みの行を出す。5秒で0件を出し、比較を3秒保つ。",
+      "onScreen": "計算と提案を作り直す → 人が承認｜要確認｜48件 → 0件",
+      "seconds": 8,
+      "cites": [
+        "LN-13"
+      ],
+      "startSeconds": 71.0,
+      "framing": [
+        {
+          "file": "footage/screen-ripple-zero.mp4",
+          "frameSeconds": 12.6,
+          "crop": [
+            12,
+            553,
+            264,
+            58
+          ],
+          "place": [
+            1116,
+            686,
+            660,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-14",
+      "name": "人とAIをつなぐ",
+      "picture": "右に正面を向く機体と黄色い箱を戻す。左に人、AI、PaoBubの役割を上から一行ずつ。製品名を含む最後の一行を黄色にする。",
+      "source": "footage/film-studio.mp4（7〜9.5秒）",
+      "motion": "0秒で「人が決め、」、1.5秒で「AIが作り、」。2.5秒で機体を止め、3秒で「PaoBubがつなぐ。」を出す。最後の3秒は三行と機体を残す。",
+      "onScreen": "人が決め、｜AIが作り、｜PaoBubがつなぐ。",
+      "seconds": 6,
+      "cites": [
+        "LN-14"
+      ],
+      "startSeconds": 79.0,
+      "framing": [
+        {
+          "file": "footage/film-studio.mp4",
+          "frameSeconds": 9.5,
+          "crop": [
+            0,
+            48,
+            1600,
+            900
+          ],
+          "place": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "playSeconds": [
+            7,
+            9.5
+          ]
+        }
+      ]
+    }
+  ]
+}

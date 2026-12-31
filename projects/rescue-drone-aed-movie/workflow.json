@@ -1,0 +1,207 @@
+{
+ "format": 1,
+ "name": "紹介動画「空飛ぶAED」",
+ "definition": {
+  "id": "promo-video-production",
+  "version": "1.0.0"
+ },
+ "citations": "trace/citations.json",
+ "deliverables": {
+  "message-list": [
+   {
+    "path": "docs/message-list.json",
+    "as": "json",
+    "kind": "message",
+    "at": "message"
+   }
+  ],
+  "script-lines": [
+   {
+    "path": "docs/script-lines.json",
+    "as": "json",
+    "kind": "line",
+    "at": "line"
+   }
+  ],
+  "shot-list": [
+   {
+    "path": "docs/shot-list.json",
+    "as": "json",
+    "kind": "shot",
+    "at": "shot"
+   }
+  ],
+  "storyboard": [
+   {
+    "path": "slides/storyboard.slide.json",
+    "as": "plain"
+   }
+  ],
+  "material-list": [
+   {
+    "path": "docs/material-list.json",
+    "as": "json",
+    "kind": "material",
+    "at": "material"
+   }
+  ],
+  "media": [
+   {
+    "path": "media/shot-01.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-02.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-03.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-04.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-05.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-06.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-07.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-08.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-09.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-10.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-11.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-12.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-13.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/shot-14.webm",
+    "as": "plain"
+   },
+   {
+    "path": "media/narration.wav",
+    "as": "plain"
+   },
+   {
+    "path": "media/music.wav",
+    "as": "plain"
+   },
+   {
+    "path": "media/caption-font.otf",
+    "as": "plain"
+   }
+  ],
+  "timeline": [
+   {
+    "path": "video/timeline.json",
+    "as": "plain"
+   }
+  ],
+  "final-video": [
+   {
+    "path": "release/video.mp4",
+    "as": "plain"
+   },
+   {
+    "path": "release/captions.ja.srt",
+    "as": "plain"
+   },
+   {
+    "path": "release/description.md",
+    "as": "plain"
+   },
+   {
+    "path": "release/render.json",
+    "as": "plain"
+   }
+  ],
+  "quality-check": [
+   {
+    "path": "docs/quality-check.json",
+    "as": "json",
+    "kind": "check",
+    "at": "check"
+   }
+  ]
+ },
+ "phases": {
+  "plan": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T10:29:52.727Z",
+   "acceptedBy": "相沢 真琴（救急医）（P-8d833ca3d10e7516）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "boards": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T10:54:36.047Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "materials": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T11:19:11.883Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "edit": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T12:05:34.919Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  },
+  "release": {
+   "state": "受け入れ済み",
+   "acceptedAt": "2026-12-31T12:25:41.186Z",
+   "acceptedBy": "水野 遥（P-86e7b625bdce3010）",
+   "acceptedOrg": "org_4e94f7cb10d04613"
+  }
+ },
+ "editorBindings": {
+  "storyboard": {
+   "editor": "slide"
+  },
+  "timeline": {
+   "editor": "video"
+  }
+ },
+ "gates": [
+  {
+   "name": "編集の検査",
+   "phases": [
+    "edit"
+   ],
+   "run": "node scripts/timeline-check.mjs"
+  },
+  {
+   "name": "書き出しの検査",
+   "phases": [
+    "release"
+   ],
+   "run": "node scripts/release-check.mjs"
+  }
+ ]
+}

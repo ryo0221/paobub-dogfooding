@@ -1,0 +1,423 @@
+{
+  "title": "空飛ぶAED ｜ 素材の一覧",
+  "durationSeconds": 85,
+  "cutCount": 14,
+  "totalFrames": 2550,
+  "sourceGuide": "元映像の範囲は各素材の先頭からの秒。切り出しは元の1920×1080画面で左、上、幅、高さの順。作図し直した欄は参照した録画の範囲を示す。追加の図と文字は本作用の自作で、書体はNoto Sans CJK JPの太字と標準を使用。",
+  "frameReview": "先頭を0とした各カットの冒頭・中央・末尾の計42コマを絵コンテと目視照合。文字切れ、重なり、はみ出し、拡大ぼけ、指示用の枠・矢印・字幕帯の混入なし。全コマの縮小連続画像で動きを追い、表示時刻と輝度差を測定。480×270で直前から輝度が10以上変わる画素が10未満の区間を静止とみなし、最長は45コマ（1.5秒）。画面全体の差を基にした静止検出（−60 dB）でも2秒以上の静止なし。",
+  "audioGuide": "時刻は全体の先頭からの秒。発声の始終は−50 dBFSを境に測定。無音区間は全チャンネルで−50 dBFS未満が0.2秒以上続く範囲。ピークは最大サンプル値とトゥルーピークを併記。左右の広がりは左右差の半分の実効値で示す。",
+  "material": [
+    {
+      "id": "MT-01",
+      "name": "黄色い箱を追う",
+      "file": "media/shot-01.webm",
+      "kind": "映像",
+      "seconds": 3,
+      "madeBy": "町の上を飛ぶ機体を等速で追う。左を紺のグラデーションで暗くし、最初のコマから「3D映像」と問いを固定。",
+      "origin": "footage/film-chase-1.mp4（1〜4秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-01"],
+      "startSeconds": 0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/film-chase-1.mp4", "rangeSeconds": [1, 4], "crop": [0, 184, 1056, 594]}
+      ],
+      "redrawn": false,
+      "frameReview": {"frames": 90, "sampleFrames": [0, 45, 89], "longestStillFrames": 1, "longestStillSeconds": 0.033, "observation": "問いの末尾と黄色い箱を左右に分け、機体が動いても文字が明瞭。"}
+    },
+    {
+      "id": "MT-02",
+      "name": "そばへ届けたい",
+      "file": "media/shot-02.webm",
+      "kind": "映像",
+      "seconds": 5,
+      "madeBy": "右に広場を切り出し、等速で箱が下りる動きに合わせて「そばへ届けたい」を黄で表示。",
+      "origin": "footage/film-drop.mp4（4.4〜9.4秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-02"],
+      "startSeconds": 3,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/film-drop.mp4", "rangeSeconds": [4.4, 9.4], "crop": [464, 198, 1120, 880]}
+      ],
+      "redrawn": false,
+      "frameReview": {"frames": 150, "sampleFrames": [0, 75, 149], "longestStillFrames": 1, "longestStillSeconds": 0.033, "observation": "ロープと箱が右の画面内に収まり、左の二行と離れている。"}
+    },
+    {
+      "id": "MT-03",
+      "name": "架空の町と機体",
+      "file": "media/shot-03.webm",
+      "kind": "映像",
+      "seconds": 6.5,
+      "madeBy": "機体を回り込む映像に架空の表示を固定。3秒で実機を飛ばしていないことを示す一行が現れる。",
+      "origin": "footage/film-studio.mp4（0〜6.5秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-03"],
+      "startSeconds": 8,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/film-studio.mp4", "rangeSeconds": [0, 6.5], "crop": [0, 148, 1616, 909]}
+      ],
+      "redrawn": false,
+      "frameReview": {
+        "frames": 195,
+        "sampleFrames": [0, 97, 194],
+        "longestStillFrames": 1,
+        "longestStillSeconds": 0.033,
+        "observation": "町・会社・機体が架空という表示が残り、未飛行の一行も字幕域より上に収まる。"
+      }
+    },
+    {
+      "id": "MT-04",
+      "name": "AIが条件を整理",
+      "file": "media/shot-04.webm",
+      "kind": "映像",
+      "seconds": 6,
+      "madeBy": "録画の「任務と要求」と作業中の案内を同じ文言で作図し直した。問いに続いて見出しと案内が現れ、2.5秒から作業中の一文に下線が伸び、背景を淡い黄で強調。",
+      "origin": "footage/screen-ai-working.mp4（9〜15秒）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-04"],
+      "startSeconds": 14.5,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-ai-working.mp4", "rangeSeconds": [9, 15], "crop": [301, 57, 480, 155]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 180, "sampleFrames": [0, 90, 179], "longestStillFrames": 30, "longestStillSeconds": 1.0, "observation": "案内の最終行まで読み取れ、下線は上下の文字にかからない。"}
+    },
+    {
+      "id": "MT-05",
+      "name": "機体の形と箱の渡し方",
+      "file": "media/shot-05.webm",
+      "kind": "映像",
+      "seconds": 7.5,
+      "madeBy": "左はCADの機体を縮小して等速再生。3.5秒で左を固定し、黄色い矢印を伸ばして右で箱の下降を再生。最後の0.5秒は両方を保持。",
+      "origin": "footage/screen-cad-editor.mp4（0〜3.5秒）／footage/film-drop.mp4（4.5〜8秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-05"],
+      "startSeconds": 20.5,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-cad-editor.mp4", "rangeSeconds": [0, 3.5], "crop": [800, 234, 770, 660]},
+        {"file": "footage/film-drop.mp4", "rangeSeconds": [4.5, 8], "crop": [650, 344, 770, 660]}
+      ],
+      "redrawn": false,
+      "frameReview": {"frames": 225, "sampleFrames": [0, 112, 224], "longestStillFrames": 36, "longestStillSeconds": 1.2, "observation": "両側の見出しが機体の上端から離れ、箱の下降先も画面内に収まる。"}
+    },
+    {
+      "id": "MT-06",
+      "name": "町への提案書",
+      "file": "media/shot-06.webm",
+      "kind": "映像",
+      "seconds": 6.5,
+      "madeBy": "提案書3枚目のつり下げ図、宛先、表題を作図し直した。変更前の1.1 kgを明示し、3.5秒から条件の転換を告げ、「箱込み 1,100 g」に下線を引く。",
+      "origin": "footage/screen-slides.mp4（6.5秒で静止）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-06"],
+      "startSeconds": 28.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-slides.mp4", "frameSeconds": 6.5, "crop": [621, 498, 630, 462]},
+        {"file": "footage/screen-slides.mp4", "frameSeconds": 6.5, "crop": [1413, 325, 330, 66]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 195, "sampleFrames": [0, 97, 194], "longestStillFrames": 45, "longestStillSeconds": 1.5, "observation": "提案先、変更前の重さ、条件の転換を同時に読める。下線と箱は離れている。"}
+    },
+    {
+      "id": "MT-07",
+      "name": "町にあるAEDを使う",
+      "file": "media/shot-07.webm",
+      "kind": "映像",
+      "seconds": 5.5,
+      "madeBy": "黄色い箱を描き、承認理由の入力欄を作図し直した。「町が今持っているAEDを、そのまま飛ばすため」が左から入力され、4秒付近で「そのまま使う」が黄に変わる。",
+      "origin": "footage/screen-approve-change.mp4（14〜19.5秒）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-07"],
+      "startSeconds": 34.5,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-approve-change.mp4", "rangeSeconds": [14, 19.5], "crop": [300, 846, 408, 88]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 165, "sampleFrames": [0, 82, 164], "longestStillFrames": 18, "longestStillSeconds": 0.6, "observation": "入力中のカーソルと文末までが枠内に収まり、見出しと箱が離れている。"}
+    },
+    {
+      "id": "MT-08",
+      "name": "箱込みの重さが変わる",
+      "file": "media/shot-08.webm",
+      "kind": "映像",
+      "seconds": 7,
+      "madeBy": "変更行を作図し直した。1目盛り0.1 kgの棒を左は1秒、右は3.5秒から伸ばす。3秒で矢印を出し、4.5秒以降は両方の値を固定して変更行の1800を強調。",
+      "origin": "footage/screen-approve-change.mp4（19.9秒で静止）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-08"],
+      "startSeconds": 40.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-approve-change.mp4", "frameSeconds": 19.9, "crop": [327, 537, 254, 27]}
+      ],
+      "redrawn": true,
+      "frameReview": {
+        "frames": 210,
+        "sampleFrames": [0, 105, 209],
+        "longestStillFrames": 33,
+        "longestStillSeconds": 1.1,
+        "observation": "白11目盛り、黄18目盛り。最後の75コマは両方がそろい、数字と単位の間に余白がある。"
+      }
+    },
+    {
+      "id": "MT-09",
+      "name": "帰りの電池はもつ？",
+      "file": "media/shot-09.webm",
+      "kind": "映像",
+      "seconds": 6.5,
+      "madeBy": "飛行映像に残量を入れない電池の輪郭を重ね、疑問符を表示。3秒から「どこまで見直す？」を加え、飛行を見せる。",
+      "origin": "footage/film-chase-2.mp4（0.5〜7秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-09"],
+      "startSeconds": 47.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/film-chase-2.mp4", "rangeSeconds": [0.5, 7], "crop": [120, 140, 1408, 792]}
+      ],
+      "redrawn": false,
+      "frameReview": {"frames": 195, "sampleFrames": [0, 97, 194], "longestStillFrames": 1, "longestStillSeconds": 0.033, "observation": "電池に残量表示はなく、飛行中も二つの問いが機体に重ならない。"}
+    },
+    {
+      "id": "MT-10",
+      "name": "要確認は48項目",
+      "file": "media/shot-10.webm",
+      "kind": "映像",
+      "seconds": 6.5,
+      "madeBy": "録画のベルと「要確認 48 件」を作図し直した。1.5秒から赤い点を左から一段ずつ並べ、4秒で「48項目」をそろえ、下線で強調。",
+      "origin": "footage/screen-ripple-48.mp4（8秒で静止）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-10"],
+      "startSeconds": 53.5,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-ripple-48.mp4", "frameSeconds": 8, "crop": [1299, 58, 176, 56]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 195, "sampleFrames": [0, 97, 194], "longestStillFrames": 30, "longestStillSeconds": 1.0, "observation": "12列4段の48点が順にそろい、末尾75コマは48点と48項目を併記。"}
+    },
+    {
+      "id": "MT-11",
+      "name": "計算から町への提案へ",
+      "file": "media/shot-11.webm",
+      "kind": "映像",
+      "seconds": 6,
+      "madeBy": "「飛行性能」と「主張と根拠」の行を作図し直した。電池の計算から矢印を伸ばし、提案にも印が付いたことを印の背景色と下線で示す。",
+      "origin": "footage/screen-ripple-48.mp4（8秒で静止）／footage/screen-ripple-48.mp4（16秒で静止）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-11"],
+      "startSeconds": 60.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-ripple-48.mp4", "frameSeconds": 8, "crop": [1559, 342, 192, 68]},
+        {"file": "footage/screen-ripple-48.mp4", "frameSeconds": 16, "crop": [1559, 320, 192, 68]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 180, "sampleFrames": [0, 90, 179], "longestStillFrames": 44, "longestStillSeconds": 1.467, "observation": "左は要確認19、右は要確認6。両方の印と中央の矢印が独立して読める。"}
+    },
+    {
+      "id": "MT-12",
+      "name": "人が電力を抑える案を選ぶ",
+      "file": "media/shot-12.webm",
+      "kind": "映像",
+      "seconds": 5,
+      "madeBy": "青い返信欄の「推奨案を採用します。」を作図し直し、左から下線を引く。2秒付近で電力を抑える案と、試作で確かめる目標という注記を出し、注記に下線を引く。",
+      "origin": "footage/screen-human-chooses.mp4（16〜21秒）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-12"],
+      "startSeconds": 66.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-human-chooses.mp4", "rangeSeconds": [16, 21], "crop": [741, 506, 184, 33]}
+      ],
+      "redrawn": true,
+      "frameReview": {"frames": 150, "sampleFrames": [0, 75, 149], "longestStillFrames": 29, "longestStillSeconds": 0.967, "observation": "返信の句点まで表示。目標の注記も字幕域より上に収まる。"}
+    },
+    {
+      "id": "MT-13",
+      "name": "要確認が0件に戻る",
+      "file": "media/shot-13.webm",
+      "kind": "映像",
+      "seconds": 8,
+      "madeBy": "「導入の提案」の受け入れ済みの行を作図し直した。作り直し、人の承認の順に表示し、4秒から点を順に消す。5秒で残る要確認を示す0件をそろえ、下線で強調。",
+      "origin": "footage/screen-ripple-zero.mp4（12.6秒で静止）を参照。プロジェクト提供の録画をもとに図と文字を自作。",
+      "cites": ["SH-13"],
+      "startSeconds": 71.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/screen-ripple-zero.mp4", "frameSeconds": 12.6, "crop": [12, 553, 264, 58]}
+      ],
+      "redrawn": true,
+      "frameReview": {
+        "frames": 240,
+        "sampleFrames": [0, 120, 239],
+        "longestStillFrames": 43,
+        "longestStillSeconds": 1.433,
+        "observation": "最初の120コマは赤48点。承認後に左から順に輪郭に変わり、最後の90コマは赤0点。0件と受け入れ済みの行が重ならない。"
+      }
+    },
+    {
+      "id": "MT-14",
+      "name": "人とAIをつなぐ",
+      "file": "media/shot-14.webm",
+      "kind": "映像",
+      "seconds": 6,
+      "madeBy": "正面を向くまで等速で再生し、2.5秒で機体を固定。役割を上から一行ずつ出し、最後の3秒は三行を保って製品名の下線に光を走らせる。",
+      "origin": "footage/film-studio.mp4（7〜9.5秒）。この紹介用に提供された映像を使用し、文字と演出を自作。",
+      "cites": ["SH-14"],
+      "startSeconds": 79.0,
+      "format": {"container": "WebM", "codec": "VP9", "width": 1920, "height": 1080, "fps": 30, "pixelFormat": "yuv420p", "audio": false},
+      "sources": [
+        {"file": "footage/film-studio.mp4", "rangeSeconds": [7, 9.5], "crop": [0, 48, 1600, 900]}
+      ],
+      "redrawn": false,
+      "frameReview": {
+        "frames": 180,
+        "sampleFrames": [0, 90, 179],
+        "longestStillFrames": 20,
+        "longestStillSeconds": 0.667,
+        "observation": "最後の三行と正面の機体が同時に収まり、製品名の下線と脚の間に余白がある。"
+      }
+    },
+    {
+      "id": "MT-15",
+      "name": "空飛ぶAEDの読み上げ",
+      "file": "media/narration.wav",
+      "kind": "読み上げ",
+      "seconds": 85,
+      "madeBy": "台本14行を行ごとに読み指定付きで合成。語句の間と抑揚を調整し、各カットの中に収めたモノラル音声。音楽は別収録。",
+      "origin": "本作の台本から作成。pyopenjtalk-plus の HTS Voice “Mei” を使用。MMDAgent Project Team、© 2009–2013 Nagoya Institute of Technology, Department of Computer Science。CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。",
+      "cites": ["LN-01", "LN-02", "LN-03", "LN-04", "LN-05", "LN-06", "LN-07", "LN-08", "LN-09", "LN-10", "LN-11", "LN-12", "LN-13", "LN-14"],
+      "format": "WAV / PCM 16 bit",
+      "audio": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "samplesPerChannel": 4080000,
+        "bitDepth": 16,
+        "peakDbFS": -3.0,
+        "rmsDbFS": -19.07,
+        "silenceSeconds": [
+          [0.424, 0.872],
+          [2.392, 3.222],
+          [4.549, 5.064],
+          [6.987, 8.208],
+          [8.741, 9.092],
+          [9.669, 10.051],
+          [11.203, 11.93],
+          [13.391, 14.681],
+          [15.098, 15.482],
+          [16.492, 17.051],
+          [17.703, 17.952],
+          [19.833, 20.746],
+          [22.026, 22.49],
+          [23.926, 24.54],
+          [26.981, 28.241],
+          [30.101, 30.893],
+          [31.468, 31.934],
+          [33.663, 34.821],
+          [36.269, 36.851],
+          [39.02, 40.23],
+          [41.727, 42.032],
+          [43.818, 44.27],
+          [45.933, 47.153],
+          [47.772, 48.112],
+          [48.651, 48.857],
+          [49.176, 49.984],
+          [50.63, 51.043],
+          [52.486, 53.755],
+          [54.41, 54.623],
+          [56.922, 57.534],
+          [58.843, 60.29],
+          [61.682, 62.335],
+          [63.398, 63.659],
+          [64.895, 66.251],
+          [67.362, 67.925],
+          [70.084, 71.273],
+          [73.204, 73.94],
+          [74.762, 75.426],
+          [77.795, 79.305],
+          [80.093, 80.573],
+          [81.564, 82.148],
+          [83.279, 85.0]
+        ],
+        "truePeakDbTP": -2.8,
+        "integratedLUFS": -17.9
+      },
+      "pronunciationReview": "音声単独と音楽を重ねた試聴で全14行を台本と照合。AEDはエーイーディー、PaoBubはパオバブ、AIはエーアイ。1.1と1.8は小数点と末尾の数字の間を空けてどちらもキログラムまで発音。電池は「デンチワ、モツ？」、48項目は「ヨンジューハチコーモク」、0件は「ゼロケン」。冒頭は問いの後に約0.61秒の間がある。全行とも語尾までカット内に収まる。",
+      "lines": [
+        {"line": "LN-01", "startSeconds": 0, "endSeconds": 3, "spokenFrom": 0.121, "spokenTo": 2.392, "reading": "モシ、エーイーディーガトンデキタラ？"},
+        {"line": "LN-02", "startSeconds": 3, "endSeconds": 8, "spokenFrom": 3.222, "spokenTo": 6.987, "reading": "キュウキュウシャヨリサキニ、タオレタヒトノソバエトドケタイ。"},
+        {"line": "LN-03", "startSeconds": 8, "endSeconds": 14.5, "spokenFrom": 8.208, "spokenTo": 13.391, "reading": "マチモ、カイシャモ、キタイモカクーデス。ジッキワトバシテイマセン。"},
+        {"line": "LN-04", "startSeconds": 14.5, "endSeconds": 20.5, "spokenFrom": 14.681, "spokenTo": 19.833, "reading": "ナニヲ、ドコマデハコブ？パオバブデ、エーアイガジョーケンヲマトメマス。"},
+        {
+          "line": "LN-05",
+          "startSeconds": 20.5,
+          "endSeconds": 28.0,
+          "spokenFrom": 20.746,
+          "spokenTo": 26.981,
+          "reading": "ドローンノカタチカラ、ハコノワタシカタマデ。ヒトツノプロジェクトデセッケーシマシタ。"
+        },
+        {"line": "LN-06", "startSeconds": 28.0, "endSeconds": 34.5, "spokenFrom": 28.241, "spokenTo": 33.663, "reading": "マチエノテーアンショモデキマシタ。トコロガ、ココデジョーケンガカワリマス。"},
+        {"line": "LN-07", "startSeconds": 34.5, "endSeconds": 40.0, "spokenFrom": 34.821, "spokenTo": 39.02, "reading": "マチニアルエーイーディーヲ、ソノママツカウコトニナッタンデス。"},
+        {
+          "line": "LN-08",
+          "startSeconds": 40.0,
+          "endSeconds": 47.0,
+          "spokenFrom": 40.23,
+          "spokenTo": 45.933,
+          "reading": "ハコヲフクメタオモサワ、イッテン イチ キログラムカラ、イッテン ハチ キログラムエ。"
+        },
+        {"line": "LN-09", "startSeconds": 47.0, "endSeconds": 53.5, "spokenFrom": 47.153, "spokenTo": 52.486, "reading": "カエリマデ、デンチワ、モツ？アナタナラ、ドコマデミナオシマスカ？"},
+        {"line": "LN-10", "startSeconds": 53.5, "endSeconds": 60.0, "spokenFrom": 53.755, "spokenTo": 58.843, "reading": "パオバブガ、ヨーカクニンノシルシヲツケタノワ、ヨンジューハチコーモク。"},
+        {"line": "LN-11", "startSeconds": 60.0, "endSeconds": 66.0, "spokenFrom": 60.29, "spokenTo": 64.895, "reading": "デンチノケーサンニモ、ソレヲモトニシタ、マチエノテーアンニモ。"},
+        {"line": "LN-12", "startSeconds": 66.0, "endSeconds": 71.0, "spokenFrom": 66.251, "spokenTo": 70.084, "reading": "ヒトガエランダノワ、トブトキノデンリョクヲオサエルアンデス。"},
+        {
+          "line": "LN-13",
+          "startSeconds": 71.0,
+          "endSeconds": 79.0,
+          "spokenFrom": 71.273,
+          "spokenTo": 77.795,
+          "reading": "ケーサンヤテーアンヲツクリナオシ、ヒトガショーニン。ヨーカクニンワゼロケンニモドリマシタ。"
+        },
+        {"line": "LN-14", "startSeconds": 79.0, "endSeconds": 85.0, "spokenFrom": 79.305, "spokenTo": 83.279, "reading": "ヒトガキメ、エーアイガツクリ、パオバブガツナグ。"}
+      ]
+    },
+    {
+      "id": "MT-16",
+      "name": "空飛ぶAEDの音楽",
+      "file": "media/music.wav",
+      "kind": "音楽",
+      "seconds": 85,
+      "madeBy": "NumPyで作曲・合成。4拍子、毎分96拍、34小節。鍵盤とベル、和音、低音、軽い打音を重ねた。31.5秒付近で音を絞り、76秒から結びまで高音と和音の左右の広がりを増やす。",
+      "origin": "本作用の自作曲。音色と残響を波形とノイズから合成し、既成曲や録音サンプルは使用していない。",
+      "cites": ["SH-01", "SH-02", "SH-03", "SH-04", "SH-05", "SH-06", "SH-07", "SH-08", "SH-09", "SH-10", "SH-11", "SH-12", "SH-13", "SH-14"],
+      "format": "WAV / PCM 16 bit",
+      "audio": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "samplesPerChannel": 4080000,
+        "bitDepth": 16,
+        "peakDbFS": -10.44,
+        "rmsDbFS": -25.35,
+        "silenceSeconds": [],
+        "truePeakDbTP": -10.4,
+        "integratedLUFS": -23.8,
+        "sections": [
+          {"seconds": [0, 30], "rmsDbFS": -25.16, "sideRmsDbFS": -33.96},
+          {"seconds": [31.5, 34.5], "rmsDbFS": -45.09, "sideRmsDbFS": -53.08},
+          {"seconds": [34.5, 53.5], "rmsDbFS": -27.6, "sideRmsDbFS": -38.03},
+          {"seconds": [53.5, 71], "rmsDbFS": -25.3, "sideRmsDbFS": -34.72},
+          {"seconds": [71, 76], "rmsDbFS": -24.29, "sideRmsDbFS": -33.93},
+          {"seconds": [76, 79], "rmsDbFS": -21.55, "sideRmsDbFS": -28.25},
+          {"seconds": [79, 85], "rmsDbFS": -22.88, "sideRmsDbFS": -28.81}
+        ]
+      },
+      "listeningReview": "打音を抜く条件変更の区間にも短い余韻が残る。0件から結びで和音が広がり、末尾は減衰する。音割れや途中の音切れなし。"
+    },
+    {
+      "id": "MT-17",
+      "name": "字幕用の日本語太字",
+      "file": "media/caption-font.otf",
+      "kind": "字幕書体",
+      "seconds": 0,
+      "madeBy": "Noto Sans CJK JP Bold 2.004を日本語用の単独のOpenType書体として取り出した。字形と文字集合を保持し、使用許諾の全文を書体に収録。",
+      "origin": "NotoSansCJK-Bold.ttc の日本語書体。© 2014–2021 Adobe。SIL Open Font License 1.1 により使用・埋め込み可。書体の再配布には同じ許諾と著作権表示を伴い、書体単体での販売は不可。",
+      "cites": ["LN-01", "LN-02", "LN-03", "LN-04", "LN-05", "LN-06", "LN-07", "LN-08", "LN-09", "LN-10", "LN-11", "LN-12", "LN-13", "LN-14", "SH-01", "SH-02", "SH-03", "SH-04", "SH-05", "SH-06", "SH-07", "SH-08", "SH-09", "SH-10", "SH-11", "SH-12", "SH-13", "SH-14"],
+      "format": "OpenType / CFF",
+      "coverage": {"scriptAndScreen": 177, "includingInterface": 224, "missing": 0, "preview": "台本全14行の描画と文字表を照合。台本、読み、画面の文字と作図し直した録画欄の字を収録。"}
+    }
+  ]
+}
