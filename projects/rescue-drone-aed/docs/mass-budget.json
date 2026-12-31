@@ -1,0 +1,371 @@
+{
+  "mass": [
+    {
+      "id": "MB-01",
+      "name": "箱入り小型AED・取っ手・吊り受け",
+      "qty": 1,
+      "massG": 1800,
+      "basis": "町の小型AEDを配送用の箱に入れた1台分の指定質量は1,800 g。箱、四面の表示、取っ手、吊り受け、保護材を含む。機体側のカプラーはMB-12に計上する。",
+      "cites": [
+        "RQ-09",
+        "RQ-08",
+        "RQ-07",
+        "RQ-11"
+      ],
+      "parts": [
+        "box"
+      ],
+      "key": "aed"
+    },
+    {
+      "id": "MB-02",
+      "name": "主電池 6S 12 Ah",
+      "qty": 1,
+      "massG": 1690,
+      "basis": "Tattu Plus 6S1P 15C相当を仮選定。公称1,670 gに公差20 gを加算。202×76×61 mm、22.2 V × 12 Ah = 266.4 Wh。",
+      "cites": [
+        "RQ-05",
+        "RQ-10",
+        "RQ-06",
+        "RQ-11"
+      ],
+      "parts": [
+        "battery"
+      ],
+      "key": "battery",
+      "source": "https://www.genstattu.com/tattu-plus2-15c-12000mah-6s1p-ec5-smart-lipo-battery.html"
+    },
+    {
+      "id": "MB-03",
+      "name": "ブラシレスモーター",
+      "qty": 4,
+      "massG": 175,
+      "basis": "T-MOTOR MN501-S KV360相当を仮選定。1基のケーブル込み公称値。",
+      "cites": [
+        "RQ-06",
+        "RQ-09",
+        "RQ-10",
+        "RQ-11"
+      ],
+      "parts": [
+        "motor-fr",
+        "motor-fl",
+        "motor-br",
+        "motor-bl"
+      ],
+      "source": "https://store.tmotor.com/product/mn501-s-kv360-motor-navigator-type.html"
+    },
+    {
+      "id": "MB-04",
+      "name": "二枚翼・ハブ・締結具",
+      "qty": 4,
+      "massG": 46,
+      "basis": "市販18インチ炭素繊維翼1本36 g、ハブとナット10 gの仮値。左右回転各2組。",
+      "cites": [
+        "RQ-05",
+        "RQ-10",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "rotor-fr",
+        "rotor-fl",
+        "rotor-br",
+        "rotor-bl"
+      ]
+    },
+    {
+      "id": "MB-05",
+      "name": "モーター制御器",
+      "qty": 4,
+      "massG": 52,
+      "basis": "6S・60 A級市販制御器を配線込み52 g/基と仮定。胴体の肩に収容。",
+      "cites": [
+        "RQ-02",
+        "RQ-05",
+        "RQ-10",
+        "RQ-11"
+      ],
+      "parts": [
+        "hull"
+      ]
+    },
+    {
+      "id": "MB-06",
+      "name": "折り畳み腕の角形管",
+      "qty": 4,
+      "massG": 92,
+      "basis": "6061-T6。断面積 24×28 − 21×25 = 147 mm²、軸間230 mm。33.81 cm³ × 2.70 g/cm³ = 91.287 gを切り上げ。",
+      "cites": [
+        "RQ-09",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "arm-fr",
+        "arm-fl",
+        "arm-br",
+        "arm-bl"
+      ]
+    },
+    {
+      "id": "MB-07",
+      "name": "ヒンジ・ロック・モーター座",
+      "qty": 4,
+      "massG": 92,
+      "basis": "市販の折り畳み継手とピン56 g、座と先端カバー36 gを腕1本当たりの仮値とする。",
+      "cites": [
+        "RQ-02",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "hull",
+        "arm-fr",
+        "arm-fl",
+        "arm-br",
+        "arm-bl"
+      ]
+    },
+    {
+      "id": "MB-08",
+      "name": "胴体外皮・隔壁・電池カバー",
+      "qty": 1,
+      "massG": 435,
+      "basis": "樹脂外皮と隔壁の正味体積を375 cm³と仮置き。密度1.16 g/cm³を乗じる。電池保持部とカバーを含む。",
+      "cites": [
+        "RQ-09",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "hull",
+        "battery"
+      ]
+    },
+    {
+      "id": "MB-09",
+      "name": "中央フレーム・肩梁・脚受け",
+      "qty": 1,
+      "massG": 212,
+      "basis": "アルミ製リブ等の正味体積を78.5 cm³と仮定し、2.70 g/cm³を乗じて切り上げ。",
+      "cites": [
+        "RQ-09",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "hull"
+      ]
+    },
+    {
+      "id": "MB-10",
+      "name": "左右の脚・スキッド",
+      "qty": 2,
+      "massG": 138,
+      "basis": "片側の市販相当品を上端スリーブ付き支柱2本各39 g、接地レール45 g、滑り止め等15 gと仮定。",
+      "cites": [
+        "RQ-08",
+        "RQ-09",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "leg-l",
+        "leg-r"
+      ]
+    },
+    {
+      "id": "MB-11",
+      "name": "巻き上げ機・ブレーキ・吊索",
+      "qty": 1,
+      "massG": 317,
+      "basis": "市販相当の減速駆動部・制動器200 g、巻き胴・送り台・案内レールを含む支持具一式102 g、吊索・首振り端末15 gと仮定。",
+      "cites": [
+        "RQ-01",
+        "RQ-02",
+        "RQ-06",
+        "RQ-09",
+        "RQ-11"
+      ],
+      "parts": [
+        "winch",
+        "carriage",
+        "drum",
+        "swivel",
+        "line-1",
+        "line-2",
+        "line-3",
+        "line-4",
+        "line-5",
+        "line-6",
+        "line-7",
+        "line-8",
+        "line-9",
+        "line-10",
+        "line-11",
+        "line-12",
+        "line-13",
+        "line-14",
+        "line-15",
+        "line-16",
+        "line-17",
+        "line-18",
+        "line-19",
+        "line-20",
+        "line-21",
+        "line-22",
+        "line-23",
+        "line-24",
+        "line-25",
+        "line-26",
+        "line-27",
+        "line-28",
+        "line-29",
+        "line-30",
+        "line-31",
+        "line-32"
+      ]
+    },
+    {
+      "id": "MB-12",
+      "name": "着地解除カプラー・吊荷保持具",
+      "qty": 1,
+      "massG": 90,
+      "basis": "機体側の市販小型リリース60 gと保持爪・検出器30 gの仮値。ケース側の受け金は荷重に含む。",
+      "cites": [
+        "RQ-01",
+        "RQ-02",
+        "RQ-08",
+        "RQ-09",
+        "RQ-11"
+      ],
+      "parts": [
+        "coupler",
+        "winch"
+      ]
+    },
+    {
+      "id": "MB-13",
+      "name": "飛行制御・測位・通信",
+      "qty": 1,
+      "massG": 180,
+      "basis": "市販の制御器70 g、測位モジュール40 g、通信機とアンテナ70 gを仮定。",
+      "cites": [
+        "RQ-02",
+        "RQ-05",
+        "RQ-06",
+        "RQ-10",
+        "RQ-11"
+      ],
+      "parts": [
+        "hull"
+      ]
+    },
+    {
+      "id": "MB-14",
+      "name": "前方カメラ・下方測距器",
+      "qty": 1,
+      "massG": 88,
+      "basis": "市販の広角カメラ42 g、測距器と取付具46 gの仮値。人との水平距離は運用側の監視も併用する。",
+      "cites": [
+        "RQ-01",
+        "RQ-02",
+        "RQ-11"
+      ],
+      "parts": [
+        "hull",
+        "winch"
+      ]
+    },
+    {
+      "id": "MB-15",
+      "name": "識別灯・前後灯・残量表示",
+      "qty": 1,
+      "massG": 92,
+      "basis": "市販の先端灯4個各12 g、前後灯と表示・駆動基板44 gの仮値。",
+      "cites": [
+        "RQ-01",
+        "RQ-05",
+        "RQ-06",
+        "RQ-11"
+      ],
+      "parts": [
+        "hull",
+        "battery",
+        "arm-fr",
+        "arm-fl",
+        "arm-br",
+        "arm-bl"
+      ]
+    },
+    {
+      "id": "MB-16",
+      "name": "配電・保護・幹線",
+      "qty": 1,
+      "massG": 180,
+      "basis": "市販の大電流分配・保護基板80 gと機体側幹線・コネクター100 gを仮定。電池とモーターの付属線を除く。",
+      "cites": [
+        "RQ-02",
+        "RQ-05",
+        "RQ-11"
+      ],
+      "parts": [
+        "hull",
+        "arm-fr",
+        "arm-fl",
+        "arm-br",
+        "arm-bl"
+      ]
+    },
+    {
+      "id": "MB-17",
+      "name": "固定金具・防振材・シール",
+      "qty": 1,
+      "massG": 136,
+      "basis": "市販の汎用締結材80 g、防振ゴム・シール・接着材56 gを仮定。翼とヒンジの専用金具を除く。",
+      "cites": [
+        "RQ-02",
+        "RQ-11",
+        "RQ-12"
+      ],
+      "parts": [
+        "hull"
+      ]
+    }
+  ],
+  "totalG": 7324,
+  "takeoffLimitG": 7500,
+  "marginG": 176,
+  "marginPercent": 2.35,
+  "totalBasis": "各行の質量は1個または1組当たり。個数を掛けて合算し、箱を含む出発時の総質量で評価。残りは未配分。実機で再計量する。",
+  "batterySizing": {
+    "nominalWh": 266.4,
+    "usableFraction": 0.8,
+    "usableWh": 213.12,
+    "routeKm": 6,
+    "rotorCount": 4,
+    "rotorDiameterM": 0.4572,
+    "cruiseSpeedMs": 18,
+    "cruiseInputW": 1350,
+    "otherTimeS": 100,
+    "otherInputW": 1000,
+    "estimatedWh": 152.78,
+    "budgetWh": 170.5,
+    "reservePercent": 28.31,
+    "requiredPercent": 20,
+    "basis": "電池の仮選定時の比較用電力枠。巡航1,350 W、その他1,000 Wで100秒と固定した場合に限り、往復消費152.78 Wh、残量28.31%。公称の80%を使用可能とし、その20%を残す。搭載時の見積もりは以下のとおり。",
+    "loadedEstimate": {
+      "takeoffG": 7324,
+      "hoverInputW": 965.96,
+      "cruiseInputW": 1558.76,
+      "loadedVoltageV": 20,
+      "cruiseCurrentA": 77.94,
+      "continuousLimitA": 70,
+      "estimatedWh": 172.11,
+      "reservePercent": 19.24,
+      "basis": "離陸質量を4基で均等に支えると1基1,831 gf。飛行性能の静止・巡航の式で補機25 Wを含める。往復とも搭載時相当とし、巡航以外の仮定を保つと (1,558.76 × 6,000 / 18 + 1,000 × 100) / 3,600 Wh。残量は使用可能な213.12 Whに対する割合。"
+    },
+    "limitations": "搭載時の概算は残量下限20%を下回る。さらに20 Vでの巡航に必要な電流が電池パックの連続上限を7.94 A超える。電流制限下で維持できる速度、受取合図までの時間と帰還残量は電装と飛行性能で再評価する。"
+  }
+}

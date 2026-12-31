@@ -1,0 +1,477 @@
+{
+  "format": 1,
+  "id": "rescue-drone-design",
+  "version": "1.0.0",
+  "title": "救命ドローンの開発",
+  "purpose": "AEDを現場へ運ぶ無人機を、任務と要求から機体・電装・運用・提案まで、一つのProjectで根拠をつないで設計する。",
+  "phases": [
+    {
+      "id": "mission",
+      "name": "任務と要求",
+      "icon": "siren",
+      "purpose": "誰の、どの数分を縮めるのかを決め、測れる要求に落とす。",
+      "after": [],
+      "deliverables": [
+        "requirement-list"
+      ],
+      "acceptance": [
+        "mission.measurable",
+        "mission.approved"
+      ]
+    },
+    {
+      "id": "airframe",
+      "name": "機体",
+      "icon": "box",
+      "purpose": "要求から、折りたためる機体の3Dモデルと質量の割り付けを作る。",
+      "after": [
+        "mission"
+      ],
+      "deliverables": [
+        "airframe-model",
+        "mass-budget"
+      ],
+      "acceptance": [
+        "airframe.model",
+        "airframe.mass",
+        "airframe.approved"
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "電装と飛行性能",
+      "icon": "zap",
+      "purpose": "電源と制御の回路を決め、届く時間と電池の余裕を計算で確かめる。",
+      "after": [
+        "airframe"
+      ],
+      "deliverables": [
+        "power-circuit",
+        "flight-calc"
+      ],
+      "acceptance": [
+        "flight.circuit",
+        "flight.performance",
+        "flight.approved"
+      ]
+    },
+    {
+      "id": "operation",
+      "name": "運用",
+      "icon": "map",
+      "purpose": "基地の置き方と飛ぶ手順を決め、町のどこまで何分で届くかを地図で示す。",
+      "after": [
+        "flight"
+      ],
+      "deliverables": [
+        "coverage-map",
+        "operation-plan"
+      ],
+      "acceptance": [
+        "operation.coverage",
+        "operation.steps",
+        "operation.approved"
+      ]
+    },
+    {
+      "id": "proposal",
+      "name": "導入の提案",
+      "icon": "presentation",
+      "purpose": "決めたことと根拠を、町が判断できる資料にまとめる。",
+      "after": [
+        "operation"
+      ],
+      "deliverables": [
+        "pitch-deck",
+        "claim-list"
+      ],
+      "acceptance": [
+        "proposal.grounded",
+        "proposal.approved"
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "requirement-list",
+      "name": "任務と要求",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "要求",
+          "describe": "要求を一件ずつ。測り方・目標値・単位・優先の順・出した人の立場",
+          "item": "requirement"
+        }
+      ],
+      "uses": [],
+      "view": {
+        "as": "table",
+        "items": "requirement",
+        "columns": [
+          "name",
+          "target",
+          "unit",
+          "measure",
+          "priority",
+          "by"
+        ]
+      }
+    },
+    {
+      "id": "airframe-model",
+      "name": "機体の3Dモデル",
+      "form": "3Dモデル",
+      "outline": [
+        {
+          "heading": "機体",
+          "describe": "胴体・腕・回転翼・脚・AEDの箱・電池を、同じ部品と関節で組む。飛行・格納・投下の形態を持ち、どの形態でも意図しない干渉がない"
+        }
+      ],
+      "uses": [
+        "requirement-list"
+      ]
+    },
+    {
+      "id": "mass-budget",
+      "name": "質量の割り付け",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "質量",
+          "describe": "部品ごとの個数と質量、根拠、どの要求から来たか",
+          "item": "mass"
+        }
+      ],
+      "uses": [
+        "requirement-list"
+      ],
+      "view": {
+        "as": "table",
+        "items": "mass",
+        "columns": [
+          "name",
+          "qty",
+          "massG",
+          "basis",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "power-circuit",
+      "name": "電装の回路図",
+      "form": "回路図",
+      "outline": [
+        {
+          "heading": "回路",
+          "describe": "電池・遮断・電圧変換・飛行制御・投下機構のつながり"
+        }
+      ],
+      "uses": [
+        "requirement-list",
+        "mass-budget"
+      ]
+    },
+    {
+      "id": "flight-calc",
+      "name": "飛行性能",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "性能",
+          "describe": "到着時間・ホバリング出力・電池の余裕などの計算値と目標、判定",
+          "item": "performance"
+        }
+      ],
+      "uses": [
+        "requirement-list",
+        "mass-budget"
+      ],
+      "view": {
+        "as": "table",
+        "items": "performance",
+        "columns": [
+          "name",
+          "value",
+          "unit",
+          "target",
+          "result",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "coverage-map",
+      "name": "到達範囲の地図",
+      "form": "地図",
+      "outline": [
+        {
+          "heading": "地図",
+          "describe": "基地、届く範囲、代表の飛行経路"
+        }
+      ],
+      "uses": [
+        "flight-calc"
+      ]
+    },
+    {
+      "id": "operation-plan",
+      "name": "運用の手順",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "手順",
+          "describe": "119番の受信から引き渡しと帰還まで。担当・かかる秒・中止の条件",
+          "item": "step"
+        }
+      ],
+      "uses": [
+        "flight-calc",
+        "requirement-list"
+      ],
+      "view": {
+        "as": "table",
+        "items": "step",
+        "columns": [
+          "name",
+          "actor",
+          "seconds",
+          "abort",
+          "cites"
+        ]
+      }
+    },
+    {
+      "id": "pitch-deck",
+      "name": "導入の提案",
+      "form": "スライド",
+      "outline": [
+        {
+          "heading": "提案",
+          "describe": "課題・機体・性能・運用・残る課題"
+        }
+      ],
+      "uses": [
+        "requirement-list",
+        "flight-calc",
+        "operation-plan"
+      ]
+    },
+    {
+      "id": "claim-list",
+      "name": "主張と根拠",
+      "form": "表",
+      "outline": [
+        {
+          "heading": "主張",
+          "describe": "スライドに書いた主張と、支える性能・手順・要求",
+          "item": "claim"
+        }
+      ],
+      "uses": [
+        "flight-calc",
+        "operation-plan"
+      ],
+      "view": {
+        "as": "table",
+        "items": "claim",
+        "columns": [
+          "name",
+          "slide",
+          "cites"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "requirement",
+      "name": "要求",
+      "idForm": "RQ-{nn}"
+    },
+    {
+      "id": "mass",
+      "name": "質量",
+      "idForm": "MB-{nn}"
+    },
+    {
+      "id": "performance",
+      "name": "性能",
+      "idForm": "PF-{nn}"
+    },
+    {
+      "id": "step",
+      "name": "手順",
+      "idForm": "OP-{nn}"
+    },
+    {
+      "id": "claim",
+      "name": "主張",
+      "idForm": "CL-{nn}"
+    }
+  ],
+  "rules": [
+    {
+      "id": "mass-cites-requirement",
+      "type": "cites",
+      "from": "mass",
+      "to": [
+        "requirement"
+      ],
+      "min": 1
+    },
+    {
+      "id": "performance-cites-requirement",
+      "type": "cites",
+      "from": "performance",
+      "to": [
+        "requirement"
+      ],
+      "min": 1
+    },
+    {
+      "id": "performance-cites-mass",
+      "type": "cites",
+      "from": "performance",
+      "to": [
+        "mass"
+      ],
+      "min": 1
+    },
+    {
+      "id": "step-cites",
+      "type": "cites",
+      "from": "step",
+      "to": [
+        "requirement",
+        "performance"
+      ],
+      "min": 1
+    },
+    {
+      "id": "claim-cites",
+      "type": "cites",
+      "from": "claim",
+      "to": [
+        "requirement",
+        "performance",
+        "step"
+      ],
+      "min": 1
+    },
+    {
+      "id": "requirement-covered",
+      "type": "covered",
+      "of": "requirement",
+      "by": [
+        "mass",
+        "performance",
+        "step"
+      ],
+      "exempt": true
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "mission.measurable",
+      "text": "要求が一件ずつあり、目標値・単位・測り方・優先の順・出した人の立場が書かれている。目標値の出どころか、仮に置いた値であることが分かる。",
+      "checkedBy": "AI",
+      "target": "requirement-list"
+    },
+    {
+      "id": "mission.approved",
+      "text": "救急医・消防・開発の責任者が、縮めたい時間と要求の優先の順を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "requirement-list"
+    },
+    {
+      "id": "airframe.model",
+      "text": "機体が部品と関節で組まれ、飛行・格納・投下の形態があり、どの形態でも意図しない干渉がないことを道具で確かめた記録がある。",
+      "checkedBy": "AI",
+      "target": "airframe-model"
+    },
+    {
+      "id": "airframe.mass",
+      "text": "部品ごとの質量が根拠つきであり、要求を引き、合計が要求の離陸質量に収まっている。3Dモデルにある主な部品が質量の表にもある。",
+      "checkedBy": "AI",
+      "target": "mass-budget",
+      "rules": [
+        "mass-cites-requirement"
+      ]
+    },
+    {
+      "id": "airframe.approved",
+      "text": "開発の責任者が機体の形と折りたたみを、救急医がAEDの取り出しやすさを確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "airframe-model"
+    },
+    {
+      "id": "flight.circuit",
+      "text": "電池から推進・制御・投下機構までのつながりと保護が回路図にあり、部品の値が質量の表・計算の前提と合っている。",
+      "checkedBy": "AI",
+      "target": "power-circuit"
+    },
+    {
+      "id": "flight.performance",
+      "text": "到着時間・出力・電池の余裕が計算の前提と式から出ていて、要求と質量を引き、要求ごとに満たすかが判定されている。",
+      "checkedBy": "AI",
+      "target": "flight-calc",
+      "rules": [
+        "performance-cites-requirement",
+        "performance-cites-mass"
+      ]
+    },
+    {
+      "id": "flight.approved",
+      "text": "開発の責任者が、計算の前提と余裕、試作で確かめるべき不確かさを確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "flight-calc"
+    },
+    {
+      "id": "operation.coverage",
+      "text": "基地と到達範囲と代表の経路が地図にあり、範囲が飛行性能の値から出ている。架空の町であることが分かる。",
+      "checkedBy": "AI",
+      "target": "coverage-map"
+    },
+    {
+      "id": "operation.steps",
+      "text": "受信から引き渡しと帰還までの手順に、担当と時間と中止の条件があり、要求か性能を引いている。どの要求も、質量・性能・手順のどれかに引かれている。",
+      "checkedBy": "AI",
+      "target": "operation-plan",
+      "rules": [
+        "step-cites",
+        "requirement-covered"
+      ]
+    },
+    {
+      "id": "operation.approved",
+      "text": "消防の責任者が、手順と中止の条件と担当を確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "operation-plan"
+    },
+    {
+      "id": "proposal.grounded",
+      "text": "スライドの主張が一件ずつ根拠を引き、数字が性能・手順・要求と同じで、まだ確かめていないことが書かれている。",
+      "checkedBy": "AI",
+      "target": "claim-list",
+      "rules": [
+        "claim-cites"
+      ]
+    },
+    {
+      "id": "proposal.approved",
+      "text": "三者が、町へ出せる内容であることを確かめ、承認している。",
+      "checkedBy": "人",
+      "target": "pitch-deck"
+    }
+  ],
+  "gates": [
+    {
+      "name": "飛行計算の再計算",
+      "phases": [
+        "flight"
+      ],
+      "run": "node scripts/flight-check.mjs"
+    }
+  ]
+}
